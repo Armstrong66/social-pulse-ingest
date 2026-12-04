@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+stage1_candidates.json
+top_linkedin_posts.csv
+top_linkedin_posts.json
