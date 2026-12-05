@@ -1,3 +1,4 @@
+import csv
 import contextlib
 import io
 import json
@@ -7,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from record_utils import canonical_url, merge_records_by_url
+from record_utils import canonical_url, extract_post_id, merge_records_by_url
 
 
 class CanonicalUrlTests(unittest.TestCase):
@@ -15,6 +16,22 @@ class CanonicalUrlTests(unittest.TestCase):
         self.assertEqual(
             canonical_url("https://www.linkedin.com/posts/example/?trk=share"),
             "https://linkedin.com/posts/example",
+        )
+
+    def test_normalizes_country_subdomains_and_path_case(self):
+        self.assertEqual(
+            canonical_url("https://uk.linkedin.com/posts/Example_Activity-123/"),
+            "https://linkedin.com/posts/example_activity-123",
+        )
+
+    def test_extracts_ugcpost_and_share_ids(self):
+        self.assertEqual(
+            extract_post_id("https://linkedin.com/posts/user_ugcPost-9876543210987654321"),
+            "9876543210987654321",
+        )
+        self.assertEqual(
+            extract_post_id("https://linkedin.com/posts/user_share-1234567890"),
+            "1234567890",
         )
 
 
@@ -65,12 +82,39 @@ class MergeRecordsTests(unittest.TestCase):
         self.assertEqual(stats["overlap_existing"], 1)
 
 
+    def test_candidate_duplicates_preserve_existing_non_null_metadata(self):
+        existing = [
+            {
+                "url": "https://linkedin.com/posts/one",
+                "serp_date": "Feb 24, 2026",
+                "serp_est_reactions": 42,
+                "search_query": "AI marketing",
+                "search_window": "qdr:m",
+            }
+        ]
+        incoming = [
+            {
+                "url": "https://www.linkedin.com/posts/one?trk=share",
+                "serp_date": None,
+                "serp_est_reactions": None,
+                "search_query": "agentic GTM",
+                "search_window": "qdr:y",
+            }
+        ]
+
+        merged, _ = merge_records_by_url(existing, incoming, merge_provenance=True)
+
+        self.assertEqual(merged[0]["serp_date"], "Feb 24, 2026")
+        self.assertEqual(merged[0]["serp_est_reactions"], 42)
+
+
 class PipelineAccumulationTests(unittest.TestCase):
     def test_discovery_appends_and_reports_query_overlaps(self):
         import stage1_discover
 
         with tempfile.TemporaryDirectory() as temp_dir:
-            output_path = Path(temp_dir) / "stage1_candidates.json"
+            output_path = Path(temp_dir) / "outputs" / "stage1_candidates.json"
+            output_path.parent.mkdir(parents=True, exist_ok=True)
             output_path.write_text(
                 json.dumps(
                     [
@@ -156,24 +200,429 @@ class PipelineAccumulationTests(unittest.TestCase):
                 "reactions": {"like": 3},
                 "comments": [],
             }
+            job_post = {
+                "author": "Recruiter",
+                "url": "https://linkedin.com/posts/job-spam",
+                "text": "We are hiring apply now. " * 5,
+            }
             with patch.object(stage2_enrich_and_rank, "PROJECT_DIR", Path(temp_dir)):
-                count = stage2_enrich_and_rank.score_and_export(
-                    [refreshed_post, new_post],
+                report = stage2_enrich_and_rank.score_and_export(
+                    [refreshed_post, new_post, job_post],
                     existing_posts=[old_post],
+                    candidates_by_url={
+                        "https://linkedin.com/posts/existing": {
+                            "serp_date": "Feb 24, 2026"
+                        }
+                    },
                 )
 
             records = json.loads(
-                (Path(temp_dir) / "top_linkedin_posts.json").read_text(
+                (Path(temp_dir) / "outputs" / "stage2_enrich_and_rank.json").read_text(
                     encoding="utf-8"
                 )
             )
-            self.assertEqual(count, 2)
+            self.assertEqual(report["clean_posts"], 2)
+            self.assertEqual(report["junk_posts"], 1)
             self.assertEqual(len(records), 2)
+            self.assertEqual(list(records[0]), stage2_enrich_and_rank.OUTPUT_COLUMNS)
             refreshed = next(
-                record for record in records if record["url"].endswith("existing")
+                record
+                for record in records
+                if record["post_url"].endswith("existing")
             )
-            self.assertEqual(refreshed["author"], "New author")
+            self.assertEqual(refreshed["author_name"], "New author")
             self.assertEqual(refreshed["reactions"], 10)
+            self.assertEqual(
+                refreshed["published_at"], "2026-02-24T00:00:00+00:00"
+            )
+            with (Path(temp_dir) / "outputs" / "junk_posts.csv").open(
+                encoding="utf-8", newline=""
+            ) as file:
+                junk = list(csv.DictReader(file))
+            self.assertEqual(junk[0]["junk_reason"], "job_spam")
+            with (Path(temp_dir) / "outputs" / "stage2_enrich_and_rank.csv").open(
+                encoding="utf-8", newline=""
+            ) as file:
+                self.assertEqual(next(csv.reader(file)), stage2_enrich_and_rank.OUTPUT_COLUMNS)
+
+    def test_stage2_text_cleaning_preserves_paragraphs_and_removes_zero_width(self):
+        from stage2_enrich_and_rank import clean_text
+
+        self.assertEqual(
+            clean_text(" first\u200b  line \n\n\n\n second\tline "),
+            "first line\n\nsecond line",
+        )
+
+    def test_stage2_date_parser_handles_actor_relative_dates(self):
+        from datetime import datetime, timezone
+
+        from stage2_enrich_and_rank import parse_published_at
+
+        now = datetime(2026, 12, 5, 12, tzinfo=timezone.utc)
+        self.assertEqual(
+            parse_published_at("2d", now),
+            "2026-12-03T12:00:00+00:00",
+        )
+        self.assertEqual(
+            parse_published_at("Feb 24, 2026", now),
+            "2026-02-24T00:00:00+00:00",
+        )
+
+    def test_stage2_falls_back_to_serp_date_and_emits_lean_schema(self):
+        from datetime import datetime, timezone
+
+        from stage2_enrich_and_rank import OUTPUT_COLUMNS, normalize_post
+
+        now = datetime(2026, 12, 5, 12, tzinfo=timezone.utc)
+        post = {
+            "url": "https://www.linkedin.com/posts/example_activity-123",
+            "text": "Useful AI marketing strategy. " * 4,
+            "author": {"name": "Alex", "headline": "VP Marketing B2B"},
+            "authorProfileUrl": "https://www.linkedin.com/in/alex?trk=profile",
+            "reactions": {"like": "12", "celebrate": 2},
+            "comments": "3",
+        }
+
+        row, junk_reason = normalize_post(
+            post,
+            serp_date="Feb 24, 2026",
+            now=now,
+        )
+
+        self.assertEqual(junk_reason, None)
+        self.assertEqual(list(row), OUTPUT_COLUMNS)
+        self.assertEqual(row["post_id"], "123")
+        self.assertEqual(row["published_at"], "2026-02-24T00:00:00+00:00")
+        self.assertEqual(row["author_name"], "Alex")
+        self.assertEqual(row["author_profile_url"], "https://linkedin.com/in/alex")
+        self.assertEqual(row["author_seniority"], "VP/SVP")
+        self.assertEqual(row["author_icp_tier"], "Tier_1_Leader")
+        self.assertEqual(row["reactions"], 14)
+        self.assertEqual(row["comments"], 3)
+
+    def test_stage2_repost_handling_and_junk_routing(self):
+        from stage2_enrich_and_rank import normalize_post
+
+        original_text = "The shared post contains enough text for analysis. " * 3
+        repost, junk_reason = normalize_post(
+            {
+                "url": "https://linkedin.com/posts/repost_activity-456",
+                "isRepost": True,
+                "text": "Thoughtful commentary with context about AI marketing.",
+                "originalPost": {"text": original_text},
+            }
+        )
+        self.assertEqual(junk_reason, None)
+        self.assertEqual(repost["post_type"], "repost_with_thoughts")
+        self.assertEqual(repost["full_text"], original_text.strip())
+        self.assertIn("Thoughtful commentary", repost["repost_thoughts"])
+
+        pure_repost, pure_reason = normalize_post(
+            {
+                "url": "https://linkedin.com/posts/pure_activity-457",
+                "isRepost": True,
+                "text": "Great read!",
+                "originalPost": {"text": original_text},
+            }
+        )
+        self.assertEqual(pure_reason, None)
+        self.assertEqual(pure_repost["post_type"], "pure_repost")
+        self.assertEqual(pure_repost["full_text"], original_text.strip())
+        self.assertEqual(pure_repost["repost_thoughts"], "")
+
+        junk, junk_reason = normalize_post(
+            {
+                "url": "https://linkedin.com/posts/empty_activity-789",
+                "text": "",
+            }
+        )
+        self.assertEqual(junk["full_text"], "")
+        self.assertEqual(junk_reason, "empty_text")
+
+    def test_stage2_selects_offset_once_and_skips_stored_posts(self):
+        from stage2_enrich_and_rank import select_candidates
+
+        candidates = [
+            {"activity_id": str(index), "url": f"https://linkedin.com/posts/{index}"}
+            for index in range(5)
+        ]
+        selected = select_candidates(
+            candidates,
+            [{"post_id": "1", "post_url": "https://linkedin.com/posts/1"}],
+            limit=2,
+            offset=1,
+        )
+        self.assertEqual([row["activity_id"] for row in selected], ["2", "3"])
+
+    def test_stage2_main_migrates_completed_legacy_rows_without_api_token(self):
+        import stage2_enrich_and_rank
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project = Path(temp_dir)
+            candidate = {
+                "activity_id": "123",
+                "url": "https://linkedin.com/posts/existing_activity-123",
+                "serp_date": "Feb 24, 2026",
+            }
+            old_post = {
+                "author": "Alex",
+                "url": candidate["url"],
+                "published_at": None,
+                "full_text": "A useful legacy post. " * 8,
+                "reactions": 4,
+                "comments": 1,
+                "reposts": 0,
+            }
+            (project / "stage1_candidates.json").write_text(
+                json.dumps([candidate]), encoding="utf-8"
+            )
+            (project / "top_linkedin_posts.json").write_text(
+                json.dumps([old_post]), encoding="utf-8"
+            )
+            with (
+                patch.object(stage2_enrich_and_rank, "PROJECT_DIR", project),
+                patch.object(stage2_enrich_and_rank, "APIFY_TOKEN", ""),
+                patch.object(sys, "argv", ["stage2_enrich_and_rank.py"]),
+                contextlib.redirect_stdout(io.StringIO()),
+            ):
+                stage2_enrich_and_rank.main()
+
+            output = json.loads(
+                (project / "outputs" / "stage2_enrich_and_rank.json").read_text(
+                    encoding="utf-8"
+                )
+            )
+            self.assertEqual(len(output), 1)
+            self.assertEqual(
+                output[0]["published_at"], "2026-02-24T00:00:00+00:00"
+            )
+
+    def test_classify_author_handles_vice_president_and_avoids_false_positives(self):
+        from stage2_enrich_and_rank import classify_author
+
+        self.assertEqual(
+            classify_author("Vice President of Marketing | B2B SaaS", "", ""),
+            ("VP/SVP", "Tier_1_Leader"),
+        )
+        self.assertEqual(
+            classify_author("Lead Generation Specialist | B2B", "", ""),
+            ("Practitioner", "Tier_2_Practitioner"),
+        )
+        self.assertEqual(
+            classify_author("Product Owner | AI SaaS", "", ""),
+            ("Practitioner", "Tier_2_Practitioner"),
+        )
+        self.assertEqual(
+            classify_author("Partner Marketing Manager | GTM", "", ""),
+            ("Practitioner", "Tier_2_Practitioner"),
+        )
+
+    def test_repost_with_thoughts_populates_full_text_when_shared_text_missing(self):
+        from stage2_enrich_and_rank import normalize_post
+
+        row, junk_reason = normalize_post(
+            {
+                "url": "https://linkedin.com/posts/user_activity-7456311742902546432",
+                "isRepost": True,
+                "commentary": "This is a detailed commentary on AI agents in B2B marketing workflows.",
+            }
+        )
+        self.assertIsNone(junk_reason)
+        self.assertEqual(row["post_type"], "repost_with_thoughts")
+        self.assertNotEqual(row["full_text"], "")
+        self.assertEqual(row["full_text"], row["repost_thoughts"])
+
+    def test_csv_post_id_preserves_19_digit_string_and_graduates_junk_on_refresh(self):
+        import stage2_enrich_and_rank
+
+        long_id = "7456311742902546432"
+        url = f"https://linkedin.com/posts/user_activity-{long_id}"
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project = Path(temp_dir)
+            outputs = project / "outputs"
+            outputs.mkdir()
+            (outputs / "junk_posts.csv").write_text(
+                "post_id,post_url,published_at,post_type,full_text,repost_thoughts,"
+                "hashtags,author_name,author_profile_url,author_headline,"
+                "author_seniority,author_icp_tier,reactions,comments,reposts,"
+                "engagement_score,velocity_score,engagement_tier,junk_reason\n"
+                f"{long_id},{url},,original,short,,,Alex,,,,Tier_3_Other,0,0,0,0,0,Low,short_text\n",
+                encoding="utf-8",
+            )
+            with patch.object(stage2_enrich_and_rank, "PROJECT_DIR", project):
+                existing_junk = stage2_enrich_and_rank._existing_junk()
+                self.assertEqual(existing_junk[0]["post_id"], long_id)
+                self.assertIsInstance(existing_junk[0]["post_id"], str)
+
+                selected = stage2_enrich_and_rank.select_candidates(
+                    [{"activity_id": long_id, "url": url}],
+                    existing_junk,
+                    limit=10,
+                )
+                self.assertEqual(selected, [])
+
+                report = stage2_enrich_and_rank.score_and_export(
+                    [{"url": url, "text": "Refreshed full post text with plenty of detail. " * 3}],
+                    existing_junk=existing_junk,
+                    quiet=True,
+                )
+            self.assertEqual(report["clean_posts"], 1)
+            self.assertEqual(report["junk_posts"], 0)
+
+    def test_zero_engagement_posts_never_receive_top_10_pct_tier(self):
+        import stage2_enrich_and_rank
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            with patch.object(stage2_enrich_and_rank, "PROJECT_DIR", Path(temp_dir)):
+                stage2_enrich_and_rank.score_and_export(
+                    [
+                        {
+                            "url": f"https://linkedin.com/posts/p{i}_activity-{100 + i}",
+                            "text": "Enough text for a valid LinkedIn post in the clean table. " * 2,
+                            "reactions": 0,
+                        }
+                        for i in range(4)
+                    ],
+                    quiet=True,
+                )
+            records = json.loads(
+                (Path(temp_dir) / "outputs" / "stage2_enrich_and_rank.json").read_text(
+                    encoding="utf-8"
+                )
+            )
+            self.assertTrue(all(row["engagement_tier"] == "Low" for row in records))
+
+    def test_fresh_scrape_overrides_stale_record_even_if_reactions_drop(self):
+        import stage2_enrich_and_rank
+
+        url = "https://linkedin.com/posts/user_activity-555"
+        with tempfile.TemporaryDirectory() as temp_dir:
+            with patch.object(stage2_enrich_and_rank, "PROJECT_DIR", Path(temp_dir)):
+                stage2_enrich_and_rank.score_and_export(
+                    [{"url": url, "text": "Fresh text content for the post. " * 3, "reactions": 2}],
+                    existing_posts=[
+                        {
+                            "post_id": "555",
+                            "post_url": url,
+                            "full_text": "Stale text content for the post. " * 3,
+                            "reactions": 50,
+                        }
+                    ],
+                    quiet=True,
+                )
+            records = json.loads(
+                (Path(temp_dir) / "outputs" / "stage2_enrich_and_rank.json").read_text(
+                    encoding="utf-8"
+                )
+            )
+            self.assertEqual(len(records), 1)
+            self.assertEqual(records[0]["reactions"], 2)
+            self.assertIn("Fresh text", records[0]["full_text"])
+
+    def test_stage1_omits_tbs_when_time_window_is_empty(self):
+        import stage1_discover
+
+        captured_params = {}
+
+        class FakeResponse:
+            status_code = 200
+            ok = True
+
+            def json(self):
+                return {"organic_results": []}
+
+        class FakeSession:
+            def get(self, url, params=None, timeout=None):
+                captured_params.update(params or {})
+                return FakeResponse()
+
+        with patch.object(stage1_discover, "SERPAPI_KEY", "test-key"):
+            stage1_discover.search_results("test query", 1, "", session=FakeSession())
+        self.assertNotIn("tbs", captured_params)
+
+    def test_stage2_records_empty_apify_response_as_junk_stub(self):
+        import stage2_enrich_and_rank
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project = Path(temp_dir)
+            with (
+                patch.object(stage2_enrich_and_rank, "PROJECT_DIR", project),
+                patch.object(stage2_enrich_and_rank, "_post_apify_batch", return_value=[]),
+                contextlib.redirect_stdout(io.StringIO()),
+            ):
+                stage2_enrich_and_rank.enrich_posts(
+                    [{"activity_id": "999", "url": "https://linkedin.com/posts/deleted_activity-999"}],
+                    batch_size=1,
+                    min_chars=60,
+                    existing_posts=[],
+                    candidates_by_url={},
+                    existing_junk=[],
+                )
+            with (project / "outputs" / "junk_posts.csv").open(
+                encoding="utf-8", newline=""
+            ) as file:
+                junk = list(csv.DictReader(file))
+            self.assertEqual(len(junk), 1)
+            self.assertEqual(junk[0]["post_id"], "999")
+            self.assertEqual(junk[0]["junk_reason"], "empty_text")
+
+    def test_stage2_skips_apify_actor_error_items_without_poisoning_junk(self):
+        import stage2_enrich_and_rank
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project = Path(temp_dir)
+            error_item = [
+                {
+                    "title": "Error",
+                    "link": "https://www.linkedin.com/posts/user_activity-888",
+                    "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+                }
+            ]
+            with (
+                patch.object(stage2_enrich_and_rank, "PROJECT_DIR", project),
+                patch.object(stage2_enrich_and_rank, "_post_apify_batch", return_value=error_item),
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
+                posts = stage2_enrich_and_rank.enrich_posts(
+                    [{"activity_id": "888", "url": "https://linkedin.com/posts/user_activity-888"}],
+                    batch_size=1,
+                    min_chars=60,
+                    existing_posts=[],
+                    candidates_by_url={},
+                    existing_junk=[],
+                )
+            self.assertEqual(posts, [])
+            self.assertIn("Apify actor error", output.getvalue())
+            with (project / "outputs" / "junk_posts.csv").open(
+                encoding="utf-8", newline=""
+            ) as file:
+                self.assertEqual(list(csv.DictReader(file)), [])
+
+    def test_stage1_queries_parenthesize_or_clauses(self):
+        import stage1_discover
+
+        for query in stage1_discover.QUERIES:
+            if " OR " in query:
+                self.assertIn("(", query)
+                self.assertIn(")", query)
+
+    def test_stage2_actor_log_tail_redacts_token(self):
+        import stage2_enrich_and_rank
+
+        class FakeLogResponse:
+            ok = True
+            text = "line1\nsecret-token-123\nline3\n"
+
+        class FakeSession:
+            def get(self, url, headers=None, timeout=None):
+                return FakeLogResponse()
+
+        with patch.object(stage2_enrich_and_rank, "APIFY_TOKEN", "secret-token-123"):
+            tail = stage2_enrich_and_rank._fetch_actor_log_tail(
+                FakeSession(), "run-1", max_lines=2
+            )
+        self.assertNotIn("secret-token-123", tail)
+        self.assertIn("[redacted]", tail)
 
 
 if __name__ == "__main__":

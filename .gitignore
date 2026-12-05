@@ -2,6 +2,9 @@
 .venv/
 __pycache__/
 *.py[cod]
-stage1_candidates.json
-top_linkedin_posts.csv
-top_linkedin_posts.json
+/top_linkedin_posts.csv
+/top_linkedin_posts.json
+/stage1_candidates.json
+/stage2_enrich_and_rank.csv
+/stage2_enrich_and_rank.json
+/junk_posts.csv

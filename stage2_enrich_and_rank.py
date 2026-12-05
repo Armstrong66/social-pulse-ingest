@@ -1,277 +1,975 @@
 import argparse
+import calendar
 import json
 import os
-from datetime import datetime, timezone
+import re
+import sys
+import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
 import requests
 from dotenv import load_dotenv
 
-from record_utils import canonical_url, merge_records_by_url
+from record_utils import (
+    atomic_write_text,
+    canonical_url,
+    extract_post_id,
+    first_value,
+    read_json_records,
+)
 
 PROJECT_DIR = Path(__file__).resolve().parent
 load_dotenv(PROJECT_DIR / ".env")
 
 APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
-ACTOR_ID = "practicaltools~apify-linkedin-post-scraper"
-APIFY_URL = f"https://api.apify.com/v2/actors/{ACTOR_ID}/run-sync-get-dataset-items"
+DEFAULT_ACTOR_ID = os.getenv(
+    "APIFY_ACTOR_ID", "practicaltools~apify-linkedin-post-scraper"
+)
+APIFY_BASE_URL = "https://api.apify.com/v2"
+RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
+
 OUTPUT_COLUMNS = [
-    "author",
-    "url",
+    "post_id",
+    "post_url",
     "published_at",
+    "post_type",
     "full_text",
+    "repost_thoughts",
+    "hashtags",
+    "author_name",
+    "author_profile_url",
+    "author_headline",
+    "author_seniority",
+    "author_icp_tier",
     "reactions",
     "comments",
     "reposts",
     "engagement_score",
     "velocity_score",
+    "engagement_tier",
 ]
+JUNK_COLUMNS = [*OUTPUT_COLUMNS, "junk_reason"]
+CSV_STR_DTYPES = {
+    "post_id": str,
+    "post_url": str,
+    "published_at": str,
+    "post_type": str,
+    "full_text": str,
+    "repost_thoughts": str,
+    "hashtags": str,
+    "author_name": str,
+    "author_profile_url": str,
+    "author_headline": str,
+    "author_seniority": str,
+    "author_icp_tier": str,
+    "engagement_tier": str,
+    "junk_reason": str,
+}
+
+ZERO_WIDTH = dict.fromkeys(map(ord, "\u200b\u200c\u200d\ufeff"), None)
+URL_PATTERN = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
+HASHTAG_PATTERN = re.compile(r"#([A-Za-z0-9_]+)")
+JOB_SPAM_PATTERN = re.compile(
+    r"\b(we are hiring|we're hiring|apply now|job opening|"
+    r"hiring for a|dm me your resume)\b",
+    re.IGNORECASE,
+)
+RELEVANT_CONTENT_PATTERN = re.compile(
+    r"\b(strategy|ai|gtm|go-to-market|go to market)\b", re.IGNORECASE
+)
+DOMAIN_PATTERN = re.compile(
+    r"\b(gtm|go-to-market|go to market|b2b|marketing|growth|revops|"
+    r"revenue|demand gen|product marketing|sales|ai|agentic|llm|"
+    r"automation|saas)\b",
+    re.IGNORECASE,
+)
+# Order matters: VP/SVP must be checked before C-Suite/Founder so "Vice President"
+# is not matched by "president".
+TITLE_PATTERNS = (
+    (
+        "VP/SVP",
+        re.compile(r"\b(svp|evp|vp|vice president)\b", re.IGNORECASE),
+    ),
+    (
+        "C-Suite/Founder",
+        re.compile(
+            r"\b(ceo|cmo|cro|cto|coo|cfo|chief|founder|co-founder|"
+            r"cofounder|(?<!product\s)owner|(?<!vice\s)president|managing partner)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "Director/Head",
+        re.compile(
+            r"\b(head of|director|principal|partner(?!\s+marketing)|"
+            r"lead(?!\s+gen))\b",
+            re.IGNORECASE,
+        ),
+    ),
+)
+REPOST_FLAGS = ("isRepost", "is_repost", "reposted", "repost")
+NESTED_REPOST_KEYS = ("originalPost", "resharedPost", "sharedPost", "repostedPost")
+URL_KEYS = ("post_url", "url", "postUrl", "link")
+DATE_KEYS = (
+    "date",
+    "published_at",
+    "publishedAt",
+    "posted_at",
+    "postedAt",
+    "postedDate",
+    "createdAt",
+    "timestamp",
+)
+
+
+def _output_dir() -> Path:
+    return PROJECT_DIR / "outputs"
+
+
+def _read_csv_records(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return pd.read_csv(path, dtype=CSV_STR_DTYPES).fillna("").to_dict(orient="records")
+
+
+def clean_text(value: object) -> str:
+    """Normalize Unicode, collapse extra newlines/spaces, and strip zero-width chars."""
+    if not isinstance(value, str):
+        return ""
+    value = unicodedata.normalize("NFC", value.translate(ZERO_WIDTH))
+    value = value.replace("\r\n", "\n").replace("\r", "\n")
+    value = value.replace("\u2028", "\n").replace("\u2029", "\n")
+    text = re.sub(r"\n{3,}", "\n\n", value)
+    lines = [re.sub(r"[^\S\n]+", " ", line).strip() for line in text.split("\n")]
+    return "\n".join(lines).strip()
+
+
+def parse_published_at(value: object, now: datetime | None = None) -> str:
+    """Parse timestamps, ISO strings, relative ages (e.g. '2d'), or date strings to UTC ISO-8601."""
+    if value is None or value == "":
+        return ""
+    now = now or datetime.now(timezone.utc)
+
+    if isinstance(value, (int, float)):
+        timestamp = float(value)
+        if timestamp > 10_000_000_000:
+            timestamp /= 1000
+        try:
+            return datetime.fromtimestamp(timestamp, timezone.utc).isoformat()
+        except (OverflowError, OSError, ValueError):
+            return ""
+
+    text = str(value).strip()
+    if not text:
+        return ""
+    try:
+        parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc).isoformat()
+    except ValueError:
+        pass
+
+    relative = re.fullmatch(
+        r"(?:about\s+)?(?P<count>\d+|a|an|one)\s*"
+        r"(?P<unit>seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|"
+        r"days?|d|weeks?|w|months?|mos?|mo|years?|yrs?|y)"
+        r"(?:\s+ago)?",
+        text.lower(),
+    )
+    if relative:
+        count_text = relative.group("count")
+        count = 1 if count_text in {"a", "an", "one"} else int(count_text)
+        unit = relative.group("unit")
+        if unit in {"s", "sec", "secs", "second", "seconds"}:
+            delta = timedelta(seconds=count)
+        elif unit in {"m", "min", "mins", "minute", "minutes"}:
+            delta = timedelta(minutes=count)
+        elif unit in {"h", "hr", "hrs", "hour", "hours"}:
+            delta = timedelta(hours=count)
+        elif unit in {"d", "day", "days"}:
+            delta = timedelta(days=count)
+        elif unit in {"w", "week", "weeks"}:
+            delta = timedelta(weeks=count)
+        elif unit in {"mo", "mos", "month", "months"}:
+            month_index = now.year * 12 + now.month - 1 - count
+            year, month_zero = divmod(month_index, 12)
+            month = month_zero + 1
+            day = min(now.day, calendar.monthrange(year, month)[1])
+            return (
+                now.replace(year=year, month=month, day=day)
+                .astimezone(timezone.utc)
+                .isoformat()
+            )
+        else:
+            try:
+                return (
+                    now.replace(year=now.year - count)
+                    .astimezone(timezone.utc)
+                    .isoformat()
+                )
+            except ValueError:
+                return (
+                    now.replace(year=now.year - count, day=28)
+                    .astimezone(timezone.utc)
+                    .isoformat()
+                )
+        return (now - delta).astimezone(timezone.utc).isoformat()
+
+    for date_format in (
+        "%b %d, %Y",
+        "%B %d, %Y",
+        "%d %b %Y",
+        "%d %B %Y",
+        "%Y-%m-%d",
+        "%Y/%m/%d",
+        "%b %Y",
+        "%B %Y",
+    ):
+        try:
+            parsed = datetime.strptime(text, date_format).replace(tzinfo=timezone.utc)
+            return parsed.isoformat()
+        except ValueError:
+            continue
+    return ""
+
+
+def safe_count(value: object) -> int:
+    """Coerce ints, floats, formatted strings, dicts of reaction types, or lists into non-negative ints."""
+    if isinstance(value, dict):
+        return sum(safe_count(item) for item in value.values())
+    if isinstance(value, list):
+        return len(value)
+    if value is None or value == "":
+        return 0
+    try:
+        return max(0, int(float(str(value).replace(",", ""))))
+    except (TypeError, ValueError, OverflowError):
+        return 0
+
+
+def print_console(value: object) -> None:
+    encoding = getattr(sys.stdout, "encoding", None) or "utf-8"
+    text = str(value).encode(encoding, errors="backslashreplace").decode(encoding)
+    print(text)
+
+
+def _as_text(value: object) -> str:
+    if isinstance(value, dict):
+        value = first_value(value, ("text", "value", "name"))
+    return clean_text(value)
+
+
+def classify_author(
+    headline: str, author_type: str, author_profile_url: str
+) -> tuple[str, str]:
+    """Classify author seniority and ICP tier from headline, type, and profile URL."""
+    lowered = headline.lower()
+    if author_type.lower() == "company" or "/company/" in author_profile_url.lower():
+        seniority = "Company"
+    else:
+        seniority = next(
+            (label for label, pattern in TITLE_PATTERNS if pattern.search(lowered)),
+            "Practitioner" if headline else "Unknown",
+        )
+
+    has_domain = bool(DOMAIN_PATTERN.search(lowered))
+    if seniority in {"C-Suite/Founder", "VP/SVP", "Director/Head"} and has_domain:
+        tier = "Tier_1_Leader"
+    elif has_domain:
+        tier = "Tier_2_Practitioner"
+    else:
+        tier = "Tier_3_Other"
+    return seniority, tier
+
+
+def normalize_post(
+    post: dict,
+    serp_date: object = None,
+    now: datetime | None = None,
+    min_chars: int = 60,
+) -> tuple[dict, str | None]:
+    """Normalize a raw or stored post into the 18-column lean schema and optional junk reason."""
+    url = canonical_url(first_value(post, URL_KEYS))
+    raw_id = first_value(post, ("post_id", "postId", "activityId", "id"))
+    post_id = extract_post_id(url, raw_id)
+
+    nested_post = next(
+        (
+            post.get(key)
+            for key in NESTED_REPOST_KEYS
+            if isinstance(post.get(key), dict)
+        ),
+        {},
+    )
+    existing_post_type = str(post.get("post_type", ""))
+    is_repost = (
+        existing_post_type in {"repost_with_thoughts", "pure_repost"}
+        or bool(nested_post)
+        or any(
+            post.get(key) is True or str(post.get(key)).lower() == "true"
+            for key in REPOST_FLAGS
+        )
+    )
+    root_text = _as_text(
+        first_value(post, ("text", "postText", "post_text", "full_text", "commentary"))
+    )
+    shared_text = _as_text(
+        first_value(nested_post, ("text", "postText", "post_text", "full_text", "content"))
+    )
+    if existing_post_type in {"repost_with_thoughts", "pure_repost"}:
+        shared_text = _as_text(post.get("full_text")) or shared_text
+    if not shared_text:
+        shared_text = _as_text(
+            first_value(post, ("originalPostText", "resharedPostText"))
+        )
+
+    if not is_repost:
+        post_type = "original"
+        full_text = root_text
+        repost_thoughts = ""
+    else:
+        commentary = _as_text(
+            first_value(
+                post,
+                (
+                    "repost_thoughts",
+                    "commentary",
+                    "repostCommentary",
+                    "repost_commentary",
+                    "text",
+                ),
+            )
+        )
+        commentary_without_urls = clean_text(URL_PATTERN.sub("", commentary))
+        if existing_post_type == "pure_repost":
+            post_type = "pure_repost"
+            repost_thoughts = ""
+            full_text = shared_text or root_text
+        elif existing_post_type == "repost_with_thoughts" or len(commentary_without_urls) >= 20:
+            post_type = "repost_with_thoughts"
+            repost_thoughts = commentary
+            full_text = shared_text or root_text or commentary
+        else:
+            post_type = "pure_repost"
+            repost_thoughts = ""
+            full_text = shared_text or root_text
+
+    author_data = post.get("author")
+    if not isinstance(author_data, dict):
+        author_data = {}
+    author_value = first_value(post, ("author_name", "authorName", "author"))
+    if isinstance(author_value, dict) or not author_value:
+        author_value = first_value(author_data, ("name", "fullName", "title"), "Unknown")
+    author_name = clean_text(author_value) or "Unknown"
+
+    author_profile_url = canonical_url(
+        first_value(
+            post,
+            (
+                "author_profile_url",
+                "authorProfileUrl",
+                "authorUrl",
+                "profileUrl",
+                "profile_url",
+            ),
+            first_value(author_data, ("profileUrl", "profile_url", "url", "link")),
+        )
+    )
+    author_headline = clean_text(
+        first_value(
+            post,
+            ("author_headline", "authorHeadline", "headline", "occupation"),
+            first_value(author_data, ("headline", "occupation", "description")),
+        )
+    )
+    author_type = str(
+        first_value(
+            post,
+            ("author_type", "authorType"),
+            first_value(author_data, ("type", "authorType")),
+        )
+    )
+    seniority, icp_tier = classify_author(
+        author_headline, author_type, author_profile_url
+    )
+
+    date_value = first_value(post, DATE_KEYS)
+    published_at = parse_published_at(date_value, now=now)
+    if not published_at:
+        published_at = parse_published_at(serp_date, now=now)
+
+    reactions = safe_count(
+        first_value(post, ("reactions", "reactionCount", "reactionsCount", "likes"))
+    )
+    comments = safe_count(
+        first_value(post, ("comments", "commentCount", "commentsCount"))
+    )
+    reposts = safe_count(
+        first_value(post, ("reposts", "repostCount", "shares", "shareCount"))
+    )
+    hashtags = list(
+        dict.fromkeys(
+            match.lower()
+            for match in HASHTAG_PATTERN.findall(f"{full_text}\n{repost_thoughts}")
+        )
+    )
+
+    row = {
+        "post_id": post_id,
+        "post_url": url,
+        "published_at": published_at,
+        "post_type": post_type,
+        "full_text": full_text,
+        "repost_thoughts": repost_thoughts,
+        "hashtags": "|".join(hashtags),
+        "author_name": author_name,
+        "author_profile_url": author_profile_url,
+        "author_headline": author_headline,
+        "author_seniority": seniority,
+        "author_icp_tier": icp_tier,
+        "reactions": reactions,
+        "comments": comments,
+        "reposts": reposts,
+        "engagement_score": 0.0,
+        "velocity_score": 0.0,
+        "engagement_tier": "Low",
+    }
+
+    junk_reason = None
+    if not full_text:
+        junk_reason = "empty_text"
+    elif len(full_text) < min_chars and not (
+        post_type == "repost_with_thoughts" and len(repost_thoughts) >= min_chars
+    ):
+        junk_reason = "short_text"
+    elif JOB_SPAM_PATTERN.search(f"{full_text}\n{repost_thoughts}") and not (
+        RELEVANT_CONTENT_PATTERN.search(f"{full_text}\n{repost_thoughts}")
+    ):
+        junk_reason = "job_spam"
+
+    return row, junk_reason
+
+
+def _deduplicate_posts(posts: list[dict]) -> tuple[list[dict], int]:
+    """Deduplicate normalized posts by post_id; fresh scrapes override stored ones."""
+    unique: dict[str, dict] = {}
+    duplicates = 0
+    for post in posts:
+        post_id = str(post["post_id"])
+        if post_id not in unique:
+            unique[post_id] = post
+            continue
+
+        duplicates += 1
+        current = unique[post_id]
+        post_fresh = bool(post.get("_is_fresh"))
+        current_fresh = bool(current.get("_is_fresh"))
+        if post_fresh and not current_fresh:
+            unique[post_id] = post
+        elif post_fresh == current_fresh and safe_count(
+            post.get("reactions")
+        ) >= safe_count(current.get("reactions")):
+            unique[post_id] = post
+
+    return list(unique.values()), duplicates
+
+
+def _existing_posts() -> list[dict]:
+    output_dir = _output_dir()
+    for json_path in (
+        output_dir / "stage2_enrich_and_rank.json",
+        PROJECT_DIR / "stage2_enrich_and_rank.json",
+        PROJECT_DIR / "top_linkedin_posts.json",
+    ):
+        if json_path.exists():
+            return read_json_records(json_path)
+
+    for csv_path in (
+        output_dir / "stage2_enrich_and_rank.csv",
+        PROJECT_DIR / "stage2_enrich_and_rank.csv",
+        PROJECT_DIR / "top_linkedin_posts.csv",
+    ):
+        if csv_path.exists():
+            return _read_csv_records(csv_path)
+    return []
+
+
+def _existing_junk() -> list[dict]:
+    output_junk = _output_dir() / "junk_posts.csv"
+    if output_junk.exists():
+        return _read_csv_records(output_junk)
+    return _read_csv_records(PROJECT_DIR / "junk_posts.csv")
+
+
+def _load_stage1_candidates() -> list[dict]:
+    output_stage1 = _output_dir() / "stage1_candidates.json"
+    if output_stage1.exists():
+        return read_json_records(output_stage1)
+    return read_json_records(PROJECT_DIR / "stage1_candidates.json")
+
+
+def _fetch_actor_log_tail(
+    session: requests.Session, run_id: str, max_lines: int = 15
+) -> str:
+    if not run_id:
+        return ""
+    try:
+        response = session.get(
+            f"{APIFY_BASE_URL}/actor-runs/{run_id}/log",
+            headers={"Authorization": f"Bearer {APIFY_TOKEN}"},
+            timeout=15,
+        )
+        if not response.ok:
+            return ""
+        lines = [line for line in response.text.splitlines() if line.strip()]
+        tail = "\n".join(lines[-max_lines:])
+        return tail.replace(APIFY_TOKEN, "[redacted]") if APIFY_TOKEN else tail
+    except requests.RequestException:
+        return ""
+
+
+def _post_apify_batch(
+    session: requests.Session,
+    batch: list[dict],
+    batch_number: int,
+    actor_id: str = DEFAULT_ACTOR_ID,
+    max_attempts: int = 3,
+    verbose: bool = False,
+) -> tuple[list[dict], str]:
+    payload = {
+        "urls": [{"url": candidate["url"]} for candidate in batch],
+        "maxConcurrency": 1,
+        "proxyConfiguration": {"useApifyProxy": True},
+    }
+    headers = {"Authorization": f"Bearer {APIFY_TOKEN}"}
+    runs_url = f"{APIFY_BASE_URL}/acts/{actor_id}/runs"
+    last_error: Exception | None = None
+
+    for attempt in range(1, max_attempts + 1):
+        try:
+            run_response = session.post(
+                runs_url,
+                headers=headers,
+                params={"waitForFinish": 300},
+                json=payload,
+                timeout=310,
+            )
+        except requests.RequestException as exc:
+            last_error = exc
+            if attempt < max_attempts:
+                time.sleep(2 ** (attempt - 1))
+                continue
+            raise RuntimeError(
+                f"Apify actor request failed for batch {batch_number}: {exc}"
+            ) from exc
+
+        if run_response.status_code in RETRYABLE_STATUS_CODES and attempt < max_attempts:
+            time.sleep(2 ** (attempt - 1))
+            continue
+
+        if not run_response.ok:
+            details = run_response.text.replace(APIFY_TOKEN, "[redacted]")
+            raise RuntimeError(
+                f"Apify actor request failed for batch {batch_number} "
+                f"with HTTP {run_response.status_code}: {details}"
+            )
+
+        run_data = run_response.json().get("data", {})
+        run_id = str(run_data.get("id", ""))
+        status = str(run_data.get("status", ""))
+        dataset_id = str(run_data.get("defaultDatasetId", ""))
+        if not dataset_id:
+            raise RuntimeError(
+                f"Apify run {run_id or batch_number} returned no dataset ID (status={status})."
+            )
+        if verbose:
+            print_console(
+                f"Apify run {run_id} finished with status={status} for batch {batch_number}."
+            )
+            log_tail = _fetch_actor_log_tail(session, run_id)
+            if log_tail:
+                print_console(f"--- Apify run {run_id} log tail ---\n{log_tail}")
+
+        items_response = session.get(
+            f"{APIFY_BASE_URL}/datasets/{dataset_id}/items",
+            headers=headers,
+            params={"clean": "true"},
+            timeout=60,
+        )
+        if not items_response.ok:
+            details = items_response.text.replace(APIFY_TOKEN, "[redacted]")
+            raise RuntimeError(
+                f"Failed to fetch Apify dataset {dataset_id} for batch {batch_number}: {details}"
+            )
+
+        batch_posts = items_response.json()
+        if not isinstance(batch_posts, list):
+            raise RuntimeError(
+                f"Apify returned an unexpected response for batch {batch_number}."
+            )
+        return batch_posts, run_id
+
+    raise RuntimeError(
+        f"Apify actor request failed for batch {batch_number}: {last_error}"
+    )
 
 
 def enrich_posts(
-    urls: list[str],
+    candidates: list[dict],
     batch_size: int,
     min_chars: int,
     existing_posts: list[dict],
+    candidates_by_url: dict[str, dict],
+    existing_junk: list[dict],
+    actor_id: str = DEFAULT_ACTOR_ID,
+    verbose: bool = False,
 ) -> list[dict]:
-    posts = []
-    for start in range(0, len(urls), batch_size):
-        batch = urls[start : start + batch_size]
-        payload = {
-            "urls": [{"url": url} for url in batch],
-            "maxConcurrency": 1,
-            "proxyConfiguration": {"useApifyProxy": True},
-        }
-        response = requests.post(
-            APIFY_URL,
-            headers={"Authorization": f"Bearer {APIFY_TOKEN}"},
-            json=payload,
-            timeout=300,
-        )
-        if not response.ok:
-            details = response.text.replace(APIFY_TOKEN, "[redacted]")
-            raise RuntimeError(
-                f"Apify actor request failed for batch {start // batch_size + 1} "
-                f"with HTTP {response.status_code}: {details}"
-            )
-        batch_posts = response.json()
-        if not isinstance(batch_posts, list):
-            raise RuntimeError(
-                f"Apify returned an unexpected response for batch "
-                f"{start // batch_size + 1}."
-            )
-        if any(not post.get("url") for post in batch_posts):
-            if len(batch) != 1 or len(batch_posts) != 1:
-                raise RuntimeError(
-                    "Apify omitted post URLs. Set --batch-size 1 so each "
-                    "result can be paired unambiguously with its input URL."
-                )
-            batch_posts[0]["url"] = batch[0]
+    """Send candidate URLs to Apify in batches, checkpointing outputs after each batch."""
+    posts: list[dict] = []
+    error_count = 0
+    total = len(candidates)
 
-        posts.extend(batch_posts)
-        print(f"Enriched {min(start + len(batch), len(urls))}/{len(urls)} candidates.")
-        score_and_export(
-            posts, min_chars=min_chars, existing_posts=existing_posts
+    with requests.Session() as session:
+        for start in range(0, total, batch_size):
+            batch = candidates[start : start + batch_size]
+            batch_number = start // batch_size + 1
+            result = _post_apify_batch(
+                session,
+                batch,
+                batch_number,
+                actor_id=actor_id,
+                verbose=verbose,
+            )
+            if isinstance(result, tuple):
+                batch_posts, run_id = result
+            else:
+                batch_posts, run_id = result, ""
+
+            if len(batch) == 1 and len(batch_posts) == 0:
+                batch_posts = [{"url": batch[0]["url"], "text": ""}]
+
+            missing_url = [post for post in batch_posts if not first_value(post, URL_KEYS)]
+            if missing_url:
+                if len(batch) != 1 or len(batch_posts) != 1:
+                    raise RuntimeError(
+                        "Apify omitted post URLs. Set --batch-size 1 so each "
+                        "result can be paired unambiguously with its input URL."
+                    )
+                batch_posts[0]["url"] = batch[0]["url"]
+
+            valid_posts: list[dict] = []
+            batch_had_error = False
+            for post in batch_posts:
+                raw_url = first_value(post, URL_KEYS)
+                if post.get("error"):
+                    error_count += 1
+                    batch_had_error = True
+                    print_console(
+                        f"Warning: Apify actor error for {raw_url}: {post['error']}"
+                    )
+                    continue
+                candidate = candidates_by_url.get(canonical_url(raw_url), {})
+                post["_serp_date"] = candidate.get("serp_date")
+                valid_posts.append(post)
+
+            if batch_had_error and run_id and not verbose:
+                log_tail = _fetch_actor_log_tail(session, run_id)
+                if log_tail:
+                    print_console(f"--- Apify run {run_id} log tail ---\n{log_tail}")
+
+            posts.extend(valid_posts)
+            completed = min(start + len(batch), total)
+            print(f"Enriched {completed}/{total} candidates.")
+            score_and_export(
+                posts,
+                existing_posts=existing_posts,
+                candidates_by_url=candidates_by_url,
+                existing_junk=existing_junk,
+                min_chars=min_chars,
+                quiet=(completed < total),
+            )
+
+    if error_count:
+        print(
+            f"Apify returned actor-level errors for {error_count}/{total} "
+            "candidates (skipped from junk_posts.csv so they can be retried)."
         )
     return posts
 
 
-def score_and_export(
-    raw_posts: list[dict],
-    min_chars: int = 120,
-    existing_posts: list[dict] | None = None,
-) -> int:
-    merged_posts, duplicate_stats = merge_records_by_url(
-        existing_posts or [], raw_posts
-    )
-    cleaned = []
-    now = datetime.now(timezone.utc)
+def _assign_engagement_tiers(dataframe: pd.DataFrame) -> None:
+    scores = dataframe["engagement_score"]
+    p90, p75, p40 = (scores.quantile(value) for value in (0.9, 0.75, 0.4))
+    dataframe["engagement_tier"] = "Low"
+    positive = scores > 0
+    dataframe.loc[positive & (scores >= p40), "engagement_tier"] = "Mid"
+    dataframe.loc[positive & (scores >= p75), "engagement_tier"] = "Top_25_Pct"
+    dataframe.loc[positive & (scores >= p90), "engagement_tier"] = "Top_10_Pct"
 
-    for post in merged_posts:
-        text = (post.get("text") or post.get("full_text") or "").strip()
-        if len(text) < min_chars:
-            continue
 
-        reactions_obj = post.get("reactions", 0)
-        reactions = (
-            sum(reactions_obj.values())
-            if isinstance(reactions_obj, dict)
-            else int(reactions_obj or 0)
-        )
-        comments_obj = post.get("comments", [])
-        comments = (
-            len(comments_obj)
-            if isinstance(comments_obj, list)
-            else int(comments_obj or 0)
-        )
-        reposts = int(post.get("reposts", 0) or 0)
-        engagement_score = reactions + (3 * comments) + (5 * reposts)
-
-        pub_date = post.get("date") or post.get("published_at")
-        days_old = 2.0
-        if pub_date:
-            try:
-                dt = datetime.fromisoformat(str(pub_date).replace("Z", "+00:00"))
-                days_old = max((now - dt).total_seconds() / 86400.0, 1.0)
-            except ValueError:
-                pass
-
-        cleaned.append(
-            {
-                "author": post.get("author", "Unknown"),
-                "url": canonical_url(post.get("url")),
-                "published_at": pub_date,
-                "full_text": text,
-                "reactions": reactions,
-                "comments": comments,
-                "reposts": reposts,
-                "engagement_score": engagement_score,
-                "velocity_score": round(engagement_score / days_old, 2),
-            }
-        )
-
-    dataframe = pd.DataFrame(cleaned, columns=OUTPUT_COLUMNS)
-    if not dataframe.empty:
-        dataframe = dataframe.sort_values(
-            by="engagement_score", ascending=False
-        ).reset_index(drop=True)
-
-    dataframe.to_csv(PROJECT_DIR / "top_linkedin_posts.csv", index=False)
-    dataframe.to_json(
-        PROJECT_DIR / "top_linkedin_posts.json",
-        orient="records",
-        indent=2,
-        force_ascii=False,
+def _print_summary(dataframe: pd.DataFrame, report: dict[str, int]) -> None:
+    print(
+        f"Exported {report['clean_posts']} clean posts and "
+        f"{report['junk_posts']} junk posts; duplicate post IDs removed: "
+        f"{report['duplicate_post_ids']}; duplicate junk IDs removed: "
+        f"{report['duplicate_junk_ids']}; missing published_at: "
+        f"{report['missing_published_at']} (two-day velocity fallback used for "
+        f"{report['velocity_default_age_rows']} rows)."
     )
     print(
-        f"Exported {len(dataframe)} ranked posts -> "
-        "top_linkedin_posts.csv & top_linkedin_posts.json"
+        "Repost distribution: "
+        + json.dumps(
+            dataframe["post_type"]
+            .value_counts()
+            .reindex(["original", "repost_with_thoughts", "pure_repost"], fill_value=0)
+            .to_dict()
+        )
     )
     print(
-        "Duplicate URLs flagged: "
-        f"{duplicate_stats['duplicate_incoming']} within this run, "
-        f"{duplicate_stats['overlap_existing']} already stored, "
-        f"{duplicate_stats['duplicate_existing']} duplicate rows removed "
-        "from the stored file."
+        "ICP tier distribution: "
+        + json.dumps(
+            dataframe["author_icp_tier"]
+            .value_counts()
+            .reindex(
+                ["Tier_1_Leader", "Tier_2_Practitioner", "Tier_3_Other"],
+                fill_value=0,
+            )
+            .to_dict()
+        )
     )
     if not dataframe.empty:
-        print(
-            dataframe[
+        print_console(
+            "Top 5:\n"
+            + dataframe[
                 [
-                    "reactions",
-                    "comments",
+                    "author_name",
+                    "author_seniority",
+                    "post_type",
                     "engagement_score",
                     "velocity_score",
                 ]
-            ].head(5).to_string(index=False)
+            ]
+            .head(5)
+            .to_string(index=False)
         )
-    return len(dataframe)
+
+
+def score_and_export(
+    raw_posts: list[dict],
+    existing_posts: list[dict] | None = None,
+    candidates_by_url: dict[str, dict] | None = None,
+    existing_junk: list[dict] | None = None,
+    min_chars: int = 60,
+    quiet: bool = False,
+) -> dict[str, int]:
+    """Normalize, deduplicate, score, rank, and atomically export clean and junk datasets."""
+    candidates_by_url = candidates_by_url or {}
+    now = datetime.now(timezone.utc)
+    normalized: list[dict] = []
+
+    tagged_inputs = [
+        *((post, False) for post in (existing_posts or [])),
+        *((post, True) for post in raw_posts),
+    ]
+    for post, is_fresh in tagged_inputs:
+        post_url = canonical_url(first_value(post, URL_KEYS))
+        candidate = candidates_by_url.get(post_url, {})
+        serp_date = post.get("_serp_date") or candidate.get("serp_date")
+        row, junk_reason = normalize_post(
+            post, serp_date=serp_date, now=now, min_chars=min_chars
+        )
+        row["engagement_score"] = (
+            row["reactions"] + 3 * row["comments"] + 5 * row["reposts"]
+        )
+        if row["published_at"]:
+            posted = datetime.fromisoformat(row["published_at"])
+            days_old = max((now - posted).total_seconds() / 86400, 1.0)
+        else:
+            days_old = 2.0
+        row["velocity_score"] = round(row["engagement_score"] / days_old, 2)
+        row["_junk_reason"] = junk_reason
+        row["_is_fresh"] = is_fresh
+        normalized.append(row)
+
+    normalized, duplicate_count = _deduplicate_posts(normalized)
+    clean_rows = [
+        {key: row[key] for key in OUTPUT_COLUMNS}
+        for row in normalized
+        if row["_junk_reason"] is None
+    ]
+    junk_rows = [
+        {
+            **{key: row[key] for key in OUTPUT_COLUMNS},
+            "junk_reason": row["_junk_reason"],
+            "_is_fresh": row["_is_fresh"],
+        }
+        for row in normalized
+        if row["_junk_reason"] is not None
+    ]
+
+    clean_ids = {str(row["post_id"]) for row in clean_rows}
+    old_junk = [
+        {
+            **{key: row.get(key, "") for key in OUTPUT_COLUMNS},
+            "post_id": str(row.get("post_id", "")),
+            "_junk_reason": row.get("junk_reason", "unknown"),
+            "_is_fresh": False,
+        }
+        for row in (existing_junk or [])
+        if str(row.get("post_id", "")) not in clean_ids
+    ]
+    new_junk = [
+        {
+            **{key: row[key] for key in OUTPUT_COLUMNS},
+            "_junk_reason": row["junk_reason"],
+            "_is_fresh": row["_is_fresh"],
+        }
+        for row in junk_rows
+    ]
+    deduped_junk, duplicate_junk = _deduplicate_posts([*old_junk, *new_junk])
+    final_junk = [
+        {
+            **{key: row[key] for key in OUTPUT_COLUMNS},
+            "junk_reason": row["_junk_reason"],
+        }
+        for row in deduped_junk
+        if str(row["post_id"]) not in clean_ids
+    ]
+
+    dataframe = pd.DataFrame(clean_rows, columns=OUTPUT_COLUMNS)
+    if not dataframe.empty:
+        _assign_engagement_tiers(dataframe)
+        dataframe = dataframe.sort_values(
+            by=["engagement_score", "velocity_score"],
+            ascending=[False, False],
+        ).reset_index(drop=True)
+    dataframe = dataframe.reindex(columns=OUTPUT_COLUMNS)
+
+    output_dir = _output_dir()
+    atomic_write_text(
+        output_dir / "stage2_enrich_and_rank.csv",
+        dataframe.to_csv(index=False),
+        encoding="utf-8",
+    )
+    atomic_write_text(
+        output_dir / "stage2_enrich_and_rank.json",
+        dataframe.to_json(orient="records", indent=2, force_ascii=False),
+        encoding="utf-8",
+    )
+    atomic_write_text(
+        output_dir / "junk_posts.csv",
+        pd.DataFrame(final_junk, columns=JUNK_COLUMNS).to_csv(index=False),
+        encoding="utf-8",
+    )
+
+    missing_dates = int((dataframe["published_at"] == "").sum())
+    report = {
+        "clean_posts": len(dataframe),
+        "junk_posts": len(final_junk),
+        "duplicate_post_ids": duplicate_count,
+        "duplicate_junk_ids": duplicate_junk,
+        "empty_text_rows": int((dataframe["full_text"] == "").sum()),
+        "missing_published_at": missing_dates,
+        "velocity_default_age_rows": missing_dates,
+    }
+    if not quiet:
+        _print_summary(dataframe, report)
+    return report
+
+
+def select_candidates(
+    candidates: list[dict],
+    existing_records: list[dict],
+    *,
+    limit: int,
+    offset: int = 0,
+    refresh_existing: bool = False,
+) -> list[dict]:
+    """Select up to `limit` candidates starting at `offset`, skipping already processed IDs/URLs."""
+    existing_ids = {
+        str(row.get("post_id")) for row in existing_records if row.get("post_id")
+    }
+    existing_urls = {
+        canonical_url(first_value(row, URL_KEYS)) for row in existing_records
+    }
+    eligible = candidates[offset:]
+    if not refresh_existing:
+        eligible = [
+            candidate
+            for candidate in eligible
+            if str(candidate.get("activity_id", "")) not in existing_ids
+            and canonical_url(candidate.get("url")) not in existing_urls
+        ]
+    return eligible if limit == 0 else eligible[:limit]
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Enrich and rank discovered posts.")
-    parser.add_argument(
-        "--limit",
-        type=int,
-        default=25,
-        help="Maximum posts to send to Apify; use 0 for all discovered posts.",
+    parser = argparse.ArgumentParser(
+        description="Enrich, classify, and rank LinkedIn posts."
     )
-    parser.add_argument(
-        "--min-chars",
-        type=int,
-        default=120,
-        help="Minimum post text length to include in the ranked exports.",
-    )
-    parser.add_argument(
-        "--batch-size",
-        type=int,
-        default=1,
-        help="URLs per synchronous Apify run; 1 also guarantees URL attribution.",
-    )
-    parser.add_argument(
-        "--offset",
-        type=int,
-        default=0,
-        help="Skip this many candidates before selecting URLs.",
-    )
-    parser.add_argument(
-        "--append-existing",
-        action="store_true",
-        help="Legacy no-op; existing results are now always appended and deduplicated.",
-    )
-    parser.add_argument(
-        "--refresh-existing",
-        action="store_true",
-        help="Re-enrich candidates already present in the ranked output.",
-    )
+    parser.add_argument("--limit", type=int, default=25)
+    parser.add_argument("--min-chars", type=int, default=60)
+    parser.add_argument("--batch-size", type=int, default=1)
+    parser.add_argument("--offset", type=int, default=0)
+    parser.add_argument("--refresh-existing", action="store_true")
+    parser.add_argument("--actor-id", default=DEFAULT_ACTOR_ID)
+    parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     if args.limit < 0:
         parser.error("--limit cannot be negative")
-    if args.min_chars < 0:
-        parser.error("--min-chars cannot be negative")
+    if args.min_chars < 60:
+        parser.error("--min-chars must be at least 60")
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
     if args.offset < 0:
         parser.error("--offset cannot be negative")
+
+    candidates = _load_stage1_candidates()
+    candidates_by_url = {
+        canonical_url(candidate.get("url")): candidate
+        for candidate in candidates
+        if canonical_url(candidate.get("url"))
+    }
+    existing_posts = _existing_posts()
+    existing_junk = _existing_junk()
+    selected = select_candidates(
+        candidates,
+        [*existing_posts, *existing_junk],
+        limit=args.limit,
+        offset=args.offset,
+        refresh_existing=args.refresh_existing,
+    )
+    if not selected:
+        score_and_export(
+            [],
+            existing_posts=existing_posts,
+            candidates_by_url=candidates_by_url,
+            existing_junk=existing_junk,
+            min_chars=args.min_chars,
+        )
+        print("No new candidates to enrich; existing results were migrated/retained.")
+        return
     if not APIFY_TOKEN or APIFY_TOKEN == "YOUR_APIFY_TOKEN":
         raise SystemExit("Set APIFY_TOKEN in the project .env file or environment.")
 
-    candidates_path = PROJECT_DIR / "stage1_candidates.json"
-    with candidates_path.open(encoding="utf-8") as file:
-        candidates = json.load(file)
-
-    candidates = candidates[args.offset :]
-    existing_path = PROJECT_DIR / "top_linkedin_posts.json"
-    csv_path = PROJECT_DIR / "top_linkedin_posts.csv"
-    existing_posts = []
-    if existing_path.exists():
-        with existing_path.open(encoding="utf-8") as file:
-            existing_posts = json.load(file)
-        if not isinstance(existing_posts, list):
-            raise RuntimeError(f"{existing_path.name} must contain a JSON array.")
-    elif csv_path.exists():
-        csv_frame = pd.read_csv(csv_path)
-        for column in ("reactions", "comments", "reposts"):
-            if column in csv_frame:
-                csv_frame[column] = csv_frame[column].fillna(0)
-        for column in ("author", "url", "published_at", "full_text"):
-            if column in csv_frame:
-                csv_frame[column] = csv_frame[column].fillna("")
-        existing_posts = csv_frame.to_dict(orient="records")
-
-    enriched_urls = {
-        canonical_url(post.get("url"))
-        for post in existing_posts
-        if canonical_url(post.get("url"))
-    }
-    candidates = candidates[args.offset :]
-    if not args.refresh_existing:
-        candidates = [
-            candidate
-            for candidate in candidates
-            if canonical_url(candidate.get("url")) not in enriched_urls
-        ]
-    selected = candidates if args.limit == 0 else candidates[: args.limit]
-    urls = [candidate["url"] for candidate in selected]
-    if not urls:
-        score_and_export([], existing_posts=existing_posts)
-        print(
-            "No new candidate URLs to enrich. Existing ranked CSV/JSON rows "
-            "were retained and deduplicated."
-        )
-        return
-
     print(
-        f"Sending {len(urls)} new candidates to Apify; "
-        f"{len(enriched_urls)} candidate URLs already have ranked results."
+        f"Sending {len(selected)} new candidates to Apify; "
+        f"{len(existing_posts)} clean and {len(existing_junk)} junk records "
+        "are already stored."
     )
-
     enrich_posts(
-        urls,
+        selected,
         batch_size=args.batch_size,
         min_chars=args.min_chars,
         existing_posts=existing_posts,
+        candidates_by_url=candidates_by_url,
+        existing_junk=existing_junk,
+        actor_id=args.actor_id,
+        verbose=args.verbose,
     )
 
 
