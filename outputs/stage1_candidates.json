@@ -6,7 +6,7 @@
     "snippet": "Everyone wants the same thing: GTM that runs on systems and AI, not headcount. Fewer people, more output, better targeting. And the demand is real. The title ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
@@ -16,17 +16,7 @@
     "snippet": "I built an AI GTM system inside Claude that does most of a lean team's GTM week. Running GTM properly means: - finding the accounts most likely to buy ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7530284052528930816",
-    "url": "https://linkedin.com/posts/carolhowley_saasiest-gtm-ai-activity-7530284052528930816-6qn-",
-    "title": "Carol Howley's Post - saasiest #gtm #ai #b2bmarketing",
-    "snippet": "\"The more AI you build into your product, the more human your go-to-market motion has to become.\" Two sessions at the SaaSiest London executive conference ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
@@ -36,27 +26,17 @@
     "snippet": "The AI GTM System for Go-to-Market Teams | Apollo apollo.io. 7 3 Comments · Like Comment. Share.",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
-    "activity_id": "7524515962671337473",
-    "url": "https://linkedin.com/posts/jeddi-mees-i-do-growth_the-gtm-playbook-for-scaling-ai-startups-activity-7524515962671337473-66ij",
-    "title": "Jeddi Mees 🏴's Post",
-    "snippet": "The GTM playbook for scaling AI startups has fundamentally shifted. The progression across companies scaling from zero to $50M ARR: $0 to $1M ARR: ...",
+    "activity_id": "7530284052528930816",
+    "url": "https://linkedin.com/posts/carolhowley_saasiest-gtm-ai-activity-7530284052528930816-6qn-",
+    "title": "Carol Howley's Post - saasiest #gtm #ai #b2bmarketing",
+    "snippet": "\"The more AI you build into your product, the more human your go-to-market motion has to become.\" Two sessions at the SaaSiest London executive conference ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7526411008031019008",
-    "url": "https://linkedin.com/posts/-sarthakgupta-_actively-gtm-sales-activity-7526411008031019008-jfou",
-    "title": "Sarthak Gupta - actively #gtm #sales #ai",
-    "snippet": "A fun game to play with any GTM leader right now: ask them what day of the month their team hits its AI usage cap. For plenty of teams, the answer is before ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
@@ -66,7 +46,27 @@
     "snippet": "GTM AI Decision Framework for Go-to-Market Leaders ... 'Invest before understanding the problem they're trying to solve' is the same pattern I see in healthcare ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526321293831471104",
+    "url": "https://linkedin.com/posts/alper-yurder_never-have-so-many-people-called-themselves-activity-7526321293831471104-4xfr",
+    "title": "Alper Yurder posted this",
+    "snippet": "Why Volume-Only GTM Strategies Fail with AI · GTM Execution for SaaS and AI Businesses · AI GTM Brain in Marketing · GTM Panic in SaaS Companies and How to ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526411008031019008",
+    "url": "https://linkedin.com/posts/-sarthakgupta-_actively-gtm-sales-activity-7526411008031019008-jfou",
+    "title": "Sarthak Gupta - actively #gtm #sales #ai",
+    "snippet": "A fun game to play with any GTM leader right now: ask them what day of the month their team hits its AI usage cap. For plenty of teams, the answer is before ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
@@ -76,7 +76,7 @@
     "snippet": "I built a complete McKinsey-style AI GTM Team. Before you hire another specialist, check whether Claude can draft the first pass of the GTM work you already ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
@@ -86,117 +86,207 @@
     "snippet": "AI can change how you go to market but it doesn't absolve you of having a strategy. And if you have to call it \"AI-first GTM\" to make it sound strategic there's ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
-    "activity_id": "7525954111855341568",
-    "url": "https://linkedin.com/posts/vaanand_how-to-hire-a-go-to-market-engineer-for-the-activity-7525954111855341568-trtm",
-    "title": "The GTM with Clay Blog | Varun Anand | 32 comments",
-    "snippet": "How to Hire a ... I liked the question about when not to use AI. In my inbound agent, AI ...",
+    "activity_id": "7526208154917818368",
+    "url": "https://linkedin.com/posts/gaurav-chawla_i-think-ai-powered-gtm-has-officially-peaked-activity-7526208154917818368-zcxm",
+    "title": "Gaurav Chawla's Post",
+    "snippet": "I think AI-powered GTM has officially peaked. Got a LinkedIn message recently offering to introduce investors interested in Google. Yes. Google!",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7533130545388769281",
+    "url": "https://linkedin.com/posts/lipus_founding-ai-gtm-lead-activity-7533130545388769281-muga",
+    "title": "Founding AI GTM Lead - Rado Lipuš's Post",
+    "snippet": "We're hiring a Founding AI GTM Lead to accelerate our work with AI labs and LLM developers: deepening the relationships, opening new doors, shaping how we ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7527051929743491072",
+    "url": "https://linkedin.com/posts/erensuner_ai-rob-the-ai-gtm-advisor-for-b2b-sales-led-activity-7527051929743491072-et_2",
+    "title": "The AI GTM Advisor for B2B Sales-Led Startups | Eren Suner",
+    "snippet": "If you have a method and you're curious if it can be a skill, send me a message. AI Rob: The AI GTM Advisor for B2B Sales-Led Startups airobsnyder.com.",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7525989990028406784",
+    "url": "https://linkedin.com/posts/sales-development-leader_coolie-ai-gtm-agent-that-finds-researches-activity-7525989990028406784-2cx9",
+    "title": "Rich Belson's Post",
+    "snippet": "I'm getting my hands on some of the much-vaunted AI GTM tools, putting them through their paces in my own business and sharing what I find. First up: Coolie ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7528170952971636736",
+    "url": "https://linkedin.com/posts/jaiyash-anmol_the-ai-powered-gtm-marketer-activity-7528170952971636736-axzf",
+    "title": "The AI Powered GTM Marketer | Jaiyash Anmol Ratn",
+    "snippet": "Here is how to use AI and the right tools to build a smarter go-to-market strategy: 1. Master GTM strategy Use AI to research markets, identify your ICP ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7533878346439532544",
+    "url": "https://linkedin.com/posts/ai-for-strategy_we-built-an-ai-gtm-engineer-it-books-20-activity-7533878346439532544-upur",
+    "title": "AI for Strategy's Post",
+    "snippet": "We built an AI GTM Engineer. It books 20 demos a day. It doesn't sleep. It never forgets a follow-up. But the agent was the easy part. The agent is 1 block.",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526717453238894592",
+    "url": "https://linkedin.com/posts/jackcaragol_gtm-salesleadership-ai-activity-7526717453238894592-wddv",
+    "title": "Jack Caragol - gtm #salesleadership #ai",
+    "snippet": "Many GTM teams are getting stuck talking about the technical aspects of AI and they are missing the linkage to customer business value.",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526163807841280000",
+    "url": "https://linkedin.com/posts/sunilneurgaonkar_most-ai-gtm-tools-are-still-built-to-help-activity-7526163807841280000-zaz6",
+    "title": "Sunil Neurgaonkar's Post",
+    "snippet": "Most AI GTM tools are still built to help you send more emails. AI BDRs came first for outbound, and now everyone's pitching AI SDRs for inbound.",
+    "serp_date": "Nov 10, 2026",
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7528902892091506688",
+    "url": "https://linkedin.com/posts/will-sullivan98_ai-gtm-finance-activity-7528902892091506688-teqb",
+    "title": "#ai #gtm #finance | Will Sullivan",
+    "snippet": "... up. Pacer AI - a bottom-up sales forecasting and planning connector in Claude Free demo link in the comments. #AI #GTM #Finance.",
+    "serp_date": "2 weeks ago",
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7524387649848025089",
+    "url": "https://linkedin.com/posts/ashish-namdeo-eddytools_ai-gtm-founders-activity-7524387649848025089-gjal",
+    "title": "Ashish Namdeo posted this - ai #gtm #founders",
+    "snippet": "AI made my GTM faster. It didn't automatically make it better. As a solo founder, I can now research 100 prospects, write 100 emails and draft a week of ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"AI\" (\"go-to-market\" OR GTM)",
     "search_window": "qdr:m"
   },
   {
     "activity_id": "7528570723989217280",
     "url": "https://linkedin.com/posts/bensroom_i-teach-generative-ai-for-marketing-at-ie-activity-7528570723989217280-p8wv",
     "title": "Ben Walker's Post",
-    "snippet": "Gen AI impact on marketing strategies · Generative AI in Marketing Creativity · AI and Judgment in Modern Marketing Strategy · Improving AI-Generated Campaigns ...",
+    "snippet": "I teach Generative AI for Marketing at IE Business School, and every term ... AI and Judgment in Modern Marketing Strategy · Improving AI-Generated ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
     "search_window": "qdr:m"
   },
   {
     "activity_id": "7525449189015851008",
     "url": "https://linkedin.com/posts/sazidmahmud11_generative-ai-for-digital-marketers-activity-7525449189015851008-qbnh",
     "title": "Generative AI for Digital Marketing Strategy and Workflow",
-    "snippet": "Generative AI can accelerate marketing but the real advantage comes from knowing where it adds value, how to integrate it into workflows, and where human ...",
+    "snippet": "Generative AI for Digital Marketing Strategy and Workflow. View profile for ... Skills I strengthened: Generative AI for digital marketing strategy.",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7530614653484339200",
-    "url": "https://linkedin.com/posts/itechseries_gen-ai-applications-in-b2b-marketing-activity-7530614653484339200-bxjd",
-    "title": "B2B Marketing with Generative AI: Key Applications and ...",
-    "snippet": "B2B marketing just got a little more intelligent. With Generative AI! From #personalizedcampaigns and ABM to sales enablement and customer support, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
     "search_window": "qdr:m"
   },
   {
     "activity_id": "7525976531299614720",
     "url": "https://linkedin.com/posts/ninepeaks_your-guide-to-building-a-b2b-marketing-strategy-activity-7525976531299614720-gedg",
     "title": "Nine Peaks Media's Post",
-    "snippet": "... marketers using AI report a productivity boost. 76% use it for content. And ~90% of leaders plan to adopt generative AI within two years. But the marketers ...",
+    "snippet": "... generative AI within two years. But the marketers who win aren't the ones ... AI ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7525798555391942656",
-    "url": "https://linkedin.com/posts/sazidmahmud11_build-your-generative-ai-plan-for-marketing-activity-7525798555391942656-0rik",
-    "title": "Generative AI in Marketing: Beyond Automation",
-    "snippet": "The real value of generative AI in marketing is not simply producing content faster; it is identifying where AI can improve the way marketers think, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7525829874729811968",
-    "url": "https://linkedin.com/posts/crunchydigital_digitalmarketing-ai-marketingstrategy-activity-7525829874729811968-ikmj",
-    "title": "AI Changes Marketing Work and Data Analysis | Crunchy Digital ...",
-    "snippet": "How to Optimise Your Content To Get Shown In Generative AI Results. Crunchy Digital Pty Ltd 1y. Explore content categories. Career · Productivity · Finance ...",
-    "serp_date": "Nov 10, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7526278844954165250",
-    "url": "https://linkedin.com/posts/eric-hirth_b2bmarketing-contentmarketing-thoughtleadership-activity-7526278844954165250-qgdo",
-    "title": "Eric Hirth's Post",
-    "snippet": "B2B marketing in the age of AI content · AI content trends in B2B SaaS · B2B Content for Generative AI Research · Real expertise vs content automation in B2B ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7528531462929821698",
-    "url": "https://linkedin.com/posts/marketingguardians_three-rules-we-hold-when-generative-ai-makes-activity-7528531462929821698-36hn",
-    "title": "Marketing Guardians' Post",
-    "snippet": "We get why generative AI looks like a shortcut to more content. It can produce ad copy, social posts and entire video campaigns at scale.",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
     "search_window": "qdr:m"
   },
   {
     "activity_id": "7529083823117221888",
     "url": "https://linkedin.com/posts/prajawal-gurung_generative-ai-for-marketing-professional-activity-7529083823117221888-93zj",
     "title": "Prajawal Gurung's Post",
-    "snippet": "One of the biggest challenges in enterprise AI is getting the right information into the model before it generates an answer. While exploring generative AI ...",
+    "snippet": "While exploring generative AI through LinkedIn Learning's Generative AI for ... marketing strategy I want to explore further. I'm also pleased to have ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
     "search_window": "qdr:m"
   },
   {
-    "activity_id": "7528744174452400128",
-    "url": "https://linkedin.com/posts/cxodrive_%f0%9d%90%86%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%9a%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%9e-%f0%9d%90%80%f0%9d%90%88-%f0%9d%90%8c%f0%9d%90%9a%f0%9d%90%a4%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%a0-%f0%9d%90%84%f0%9d%90%af%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%b2-activity-7528744174452400128-s7ce",
-    "title": "CXO Drive's Post - 𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐀𝐈",
-    "snippet": "Generative AI is helping marketers move beyond one-size-fits-all communication by creating personalised content, targeted advertisements and relevant ...",
+    "activity_id": "7525829874729811968",
+    "url": "https://linkedin.com/posts/crunchydigital_digitalmarketing-ai-marketingstrategy-activity-7525829874729811968-ikmj",
+    "title": "AI Changes Marketing Work and Data Analysis | Crunchy Digital ...",
+    "snippet": "... marketing strategy for sure. Understanding your audience, building a strong ... How to Optimise Your Content To Get Shown In Generative AI Results. Crunchy ...",
+    "serp_date": "Nov 10, 2026",
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526278844954165250",
+    "url": "https://linkedin.com/posts/eric-hirth_b2bmarketing-contentmarketing-thoughtleadership-activity-7526278844954165250-qgdo",
+    "title": "Eric Hirth's Post",
+    "snippet": "If your organic search traffic is declining, here's a tough question: Has your industrial marketing strategy kept up with how search works today? Many B2B ...",
     "serp_date": null,
     "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7525950691161341952",
+    "url": "https://linkedin.com/posts/iaanorthamerica_ai-marketing-iaanorthamerica-activity-7525950691161341952-ilav",
+    "title": "IAA North America's Post",
+    "snippet": "POV: You walk into a breakfast event expecting a quick AI chat… and leave rethinking your entire marketing strategy ... generative AI vs agentic AI and why AI ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7526302175120150528",
+    "url": "https://linkedin.com/posts/sazidmahmud11_generative-ai-for-marketing-with-microsoft-activity-7526302175120150528-1c1h",
+    "title": "Generative AI for Marketing with Microsoft 365 Copilot",
+    "snippet": "Skills I strengthened: Generative AI for digital marketing strategy. Prompt engineering and structured communication. Marketing workflow design ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7527173818314969091",
+    "url": "https://linkedin.com/posts/webmediauniversity-com_scaling-identity-generative-ai-for-branding-activity-7527173818314969091-fhdp",
+    "title": "Generative AI for Brand Consistency | Web Media ...",
+    "snippet": "Scaling Identity: Generative AI for Branding Without Chaos: Learn how to maintain absolute brand consistency using generative AI ... Marketing Strategy for 2026: ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
+    "search_window": "qdr:m"
+  },
+  {
+    "activity_id": "7528095017525985280",
+    "url": "https://linkedin.com/posts/websitemarketing_digital-marketing-strategy-how-agencies-activity-7528095017525985280-ohle",
+    "title": "Digital Marketing Strategy - Raphi Salem",
+    "snippet": "Digital Marketing Strategy: How Agencies Align Search, AI, and Revenue ... As search fragments into traditional SERPs and generative AI answer engines ...",
+    "serp_date": null,
+    "serp_est_reactions": null,
+    "search_query": "site:linkedin.com/posts \"generative AI\" \"marketing strategy\"",
     "search_window": "qdr:m"
   },
   {
@@ -208,505 +298,5 @@
     "serp_est_reactions": null,
     "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
     "search_window": "qdr:m"
-  },
-  {
-    "activity_id": "7450502011634126848",
-    "url": "https://linkedin.com/posts/mikejpenrod_these-7-ai-agents-replaced-my-entire-marketing-activity-7450502011634126848-ywg_",
-    "title": "AI Agents Replace Marketing Teams: OpenAI and Anthropic",
-    "snippet": "I run a marketing operation with AI agents and a human team. The agents handle research, content drafting, analytics, image generation. The humans handle ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7526446838686601216",
-    "url": "https://linkedin.com/posts/ai-trailblazers_ai-agents-are-reshaping-the-business-of-marketing-activity-7526446838686601216-vzh8",
-    "title": "AI agents are reshaping the business of marketing",
-    "snippet": "AI agents are making marketing faster. But not necessarily better. A Newsweek article highlights a revealing finding: Teams using AI agents produced 50% ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7441612084959744000",
-    "url": "https://linkedin.com/posts/jaymanciocchi_cmo-ai-aiagents-activity-7441612084959744000-bqbj",
-    "title": "AI Agents in Marketing: Use Cases and Strategy | Jay ...",
-    "snippet": "AI agents can monitor campaign performance and reallocate budget in real time. No more manual bidding, no more waiting for hours or weeks for reports. Agents ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7514822434663882752",
-    "url": "https://linkedin.com/posts/weimanfredi_your-entire-marketing-stack-is-about-to-be-activity-7514822434663882752-et2c",
-    "title": "Marketing to AI Agents: A New Era of Customer Decision ...",
-    "snippet": "When AI agents become the primary decision-makers, emotional storytelling, personalized promotions, and traditional brand engagement may become less influential ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7406685684503150593",
-    "url": "https://linkedin.com/posts/saketsinha_how-people-use-ai-agents-activity-7406685684503150593-4lvp",
-    "title": "Saket Sinha's Post",
-    "snippet": "AI — especially AI agents — is changing how marketing decisions are made.From insights to execution, it's helping marketers at every level think sharper, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7520505077351211009",
-    "url": "https://linkedin.com/posts/dac-group_accueil-activity-7520505077351211009-jw5u",
-    "title": "Preparing for AI Agents in Marketing Strategy | DAC posted ...",
-    "snippet": "What if your next customer entrusted their purchases to an AI agent? AI agents are no longer just answering questions. They can now compare products, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7437155500514926594",
-    "url": "https://linkedin.com/posts/optimizely_you-may-have-missed-it-livebut-you-don-activity-7437155500514926594-e1um",
-    "title": "AI Agents in Marketing: Practical Examples",
-    "snippet": "AI Agents in Marketing: Practical Examples. View organization page for ... ” Just clear, usable ways for marketing & digital teams to put AI agents to work.",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7459700531633111040",
-    "url": "https://linkedin.com/posts/maylopezdiaz_informeobs-movilidad-movilidadsostenible-activity-7459700531633111040-s0vr",
-    "title": "Publicación de May López Díaz",
-    "snippet": "Publicación de May López Díaz · Más publicaciones relevantes · Más de esta persona ...",
-    "serp_date": "May 11, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7468187320668676096",
-    "url": "https://linkedin.com/posts/janstarcke_meta-performancemarketing-ai-activity-7468187320668676096-838y",
-    "title": "#meta #performancemarketing #ai #markenführung | Jan ...",
-    "snippet": "3️⃣ AI Agents sind der nächste große Hebel Auch wenn wir das als Buzzword nicht mehr hören können, geht's zukünftig um die konkrete Frage: Wo können wir ...",
-    "serp_date": "Jun 3, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7440119271814332418",
-    "url": "https://linkedin.com/posts/reneredo_livestream-streamer-live-activity-7440119271814332418-wnzr",
-    "title": "livestream #streamer #live #community #letsgo | Rene REDO",
-    "snippet": "Live auf Twitch! Es ist soweit, mein erster Stream startet jetzt. Kommt alle rein auf Twitch und seid live dabei. Ihr findet mich unter: \"reneredo\".",
-    "serp_date": "Mar 18, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7439017222250848256",
-    "url": "https://linkedin.com/posts/neilhoyne_google-lifeatgoogle-careers-activity-7439017222250848256-vso0",
-    "title": "Neil Hoyne | Google",
-    "snippet": "Google has just opened up a Higher Ed Faculty AI Fellowship program. Since we're moving past simple exploration of AI tools, we need people to decide what ...",
-    "serp_date": "Mar 15, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7478736203538870272",
-    "url": "https://linkedin.com/posts/axelspringeracademy_journalismus-volontariat-axelspringeracademy-activity-7478736203538870272-97p5",
-    "title": "Axel Springer Academy of Journalism & Technology",
-    "snippet": "Zwischen Kriegsreportage und Kunstkritik, Sportplatz und Startup-Szene, Creator-Format und Dokumentarfilm: Bei Team 40 treffen internationale Perspektiven, ...",
-    "serp_date": "Jul 3, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7406112005608288256",
-    "url": "https://linkedin.com/posts/hktenzin_mufg-leadershipmoves-banking-activity-7406112005608288256-w7cq",
-    "title": "Tenzin Partners' Post",
-    "snippet": "Marketing · Sales · Retail & Merchandising · Science · Supply Chain Management · Future Of Work · Consulting · Writing · Economics · Artificial Intelligence ...",
-    "serp_date": "Dec 14, 2025",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7471589761384697856",
-    "url": "https://linkedin.com/posts/monikinhacruz_inyecci%c3%b3n-intramuscular-gl%c3%batea-ubicaci%c3%b3n-activity-7471589761384697856-jsdo",
-    "title": "Inyección glútea segura: técnica y sitio correcto para evitar ...",
-    "snippet": "Únete a nuestra comunidad de Telegram, donde discutimos casos clínicos reales, compartimos perlas de urgencias y publicamos material exclusivo todos los días ...",
-    "serp_date": "Jun 13, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7481444351819313152",
-    "url": "https://linkedin.com/posts/safa-gul_ecg-cardiology-stemi-activity-7481444351819313152-7fgf",
-    "title": "Don't let Left Bundle Branch Block (LBBB) hide a STEMI.",
-    "snippet": "Don't let Left Bundle Branch Block (LBBB) hide a STEMI. One of the biggest challenges in ECG interpretation is recognizing an acute myocardial infarction in ...",
-    "serp_date": "Jul 10, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7427328136348049409",
-    "url": "https://linkedin.com/posts/patricia-sanna_resumewriting-jobsearch-careeradvice-activity-7427328136348049409-meq_",
-    "title": "\"Your resume should only be one page.\" | Patricia Sanna",
-    "snippet": "A two-page resume that's well-organized beats a one-page resume that's unreadable. The Bottom Line: Length doesn't matter as much as relevance. Don ...",
-    "serp_date": "Feb 11, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7432386827048722433",
-    "url": "https://linkedin.com/posts/tankhapay_global-capability-centers-gcc-activity-7432386827048722433-l0fg",
-    "title": "Global Capability Centers (GCC) | TankhaPay",
-    "snippet": "AGC or Global Capability Center is a wholly owned capital center set up by a global company in India to run core business functions, not vendor driven support ...",
-    "serp_date": "Feb 25, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI agents\" marketing",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7453469672886222851",
-    "url": "https://linkedin.com/posts/kelseypressonrobinson_reinventing-marketing-workflows-with-agentic-activity-7453469672886222851-yygy",
-    "title": "Reinventing marketing workflows with agentic AI | Kelsey ...",
-    "snippet": "Sharing our latest piece on reinventing marketing workflows with agentic AI. We estimate that agentic AI will come to power as much as two-thirds of current ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7456311742902546432",
-    "url": "https://linkedin.com/posts/mckinsey_agentic-ai-is-reshaping-the-entire-marketing-activity-7456311742902546432-fdp3",
-    "title": "Agentic AI transforms marketing workflow with AI-powered ...",
-    "snippet": "Agentic AI is reshaping the entire marketing workflow. From strategy to content to execution, 50–70% of tasks could be AI-powered—with campaigns running ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7411154127298322432",
-    "url": "https://linkedin.com/posts/elaycohen_in-a-world-of-agentic-ai-in-sales-what-skills-activity-7411154127298322432-ul9u",
-    "title": "Human Skills in AI-Driven Sales: What Matters in 2026",
-    "snippet": "In a world of agentic AI in sales, what skills actually matter in 2026? AI agents already: • Draft emails and proposals • Research accounts and people ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7409246565522968576",
-    "url": "https://linkedin.com/posts/bcg-on-marketing-sales-and-pricing_2025-must-read-bcg-publications-on-agentic-activity-7409246565522968576-2ggc",
-    "title": "Agentic AI Reshapes Marketing, Sales, and Customer ...",
-    "snippet": "Agentic AI has moved from concept to capability in 2025. BCG research shows that across marketing, sales, and customer experience, agentic systems now learn ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7408619011778707456",
-    "url": "https://linkedin.com/posts/alexnicolov_ai-salesinnovation-businessdevelopment-activity-7408619011778707456-ob2w",
-    "title": "Agentic AI Revolutionizes Sales and Business Development",
-    "snippet": "The rise of Agentic AI is redefining the landscape of sales and business development! Autonomous AI agents are not just automating repetitive tasks; ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7479155747025498112",
-    "url": "https://linkedin.com/posts/gabeknapp_oliverwyman-agenticai-sales-activity-7479155747025498112-foug",
-    "title": "Agentic AI Boosts Sales Growth 89% in Survey of 100 ...",
-    "snippet": "Here's my latest article showing how Agentic AI is moving from hype to real sales advantage: in our survey of 100 sales leaders already using sales agents, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7406709767194165248",
-    "url": "https://linkedin.com/posts/sangulati_how-agentic-ai-systems-will-actually-run-activity-7406709767194165248-tx21",
-    "title": "How Agentic AI Systems Will Actually Run Digital ...",
-    "snippet": "Agentic AI Takes Over Execution: Forget prompting AI for every task. New systems set goals and handle multi-step campaigns without constant human input. Over ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7423936132993679361",
-    "url": "https://linkedin.com/posts/luluraghavan_as-the-era-of-agentic-ai-is-firmly-upon-us-activity-7423936132993679361-ow7d",
-    "title": "Marketing to Humans and AI Agents: A New Era of ...",
-    "snippet": "Looking ahead, agentic AI promises to reshape marketing beyond traditional campaigns—enhancing strategic Marketing decisins by enabling faster, smarter ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7441876524011749376",
-    "url": "https://linkedin.com/posts/manuelespino_agentic-ai-is-the-future-of-sales-heres-activity-7441876524011749376-tc0a",
-    "title": "Agentic AI Revolutionizes Sales: Rethinking Roles and ...",
-    "snippet": "Fascinating take on Agentic AI and what it means for the future of sales (and GTM teams), especially how quickly the technology we already have is evolving.",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"agentic AI\" marketing OR sales",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7497531318805835777",
-    "url": "https://linkedin.com/posts/jha-sachin_the-ai-gtm-space-is-full-of-people-teaching-activity-7497531318805835777-7sbr",
-    "title": "The AI GTM space is full of people teaching a job they ...",
-    "snippet": "AI amplifies what's already clear. That's the OneGTM motion. A single, engineered GTM system that actually holds as you scale. 2025 exposed the cracks. 2026 is ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7426641016138526720",
-    "url": "https://linkedin.com/posts/hollyroland_im-super-excited-to-announce-that-ill-be-activity-7426641016138526720-rzku",
-    "title": "Stanford AI-Powered Go-to-Market Strategies for Business ...",
-    "snippet": "We'll cover many AI topics like: - The impact of AI on business and careers - Rethinking GTM processes and operations as a result of AI - Capturing and making ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7489912886346231812",
-    "url": "https://linkedin.com/posts/jha-sachin_most-people-trying-to-learn-ai-gtm-start-activity-7489912886346231812-3llj",
-    "title": "Most people trying to learn AI GTM start at step 12. | Sachin ...",
-    "snippet": "An important reminder that learning AI GTM is as much about building capability in the right order as it is about adopting new technologies. Progress becomes ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7454972488062619648",
-    "url": "https://linkedin.com/posts/madalina_there-is-clearly-a-huge-appetite-right-now-activity-7454972488062619648-pkb0",
-    "title": "AI for GTM: Real Workflows and Demos from Operators ...",
-    "snippet": "We started putting together Show & Tell: AI for GTM as a small, demo-only event for people actually building AI into their go-to-market workflows. The response ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7475967536514322433",
-    "url": "https://linkedin.com/posts/rob-walter_i-recently-shared-my-view-on-what-is-less-activity-7475967536514322433-qmen",
-    "title": "AI in Go-to-Market: Preparation, Autonomous Actions, and ...",
-    "snippet": "I recently shared my view on what is less than awesome about AI in Go-to-Market right now. Here's the other side - things in AI GTM that have been awesome ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7406736133201592320",
-    "url": "https://linkedin.com/posts/gregportnoy_every-gtm-leader-is-chasing-ai-use-cases-activity-7406736133201592320-mthq",
-    "title": "Every GTM leader is chasing AI use cases right now.",
-    "snippet": "Every GTM leader is chasing AI use cases right now. 99% of them think this is where their edge will come from in 2026 (they're wrong): True GTM Alpha (as ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7460025420613066752",
-    "url": "https://linkedin.com/posts/oliver-parker-108266_today-we-officially-launched-a-new-ai-gtm-activity-7460025420613066752-ugzi",
-    "title": "Oliver Parker's Post",
-    "snippet": "Today, we officially launched a new AI GTM Tech Organization that will double down on the technical resources we have available to support our customers ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7429872390014414848",
-    "url": "https://linkedin.com/posts/charliesaunders_there-are-2-methods-of-ai-gtm-data-analysis-activity-7429872390014414848-oahk",
-    "title": "Building a Repeatable AI GTM Analysis Pipeline with ...",
-    "snippet": "There are 2 methods of AI GTM data analysis (and one doesn't work IMO): (1) Dump a load of fragmented data into ChatGPT/Claude/etc and ask for insights ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7422307588236648448",
-    "url": "https://linkedin.com/posts/edwardreynolds_hype-around-ai-gtm-is-at-an-all-time-high-activity-7422307588236648448-qcus",
-    "title": "Hype around AI GTM is at an all time high. | Eddie Reynolds",
-    "snippet": "Hype around AI GTM is at an all time high. I talk to ~5 VC/PE firms about this every single week. - Firms you would know by name - People in those firms ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI\" \"go-to-market\" OR GTM",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7502946597346017280",
-    "url": "https://linkedin.com/posts/vinay-gupta-a2329587_project-gen-ai-activity-7502946597346017280-gfs-",
-    "title": "Generative AI in Marketing Strategy and Customer Journey",
-    "snippet": "From creating content with AI to building experiences with it. My next project in the MICA | The School of Ideas × upGrad journey was a Generative AI ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7404964501466308608",
-    "url": "https://linkedin.com/posts/dvisnick_why-brand-consistency-matters-more-than-ever-activity-7404964501466308608-rlab",
-    "title": "Dan Visnick's Post",
-    "snippet": "In the age of generative AI, every team can create content faster than ever—but speed without brand control comes at a cost. As AI democratizes creativity ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7408884572001746944",
-    "url": "https://linkedin.com/posts/joelemay_the-differences-between-generative-ai-and-activity-7408884572001746944-obst",
-    "title": "Generative vs Predictive AI: Marketing Strategies | Joe LeMay ...",
-    "snippet": "Sure, generative AI is a buzzy topic—but don't forget about predictive AI. In the blog, we explore the distinctions between the two, their respective ...",
-    "serp_date": "Dec 22, 2025",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7440343466720718848",
-    "url": "https://linkedin.com/posts/jennatiffany_ai-marketing-strategy-activity-7440343466720718848-voam",
-    "title": "Marketing Strategy with AI: Essential Guide | Jenna Tiffany",
-    "snippet": "Marketing Strategy with AI: Essential Guide. View ... Generative AI Enthusiast. 5mo. Report this post ... Explore related topics. AI's Impact on Marketing ...",
-    "serp_date": "Mar 19, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7452045733270196224",
-    "url": "https://linkedin.com/posts/jellyfishglobal_marketing-has-leveled-up-and-its-not-activity-7452045733270196224-mmcf",
-    "title": "Generative Engine Marketing Strategies for Humans and AI",
-    "snippet": "Explore related topics. AI-Generated Brand Film Strategies · Generative AI in Digital Commerce Strategies · Generative AI in Marketing Creativity · How AI is ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7511407345810472961",
-    "url": "https://linkedin.com/posts/tsl-marketing_tslmarketing-generativeai-aimarketing-activity-7511407345810472961-lbkh",
-    "title": "Generative AI for Marketers: Tools and Integration Strategies",
-    "snippet": "Generative AI is becoming a standard part of the modern marketing toolkit. From content creation and research to design, automation, and campaign support, ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7495137454039998465",
-    "url": "https://linkedin.com/posts/rjvisakh_%f0%9d%97%9b%f0%9d%97%ae%f0%9d%98%80-%f0%9d%97%94%f0%9d%97%9c-%f0%9d%97%bf%f0%9d%97%b2%f0%9d%97%ae%f0%9d%97%b0%f0%9d%97%b5%f0%9d%97%b2%f0%9d%97%b1-%f0%9d%97%b6%f0%9d%98%81%f0%9d%98%80-%f0%9d%98%80%f0%9d%97%bc%f0%9d%97%ae%f0%9d%97%bd-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b1-%f0%9d%98%80%f0%9d%97%b5%f0%9d%97%ae%f0%9d%97%ba%f0%9d%97%bd%f0%9d%97%bc%f0%9d%97%bc-activity-7495137454039998465--y7t",
-    "title": "Google's AI Marketing Strategy: Familiarity Over Intelligence",
-    "snippet": "Google's own Kantar study found that 60% of Indians surveyed weren't familiar with AI, and only 31% had tried a Generative AI tool. That changes the entire ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7435361251846942722",
-    "url": "https://linkedin.com/posts/snehasaloni93_generativeai-marketing-websiteframeworkcreation-activity-7435361251846942722-6ihk",
-    "title": "Generative AI Transforms Marketing Strategy | Sneha Saloni ...",
-    "snippet": "Marketing has entered a new era, and Generative AI is at the center of it. Over the past two days, I had the chance to attend the \"Generative AI Mastermind\" ...",
-    "serp_date": "Mar 5, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7487880816988102656",
-    "url": "https://linkedin.com/posts/adamschoenfeld_i-havent-seen-a-vp-title-like-this-in-a-activity-7487880816988102656-fcwo",
-    "title": "MongoDB VP AI Marketing Strategy Role Blends ...",
-    "snippet": "Strategic Roles in AI Management · The Role of AI in Marketing Data Analytics · CMO Responsibilities in Generative AI · How AI Will Impact Marketing Careers ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"generative AI\" marketing strategy",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7465358948938760193",
-    "url": "https://linkedin.com/posts/patrickcpetersen_i-am-equally-curious-and-amused-by-the-number-activity-7465358948938760193-6idl",
-    "title": "AI Marketing Automation Requires Understanding Data ...",
-    "snippet": "AI Marketing Automation Requires Understanding Data and Workflow · Brandy Mann People want to skip the planning step. This is never going to work long term.",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7431978929894117376",
-    "url": "https://linkedin.com/posts/first-page-specialists_aimarketing-marketingautomation-digitalmarketing-activity-7431978929894117376-vnvl",
-    "title": "AI Marketing Automation Revolutionizes Digital Marketing",
-    "snippet": "AI Marketing Automation combines cutting-edge technology with traditional strategies, offering a powerful, efficient approach to digital campaigns. What ...",
-    "serp_date": "Feb 24, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7407115910349709313",
-    "url": "https://linkedin.com/posts/christoy_our-mh-1-ai-marketing-solution-just-shipped-activity-7407115910349709313-ysdu",
-    "title": "AI Marketing Automation Revolutionizes Landing Pages ...",
-    "snippet": "Our MH-1 AI marketing solution just shipped an automation module for a customer that made me have to take a walk. It generates personalized landing pages.",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7443694488029421568",
-    "url": "https://linkedin.com/posts/revgeniai_best-practice-marketing-automation-with-ai-activity-7443694488029421568-tmxh",
-    "title": "AI Marketing Automation Trends 2026: Best Practices & Tools",
-    "snippet": "AI marketing automation streamlines content creation, lead scoring, personalization, and reporting, reducing the number of tools you need and reclaiming ...",
-    "serp_date": "Mar 28, 2026",
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7516729192462602240",
-    "url": "https://linkedin.com/posts/abhijeet-khinchi_ai-agents-are-going-to-break-a-lot-of-marketing-activity-7516729192462602240-p4he",
-    "title": "Marketing Automation vs AI Agents: Shrinking Decision ...",
-    "snippet": "Here is the strategic 4-pillar execution blueprint for mastering autonomous ai marketing agents: 1️⃣ Autonomous multi-agent swarms executing end-to-end ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
-  },
-  {
-    "activity_id": "7489232651715919872",
-    "url": "https://linkedin.com/posts/jmdesolutions_advertisingtools-aimarketingtools-contentcreationai-activity-7489232651715919872-x0z1",
-    "title": "Top AI Marketing Automation Tools for Small Business",
-    "snippet": "Top AI Tools for Marketing Automation in 2026 Introduction: The AI Marketing Toolkit You've Been Waiting For Throughout this series, we've built a ...",
-    "serp_date": null,
-    "serp_est_reactions": null,
-    "search_query": "site:linkedin.com/posts \"AI marketing\" automation",
-    "search_window": "qdr:y"
   }
 ]

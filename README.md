@@ -1,95 +1,121 @@
-# LinkedIn post discovery and ranking
+# LinkedIn Post Discovery & Ranking Pipeline
 
-The pipeline searches Google through SerpAPI for public LinkedIn posts about AI
-in marketing and go-to-market work, enriches a bounded set with the Apify
-LinkedIn post scraper, and exports ranked CSV and JSON files.
+A two-stage data pipeline that discovers public LinkedIn posts about AI in marketing and go-to-market (GTM) via SerpAPI, enriches and classifies them via Apify into an 18-column lean schema, and exports ranked CSV and JSON datasets for downstream taxonomy classification and trend analysis.
+
+---
+
+## Architecture
+
+1. **Stage 1 — Discovery (`stage1_discover.py`)**
+   - Queries Google Search via SerpAPI across five targeted, parenthesized boolean queries.
+   - Canonicalizes LinkedIn URLs (stripping tracking query parameters, trailing slashes, and localized subdomains) and extracts numeric post IDs (`activity-`, `ugcPost-`, `share-`).
+   - Accumulates results into `outputs/stage1_candidates.json`, deduplicating URLs while preserving `search_queries` and `search_windows` provenance.
+
+2. **Stage 2 — Enrichment, Hygiene & Ranking (`stage2_enrich_and_rank.py`)**
+   - Selects unenriched candidates and sends them to Apify (default actor: `practicaltools~apify-linkedin-post-scraper`, configurable via `--actor-id` or `APIFY_ACTOR_ID`).
+   - Normalizes text, classifies reposts (`original`, `repost_with_thoughts`, `pure_repost`), extracts hashtags, and tags `author_seniority` and `author_icp_tier`.
+   - Routes empty/short posts and job spam to `outputs/junk_posts.csv` while skipping actor-level scrape errors so failed URLs remain retryable.
+   - Computes weighted `engagement_score` (`reactions + 3*comments + 5*reposts`), age-normalized `velocity_score`, and `engagement_tier` percentiles, then atomically writes `outputs/stage2_enrich_and_rank.csv` and `outputs/stage2_enrich_and_rank.json`.
+
+---
 
 ## Setup (Windows PowerShell)
 
-From this folder, run:
+1. Create the virtual environment and install dependencies:
 
 ```powershell
 .\setup.ps1
 ```
 
-This creates `.venv` and installs the pinned dependencies. The virtual
-environment can reuse already-installed packages from the selected local
-Python installation; missing dependencies are installed into `.venv`. Copy
-your SerpAPI key and Apify token into `.env`:
+2. Add your API credentials to `.env` (created automatically from `.env.example` on first setup):
 
 ```dotenv
 SERPAPI_KEY=your_serpapi_key
 APIFY_TOKEN=your_apify_token
+# Optional: override the default Apify actor
+# APIFY_ACTOR_ID=practicaltools~apify-linkedin-post-scraper
 ```
 
-The setup script creates `.env` from `.env.example` only when `.env` is absent;
-it never overwrites existing credentials.
+---
 
-## Run both stages
+## Usage & Commands
+
+### Run the Full Pipeline
 
 ```powershell
 .\run_pipeline.ps1
 ```
 
-Defaults search five targeted query variations, up to two result pages per
-query, and the previous year. Stage 2 sends at most 25 candidates to Apify.
-Candidates are enriched one at a time to reduce synchronous actor timeout risk
-and preserve an unambiguous link for every result.
-The wrapper accepts `-BatchSize`, `-MinChars`, and `-RefreshExisting`; use
-`-RefreshExisting` only when intentionally paying to rescrape stored posts.
+Default parameters: `-Pages 2 -TimeWindow qdr:y -Limit 25 -BatchSize 1 -MinChars 60`.
 
-Discovery accumulates into `outputs/stage1_candidates.json`; repeated URLs are
-normalized and deduplicated while search queries and date windows are retained
-as provenance. Each run reports duplicate URLs found within that search and
-URLs already stored.
-
-Enrichment appends new posts to `outputs/stage2_enrich_and_rank.json` and
-`outputs/stage2_enrich_and_rank.csv`, deduplicates by LinkedIn activity ID, reports
-duplicates, and skips posts already enriched. Filtered short/job-spam posts are
-retained in `outputs/junk_posts.csv`. Results are saved atomically after each
-successful batch.
-If a run stops, run it again: completed URLs are skipped and processing
-continues with new ones. To intentionally refresh existing posts, pass
-`--refresh-existing` to stage 2:
+Customize window, volume, or behavior:
 
 ```powershell
+# 1-month discovery + enrich all discovered candidates
+.\run_pipeline.ps1 -Pages 2 -TimeWindow qdr:m -Limit 0
+
+# 1-year discovery + enrich up to 40 candidates
+.\run_pipeline.ps1 -Pages 3 -TimeWindow qdr:y -Limit 40
+
+# Re-scrape already stored posts (incurs Apify usage)
+.\run_pipeline.ps1 -RefreshExisting
+
+# Force environment/dependency check before running
+.\run_pipeline.ps1 -Setup
+```
+
+### Run Stages Individually
+
+**Stage 1 (Discovery):**
+
+```powershell
+# Past month, 2 pages per query
+.\.venv\Scripts\python.exe .\stage1_discover.py --pages 2 --time-window qdr:m
+
+# Past year, 2 pages per query (appends and merges with existing candidates)
+.\.venv\Scripts\python.exe .\stage1_discover.py --pages 2 --time-window qdr:y
+
+# Omit date filter
+.\.venv\Scripts\python.exe .\stage1_discover.py --pages 2 --time-window ""
+```
+
+**Stage 2 (Enrichment & Ranking):**
+
+```powershell
+# Test a single candidate with full Apify run-status and log output
+.\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --limit 1 --verbose
+
+# Enrich all pending candidates
+.\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --limit 0
+
+# Paginate through candidates or override the Apify actor
+.\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --offset 25 --limit 25 --actor-id practicaltools~apify-linkedin-post-scraper
+
+# Refresh existing stored posts
 .\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --limit 25 --refresh-existing
 ```
 
-On the first Stage 2 run after upgrading, the previous `top_linkedin_posts.json`
-is read and migrated into the new schema without rescraping those records.
-
-Adjust the date window and volume when needed:
+### Run Unit Tests
 
 ```powershell
-.\run_pipeline.ps1 -Pages 3 -TimeWindow qdr:y -Limit 40
+.\.venv\Scripts\python.exe -m unittest test_record_utils.py -v
 ```
 
-For example, `-BatchSize 1 -MinChars 60 -RefreshExisting` controls the
-single-URL Apify batches, minimum text length, and explicit refresh behavior.
-
-Use `-Limit 0` to enrich all discovered candidates. Apify's actor is listed at
-$4 per 1,000 successful results, plus Apify platform usage. The default limit
-of 25 is about $0.10 in per-result charges if all 25 succeed.
+---
 
 ## Outputs
 
-All generated artifacts are written to `outputs/`:
+All pipeline artifacts are written atomically to `outputs/`:
 
-- `outputs/stage1_candidates.json`: deduplicated URLs, search query, and date window.
-- `outputs/stage2_enrich_and_rank.csv` and `.json`: 18-column lean schema sorted by
-  weighted engagement, with repost classification, author seniority/ICP tags,
-  hashtags, and engagement tiers.
-- `outputs/junk_posts.csv`: posts filtered for empty/short text or obvious job spam.
+| File | Description |
+| :--- | :--- |
+| `outputs/stage1_candidates.json` | Deduplicated candidate URLs, snippets, SERP dates, and query/window provenance. |
+| `outputs/stage2_enrich_and_rank.csv` | 18-column lean dataset sorted by `engagement_score` and `velocity_score`. |
+| `outputs/stage2_enrich_and_rank.json` | Identical 18-column dataset in JSON format for downstream agent/ML ingestion. |
+| `outputs/junk_posts.csv` | Posts filtered out for `empty_text`, `short_text`, or `job_spam`. |
 
-`published_at` uses the Apify post date first, then SerpAPI's date when
-available. Apify may return relative dates such as `2d`; these are normalized
-to UTC ISO-8601. Google does not expose a date for every result; unavailable
-dates remain empty and are counted in the run summary rather than fabricated.
-Velocity retains the prior two-day age assumption only when no date is
-available; the summary reports how many rows use that fallback.
+### Notes on Dates, Velocity & API Limits
 
-Run the stages individually with `.venv\Scripts\python.exe` if you want to
-inspect or reuse candidates between stages. Set `--limit 0` to stage 2 to
-process all candidates. Generated files and credentials remain local and are
-excluded from version control.
+- **`published_at`:** Uses the Apify post timestamp first, falling back to `serp_date` when available. Relative ages (e.g. `2d`, `7 months ago`) are normalized to UTC ISO-8601. Unavailable dates remain empty (`""`) and use a 2-day age fallback for `velocity_score` (reported in the run summary).
+- **Apify Actor Errors:** If LinkedIn blocks a cookieless actor run (e.g., `TimeoutError` waiting for `main`), Stage 2 logs the actor error + run log tail and skips writing the URL to `junk_posts.csv` so it can be retried later.
+- **Cost Control:** Set `--limit 1 --verbose` to validate actor health before running `--limit 0`. Default `--batch-size 1` avoids synchronous actor timeouts and preserves unambiguous URL pairing.
