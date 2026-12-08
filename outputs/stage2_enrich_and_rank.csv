@@ -1,1 +1,562 @@
 post_id,post_url,published_at,post_type,full_text,repost_thoughts,hashtags,author_name,author_profile_url,author_headline,author_seniority,author_icp_tier,reactions,comments,reposts,engagement_score,velocity_score,engagement_tier
+7530655429077536768,https://linkedin.com/posts/henryhund_i-built-an-ai-gtm-system-inside-claude-that-activity-7530655429077536768-p6ih,2026-11-23T16:36:07+00:00,original,"I built an AI GTM system inside Claude that does most of a lean team's GTM week.
+
+Running GTM properly means:
+
+- finding the accounts most likely to buy
+- catching them at the right moment
+- writing outreach that sounds like a person
+- getting found on Google and in ChatGPT
+- turning every sales call into next steps
+
+That's a full GTM team, and most lean B2B companies have one or two people.
+
+So I split it between 8 Claude agents and one router 👇
+
+→ The Market Mapper
+↳ Turns your 10 best customers into a scored list of lookalike companies
+
+→ The Signal Watcher
+↳ Flags accounts with a new exec, fresh funding or the right job post
+
+→ The Account Researcher
+↳ Writes a one-page brief on every account worth reaching out to this week
+
+→ The Outbound Writer
+↳ Drafts the sequence for each segment in your buyers' words, and a person writes every first line
+
+→ The Call Analyst
+↳ Turns every sales call into CRM notes, objections and next steps
+
+→ The SEO Writer
+↳ Turns the questions buyers ask on calls into pages that rank on Google
+
+→ The AI Search Tracker
+↳ Checks every week whether ChatGPT recommends you, and what to fix when it doesn't
+
+→ The Reporter
+↳ Writes the Monday pipeline update your CEO actually reads
+
+Everything lands on one Notion board, and nothing reaches a buyer without your OK.
+
+It took a lot of testing to get these 8 working together.
+
+But I'm giving away the full system for free.
+
+Free access 👇",,,Henry Hund,https://linkedin.com/in/henryhund,"AI GTM systems for lean B2B marketing teams | Grew Aptible’s organic qualified signups 3.4x with one marketer | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",C-Suite/Founder,Tier_1_Leader,248,1141,5,3696,244.41,Top_10_Pct
+7526208154917818368,https://linkedin.com/posts/gaurav-chawla_i-think-ai-powered-gtm-has-officially-peaked-activity-7526208154917818368-zcxm,2026-11-11T10:04:14+00:00,original,"I think AI-powered GTM has officially peaked.
+
+Got a LinkedIn message recently offering to introduce investors interested in Google.
+
+Yes. Google!
+
+Apparently, they might be considering raising capital. I was tempted to ask: ""Is this AI or SI?""
+
+Because identifying Google as a promising fundraising opportunity is a level of intelligence I clearly haven't reached yet.",,,Gaurav Chawla,https://linkedin.com/in/gaurav-chawla,Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.,C-Suite/Founder,Tier_3_Other,263,53,2,432,15.77,Top_10_Pct
+7533878346439532544,https://linkedin.com/posts/ai-for-strategy_we-built-an-ai-gtm-engineer-it-books-20-activity-7533878346439532544-upur,2026-12-02T14:02:50+00:00,original,"We built an AI GTM Engineer.
+
+It books 20 demos a day.
+It doesn't sleep.
+It never forgets a follow-up.
+
+But the agent was the easy part.
+
+The agent is 1 block. The other 10 decide if it works:
+
+1. Domains & inboxes → warm, rotated, never burned
+2. ICP builder → who, not just how many
+3. Intent signals → why now
+4. Enrichment → every email verified
+5. Cold email template → 4 lines, no fluff
+6. Personalisation agent → a first line that proves you looked
+7. Outbound agents → research, write, send
+8. Send queue → volume spread Mon to Fri
+9. Reply handling → interested, later, not now
+10. Calendar → booked without the back-and-forth
+11. Learning loop → log, review, update
+
+Most teams stop at block 5.
+They write a great template and wonder why nothing happens.
+
+Build all 11 and the template finally gets to do its job.
+
+I wrote up the whole build. Every block, every prompt.
+
+Access below for the playbook👇",,,AI for Strategy,https://linkedin.com/company/ai-for-strategy/posts,"40,621 followers",Company,Tier_3_Other,23,50,1,178,28.58,Top_10_Pct
+7533547103588036608,https://linkedin.com/posts/llr-partners_linkincomments-gotomarket-aistrategy-activity-7533547103588036608-7kjd,2026-12-01T16:06:36+00:00,original,"Go-to-market leaders are under pressure to move quickly with AI. Some delay because the choices feel overwhelming, while others invest before understanding the problem they're trying to solve.
+
+Drawing from his work with LLR's portfolio company go-to-market teams, Nolan Panepinto shares a decision framework to help you work through:
+
+• Identifying which GTM pain points AI can meaningfully address
+• Assessing the technology and data you already have in place
+• Determining whether to optimize, buy or build an AI solution
+• Balancing near-term value with long-term strategy and measuring results
+
+Want help applying this framework? We included a downloadable GTM AI Decision Workshop Pack near the end of this GrowthBit. It helps you score pain points, assess readiness and determine whether to optimize, buy or pursue a coordinated build.
+
+🔗 Read the GrowthBit: https://lnkd.in/gM9n6R-j
+
+👇 #LinkInComments below.
+
+#GoToMarket #AIStrategy #BuyOrBuild #GrowthBit",,linkincomments|gotomarket|aistrategy|buyorbuild|growthbit,LLR Partners,https://linkedin.com/company/llr-partners/posts,"26,154 followers",Company,Tier_3_Other,36,3,15,120,16.8,Top_25_Pct
+7524542521482584065,https://linkedin.com/posts/danielalvarez1994_hiring-gtm-sales-activity-7524542521482584065-z9fb,2026-11-06T19:45:36+00:00,original,"2 months at Fireworks. It feels like 2 years, in the best way. 🚀
+In two days I officially hit the 2-month mark. On paper that’s not long. In startup time, it’s a lot.
+
+Here’s what those 8 weeks looked like:
+🔹 Scaling our BDR team (my bread and butter)
+🔹 Being trusted to hire AEs and first-line leaders
+🔹 Building AI agents in Juicebox to give our hiring managers leverage
+🔹 Learning new skills, working through real challenges, and growing because of it
+
+What stands out most is how much trust and ownership I’ve been given this early. That only happens on a team that moves fast and believes in its people.
+
+I’m excited for the next 2 months, and the 2 after that, and so on.
+
+Now, the important part: I’m hiring GTM leaders who are ready to hop aboard this rocketship.
+
+If you want to build, scale, and win in one of the fastest-moving spaces in AI, let’s talk. DM me or drop a comment below. 👇
+
+Ready to join? 🚀
+
+#Hiring #GTM #Sales #Startups #AI #FireworksAI",,hiring|gtm|sales|startups|ai|fireworksai,Daniel Alvarez,https://linkedin.com/in/danielalvarez1994,GTM Recruiter at Fireworks AI,Practitioner,Tier_2_Practitioner,84,9,0,111,3.47,Top_25_Pct
+7533130545388769281,https://linkedin.com/posts/lipus_founding-ai-gtm-lead-activity-7533130545388769281-muga,2026-11-30T12:31:20+00:00,original,"We're hiring a Founding AI GTM Lead to accelerate our work with AI labs and LLM developers: deepening the relationships, opening new doors, shaping how we go to market and turning momentum into a major business line. You'll work directly with me and our leadership team, with a credible brand and an established world class sourcing team behind you.
+
+If you know your way around AI data sourcing, training data or licensing, and the people who buy it, we'd love to hear from you. And if someone springs to mind, please send this their way.
+
+San Francisco: https://lnkd.in/esMQudB3
+
+London: https://lnkd.in/eGt-YDFV
+
+Tom Fletcher-Manuel Peter Small Sondra Campanelli Daryl Smith, CFA Aidan McDonnell Richard Barnett Stuart Broughton Dean Murphy
+
+#trainingdata #aidata #careers",,trainingdata|aidata|careers,Rado Lipuš,https://linkedin.com/in/lipus,Founder & CEO at Neudata | Alternative Data Intelligence,C-Suite/Founder,Tier_3_Other,60,3,7,104,12.54,Top_25_Pct
+7526717453238894592,https://linkedin.com/posts/jackcaragol_the-latest-sales-is-king-podcast-episode-activity-7526717453238894592-ikuf,2026-11-12T19:48:00+00:00,repost_with_thoughts,"The latest Sales Is King Podcast episode dropped this week and its one you don't want to miss.
+
+I visited with Jack Caragol recently, and we had a wide ranging conversation on the state of B2B Sales in the age of AI. Jack's experience and story is truly inspiring. Here are the detailed show notes and hit the link in the comments.
+In this episode of Sales Is King, Dan Sixsmith sits down in San Francisco with Jack Caragol, a senior sales and GTM executive leader to explore the habits and leadership principles behind a career spanning Oracle, Symantec, Salesforce, ServiceNow, and Anaplan.
+Jack shares how learning his customers’ business accelerated his early career, the lessons behind scaling a global business at ServiceNow, and his framework for balancing sales management, business growth, and people leadership.
+They also discuss how AI is changing enterprise selling—from research and account planning to pricing and stakeholder engagement—and why business outcomes, customer trust, and critical thinking remain essential.
+Earn credibility through preparation. Understand your customer’s business well enough to bring an informed point of view.
+Build repeatability through focus. Industry specialization and clear sales motions help teams scale.
+Lead the buying process. Customers need help aligning stakeholders, building business cases, and navigating internal decisions.
+Use AI to accelerate thinking—not replace it. Better tools don’t remove the need for judgment.
+Engage technology stakeholders early. AI brings the CIO and data leaders into line-of-business purchasing decisions sooner.
+Be a driver, not a passenger. Own the conversation, develop expertise, and take responsibility for moving the opportunity forward.
+
+Timestamps
+00:00 — Welcome and Jack’s early sales career
+04:42 — Oracle: accountability, mentorship, and building a reputation
+12:29 — Stepping into sales leadership
+15:18 — Scaling at ServiceNow and building an industry-focused business
+24:32 — The sales leadership triangle
+26:52 — Why Anaplan—and turning insight into action
+31:08 — What good selling looks like today
+36:02 — Selling business outcomes, not AI
+38:31 — Why the CIO needs to be involved earlier
+40:40 — A memorable deal and the power of business-value framing
+44:09 — “Never waste a good crisis”
+45:12 — Jack’s definition of success","Many GTM teams are getting stuck talking about the technical aspects of AI and they are missing the linkage to customer business value. That was one of my favorite conversation topics from sitting down with host Dan Sixsmith on the Sales Is King Podcast.
+
+Dan and I share many core GTM and Leadership values, making this one of the best conversations I’ve had in a while. Big thanks to Dan for having me on the show—give this episode a listen if you're scaling a revenue team right now. 🎙️
+#GTM #SalesLeadership #AI",gtm|salesleadership|ai,Jack Caragol,https://linkedin.com/in/jackcaragol,Transformational Growth Company Leader,Practitioner,Tier_2_Practitioner,82,6,0,100,3.85,Mid
+7525989990028406784,https://linkedin.com/posts/sales-development-leader_coolie-ai-gtm-agent-that-finds-researches-activity-7525989990028406784-2cx9,2026-11-10T19:37:19+00:00,original,"🧪 𝗜'𝗺 𝘀𝘁𝗮𝗿𝘁𝗶𝗻𝗴 𝗮 𝗻𝗲𝘄 𝗺𝗶𝗻𝗶-𝘀𝗲𝗿𝗶𝗲𝘀.
+I'm getting my hands on some of the much-vaunted AI GTM tools, putting them through their paces in my own business and sharing what I find.
+
+👉 First up: Coolie
+
+🔍 𝗛𝗼𝘄 𝗜 𝗳𝗼𝘂𝗻𝗱 𝗶𝘁
+I was looking for an alternative to UserGems and landed on one of Coolie's own ""alternatives to"" articles. Helpful, low-key and, of course, Coolie made the list. Classic SEO play, but it worked on me.
+
+⚙️ 𝗦𝗲𝘁𝘂𝗽
+I'm a bit of a cynic, so I booked a 30-minute call to see it for myself. Rather than give me a demo, they suggested a £1 trial. Not free, 𝗼𝗻𝗲 𝗽𝗼𝘂𝗻𝗱. I think that's smart: you value what you pay for 💷
+
+They then guided me while I built my first agent myself. Setup is split into tabs and strikes a good balance between simple and flexible. After the call I asked a couple of questions about lead tagging and tracking.
+
+They shipped the changes 𝘄𝗶𝘁𝗵𝗶𝗻 𝗮 𝗰𝗼𝘂𝗽𝗹𝗲 𝗼𝗳 𝗵𝗼𝘂𝗿𝘀 ⚡
+
+🎯 𝗪𝗵𝘆 𝗶𝘁 𝗳𝗶𝘁𝘀 𝗺𝗲
+As a consultant, my working hours go on client work, not lead gen. I didn't want a high-volume blaster. I wanted to define my ICP, my message and my natural cadence, then hand that to something that prospects the way I would.
+
+📋 𝗙𝗶𝗿𝘀𝘁 𝗶𝗺𝗽𝗿𝗲𝘀𝘀𝗶𝗼𝗻𝘀
+✅ I'm running it in ""copilot"" mode, approving every lead before it enters a cadence
+✅ I've accepted 𝗮𝗿𝗼𝘂𝗻𝗱 𝟵𝟬% of the leads it has suggested
+⚠️ Early rejects were the wrong seniority (fixed by tightening the filters) and multiple people from the same company, which I'm still weeding out by hand
+✅ The drag-and-drop campaign builder is great while you're still learning what you don't know
+💬 I’m using LinkedIn as my primary channel for now, though email and WhatsApp are available
+
+𝗡𝗲𝘅𝘁 𝗶𝗻𝘀𝘁𝗮𝗹𝗺𝗲𝗻𝘁: early results, and how the AI-written messaging holds up against my own.
+
+👇 Which AI GTM tool should I put through its paces next?",,,Rich Belson,https://linkedin.com/in/sales-development-leader,Partnering with leaders to scale their sales pipeline as a matter of business urgency. GTM adviser | 5x sales leader | Community Founder | AI native,C-Suite/Founder,Tier_1_Leader,29,9,4,76,2.71,Mid
+7530284052528930816,https://linkedin.com/posts/carolhowley_saasiest-gtm-ai-activity-7530284052528930816-6qn-,2026-11-22T16:00:24+00:00,original,"""The more AI you build into your product, the more human your go-to-market motion has to become.""
+
+Two sessions at the SaaSiest London executive conference gave me a lot to take back to the team. Both came down to the same idea: use AI to take away the busy work so your people spend more time with customers.
+
+James Buckley, CRO Lovable – Building the AI-native sales team
+• Went from 55 FTE to 8 each with 4 agents running the repeatable processes and driving the same pipeline.
+• Lovable aims for sellers to spend 60%+ of their week with customers. James puts the typical software company at around 30%.
+• Two things get them there: AI agents that take on task overhead, and internal software that cuts context switching. A ""GTM brain"" holds all customer context, and an agent drafts outreach tailored to each person.
+• Catalyst, their internal sales tool, was started by a seller. His advice: let the people closest to the problem build the fix, and ask whether an agent could do any task you repeat.
+• New AEs send their first outreach within three days, run 40+ discovery calls by week five and close a first deal around week six.
+
+Varun Atrey, Product Marketing Legora – AI is changing the growth playbook
+• Legora reports being the fastest enterprise sales company to go from zero to $200m ARR.
+• They pair legal engineers with sellers at around 1.75 to 1 and want to get back to 2 to 1. Domain experts sit at the heart of the sales motion.
+• Enterprise buying now involves more people: managing partners, CIOs and procurement. One law firm deal in Central and Eastern Europe took more than 10 in-person visits.
+• Brand is back. Their invite-only Her Council brings together senior women leaders in law.
+• His line that stayed with me: ""The more AI you build into your product, the more human your go-to-market motion has to become.""
+
+I loved Varun's approach because it matches what we see at Enhesa. In a specialist market, buyers trust experts, and AI gives those experts more time to be in the room.
+
+Thank you James and Varun for sharing so openly, and to the SaaSiest team for a brilliant day.
+
+How are you using AI to give your teams more customer time?
+
+#SaaSiest #GTM #AI #B2BMarketing",,saasiest|gtm|ai|b2bmarketing,Carol Howley,https://linkedin.com/in/carolhowley,"CMO, Enhesa | Turning Brand Into Measurable Revenue for B2B Boards | AI-Era Buyer Discovery | ex-Skyscanner, Canonical, Exclaimer",C-Suite/Founder,Tier_1_Leader,37,7,0,58,3.59,Mid
+7526411008031019008,https://linkedin.com/posts/-sarthakgupta-_actively-gtm-sales-activity-7526411008031019008-jfou,2026-11-11T23:30:18+00:00,original,"A fun game to play with any GTM leader right now: ask them what day of the month their team hits its AI usage cap.
+
+For plenty of teams, the answer is before week 2.
+
+GTM budgets for AI keep getting bigger. The token dashboards keep getting more colorful. And the tokens still disappear faster than free donuts in the break room. Teams set caps, hit them, raise them and hit those too. Meanwhile, pipeline, win rates and expansion look about the same as they did before anyone consumed a single token.
+
+Part of the problem is plumbing. In a lot of AI setups, someone picks one model and sends it everything. The same frontier model that’s great at untangling a messy six-stakeholder deal also gets asked to pull a job title off a LinkedIn profile, clean up a CRM field and reformat a date. That’s hiring a Michelin-star chef to make toast all day, at Michelin prices.
+
+It goes wrong the other way too. Pick a cheap model to save money and it fumbles the work that needs judgment, like reading between the lines of a champion’s last three emails.
+
+At Actively we stopped making people choose. Our GTM Model Router looks at what each request actually is and sends it to the model that does that job best for the least money. Contact research and quick extraction go to small, fast models. Deal strategy and account planning go to the heavy hitters. One request from a rep might touch several models, and the rep never has to think about it. You get better output on the hard work and stop paying luxury prices for the easy work.
+
+Cheaper tokens are nice, but nobody’s quota is measured in tokens.
+
+What moves revenue is everything around the model. Most AI tools are one person in one chat window. But your SDRs, AEs, CSMs, leaders and technical teams are all working the same account, so Actively works with all of them in the same shared context. When the SDR finds out the CFO is the real blocker, the AE already knows by the time they open their laptop.
+
+It also doesn’t wait to be asked. Actively watches your accounts, catches the signals (a new exec, a funding round, a champion who’s gone quiet) and shows up with a recommended next move.
+
+And it remembers. Calls, emails, CRM changes, product signals, research and the decisions that followed all live in one memory that lasts as long as the account does. Reps get promoted, switch territories, move on. The account shouldn’t have to start over. A new rep starts with everything on day one, so nobody has to reverse-engineer a CRM note that just says “follow up.”
+
+All of this runs overnight: the research, the risk-spotting, finding the right people and lining up the next move. When reps log in, the legwork is done, and they can spend the day on the conversations that move deals forward.
+
+These have been my observations during my first 6 months at Actively and we are fundamentally changing AI for GTM. Same AI budget. More revenue per token.
+
+So what day does your team hit the cap?
+
+#Actively #GTM #Sales #AI",,actively|gtm|sales|ai,Sarthak Gupta,https://linkedin.com/in/-sarthakgupta-,Solutions @ Actively,Practitioner,Tier_3_Other,31,1,4,54,2.01,Mid
+7528570723989217280,https://linkedin.com/posts/bensroom_i-teach-generative-ai-for-marketing-at-ie-activity-7528570723989217280-p8wv,2026-11-17T22:32:14+00:00,original,"I teach Generative AI for Marketing at IE Business School, and every term the same thing happens.
+
+In the first week, students are amazed that AI can write ten versions of a campaign in a few minutes.
+
+By the end of term, they've worked out that making things was never the hard part.
+
+The hard part is knowing which nine to throw away. Which line will feel slightly off to someone in Madrid. Which idea is clever but won't sell anything.
+
+AI has made producing work almost free. That makes judgement the expensive part.
+
+The marketers who do well over the next few years won't be the ones who make the most. They'll be the ones who know what to cut.
+
+What's the hardest thing for your team to judge right now?",,,Ben Walker,https://linkedin.com/in/bensroom,"More of the right customers, faster | CEOs, CMOs, COOs and founders | Founder, The Zoom Agency",C-Suite/Founder,Tier_3_Other,12,6,0,30,1.44,Mid
+7527051929743491072,https://linkedin.com/posts/erensuner_ai-rob-the-ai-gtm-advisor-for-b2b-sales-led-activity-7527051929743491072-et_2,2026-11-13T17:57:05+00:00,original,"I spent months building an AI that builds companies.
+
+It didn't work the way I thought.
+
+At Ignium we built a founder agent. It did research, interviews, building. I learned one thing: the model was not what made it good. The skills were. The instructions that tell it how to do the work.
+
+So I wrote skills. From books I liked. Sales, marketing, startups.
+
+They were not good. I read the book. I didn't make the method. I missed things the author would never miss.
+
+That's why I started Skillfully. Experts turn their own method into a skill. Their readers use it inside ChatGPT or Claude, on their own problems. The expert sees how people use it, and gets paid every month.
+
+Our first author is Rob Snyder (The Power of Pull). Some of his users run AI Rob after every sales call.
+
+I want AI to be a mosaic of experts. Not a melting pot where everyone gets the same answer.
+
+If you have a method and you're curious if it can be a skill, send me a message.",,,Eren Suner,https://linkedin.com/in/erensuner,"Founder at Skillfully | NEXT36 | Prev. Palona AI | CS & Math, UofT",C-Suite/Founder,Tier_1_Leader,21,0,1,26,1.04,Mid
+7526321293831471104,https://linkedin.com/posts/alper-yurder_never-have-so-many-people-called-themselves-activity-7526321293831471104-4xfr,2026-11-11T17:33:48+00:00,original,"Never have so many people called themselves GTM experts. And never have I received so many terrible prospecting messages.
+
+This is what happens when everyone has an AI tool and no strategy. Spray, pray, ignore the ICP, and burn the brand on the way out.
+
+At a growth session I ran in Split today, one founder put it perfectly: ""What happens when everyone starts doing the same at volume? It's just noise.""
+
+Yep. That's exactly where we are.
+
+This one gets to me. At Forte we work hard to respect the person on the other end - you know “the buyer” whose inbox everyone feels free to invade with generic non sense. I’m on the receiving end of this every day and it’s just frustrating.
+
+I just more people thought carefuly about business development in stead of hitting send on autopilot.",,,Alper Yurder,https://linkedin.com/in/alper-yurder,"Founder, Forte Growth | Ex-VC-backed founder, Ex-Bain, Ex-CRO | Go to market, sales and marketing for B2B companies growing beyond referrals | Portfolio GTM Advisor",C-Suite/Founder,Tier_1_Leader,6,4,0,18,0.66,Mid
+7526163807841280000,https://linkedin.com/posts/sunilneurgaonkar_most-ai-gtm-tools-are-still-built-to-help-activity-7526163807841280000-zaz6,2026-11-11T07:08:01+00:00,original,"Most AI GTM tools are still built to help you send more emails.
+
+AI BDRs came first for outbound, and now everyone's pitching AI SDRs for inbound.
+
+Most of the rest of the space is about workflows and moving or cleaning up data.
+
+What I think is missing is help with decisions.
+
+Why did we win that deal?
+
+Why did we lose the other one?
+
+Why does this deal keep slipping to next month?
+
+Which channels bring pipeline that actually closes?
+
+Those questions are hard to answer today because every GTM function works from its own context.
+
+Product marketing, SDRs, AEs, customer success and ops each have their own data and their own picture of what's going on.
+
+The tool I'd want pulls all of that into one place, finds the patterns a rep can't see across hundreds of deals, and tells the team what to fix next.
+
+More volume is the least interesting thing it could do.
+
+Are you seeing teams use AI to make better GTM decisions yet, or is it still mostly about sending more volume?",,,Sunil Neurgaonkar,https://linkedin.com/in/sunilneurgaonkar,Founding Growth & Field Marketing @ Adopt AI | 4x zero-to-one GTM | Created SaaS Sessions Podcast (125+ episodes),Practitioner,Tier_2_Practitioner,9,3,0,18,0.65,Mid
+7525966533504864257,https://linkedin.com/posts/jtylerphillips_the-ai-gtm-system-for-go-to-market-teams-activity-7525966533504864257-m-xx,2026-11-10T18:04:07+00:00,original,"Hi LinkedIn friends! We are looking to add 5 beta customers to our Apollo.io MCP / API / CLI customer advisory board. This group of customers gets early access to our Headless features and helps steer our product with feedback.
+
+You would be a good fit if you are:
+- An Apollo customer
+- Active user of Slack
+- Building out a custom AI GTM motion for yourself, your sales organization or clients
+- Power user of GTM MCP / API / CLI products (bonus if Apollo)
+- Willing to give feedback every single week (this one is critical - we need feedback)
+
+What you get in return:
+- Early access to every Apollo MCP / API / CLI feature
+- Weekly ship posts from us on ""What's new""
+- Live debugging sessions with R&D team
+- Ad hoc jam sessions with me 😛
+- Direct line to shaping product roadmap/strategy
+
+Please DM me if you are interested, and we can take it from there :)",,,Tyler Phillips,https://linkedin.com/in/jtylerphillips,Director of AI Product @ Apollo.io | APIs & Agents for GTM | 1x Founder & Ex-LinkedIn,C-Suite/Founder,Tier_1_Leader,7,3,0,16,0.57,Low
+7528902892091506688,https://linkedin.com/posts/will-sullivan98_ai-gtm-finance-activity-7528902892091506688-teqb,2026-11-18T20:32:09+00:00,original,"Everyone is vibe-coding a forecast skill, but no one reconciles it to the revenue drivers of New Logo, Net Expansion, and Go-Get from the bottom up.
+
+Pacer AI - a bottom-up sales forecasting and planning connector in Claude
+
+Free demo link in the comments.
+
+#AI #GTM #Finance",,ai|gtm|finance,Will Sullivan,https://linkedin.com/in/will-sullivan98,"Founder, Pacer AI | Helping sales leaders with bottom-up sales forecasting & whitespace insights to hit their goals | Ex-PwC, $25B+ tech M&A | West Point grad",C-Suite/Founder,Tier_1_Leader,5,2,0,11,0.55,Low
+7529083823117221888,https://linkedin.com/posts/prajawal-gurung_generative-ai-for-marketing-professional-activity-7529083823117221888-93zj,2026-11-19T08:31:07+00:00,original,"One of the biggest challenges in enterprise AI is getting the right information into the model before it generates an answer.
+
+While exploring generative AI through LinkedIn Learning's Generative AI for Marketing Professional Certificate learning path, including Jim Sterne course on practical AI applications for marketers, I've become particularly interested in Retrieval-Augmented Generation (RAG).
+
+A modern RAG architecture can involve:
+
+Document ingestion → Chunking → Embeddings → Hybrid retrieval → Reranking → Context augmentation → LLM generation → Evaluation
+
+Consider an organization with years of campaign reports, customer research, performance data, and strategic documents.
+
+Imagine asking:
+
+""Which customer insights have consistently influenced our best-performing campaigns over the last three years?""
+
+A well-designed RAG system could retrieve relevant evidence from those records and help develop a source-grounded analysis.
+
+But the interesting technical questions go further.
+
+How does the system distinguish semantic similarity from actual relevance? How does it handle contradictory reports? How do we measure retrieval precision, answer faithfulness, and information freshness?
+
+These challenges become particularly important when AI supports business decisions.
+
+Through my work in marketing research, analytics, and content strategy, I've become increasingly interested in how organizations can structure their existing knowledge for more reliable AI-assisted analysis.
+
+As models become more capable, the quality of an organization's information architecture, retrieval systems, and evaluation processes may become an increasingly important competitive advantage.
+
+That's an intersection of AI engineering and marketing strategy I want to explore further.
+
+I'm also pleased to have completed the Generative AI for Marketing Professional Certificate learning path on LinkedIn Learning, offered in association with the American Marketing Association (AMA), Toronto. It has given me an opportunity to explore the technical and strategic applications of AI in marketing and think more critically about how these technologies can be applied in practice.
+
+#GenerativeAI #RAG #AIEngineering #MarketingAnalytics #MarTech",,generativeai|rag|aiengineering|marketinganalytics|martech,Prajawal Gurung,https://linkedin.com/in/prajawal-gurung,Brand Strategist | AI-Powered Marketer | Storytelling & Consumer Insights,Practitioner,Tier_2_Practitioner,4,2,0,10,0.51,Low
+7528170952971636736,https://linkedin.com/posts/jaiyash-anmol_the-ai-powered-gtm-marketer-activity-7528170952971636736-axzf,2026-11-16T20:03:41+00:00,original,"Your GTM stack isn’t the problem.
+
+The manual work around it is.
+
+An AI GTM marketer combines strategy, demand generation, buyer intelligence and operations. Doing all of that by hand is slow and hard to scale. Here is how to use AI and the right tools to build a smarter go-to-market strategy:
+
+1. Master GTM strategy
+Use AI to research markets, identify your ICP, refine positioning and build a clear plan before you launch campaigns.
+
+2. Automate GTM operations
+Streamline CRM updates, reporting, lead enrichment and repetitive workflows with tools like HubSpot, Clay and Zapier.
+
+3. Stay data-driven
+Analyze buyer signals, campaign performance and pipeline data to make faster, better-informed decisions.
+
+4. Build multi-channel demand
+Combine SEO, AEO, paid campaigns and content distribution to reach buyers where they discover and engage.
+
+5. Align sales and marketing
+Connect customer insights, messaging and pipeline data so both teams work toward shared revenue goals.
+
+6. Personalize buyer engagement
+Segment audiences, understand buyer intent and deliver relevant messaging across touchpoints.
+
+7. Reduce manual workload
+Automate repetitive research, campaign coordination and admin tasks to spend more time on strategy and creativity.
+
+8. Optimize for AI search
+Use tools like Semrush to improve SEO, understand your AI search visibility and find opportunities in emerging search channels.
+
+9. Sharpen your content strategy
+Identify audience pain points, research topics and create content that supports demand generation and buyer education.
+
+10. Test and measure
+Track conversion rates, pipeline contribution and revenue impact, and use AI insights to keep optimizing.
+
+AI should handle the repetitive work so your judgment goes to strategy and revenue growth.
+
+Which of these 10 are you already doing?",,,Jaiyash Anmol Ratn,https://linkedin.com/in/jaiyash-anmol,GTM Revenue Systems for B2B Companies | Custom Sales Systems | Founder at Apix Systems,C-Suite/Founder,Tier_1_Leader,4,2,0,10,0.45,Low
+7526259905855389698,https://linkedin.com/posts/williamstevens1000_ai-first-gtm-isnt-a-thing-it-can-be-activity-7526259905855389698-hbra,2026-11-11T13:29:52+00:00,original,"""AI-first GTM"" isn't a thing.
+
+It can be a thing in the same way ""spreadsheet first finance"" or ""PowerPoint first strategy"" can be a thing.
+
+But it's not what most people using the phrase to sound smart think it is.
+
+An actual go-to-market system includes:
+
+- Market and competitive intelligence
+- Customer segmentation and insights
+- Value proposition and positioning
+- Product and portfolio strategy
+- Pricing
+- Eventually some promotional tactics
+- Customer experience and retention
+
+GTM is the coordinated system a business uses to identify attractive markets, create differentiated value, acquire customers, deliver that value, and grow those relationships.
+
+It's not a collection of promotional marketing tactics.
+It's not your CRM with a bunch of AI agents mixed into it.
+And it's certainly not a strategy just because you put ""AI-first"" in front of it.
+
+Talking to actual flesh-and-blood humans needs to be woven into the fabric of your GTM strategy. If it isn't I'd argue you don't really have one. Fight me in the comments.
+
+Not simulated conversations with AI personas.
+Not synthetic customer interviews.
+Not an LLM generating what it thinks your ICP probably believes.
+
+Actual conversations with customers, prospects, lost deals, and people who have no interest in buying from you.
+
+AI can help analyze those conversations, identify patterns, challenge assumptions, and scale what you learn.
+
+But it cannot manufacture genuine customer understanding out of synthetic data.
+
+And having one AI agent talk to another AI agent isn't customer research. Take a hike with that.
+
+There's a difference between using AI to get closer to your customers and using AI to avoid interacting with them.
+
+So when you say you're building an ""AI-first GTM strategy"" what are you actually telling me?
+
+That AI determined your target market, your positioning, your pricing, and your distribution model?
+
+Or do you mean you've automated prospecting, content production, and sales outreach?
+
+Those are very different things.
+
+AI can help you make better decisions, identify patterns, and execute faster.
+
+It shouldn't become a substitute for understanding the business you're trying to grow.
+
+The irony is that people proclaiming they're reinventing GTM with AI often seem to be skipping the very strategic work that makes GTM effective.
+
+We're back to the same fundamentals:
+
+Who are you selling to?
+Why should they buy from you?
+Why you instead of someone else?
+How will you reach them?
+How will you convert them?
+How will you deliver on the promise?
+How will you retain and grow those customers profitably?
+
+AI can help answer those questions.
+
+But it doesn't eliminate the need to ask them.
+
+Put down your Claude app and go talk to a customer.
+
+AI can change how you go to market but it doesn't absolve you of having a strategy.
+
+And if you have to call it ""AI-first GTM"" to make it sound strategic there's a pretty good chance you don't understand GTM in the first place.",,,Will Stevens,https://linkedin.com/in/williamstevens1000,Revenue Strategy for Complex B2Bs | Know where you play. Build how you win.,Practitioner,Tier_2_Practitioner,6,1,0,9,0.33,Low
+7526278844954165250,https://linkedin.com/posts/eric-hirth_b2bmarketing-contentmarketing-thoughtleadership-activity-7526278844954165250-qgdo,2026-11-11T14:45:08+00:00,original,"I think we're reaching a tipping point with AI-generated content.
+
+Every day, we're seeing more blogs, social posts and articles that sound remarkably similar. They're polished, they're optimized and they're often completely forgettable.
+
+And I say that as someone who works in content marketing.
+
+The irony is that many B2B manufacturers are sitting on an incredible source of original content: their own people.
+
+Engineers who have spent decades solving complex problems. Product managers who understand where their industries are headed. Technical sales professionals who know exactly what keeps their customers up at night.
+
+These are the voices we should be hearing more from.
+
+At DeanHouston, we've been helping companies bring those voices forward through our 5in5 video series, which turns a brief conversation with an expert into a variety of content.
+
+I recently wrote a blog about why I think human expertise is becoming one of the most valuable assets in B2B marketing, especially as AI-generated content continues to flood our feeds.
+
+I'd love to hear what others think. Are we approaching AI content fatigue?
+
+https://lnkd.in/ecwvEjuh
+
+#B2BMarketing #ContentMarketing #ThoughtLeadership",,b2bmarketing|contentmarketing|thoughtleadership,Eric Hirth,https://linkedin.com/in/eric-hirth,Vice President of Content,VP/SVP,Tier_3_Other,2,1,0,5,0.18,Low
+7525449189015851008,https://linkedin.com/posts/sazidmahmud11_generative-ai-for-digital-marketers-activity-7525449189015851008-qbnh,2026-11-09T07:48:22+00:00,original,"Generative AI can accelerate marketing but the real advantage comes from knowing where it adds value, how to integrate it into workflows, and where human judgment still matters. 🤖📈
+
+I recently completed Generative AI for Digital Marketers, instructed by Martin Waxman, MCM, APR through LinkedIn Learning, as part of the Build AI Skills for Marketing Professionals learning path.
+
+The course strengthened my understanding of how generative AI is reshaping digital marketing not only through content generation, but through creative ideation, workflow design, productivity enhancement, and strategic human-AI collaboration.
+
+📚 What I explored:
+✔️ Core AI concepts, narrow vs. general AI, and prompt engineering for marketing tasks.
+✔️ Using generative AI for copy, visual ideation, scriptwriting, and video production workflows.
+✔️ Evaluating AI tools and mapping high-impact use cases directly into marketing frameworks.
+✔️ Utilizing AI for ideation, drafting, research, summarization, and keyword strategy.
+✔️ Managing AI-related risks, ethical considerations, and preparing creative teams for adoption.
+
+🧠 Skills I strengthened:
+🌟 Generative AI for digital marketing strategy.
+🌟 Prompt engineering and structured communication.
+🌟 Marketing workflow design and AI tool evaluation.
+🌟 Creative ideation, AI-assisted writing, and visual thinking.
+🌟 Responsible AI adoption and human-AI collaboration frameworks.
+
+One of my biggest takeaways is that AI should never be added to marketing simply because the technology exists. A disciplined approach maps specific use cases into the existing workflow to eliminate friction while ensuring rigorous human oversight over brand alignment and output quality.
+
+For me, the AI-integrated marketing process flows through:
+Define Goal → Map Use Case → Prompt → Generate → Review → Refine → Integrate → Measure
+
+Appreciation to Martin Waxman, MCM, APR for presenting generative AI through a clear-eyed marketing lens, and to LinkedIn Learning for building a practical, forward-looking curriculum. 🚀
+
+#GenerativeAI #AIMarketing #DigitalMarketing #ArtificialIntelligence #PromptEngineering #MarketingStrategy #AIWorkflows #ContentMarketing #MarketingInnovation #LinkedInLearning #AIFluency #ContinuousLearning #ProfessionalDevelopment #LearnWithSazid",,generativeai|aimarketing|digitalmarketing|artificialintelligence|promptengineering|marketingstrategy|aiworkflows|contentmarketing|marketinginnovation|linkedinlearning|aifluency|continuouslearning|professionaldevelopment|learnwithsazid,Sazid Mahmud,https://linkedin.com/in/sazidmahmud11,"Digital Marketing & Brand Communications | Google Ads, Meta Ads, SEO, Social Media & Lead Generation | Integrated ATL & BTL Campaigns | Media Buying | Real Estate & Construction",Practitioner,Tier_2_Practitioner,4,0,0,4,0.14,Low
+7524387649848025089,https://linkedin.com/posts/ashish-namdeo-eddytools_ai-gtm-founders-activity-7524387649848025089-gjal,2026-11-06T09:30:12+00:00,original,"AI made my GTM faster. It didn't automatically make it better.
+
+As a solo founder, I can now research 100 prospects, write 100 emails and draft a week of posts before lunch.
+
+That's the trap.
+
+Speed multiplies whatever you already do. If the targeting is off, you now reach the wrong people 10x faster. If the message is vague, you send a vague message 10x more often.
+
+What I've started doing instead:
+
+→ Slow down the decisions, speed up the execution.
+I spend real time on who to target and what to say. Then I let AI do the volume.
+
+→ Measure replies, not output.
+""I sent 200 emails"" means nothing. ""12 people replied, 3 booked calls"" means something.
+
+→ Review a sample every week.
+I read 10 of the messages that went out. If I wouldn't send one myself, the process needs fixing.
+
+For a one-person company, AI is the best leverage there's ever been. But leverage on the wrong thing just gets you to the wrong place faster.
+
+What's one thing you've sped up with AI that you probably should have slowed down first?
+
+#AI #GTM #Founders",,ai|gtm|founders,Ashish Kr. Namdeo,https://linkedin.com/in/ashish-namdeo-eddytools,"Helping Industry 4.0 Startups Build, Launch & Scale SaaS with a Proven GTM System.",Practitioner,Tier_2_Practitioner,3,0,0,3,0.09,Low
+7525976531299614720,https://linkedin.com/posts/ninepeaks_your-guide-to-building-a-b2b-marketing-strategy-activity-7525976531299614720-gedg,2026-11-10T18:43:50+00:00,original,"ChatGPT hit 100M users in two months. No marketing tool has ever been adopted that fast.
+But here's the gap worth your attention: 75% of marketers say they want AI to improve their results - only 40% actually use it. That space is your opening. Here's how ChatGPT earns its keep, minus the hype.
+
+This is where the time savings hit hardest. Work in steps, not one giant ask: → ""Create a detailed outline for a blog post about [topic] using H2/H3 structure."" Then expand section by section. It's strong at repurposing too - turn one blog into three social posts, a transcript into a carousel. Same message, fraction of the time.
+
+SEO → Identify 15 long-tail keywords customers use when looking for your desired product. Great for ideas and metadata. One caveat: it can't give accurate search volume - validate in a real tool.
+
+Automate the routine, keep the personal touch. On-brand social replies, segmented email sequences, and ad copy at volume: → Write 15 headlines and 4 descriptions for a Google search ad about desired product.
+
+This is the underrated part. Competitor overviews in minutes, campaign checklists in days, and content-gap analysis - a task humans can't do at scale but language models are built for
+
+THE BOTTOM LINE
+85% of marketers using AI report a productivity boost. 76% use it for content. And ~90% of leaders plan to adopt generative AI within two years.
+
+But the marketers who win aren't the ones handing everything to the machine. They're the ones letting it handle the routine so they can go deeper on the work that actually moves the needle - creativity, judgment, emotional intelligence, fact-checking. The question isn't whether you'll use it. It's whether you'll be early or late. Start small. Pick one workflow. Test a few prompts. Build from there.
+
+What's the first task you'd hand to ChatGPT? 👇 https://lnkd.in/ezGZ85kK",,,Nine Peaks Media,https://linkedin.com/company/ninepeaks/posts,941 followers,Company,Tier_3_Other,1,0,0,1,0.04,Low

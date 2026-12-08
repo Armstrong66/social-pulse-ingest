@@ -2,6 +2,7 @@ import json
 import os
 import re
 import tempfile
+import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -82,11 +83,35 @@ def atomic_write_text(
         ) as tmp_file:
             tmp_path = tmp_file.name
             tmp_file.write(content)
-        os.replace(tmp_path, path)
+        for attempt in range(4):
+            try:
+                os.replace(tmp_path, path)
+                break
+            except PermissionError:
+                if attempt == 3:
+                    raise PermissionError(
+                        f"Cannot overwrite '{path}' because it is locked by another "
+                        "process (for example, open in Excel or a preview pane). "
+                        "Close the file and re-run."
+                    )
+                time.sleep(0.25)
     except BaseException:
         if tmp_path and os.path.exists(tmp_path):
             os.unlink(tmp_path)
         raise
+
+
+def write_csv_with_fallback(path: Path, content: str, encoding: str = "utf-8") -> Path:
+    """Write CSV atomically; if target is locked, write to `<name>.pending.csv` and return that path."""
+    pending_path = path.with_suffix(".pending.csv")
+    try:
+        atomic_write_text(path, content, encoding=encoding)
+        if pending_path.exists():
+            pending_path.unlink()
+        return path
+    except PermissionError:
+        atomic_write_text(pending_path, content, encoding=encoding)
+        return pending_path
 
 
 def read_json_records(path: Path) -> list[dict]:

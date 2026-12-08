@@ -592,7 +592,8 @@ class PipelineAccumulationTests(unittest.TestCase):
                     existing_junk=[],
                 )
             self.assertEqual(posts, [])
-            self.assertIn("Apify actor error", output.getvalue())
+            self.assertIn("Warning: Apify actor", output.getvalue())
+            self.assertIn("error for", output.getvalue())
             with (project / "outputs" / "junk_posts.csv").open(
                 encoding="utf-8", newline=""
             ) as file:
@@ -623,6 +624,106 @@ class PipelineAccumulationTests(unittest.TestCase):
             )
         self.assertNotIn("secret-token-123", tail)
         self.assertIn("[redacted]", tail)
+
+    def test_apimaestro_nested_payload_normalizes_to_lean_schema(self):
+        from stage2_enrich_and_rank import _build_actor_payload, normalize_post
+
+        payload = _build_actor_payload(
+            "apimaestro~linkedin-post-detail",
+            [{"url": "https://linkedin.com/posts/user_activity-777"}],
+        )
+        self.assertEqual(
+            payload, {"post_urls": ["https://linkedin.com/posts/user_activity-777"]}
+        )
+
+        row, junk_reason = normalize_post(
+            {
+                "post": {
+                    "id": "777",
+                    "url": "https://www.linkedin.com/posts/user_activity-777?trk=share",
+                    "text": "Agentic AI workflows are transforming B2B marketing operations. " * 2,
+                    "created_at": {"date": "2026-11-20T10:00:00Z"},
+                },
+                "author": {
+                    "name": "Jordan Lee",
+                    "headline": "VP of Marketing | B2B SaaS",
+                    "profile_url": "https://www.linkedin.com/in/jordanlee?trk=p",
+                },
+                "stats": {"total_reactions": 45, "comments": 6, "reposts": 3},
+            }
+        )
+        self.assertIsNone(junk_reason)
+        self.assertEqual(row["post_id"], "777")
+        self.assertEqual(row["published_at"], "2026-11-20T10:00:00+00:00")
+        self.assertEqual(row["author_seniority"], "VP/SVP")
+        self.assertEqual(row["author_icp_tier"], "Tier_1_Leader")
+        self.assertEqual(row["reactions"], 45)
+        self.assertEqual(row["comments"], 6)
+        self.assertEqual(row["reposts"], 3)
+
+    def test_stage2_auto_switches_to_fallback_actor_on_primary_error(self):
+        import stage2_enrich_and_rank
+
+        calls = []
+
+        def fake_post_batch(session, batch, batch_number, actor_id="", verbose=False):
+            calls.append(actor_id)
+            if actor_id == "primary~actor":
+                return ([{"link": batch[0]["url"], "error": "blocked"}], "run-1")
+            return (
+                [
+                    {
+                        "url": batch[0]["url"],
+                        "text": "Recovered post text from fallback actor. " * 3,
+                        "reactions": 12,
+                    }
+                ],
+                "run-2",
+            )
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project = Path(temp_dir)
+            with (
+                patch.object(stage2_enrich_and_rank, "PROJECT_DIR", project),
+                patch.object(stage2_enrich_and_rank, "_post_apify_batch", side_effect=fake_post_batch),
+                contextlib.redirect_stdout(io.StringIO()) as output,
+            ):
+                posts = stage2_enrich_and_rank.enrich_posts(
+                    [{"activity_id": "111", "url": "https://linkedin.com/posts/u_activity-111"}],
+                    batch_size=1,
+                    min_chars=60,
+                    existing_posts=[],
+                    candidates_by_url={},
+                    existing_junk=[],
+                    actor_id="primary~actor",
+                    fallback_actor_id="fallback~actor",
+                )
+            self.assertEqual(calls, ["primary~actor", "fallback~actor"])
+            self.assertEqual(len(posts), 1)
+            self.assertIn("auto-switching to fallback actor", output.getvalue())
+
+    def test_write_csv_with_fallback_writes_pending_on_lock_and_syncs_when_unlocked(self):
+        from record_utils import atomic_write_text, write_csv_with_fallback
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            target = Path(temp_dir) / "outputs" / "stage2_enrich_and_rank.csv"
+            pending = target.with_suffix(".pending.csv")
+
+            def fail_target_only(path, content, encoding="utf-8"):
+                if path == target:
+                    raise PermissionError("locked")
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(content, encoding=encoding)
+
+            with patch("record_utils.atomic_write_text", side_effect=fail_target_only):
+                written = write_csv_with_fallback(target, "a,b\n1,2\n")
+            self.assertEqual(written, pending)
+            self.assertTrue(pending.exists())
+
+            written_after = write_csv_with_fallback(target, "a,b\n1,2\n")
+            self.assertEqual(written_after, target)
+            self.assertTrue(target.exists())
+            self.assertFalse(pending.exists())
 
 
 if __name__ == "__main__":

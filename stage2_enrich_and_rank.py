@@ -19,6 +19,7 @@ from record_utils import (
     extract_post_id,
     first_value,
     read_json_records,
+    write_csv_with_fallback,
 )
 
 PROJECT_DIR = Path(__file__).resolve().parent
@@ -26,8 +27,9 @@ load_dotenv(PROJECT_DIR / ".env")
 
 APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
 DEFAULT_ACTOR_ID = os.getenv(
-    "APIFY_ACTOR_ID", "practicaltools~apify-linkedin-post-scraper"
+    "APIFY_ACTOR_ID", "apimaestro~linkedin-post-detail"
 )
+DEFAULT_FALLBACK_ACTOR_ID = os.getenv("APIFY_FALLBACK_ACTOR_ID", "")
 APIFY_BASE_URL = "https://api.apify.com/v2"
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
@@ -286,6 +288,54 @@ def classify_author(
     return seniority, tier
 
 
+def _unpack_apify_item(post: dict) -> dict:
+    """Flatten nested actor payloads (e.g. apimaestro) into top-level keys without altering flat records."""
+    nested = post.get("post")
+    if not isinstance(nested, dict):
+        return post
+
+    unpacked = {**post}
+    created_at = nested.get("created_at")
+    if isinstance(created_at, dict):
+        created_value = first_value(
+            created_at, ("date", "timestamp", "iso", "datetime")
+        )
+    else:
+        created_value = created_at
+
+    stats = post.get("stats") if isinstance(post.get("stats"), dict) else nested.get("stats")
+    if not isinstance(stats, dict):
+        stats = {}
+
+    mappings = {
+        "post_id": first_value(nested, ("id", "post_id", "urn")),
+        "url": first_value(nested, ("url", "post_url", "link")),
+        "text": first_value(nested, ("text", "content", "full_text")),
+        "published_at": created_value,
+        "isRepost": nested.get("is_repost", nested.get("isRepost", post.get("isRepost"))),
+        "originalPost": first_value(
+            nested, ("reshared_post", "original_post", "originalPost", "resharedPost"), None
+        )
+        or first_value(post, ("reshared_post", "original_post", "originalPost", "resharedPost"), None),
+        "reactions": first_value(
+            stats, ("total_reactions", "reactions", "likes", "like"),
+            first_value(nested, ("reactions", "likes"), None),
+        ),
+        "comments": first_value(
+            stats, ("comments", "comment_count"),
+            first_value(nested, ("comments", "comment_count"), None),
+        ),
+        "reposts": first_value(
+            stats, ("reposts", "shares", "repost_count"),
+            first_value(nested, ("reposts", "shares"), None),
+        ),
+    }
+    for key, value in mappings.items():
+        if value is not None and value != "" and not unpacked.get(key):
+            unpacked[key] = value
+    return unpacked
+
+
 def normalize_post(
     post: dict,
     serp_date: object = None,
@@ -293,6 +343,7 @@ def normalize_post(
     min_chars: int = 60,
 ) -> tuple[dict, str | None]:
     """Normalize a raw or stored post into the 18-column lean schema and optional junk reason."""
+    post = _unpack_apify_item(post)
     url = canonical_url(first_value(post, URL_KEYS))
     raw_id = first_value(post, ("post_id", "postId", "activityId", "id"))
     post_id = extract_post_id(url, raw_id)
@@ -499,10 +550,22 @@ def _existing_posts() -> list[dict]:
 
 
 def _existing_junk() -> list[dict]:
-    output_junk = _output_dir() / "junk_posts.csv"
-    if output_junk.exists():
-        return _read_csv_records(output_junk)
-    return _read_csv_records(PROJECT_DIR / "junk_posts.csv")
+    output_dir = _output_dir()
+    rows: list[dict] = []
+    for path in (
+        output_dir / "junk_posts.csv",
+        output_dir / "junk_posts.pending.csv",
+        PROJECT_DIR / "junk_posts.csv",
+        PROJECT_DIR / "junk_posts.pending.csv",
+    ):
+        if path.exists():
+            rows.extend(_read_csv_records(path))
+            if path.parent == output_dir and path.name == "junk_posts.csv":
+                pending = output_dir / "junk_posts.pending.csv"
+                if pending.exists():
+                    rows.extend(_read_csv_records(pending))
+                break
+    return rows
 
 
 def _load_stage1_candidates() -> list[dict]:
@@ -532,6 +595,16 @@ def _fetch_actor_log_tail(
         return ""
 
 
+def _build_actor_payload(actor_id: str, batch: list[dict]) -> dict:
+    if "apimaestro" in actor_id.lower():
+        return {"post_urls": [candidate["url"] for candidate in batch]}
+    return {
+        "urls": [{"url": candidate["url"]} for candidate in batch],
+        "maxConcurrency": 1,
+        "proxyConfiguration": {"useApifyProxy": True},
+    }
+
+
 def _post_apify_batch(
     session: requests.Session,
     batch: list[dict],
@@ -540,11 +613,7 @@ def _post_apify_batch(
     max_attempts: int = 3,
     verbose: bool = False,
 ) -> tuple[list[dict], str]:
-    payload = {
-        "urls": [{"url": candidate["url"]} for candidate in batch],
-        "maxConcurrency": 1,
-        "proxyConfiguration": {"useApifyProxy": True},
-    }
+    payload = _build_actor_payload(actor_id, batch)
     headers = {"Authorization": f"Bearer {APIFY_TOKEN}"}
     runs_url = f"{APIFY_BASE_URL}/acts/{actor_id}/runs"
     last_error: Exception | None = None
@@ -626,6 +695,7 @@ def enrich_posts(
     candidates_by_url: dict[str, dict],
     existing_junk: list[dict],
     actor_id: str = DEFAULT_ACTOR_ID,
+    fallback_actor_id: str = DEFAULT_FALLBACK_ACTOR_ID,
     verbose: bool = False,
 ) -> list[dict]:
     """Send candidate URLs to Apify in batches, checkpointing outputs after each batch."""
@@ -637,39 +707,98 @@ def enrich_posts(
         for start in range(0, total, batch_size):
             batch = candidates[start : start + batch_size]
             batch_number = start // batch_size + 1
-            result = _post_apify_batch(
-                session,
-                batch,
-                batch_number,
-                actor_id=actor_id,
-                verbose=verbose,
-            )
+            active_actor = actor_id
+
+            try:
+                result = _post_apify_batch(
+                    session,
+                    batch,
+                    batch_number,
+                    actor_id=active_actor,
+                    verbose=verbose,
+                )
+            except RuntimeError as exc:
+                if not fallback_actor_id or fallback_actor_id == active_actor:
+                    raise
+                print_console(
+                    f"Primary actor {active_actor} failed on batch {batch_number} "
+                    f"({exc}); auto-switching to fallback actor {fallback_actor_id}."
+                )
+                active_actor = fallback_actor_id
+                result = _post_apify_batch(
+                    session,
+                    batch,
+                    batch_number,
+                    actor_id=active_actor,
+                    verbose=verbose,
+                )
+
             if isinstance(result, tuple):
                 batch_posts, run_id = result
             else:
                 batch_posts, run_id = result, ""
 
+            if (
+                batch_posts
+                and all(post.get("error") for post in batch_posts)
+                and fallback_actor_id
+                and fallback_actor_id != active_actor
+            ):
+                print_console(
+                    f"Primary actor {active_actor} returned errors for batch "
+                    f"{batch_number}; auto-switching to fallback actor {fallback_actor_id}."
+                )
+                active_actor = fallback_actor_id
+                fb_result = _post_apify_batch(
+                    session,
+                    batch,
+                    batch_number,
+                    actor_id=active_actor,
+                    verbose=verbose,
+                )
+                if isinstance(fb_result, tuple):
+                    batch_posts, run_id = fb_result
+                else:
+                    batch_posts, run_id = fb_result, ""
+
             if len(batch) == 1 and len(batch_posts) == 0:
                 batch_posts = [{"url": batch[0]["url"], "text": ""}]
 
-            missing_url = [post for post in batch_posts if not first_value(post, URL_KEYS)]
+            unpacked_posts = [_unpack_apify_item(post) for post in batch_posts]
+            batch_by_id = {
+                str(c.get("activity_id") or extract_post_id(c["url"])): c["url"]
+                for c in batch
+            }
+            for post in unpacked_posts:
+                if not first_value(post, URL_KEYS):
+                    item_id = extract_post_id(
+                        "", first_value(post, ("post_id", "postId", "activityId", "id"))
+                    )
+                    if item_id in batch_by_id:
+                        post["url"] = batch_by_id[item_id]
+
+            missing_url = [
+                post
+                for post in unpacked_posts
+                if not first_value(post, URL_KEYS) and not post.get("error")
+            ]
             if missing_url:
-                if len(batch) != 1 or len(batch_posts) != 1:
+                if len(batch) != 1 or len(unpacked_posts) != 1:
                     raise RuntimeError(
                         "Apify omitted post URLs. Set --batch-size 1 so each "
                         "result can be paired unambiguously with its input URL."
                     )
-                batch_posts[0]["url"] = batch[0]["url"]
+                unpacked_posts[0]["url"] = batch[0]["url"]
 
             valid_posts: list[dict] = []
             batch_had_error = False
-            for post in batch_posts:
+            for post in unpacked_posts:
                 raw_url = first_value(post, URL_KEYS)
                 if post.get("error"):
                     error_count += 1
                     batch_had_error = True
                     print_console(
-                        f"Warning: Apify actor error for {raw_url}: {post['error']}"
+                        f"Warning: Apify actor ({active_actor}) error for {raw_url}: {post['error']}"
                     )
                     continue
                 candidate = candidates_by_url.get(canonical_url(raw_url), {})
@@ -851,20 +980,31 @@ def score_and_export(
 
     output_dir = _output_dir()
     atomic_write_text(
-        output_dir / "stage2_enrich_and_rank.csv",
-        dataframe.to_csv(index=False),
-        encoding="utf-8",
-    )
-    atomic_write_text(
         output_dir / "stage2_enrich_and_rank.json",
         dataframe.to_json(orient="records", indent=2, force_ascii=False),
         encoding="utf-8",
     )
-    atomic_write_text(
-        output_dir / "junk_posts.csv",
+    clean_csv_target = output_dir / "stage2_enrich_and_rank.csv"
+    clean_csv_written = write_csv_with_fallback(
+        clean_csv_target, dataframe.to_csv(index=False), encoding="utf-8"
+    )
+    if clean_csv_written != clean_csv_target:
+        print_console(
+            f"Warning: '{clean_csv_target.name}' is locked; saved CSV to "
+            f"'{clean_csv_written.name}' (will auto-sync when unlocked)."
+        )
+
+    junk_csv_target = output_dir / "junk_posts.csv"
+    junk_csv_written = write_csv_with_fallback(
+        junk_csv_target,
         pd.DataFrame(final_junk, columns=JUNK_COLUMNS).to_csv(index=False),
         encoding="utf-8",
     )
+    if junk_csv_written != junk_csv_target:
+        print_console(
+            f"Warning: '{junk_csv_target.name}' is locked; saved CSV to "
+            f"'{junk_csv_written.name}' (will auto-sync when unlocked)."
+        )
 
     missing_dates = int((dataframe["published_at"] == "").sum())
     report = {
@@ -917,6 +1057,7 @@ def main() -> None:
     parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("--refresh-existing", action="store_true")
     parser.add_argument("--actor-id", default=DEFAULT_ACTOR_ID)
+    parser.add_argument("--fallback-actor-id", default=DEFAULT_FALLBACK_ACTOR_ID)
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     if args.limit < 0:
@@ -927,6 +1068,14 @@ def main() -> None:
         parser.error("--batch-size must be at least 1")
     if args.offset < 0:
         parser.error("--offset cannot be negative")
+
+    print(
+        f"Stage 2 config: actor={args.actor_id} | "
+        f"fallback={args.fallback_actor_id or 'none'} | "
+        f"limit={args.limit or 'all'} | offset={args.offset} | "
+        f"batch_size={args.batch_size} | min_chars={args.min_chars} | "
+        f"refresh_existing={args.refresh_existing}"
+    )
 
     candidates = _load_stage1_candidates()
     candidates_by_url = {
@@ -969,6 +1118,7 @@ def main() -> None:
         candidates_by_url=candidates_by_url,
         existing_junk=existing_junk,
         actor_id=args.actor_id,
+        fallback_actor_id=args.fallback_actor_id,
         verbose=args.verbose,
     )
 

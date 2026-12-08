@@ -12,7 +12,7 @@ A two-stage data pipeline that discovers public LinkedIn posts about AI in marke
    - Accumulates results into `outputs/stage1_candidates.json`, deduplicating URLs while preserving `search_queries` and `search_windows` provenance.
 
 2. **Stage 2 — Enrichment, Hygiene & Ranking (`stage2_enrich_and_rank.py`)**
-   - Selects unenriched candidates and sends them to Apify (default actor: `practicaltools~apify-linkedin-post-scraper`, configurable via `--actor-id` or `APIFY_ACTOR_ID`).
+   - Selects unenriched candidates and sends them to Apify (default actor: `apimaestro~linkedin-post-detail`, configurable via `--actor-id` / `APIFY_ACTOR_ID`, with optional `--fallback-actor-id` / `APIFY_FALLBACK_ACTOR_ID` auto-switching).
    - Normalizes text, classifies reposts (`original`, `repost_with_thoughts`, `pure_repost`), extracts hashtags, and tags `author_seniority` and `author_icp_tier`.
    - Routes empty/short posts and job spam to `outputs/junk_posts.csv` while skipping actor-level scrape errors so failed URLs remain retryable.
    - Computes weighted `engagement_score` (`reactions + 3*comments + 5*reposts`), age-normalized `velocity_score`, and `engagement_tier` percentiles, then atomically writes `outputs/stage2_enrich_and_rank.csv` and `outputs/stage2_enrich_and_rank.json`.
@@ -32,8 +32,9 @@ A two-stage data pipeline that discovers public LinkedIn posts about AI in marke
 ```dotenv
 SERPAPI_KEY=your_serpapi_key
 APIFY_TOKEN=your_apify_token
-# Optional: override the default Apify actor
-# APIFY_ACTOR_ID=practicaltools~apify-linkedin-post-scraper
+# Optional: override the default Apify actor or set a fallback actor
+# APIFY_ACTOR_ID=apimaestro~linkedin-post-detail
+# APIFY_FALLBACK_ACTOR_ID=practicaltools~apify-linkedin-post-scraper
 ```
 
 ---
@@ -88,8 +89,8 @@ Customize window, volume, or behavior:
 # Enrich all pending candidates
 .\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --limit 0
 
-# Paginate through candidates or override the Apify actor
-.\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --offset 25 --limit 25 --actor-id practicaltools~apify-linkedin-post-scraper
+# Paginate through candidates or override the Apify actor / fallback actor
+.\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --offset 25 --limit 25 --actor-id apimaestro~linkedin-post-detail --fallback-actor-id practicaltools~apify-linkedin-post-scraper
 
 # Refresh existing stored posts
 .\.venv\Scripts\python.exe .\stage2_enrich_and_rank.py --limit 25 --refresh-existing
@@ -118,4 +119,4 @@ All pipeline artifacts are written atomically to `outputs/`:
 
 - **`published_at`:** Uses the Apify post timestamp first, falling back to `serp_date` when available. Relative ages (e.g. `2d`, `7 months ago`) are normalized to UTC ISO-8601. Unavailable dates remain empty (`""`) and use a 2-day age fallback for `velocity_score` (reported in the run summary).
 - **Apify Actor Errors:** If LinkedIn blocks a cookieless actor run (e.g., `TimeoutError` waiting for `main`), Stage 2 logs the actor error + run log tail and skips writing the URL to `junk_posts.csv` so it can be retried later.
-- **Cost Control:** Set `--limit 1 --verbose` to validate actor health before running `--limit 0`. Default `--batch-size 1` avoids synchronous actor timeouts and preserves unambiguous URL pairing.
+- **CSV Lock Fallback:** If a CSV file is open in Excel or another viewer during export, Stage 2 writes a `.pending.csv` fallback (while saving JSON normally) and auto-syncs/cleans it on the next unlocked run.

@@ -156,6 +156,10 @@ def main() -> None:
     output_path = _output_path()
     existing = _load_existing_candidates(output_path)
     discovered: list[dict] = []
+    print(
+        f"Stage 1 config: queries={len(QUERIES)} | pages={args.pages} | "
+        f"time_window={args.time_window or 'none'}"
+    )
 
     stats = {
         "duplicate_existing": 0,
