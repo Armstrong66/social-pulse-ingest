@@ -5,6 +5,8 @@ A two-track LinkedIn data ingestion and hygiene pipeline for B2B/GTM and AI-mark
 - **V2 Entity-First Bronze Engine (`src/pulse_ingest/`, CLI: `pulse`)** — Bootstraps verified leader & company seeds into SQLite WAL (`outputs/bronze/v2_state.sqlite`), benchmarks cookieless profile/company feed providers (`datamagnet`, `apify`, `rapidapi`) with full per-seed and per-provider contribution logging, and archives raw JSON payloads.
 - **V1 Keyword Discovery & Enrichment (`stage1_discover.py`, `stage2_enrich_and_rank.py`, `run_pipeline.ps1`)** — Uses SerpAPI across multiple time windows to discover public LinkedIn post URLs (and feed new author/company seeds into V2), enriches via Apify (`apimaestro~linkedin-post-detail` with fallback actor support), and exports the 18-column lean Silver schema (`outputs/stage2_enrich_and_rank.csv` and `.json`).
 
+> **Architecture Diagrams:** View the full visual pipeline in [docs/pipeline_architecture_mermaid.md](docs/pipeline_architecture_mermaid.md) (Mermaid) or open [docs/pipeline_architecture.drawio](docs/pipeline_architecture.drawio) in Draw.io.
+
 ---
 
 ## Setup (Windows PowerShell)
