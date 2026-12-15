@@ -2,6 +2,12 @@
 
 All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest` + V1 pipeline) are documented here.
 
+## [0.3.0] - 2026-12-15 (Phase 2: Harvest & Silver Export)
+### Added
+- **Resumable Harvester (`pulse harvest`):** Added `src/pulse_ingest/pipelines/harvest.py` supporting `delta` and `backfill` modes, `auto` provider routing (companies -> `datamagnet`, persons -> `apify`), pinned-post/3-known-ID stop watermarks, `--max-credits` & 5-error circuit breakers, and automatic `weekly`/`quarterly` seed cadence updates.
+- **Silver Hygiene & Exporter (`pulse export-silver`):** Added `core/hygiene.py`, `core/icp_scorer.py`, `core/exporter.py`, and `pipelines/export_silver.py` to transform Bronze SQLite posts into the frozen 18-column Silver CSV (`QUOTE_ALL` + `.pending.csv` fallback), JSON, Parquet, and `junk_posts.csv` with round-trip row-count verification.
+- **Phase 2 Tests:** Added `tests/test_phase2_harvest_and_silver.py` (`36/36` total tests passing).
+
 ## [0.2.2] - 2026-12-15
 ### Changed
 - **RapidAPI adapter (`RapidAPIFreshAdapter`):** Made host, endpoints, and parameter mode configurable via `.env` (`RAPIDAPI_HOST`, `RAPIDAPI_PROFILE_ENDPOINT`, `RAPIDAPI_COMPANY_ENDPOINT`, `RAPIDAPI_PARAM_MODE`), defaulting to `real-time-linkedin-scraper.p.rapidapi.com` with `username` slug mode and keeping `fresh-linkedin-profile-data.p.rapidapi.com` auto-detection.

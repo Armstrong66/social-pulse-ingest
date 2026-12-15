@@ -1,0 +1,32 @@
+{
+  "run_id": "benchmark_20261215T180644Z_rapidapi",
+  "stage": "benchmark:rapidapi",
+  "started_at": "2026-12-15T18:06:44.052010+00:00",
+  "finished_at": "2026-12-15T18:07:03.189272+00:00",
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 2
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:henryhund": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:gaurav-chawla": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

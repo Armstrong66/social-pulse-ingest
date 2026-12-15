@@ -1,0 +1,51 @@
+{
+  "run_id": "benchmark_20261215T174942Z_apify",
+  "stage": "benchmark:apify",
+  "started_at": "2026-12-15T17:50:04.121774+00:00",
+  "finished_at": "2026-12-15T17:51:08.694089+00:00",
+  "fetched": 100,
+  "inserted": 0,
+  "updated": 100,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:henryhund": {
+      "source": "v1_bootstrap",
+      "fetched": 20,
+      "inserted": 0,
+      "updated": 20,
+      "errors": 0
+    },
+    "in:gaurav-chawla": {
+      "source": "v1_bootstrap",
+      "fetched": 20,
+      "inserted": 0,
+      "updated": 20,
+      "errors": 0
+    },
+    "company:ai-for-strategy": {
+      "source": "v1_bootstrap",
+      "fetched": 20,
+      "inserted": 0,
+      "updated": 20,
+      "errors": 0
+    },
+    "company:llr-partners": {
+      "source": "v1_bootstrap",
+      "fetched": 20,
+      "inserted": 0,
+      "updated": 20,
+      "errors": 0
+    },
+    "in:danielalvarez1994": {
+      "source": "v1_bootstrap",
+      "fetched": 20,
+      "inserted": 0,
+      "updated": 20,
+      "errors": 0
+    }
+  }
+}

@@ -41,7 +41,13 @@ RAPIDAPI_KEY=your_rapidapi_key
 # 2. Run $0 provider shootout with per-seed & per-provider contribution logs
 .\.venv\Scripts\pulse.exe benchmark --sample 5 --providers datamagnet,apify,rapidapi --verbose
 
-# 3. Check Bronze SQLite totals (seeds, raw posts, fetch runs, credits)
+# 3. Harvest feeds into Bronze SQLite (`auto` routes companies -> datamagnet, persons -> apify)
+.\.venv\Scripts\pulse.exe harvest --provider auto --mode delta --max-credits 100 --verbose
+
+# 4. Export 18-column Silver handoff (CSV, JSON, Parquet, junk_posts.csv)
+.\.venv\Scripts\pulse.exe export-silver --out outputs/silver --dedupe-pure-reposts --verbose
+
+# 5. Check Bronze SQLite totals (seeds, raw posts, fetch runs, credits)
 .\.venv\Scripts\pulse.exe status
 ```
 

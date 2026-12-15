@@ -59,3 +59,40 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-15T17:05:46Z | INFO    | pulse_ingest | Loaded 23 rows from V1 source: outputs\stage2_enrich_and_rank.json
 2026-12-15T17:05:46Z | INFO    | pulse_ingest | Loaded 14 curated entities from YAML: configs\seed_sources.yaml
 2026-12-15T17:05:46Z | INFO    | pulse_ingest | AUDIT [bootstrap | bootstrap_20261215T170546Z] fetched=37 inserted=8 updated=29 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T17:49:42Z | INFO    | pulse_ingest | Benchmark config: providers=['datamagnet', 'apify', 'rapidapi'] | sample=5 | max_posts=20
+2026-12-15T17:49:46Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=datamagnet | entity=in:henryhund | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T17:49:49Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=datamagnet | entity=in:gaurav-chawla | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T17:49:55Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=datamagnet | entity=company:ai-for-strategy | source=v1_bootstrap]: fetched=20 inserted=7 updated=13
+2026-12-15T17:50:01Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=datamagnet | entity=company:llr-partners | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:50:04Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=datamagnet | entity=in:danielalvarez1994 | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T17:50:04Z | INFO    | pulse_ingest | PROVIDER SUMMARY [datamagnet]: seeds=5 fetched=40 inserted=7 updated=33 errors=0 credits=5.00
+2026-12-15T17:50:04Z | INFO    | pulse_ingest | AUDIT [benchmark:datamagnet | benchmark_20261215T174942Z_datamagnet] fetched=40 inserted=7 updated=33 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T17:50:23Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=apify | entity=in:henryhund | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:50:28Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=apify | entity=in:gaurav-chawla | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:50:33Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=apify | entity=company:ai-for-strategy | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:51:01Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=apify | entity=company:llr-partners | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:51:08Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=apify | entity=in:danielalvarez1994 | source=v1_bootstrap]: fetched=20 inserted=0 updated=20
+2026-12-15T17:51:08Z | INFO    | pulse_ingest | PROVIDER SUMMARY [apify]: seeds=5 fetched=100 inserted=0 updated=100 errors=0 credits=100.00
+2026-12-15T17:51:08Z | INFO    | pulse_ingest | AUDIT [benchmark:apify | benchmark_20261215T174942Z_apify] fetched=100 inserted=0 updated=100 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T17:51:32Z | WARNING | pulse_ingest | DROP [provider_error]: in:henryhund: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fhenryhund&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T17:51:59Z | WARNING | pulse_ingest | DROP [provider_error]: in:gaurav-chawla: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fgaurav-chawla&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T17:52:25Z | WARNING | pulse_ingest | DROP [provider_error]: company:ai-for-strategy: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-company-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fcompany%2Fai-for-strategy%2Fposts&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T17:52:45Z | WARNING | pulse_ingest | DROP [provider_error]: company:llr-partners: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-company-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fcompany%2Fllr-partners%2Fposts&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T17:53:04Z | WARNING | pulse_ingest | DROP [provider_error]: in:danielalvarez1994: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fdanielalvarez1994&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T17:53:04Z | INFO    | pulse_ingest | PROVIDER SUMMARY [rapidapi]: seeds=5 fetched=0 inserted=0 updated=0 errors=5 credits=0.00
+2026-12-15T17:53:04Z | INFO    | pulse_ingest | AUDIT [benchmark:rapidapi | benchmark_20261215T174942Z_rapidapi] fetched=0 inserted=0 updated=0 unchanged=0 skipped={} dropped={'provider_error': 5} anomalies=0
+2026-12-15T18:06:44Z | INFO    | pulse_ingest | Benchmark config: providers=['rapidapi'] | sample=2 | max_posts=20
+2026-12-15T18:06:52Z | WARNING | pulse_ingest | DROP [provider_error]: in:henryhund: Client error '404 Not Found' for url 'https://real-time-linkedin-scraper.p.rapidapi.com/profile-posts?username=henryhund'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-15T18:07:03Z | WARNING | pulse_ingest | DROP [provider_error]: in:gaurav-chawla: Client error '404 Not Found' for url 'https://real-time-linkedin-scraper.p.rapidapi.com/profile-posts?username=gaurav-chawla'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-15T18:07:03Z | INFO    | pulse_ingest | PROVIDER SUMMARY [rapidapi]: seeds=2 fetched=0 inserted=0 updated=0 errors=2 credits=0.00
+2026-12-15T18:07:03Z | INFO    | pulse_ingest | AUDIT [benchmark:rapidapi | benchmark_20261215T180644Z_rapidapi] fetched=0 inserted=0 updated=0 unchanged=0 skipped={} dropped={'provider_error': 2} anomalies=0
+2026-12-15T18:39:16Z | INFO    | pulse_ingest | Export-Silver config: out=outputs\silver | min_chars=60 | dedupe_pure_reposts=True | filter_non_english=False | filter_domain=False
+2026-12-15T18:39:16Z | INFO    | pulse_ingest | Loaded 93 Bronze rows from SQLite for Silver export.
+2026-12-15T18:39:17Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261215T183916Z] fetched=93 inserted=93 updated=0 unchanged=0 skipped={} dropped={} anomalies=0

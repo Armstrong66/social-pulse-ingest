@@ -7,6 +7,8 @@ from dotenv import load_dotenv
 from pulse_ingest.core.logging_utils import setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
+from pulse_ingest.pipelines.export_silver import run_export_silver
+from pulse_ingest.pipelines.harvest import run_harvest
 from pulse_ingest.storage.state_db import BronzeStateDB
 
 app = typer.Typer(
@@ -79,6 +81,104 @@ def benchmark(
     with BronzeStateDB(db_path) as db:
         summary = run_benchmark(
             db, requested, sample, max_posts, bronze_dir, audit_dir, logger
+        )
+    typer.echo(json.dumps(summary, indent=2))
+
+
+@app.command()
+def harvest(
+    provider: str = typer.Option(
+        "auto",
+        "--provider",
+        help="Provider to use: auto, apify, datamagnet, or rapidapi.",
+    ),
+    mode: str = typer.Option(
+        "delta",
+        "--mode",
+        help="Harvest mode: delta (Page 1 weekly sync) or backfill (multi-page).",
+    ),
+    max_pages: int = typer.Option(3, "--max-pages", help="Max pages per seed in backfill mode."),
+    max_posts: int = typer.Option(20, "--max-posts", help="Max posts per page."),
+    max_credits: float = typer.Option(500.0, "--max-credits", help="Global credit circuit breaker."),
+    cadence: str = typer.Option("", "--cadence", help="Filter seeds by cadence (weekly/quarterly)."),
+    limit_seeds: int = typer.Option(0, "--limit-seeds", help="Optional cap on active seeds (0=all)."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Harvest profile/company feeds into Bronze SQLite with watermark & credit guardrails."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger.info(
+        "Harvest config: provider=%s | mode=%s | max_pages=%d | max_posts=%d | max_credits=%.1f",
+        provider,
+        mode,
+        max_pages,
+        max_posts,
+        max_credits,
+    )
+    with BronzeStateDB(db_path) as db:
+        audit = run_harvest(
+            db,
+            provider=provider,
+            mode=mode,
+            max_pages=max_pages,
+            max_posts=max_posts,
+            max_credits=max_credits,
+            cadence=cadence,
+            limit_seeds=limit_seeds,
+            bronze_dir=bronze_dir,
+            audit_dir=audit_dir,
+            logger=logger,
+        )
+    typer.echo(json.dumps(audit.to_dict(), indent=2))
+
+
+@app.command("export-silver")
+def export_silver(
+    out: Path = typer.Option(
+        Path("outputs/silver"),
+        "--out",
+        help="Target directory for 18-column Silver CSV, JSON, Parquet, and junk_posts.csv.",
+    ),
+    min_chars: int = typer.Option(60, "--min-chars", help="Minimum text length for clean posts."),
+    dedupe_pure_reposts: bool = typer.Option(
+        True,
+        "--dedupe-pure-reposts/--no-dedupe-pure-reposts",
+        help="Collapse identical pure_repost bodies across seeds.",
+    ),
+    filter_non_english: bool = typer.Option(
+        False,
+        "--filter-non-english",
+        help="Route clearly non-English posts to junk_posts.csv.",
+    ),
+    filter_domain: bool = typer.Option(
+        False,
+        "--filter-domain",
+        help="Optional strict domain regex filter (OFF by default).",
+    ),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Export Bronze SQLite posts to the frozen 18-column Silver handoff."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger.info(
+        "Export-Silver config: out=%s | min_chars=%d | dedupe_pure_reposts=%s | "
+        "filter_non_english=%s | filter_domain=%s",
+        out,
+        min_chars,
+        dedupe_pure_reposts,
+        filter_non_english,
+        filter_domain,
+    )
+    with BronzeStateDB(db_path) as db:
+        summary = run_export_silver(
+            db,
+            out,
+            audit_dir,
+            logger,
+            min_chars=min_chars,
+            dedupe_pure_reposts=dedupe_pure_reposts,
+            filter_non_english=filter_non_english,
+            filter_domain=filter_domain,
         )
     typer.echo(json.dumps(summary, indent=2))
 

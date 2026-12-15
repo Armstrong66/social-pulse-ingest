@@ -1,0 +1,53 @@
+{
+  "run_id": "benchmark_20261215T174942Z_rapidapi",
+  "stage": "benchmark:rapidapi",
+  "started_at": "2026-12-15T17:51:08.696137+00:00",
+  "finished_at": "2026-12-15T17:53:04.730324+00:00",
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 5
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:henryhund": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:gaurav-chawla": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:ai-for-strategy": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:llr-partners": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:danielalvarez1994": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

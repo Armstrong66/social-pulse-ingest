@@ -213,10 +213,66 @@ class BronzeStateDB:
         self.conn.commit()
         return "updated"
 
-    def list_active_seeds(self, limit: int = 0) -> list[dict]:
-        sql = "SELECT * FROM seed_entities WHERE status = 'active' ORDER BY created_at ASC"
+    def list_active_seeds(self, limit: int = 0, cadence: str = "") -> list[dict]:
+        sql = "SELECT * FROM seed_entities WHERE status = 'active'"
+        params: list = []
+        if cadence:
+            sql += " AND sync_cadence = ?"
+            params.append(cadence)
+        sql += " ORDER BY created_at ASC"
         if limit > 0:
             sql += f" LIMIT {int(limit)}"
+        return [dict(row) for row in self.conn.execute(sql, params).fetchall()]
+
+    def has_post(self, post_id: str) -> bool:
+        row = self.conn.execute(
+            "SELECT 1 FROM raw_posts WHERE post_id = ?", (post_id,)
+        ).fetchone()
+        return row is not None
+
+    def update_seed_watermark(
+        self,
+        entity_id: str,
+        *,
+        newest_post_at: str = "",
+        oldest_post_at: str = "",
+        had_new_posts: bool = True,
+    ) -> None:
+        now = datetime.now(timezone.utc).isoformat()
+        row = self.conn.execute(
+            "SELECT empty_sync_streak, newest_post_at, oldest_post_at FROM seed_entities WHERE entity_id = ?",
+            (entity_id,),
+        ).fetchone()
+        if row is None:
+            return
+        streak = 0 if had_new_posts else int(row["empty_sync_streak"] or 0) + 1
+        new_newest = max(newest_post_at, row["newest_post_at"] or "")
+        candidates_old = [x for x in (oldest_post_at, row["oldest_post_at"] or "") if x]
+        new_oldest = min(candidates_old) if candidates_old else ""
+        cadence = "quarterly" if streak >= 4 else "weekly"
+        self.conn.execute(
+            """
+            UPDATE seed_entities
+            SET last_scraped_at = ?, newest_post_at = ?, oldest_post_at = ?,
+                empty_sync_streak = ?, sync_cadence = ?, updated_at = ?
+            WHERE entity_id = ?
+            """,
+            (now, new_newest, new_oldest, streak, cadence, now, entity_id),
+        )
+        self.conn.commit()
+
+    def fetch_posts_for_silver(self) -> list[dict]:
+        sql = """
+        SELECT
+            rp.*,
+            se.display_name AS seed_display_name,
+            se.headline AS seed_headline,
+            se.profile_url AS seed_profile_url,
+            se.entity_type AS seed_entity_type
+        FROM raw_posts rp
+        LEFT JOIN seed_entities se ON rp.entity_id = se.entity_id
+        ORDER BY rp.published_at DESC, rp.post_id DESC
+        """
         return [dict(row) for row in self.conn.execute(sql).fetchall()]
 
     def record_fetch_run(self, run: dict) -> None:
