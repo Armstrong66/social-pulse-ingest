@@ -1,0 +1,1721 @@
+[
+  {
+    "type": "post",
+    "id": "7538607752982757377",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_every-gtm-job-now-falls-into-one-of-3-buckets-activity-7538607752982757377-OJx-",
+    "content": "Every GTM job now falls into one of 3 buckets\n\nHere's how we sort them when we build an AI GTM system for a lean B2B team 👇\n\nAI runs it, a person spot-checks:\n\n- Researching accounts before outreach\n- Cleaning duplicates and empty fields in the CRM\n- Turning call recordings into CRM notes\n- Watching target accounts for new execs, funding and job posts\n- The Monday pipeline report\n- Logging every email and meeting to the right deal\n\nAI drafts, a person approves:\n\n- Follow-up emails after calls\n- Proposals from call notes and pricing\n- Nudges for deals that went quiet\n- Website and comparison pages\n- Call prep briefs\n- New titles for pages people see in Google but don't click\n\nHumans only:\n\n- LinkedIn posts, comments and DMs\n- Discovery and closing calls\n- Pricing decisions and discounts\n- Deciding who you sell to next\n\nIf you're not sure where to start, I'd pick one job from the middle bucket, since reading a good draft is a lot faster than writing one from scratch and nothing goes out without a person\n\nAnd I'd keep the humans-only list exactly as it is, because those are the moments a buyer decides whether they actually want to work with you",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797344148870,
+      "date": "2026-12-15T14:15:48.870Z",
+      "postedAgoShort": "1h",
+      "postedAgoText": "1 hour ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQG7tq-iRlvYPg/feedshare-shrink_1280/B4EaJ6DycxJoAM-/0/1797344148317?e=1798675200&v=beta&t=SdcNVEm52XmCCJgkcyOayxO8kKy7pq1mjXTGGcRFtzY",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_every-gtm-job-now-falls-into-one-of-3-buckets-activity-7538607752982757377-OJx-?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538607752982757377",
+    "shareUrn": "urn:li:share:7538607752068169729",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538607752068169729",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538607752982757377",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536312845114929152",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_i-built-a-claude-team-that-finds-where-your-activity-7536130915878612993--1ma",
+    "content": "I built a Claude team that finds where your GTM is losing deals and fixes it for you.\n\nIt reads your website, HubSpot, Gmail and Google Analytics, then hands you the fixes already written, plus a 30-day game plan.\n\nThe problems are small and spread across different tools, so nobody sees them side by side: a website with two different customer counts, deals nobody followed up on, cold emails going to people who were never going to buy.\n\nSo I gave the job to 6 Claude agents 👇\n\n→ The Website Fixer\n↳ Finds old prices, broken buttons and pages that contradict each other, and rewrites them\n\n→ The CRM Fixer\n↳ Finds every deal nobody followed up on and writes the follow-up email and the CRM update\n\n→ The Funnel Fixer\n↳ Finds the exact step where visitors stop turning into meetings and tells you what to change\n\n→ The Cold Email Fixer\n↳ Reads your last 100 cold emails, finds why most got no reply and rewrites the template\n\n→ The AI Search Fixer\n↳ Shows where ChatGPT recommends a competitor instead of you and writes the page that gets you named\n\n→ The Game Plan Lead\n↳ Puts every fix in order, biggest money leak first, as a 30-day plan with an owner each week\n\nNothing changes until you approve it.\n\nIt's the same kind of system we build for clients at Protocol, and I'm giving the full setup away for free.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796797000197,
+      "date": "2026-12-09T06:16:40.197Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGWYz68uz0k8A/feedshare-image-high-res/B4EaJW3IMSIkAU-/0/1796753622271?e=1798675200&v=beta&t=dt6Lk5aQL3fEv8YmNSK6HnUabdqNjHLe0a1zCeCU_7A",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796797000197,
+      "date": "2026-12-09T06:16:40.197Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_i-built-a-claude-team-that-finds-where-your-activity-7536130915878612993--1ma?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536312845114929152?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7536312845114929152%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=C5Pjw9AS0ipDsvlwJsX9Wg%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7536312845114929152",
+    "shareUrn": "urn:li:share:7536130912825233408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536130912825233408",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536130915878612993",
+      "likes": 32,
+      "comments": 74,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 30
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538255033608376320",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_the-founder-led-sales-playbook-for-claude-activity-7538255033608376320-THQZ",
+    "content": "The Founder-Led Sales Playbook for Claude is finally here.\n\nHow to put 1 Claude project under every sales job you're still doing yourself.\n\nI'm giving it away for free.\n\nIt's the setup I'd hand a founder on day 1, before they hire their first rep.\n\nWhat's inside:\n\n1/ Why founder-led sales gets messy the moment it starts working\nYour pitch, your pricing and every promise you made live in your inbox, your calendar and your head.\n\n2/ What goes in the brain\nYour call transcripts, your inbox, your HubSpot deals and your calendar, plus a 1-hour interview that gets your pitch, objections and pricing out of your head.\n\n3/ One project under every sales job\nCall prep, follow-ups, proposals and CRM notes all start from the same Claude project, so nothing gets lost between them.\n\n4/ The rep-ready handoff\nWhen you hire your first rep, they start with everything you know, not a login and a month of shadowing you.\n\n5/ Who approves what\nClaude drafts and you send, with a simple table of what Claude does alone, what needs your OK and what it never touches.\n\n6/ The Friday review\nClaude flags every promise you made on a call and never followed up on, plus every deal that went quiet this week.\n\nIt takes about an hour and a half to set up, on top of the tools you already use.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797260054018,
+      "date": "2026-12-14T14:54:14.018Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH-ltmWRhOjXQ/feedshare-image-high-res/B4EaJ1C_InHEAU-/0/1797260053146?e=1798675200&v=beta&t=tvP6SuJhMRxlM7ReXQ2WyFZV2dG-Tjm4luOlpT2GKJA",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_the-founder-led-sales-playbook-for-claude-activity-7538255033608376320-THQZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538255033608376320",
+    "shareUrn": "urn:li:share:7538255031578316801",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538255031578316801",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538255033608376320",
+      "likes": 20,
+      "comments": 50,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 19
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538317280095490050",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_the-founder-led-sales-playbook-for-claude-activity-7538255033608376320-THQZ",
+    "content": "The Founder-Led Sales Playbook for Claude is finally here.\n\nHow to put 1 Claude project under every sales job you're still doing yourself.\n\nI'm giving it away for free.\n\nIt's the setup I'd hand a founder on day 1, before they hire their first rep.\n\nWhat's inside:\n\n1/ Why founder-led sales gets messy the moment it starts working\nYour pitch, your pricing and every promise you made live in your inbox, your calendar and your head.\n\n2/ What goes in the brain\nYour call transcripts, your inbox, your HubSpot deals and your calendar, plus a 1-hour interview that gets your pitch, objections and pricing out of your head.\n\n3/ One project under every sales job\nCall prep, follow-ups, proposals and CRM notes all start from the same Claude project, so nothing gets lost between them.\n\n4/ The rep-ready handoff\nWhen you hire your first rep, they start with everything you know, not a login and a month of shadowing you.\n\n5/ Who approves what\nClaude drafts and you send, with a simple table of what Claude does alone, what needs your OK and what it never touches.\n\n6/ The Friday review\nClaude flags every promise you made on a call and never followed up on, plus every deal that went quiet this week.\n\nIt takes about an hour and a half to set up, on top of the tools you already use.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797274894737,
+      "date": "2026-12-14T19:01:34.737Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH-ltmWRhOjXQ/feedshare-image-high-res/B4EaJ1C_InHEAU-/0/1797260053146?e=1798675200&v=beta&t=tvP6SuJhMRxlM7ReXQ2WyFZV2dG-Tjm4luOlpT2GKJA",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1797274894737,
+      "date": "2026-12-14T19:01:34.737Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_the-founder-led-sales-playbook-for-claude-activity-7538255033608376320-THQZ?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538317280095490050?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7538317280095490050%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=rxRTBBxc3%2BiQDKl7JvUyVg%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7538317280095490050",
+    "shareUrn": "urn:li:share:7538255031578316801",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538255031578316801",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538255033608376320",
+      "likes": 20,
+      "comments": 50,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 19
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536440953826344960",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_a-founder-on-rsaas-keeps-getting-this-from-activity-7536440953826344960-aRtq",
+    "content": "A founder on r/SaaS keeps getting this from buyers\n\n\"Why can't we just build your product ourselves with Claude?\"\n\nTheir answer so far is that a weaker version is possible, it would just cost a lot of time and money to build and keep running\n\nThen they asked the subreddit if the same question applies to 95% of SaaS companies started today\n\nI think it does, and I'd answer it differently\n\nBuilding the first version got cheap for everyone, so the code is rarely what a customer is paying for anymore\n\nThey're paying for the things that take years and real customers to build:\n\n- Every edge case you've already fixed\n- The integrations and security reviews you've already passed\n- Knowing which accounts are about to churn before they tell you\n- Being the team they call when something breaks at 2am\n- Being the name ChatGPT and Google recommend when someone asks for a tool like yours\n\nA weekend clone has none of that on day one\n\nSo when a buyer asks, I'd skip the technical answer and ask what it would take for their team to run it for the next 3 years\n\nThat means someone on their team owning the bugs, the security reviews and every new integration, on top of their actual job",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796827543694,
+      "date": "2026-12-09T14:45:43.694Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEiLy-Fv17l0w/feedshare-shrink_800/B4EaJbRHO3G8Ag-/0/1796827542750?e=1798675200&v=beta&t=dlxiXsCvR_jR7yLDAl41P6p1ukkDE8yzb8RPq3A32kQ",
+        "width": 800,
+        "height": 365
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_a-founder-on-rsaas-keeps-getting-this-from-activity-7536440953826344960-aRtq?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536440953826344960",
+    "shareUrn": "urn:li:share:7536440950882021376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536440950882021376",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536440953826344960",
+      "likes": 11,
+      "comments": 12,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7537233886645460992",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_y-combinators-ceo-explained-why-most-ai-ugcPost-7537173298049269760-cGTk",
+    "content": "Y Combinator's CEO explained why most AI agents disappoint\n\nAnd he wasn't even talking about sales\n\n\"The way to get agents to do real work is the same way humans have always done it, as a team, with roles, with process, with review\"\n\nGarry Tan was walking through the Claude setup he uses to write code (the clip's been all over X this week), but I'd show it to every GTM team that's been burned by an AI SDR\n\nMost of the agents I see in sales and marketing are one giant prompt that's supposed to research, write, follow up and update the CRM, with nobody checking what comes out\n\nHe also nails what happens next: \"Out of the box, the model wanders. It doesn't know your data well, so it guesses\"\n\nAnd in GTM, a guess usually looks like a very confident email to your best account with the wrong pricing in it 😅\n\nHere's how I'd use his 3 words on a GTM team:\n\n1. Roles\n↳ Split the work into jobs a person would recognize, like account researcher, call note taker and pipeline reporter\n\n2. Process\n↳ Write down the steps your best rep already follows, which sources they check and what a good result looks like\n\n3. Review\n↳ Decide who approves what before anything runs, so a rep reads every email and nothing reaches a buyer on its own\n\nThe part he only hints at is context, so I'd also put your ICP, pricing and what counts as a qualified lead in one file every role reads first\n\nI'd start with the account researcher, since it's one job, it never touches a buyer and it's easy for a manager to check",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797016593610,
+      "date": "2026-12-11T19:16:33.610Z",
+      "postedAgoShort": "4d",
+      "postedAgoText": "4 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQFYeP_V0oZwEA/videocover-high/B4EaJlrLiqGgBM-/0/1797002149569?e=1797955200&v=beta&t=eeSgzz5RhpFicmFYjCO7LDeuis3PzedGJKW7GWKXw6k",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQFYeP_V0oZwEA/CeJxzMnFN9Mop8sksdE93KdbVcULmB6LxQ9H4kWj8bF0A754ZOw?e=1797955200&v=beta&t=pXPOLK5CTcGel2ZwByNHsJ1C65I3q4XB_M81pOu8Rn4"
+    },
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1797016593610,
+      "date": "2026-12-11T19:16:33.610Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_y-combinators-ceo-explained-why-most-ai-ugcPost-7537173298049269760-cGTk?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7537233886645460992?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7537233886645460992%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=PfLuhpM2GX%2F2qojohMnVwg%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7537233886645460992",
+    "shareUrn": "urn:li:ugcPost:7537173298049269760",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537173298049269760",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537173298049269760",
+      "likes": 6,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536622388034293760",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_a-founder-on-rsaas-keeps-getting-this-from-activity-7536440953826344960-aRtq",
+    "content": "A founder on r/SaaS keeps getting this from buyers\n\n\"Why can't we just build your product ourselves with Claude?\"\n\nTheir answer so far is that a weaker version is possible, it would just cost a lot of time and money to build and keep running\n\nThen they asked the subreddit if the same question applies to 95% of SaaS companies started today\n\nI think it does, and I'd answer it differently\n\nBuilding the first version got cheap for everyone, so the code is rarely what a customer is paying for anymore\n\nThey're paying for the things that take years and real customers to build:\n\n- Every edge case you've already fixed\n- The integrations and security reviews you've already passed\n- Knowing which accounts are about to churn before they tell you\n- Being the team they call when something breaks at 2am\n- Being the name ChatGPT and Google recommend when someone asks for a tool like yours\n\nA weekend clone has none of that on day one\n\nSo when a buyer asks, I'd skip the technical answer and ask what it would take for their team to run it for the next 3 years\n\nThat means someone on their team owning the bugs, the security reviews and every new integration, on top of their actual job",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796870800980,
+      "date": "2026-12-10T02:46:40.980Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEiLy-Fv17l0w/feedshare-shrink_800/B4EaJbRHO3G8Ag-/0/1796827542750?e=1798675200&v=beta&t=dlxiXsCvR_jR7yLDAl41P6p1ukkDE8yzb8RPq3A32kQ",
+        "width": 800,
+        "height": 365
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796870800980,
+      "date": "2026-12-10T02:46:40.980Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_a-founder-on-rsaas-keeps-getting-this-from-activity-7536440953826344960-aRtq?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536622388034293760?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7536622388034293760%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=7kEvsfg4TCKxByV62y4utg%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7536622388034293760",
+    "shareUrn": "urn:li:share:7536440950882021376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536440950882021376",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536440953826344960",
+      "likes": 11,
+      "comments": 12,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535350018854154240",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_tally-gets-43-of-its-new-users-from-ai-search-activity-7535350018854154240-ak0l",
+    "content": "Tally gets 43% of its new users from AI search\n\nAnd they never paid for that channel\n\nTally is a bootstrapped form builder at $6M ARR with a team of 10, and Marie Martens shares their numbers in public\n\nIn her latest update she said ChatGPT, Claude, Gemini and Perplexity are now their #1 way of getting new users, ahead of the \"Made with Tally\" badge that grew them for five years\n\nHere's what they actually do, from her own posts:\n\n- Ask every new user where they found Tally in the onboarding survey, including the prompt they typed\n- Track where AI tools mention and cite Tally, and look for prompts where they're missing\n- Audit the help center so the answers AI pulls are accurate\n- Keep their comparison pages up to date\n- Keep investing in the free plan and the community, because that's what people recommend in the first place\n\nAlmost none of the B2B teams we work with ask new signups how they found them\n\nTally just has a free-text box in their onboarding, and people type in the exact prompt they gave ChatGPT or Claude",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796567444528,
+      "date": "2026-12-06T14:30:44.528Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH9CljAdWDpTQ/feedshare-image-high-res/B4EaJLw6LhJ0AU-/0/1796567442429?e=1798675200&v=beta&t=KYQlmCEyvXGhEJzW-OJ4TBip-QBB-z3SoSbwg557e_k",
+        "width": 1828,
+        "height": 1536
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF-HkLzmdsw2w/feedshare-image-high-res/B4EaJLw6MKGkAc-/0/1796567442454?e=1798675200&v=beta&t=Yy6NGkib_358t7ZadsKRc0coidcxULSuoQ6wylom5ZE",
+        "width": 1828,
+        "height": 1536
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_tally-gets-43-of-its-new-users-from-ai-search-activity-7535350018854154240-ak0l?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7535350018854154240",
+    "shareUrn": "urn:li:ugcPost:7535350015884668928",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535350015884668928",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535350015884668928",
+      "likes": 11,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536130915878612993",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_i-built-a-claude-team-that-finds-where-your-activity-7536130915878612993--1ma",
+    "content": "I built a Claude team that finds where your GTM is losing deals and fixes it for you.\n\nIt reads your website, HubSpot, Gmail and Google Analytics, then hands you the fixes already written, plus a 30-day game plan.\n\nThe problems are small and spread across different tools, so nobody sees them side by side: a website with two different customer counts, deals nobody followed up on, cold emails going to people who were never going to buy.\n\nSo I gave the job to 6 Claude agents 👇\n\n→ The Website Fixer\n↳ Finds old prices, broken buttons and pages that contradict each other, and rewrites them\n\n→ The CRM Fixer\n↳ Finds every deal nobody followed up on and writes the follow-up email and the CRM update\n\n→ The Funnel Fixer\n↳ Finds the exact step where visitors stop turning into meetings and tells you what to change\n\n→ The Cold Email Fixer\n↳ Reads your last 100 cold emails, finds why most got no reply and rewrites the template\n\n→ The AI Search Fixer\n↳ Shows where ChatGPT recommends a competitor instead of you and writes the page that gets you named\n\n→ The Game Plan Lead\n↳ Puts every fix in order, biggest money leak first, as a 30-day plan with an owner each week\n\nNothing changes until you approve it.\n\nIt's the same kind of system we build for clients at Protocol, and I'm giving the full setup away for free.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796753624887,
+      "date": "2026-12-08T18:13:44.887Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGWYz68uz0k8A/feedshare-image-high-res/B4EaJW3IMSIkAU-/0/1796753622271?e=1798675200&v=beta&t=dt6Lk5aQL3fEv8YmNSK6HnUabdqNjHLe0a1zCeCU_7A",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_i-built-a-claude-team-that-finds-where-your-activity-7536130915878612993--1ma?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536130915878612993",
+    "shareUrn": "urn:li:share:7536130912825233408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536130912825233408",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536130915878612993",
+      "likes": 32,
+      "comments": 74,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 30
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535765910146641920",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_most-b2b-websites-get-updated-when-someone-activity-7535765910146641920-lDZL",
+    "content": "Most B2B websites get updated when someone finally has a free afternoon\n\nMeanwhile buyers ask new questions on sales calls, competitors change their pricing and some pages quietly stop converting\n\nSo here's the loop I'd set up once your site is in GitHub (a folder of files Claude can actually read and edit):\n\n1. Every Monday it reads what changed\n↳ New sales call transcripts, competitor pricing pages and last week's conversion numbers\n\n2. It picks at most 3 changes worth making\n↳ Like answering a new objection on the pricing page or adding a question buyers keep asking to the FAQ\n\n3. Each change is saved as a draft with a preview link\n↳ So you see the real page before anything touches your live site\n\n4. The preview lands in Slack\n↳ With what changed, why and where it came from (the call, the competitor page or the number)\n\n5. A person approves it or closes it\n↳ Nothing goes live on its own, and you can undo any change in one click\n\nMy favorite part is that the site finally learns from sales, since an objection from Tuesday's call can be answered on the pricing page by the next Monday",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796666600739,
+      "date": "2026-12-07T18:03:20.739Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFskiwrQorWOQ/feedshare-shrink_800/B4EaJRrKSMI8Ak-/0/1796666600086?e=1798675200&v=beta&t=c590EEshRcGEQARwBs1DFA_TmaULMKa2k1lRifaMJXI",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_most-b2b-websites-get-updated-when-someone-activity-7535765910146641920-lDZL?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7535765910146641920",
+    "shareUrn": "urn:li:share:7535765908313579520",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7535765908313579520",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535765910146641920",
+      "likes": 8,
+      "comments": 5,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7537512768850022400",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_every-ai-agent-on-your-gtm-team-should-be-activity-7537512768850022400-IONB",
+    "content": "Every AI agent on your GTM team should be reading from the same brain.\n\nRight now most teams give each tool its own prompt, so by the fifth one they're describing your product five different ways.\n\nI'm giving away how we build that brain for GTM teams at Protocol, for free.\n\nIt's the setup we put under every GTM system before we build a single agent.\n\nWhat's inside:\n\n- Who you sell to and who you don't, so every agent qualifies leads the same way\n- The words your buyers use, pulled straight from your sales call transcripts\n- Every proof point with its source, so no agent ever invents a number\n- How you win against each competitor, in the words your best rep uses\n- Pricing and the discounts you actually give, with who approves what\n- Your voice and banned phrases, so outbound, content and replies sound like one company\n- Mistakes into rules, so one correction reaches every agent\n- A head start for every new agent, so the 9th one starts where the 8th left off\n\nIt takes about 2 hours to set up, and you only do it once.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797083084309,
+      "date": "2026-12-12T13:44:44.309Z",
+      "postedAgoShort": "3d",
+      "postedAgoText": "3 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQE1-PWtnGFvTA/feedshare-shrink_1280/B4EaJqf5ZzHsAM-/0/1797083082990?e=1798675200&v=beta&t=CNllLZfwG9T6JbHr0QutaU_v6OZUSwLxNfxIIYstz1Y",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_every-ai-agent-on-your-gtm-team-should-be-activity-7537512768850022400-IONB?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7537512768850022400",
+    "shareUrn": "urn:li:share:7537512767411535873",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537512767411535873",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537512768850022400",
+      "likes": 149,
+      "comments": 591,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 139
+        },
+        {
+          "type": "INTEREST",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535180374025469952",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_we-built-an-ai-gtm-team-inside-claude-7-activity-7534996770133782528-CtoF",
+    "content": "We built an AI GTM team inside Claude.\n\n7 agents doing the jobs most lean B2B teams can't afford to hire yet, with a chief of staff running them on a schedule.\n\nHere's the team:\n\n→ The SDR\n↳ Finds 25 accounts with a buying signal every morning and drafts the first email to the right person.\n\n→ The Content Marketer\n↳ Turns your sales calls into 3 LinkedIn posts a week in the founder's voice.\n\n→ The Sales Assistant\n↳ Writes the CRM notes and the follow-up email after every call, with the next step and times to meet.\n\n→ The Proposal Writer\n↳ Turns your call notes and pricing into a proposal you can send the same day.\n\n→ The Pipeline Manager\n↳ Chases every deal that went quiet and reopens lost deals when something changes at the account.\n\n→ The Competitor Analyst\n↳ Tracks your competitors' pricing, launches and reviews, and updates your battlecards every Monday.\n\n→ The RevOps Manager\n↳ Cleans your CRM every night and sends the Monday pipeline and forecast report.\n\nEverything lands on one Notion board, and nothing reaches a buyer or your CRM until you approve it.\n\nI put every prompt, schedule and approval rule in one guide.\n\nAnd I'm giving it all away for free.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796526998049,
+      "date": "2026-12-06T03:16:38.049Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFFp07esxB4Xg/feedshare-image-high-res/B4EaJGvnI4HgAU-/0/1796483223009?e=1798675200&v=beta&t=Gv9wlFKt9ZJOE_Sf-ziSiwgHLUFOE6VXENsCASROZ3E",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796526998049,
+      "date": "2026-12-06T03:16:38.049Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_we-built-an-ai-gtm-team-inside-claude-7-activity-7534996770133782528-CtoF?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535180374025469952?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7535180374025469952%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=Zwxk7Lmn7pA%2FCce4dFQuZw%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7535180374025469952",
+    "shareUrn": "urn:li:share:7534996769319882755",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7534996769319882755",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7534996770133782528",
+      "likes": 176,
+      "comments": 792,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 162
+        },
+        {
+          "type": "EMPATHY",
+          "count": 6
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536909276972249089",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_openai-just-put-salesforce-hubspot-apollo-activity-7536788242080108544-3pgp",
+    "content": "OpenAI just put Salesforce, HubSpot, Apollo, Clay and Gong inside ChatGPT\n\nIt's called ChatGPT for Sales, and it launched with 30+ partner plugins plus an always-on agent that preps meeting briefs and tracks deal updates\n\nI'm as AI-pilled as anyone, so I think this is a big deal for lean sales teams, because the CRM, the call notes and the prospecting data finally sit in one chat\n\nBut plugging in every tool doesn't tell ChatGPT anything about your company\n\nIt still doesn't know who your best customers are, what has to be true for a deal to be in Proposal, or what your reps are allowed to promise on pricing\n\nSo you'll get a beautiful meeting brief that's plausible but wrong, which is the most dangerous kind of answer to walk into a sales call with\n\nBefore you turn it on, I'd write down 5 things once and put them in a project every rep uses:\n\n1. Your ICP, with 10 real customers who fit it and 5 who didn't\n2. Your deal stages, and what has to be true for a deal to be in each one\n3. Your pricing, and the discounts reps can and can't offer\n4. Your top 5 competitors, and who each one is honestly a better fit for\n5. The objections you hear most, with the answer that actually worked\n\nIt takes about a day, and it's the same set of files every AI tool you add after this will need anyway",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796939200633,
+      "date": "2026-12-10T21:46:40.633Z",
+      "postedAgoShort": "5d",
+      "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGpLR1w7uuC3Q/feedshare-image-high-res/B4EaJgM9__IkAU-/0/1796910342397?e=1798675200&v=beta&t=Kcd53RGULedCtGTd9wmHZnf_pI5obdWNFJWjwtVt1pw",
+        "width": 1279,
+        "height": 980
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796939200633,
+      "date": "2026-12-10T21:46:40.633Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_openai-just-put-salesforce-hubspot-apollo-activity-7536788242080108544-3pgp?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536909276972249089?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7536909276972249089%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=A8z6Gih8CqrngUEpET1W%2Fw%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7536909276972249089",
+    "shareUrn": "urn:li:share:7536788241174413315",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536788241174413315",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536788242080108544",
+      "likes": 25,
+      "comments": 26,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 25
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535531431272448000",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_tally-gets-43-of-its-new-users-from-ai-search-ugcPost-7535350015884668928-3AW1",
+    "content": "Tally gets 43% of its new users from AI search\n\nAnd they never paid for that channel\n\nTally is a bootstrapped form builder at $6M ARR with a team of 10, and Marie Martens shares their numbers in public\n\nIn her latest update she said ChatGPT, Claude, Gemini and Perplexity are now their #1 way of getting new users, ahead of the \"Made with Tally\" badge that grew them for five years\n\nHere's what they actually do, from her own posts:\n\n- Ask every new user where they found Tally in the onboarding survey, including the prompt they typed\n- Track where AI tools mention and cite Tally, and look for prompts where they're missing\n- Audit the help center so the answers AI pulls are accurate\n- Keep their comparison pages up to date\n- Keep investing in the free plan and the community, because that's what people recommend in the first place\n\nAlmost none of the B2B teams we work with ask new signups how they found them\n\nTally just has a free-text box in their onboarding, and people type in the exact prompt they gave ChatGPT or Claude",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796610696619,
+      "date": "2026-12-07T02:31:36.619Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH9CljAdWDpTQ/feedshare-image-high-res/B4EaJLw6LhJ0AU-/0/1796567442429?e=1798675200&v=beta&t=KYQlmCEyvXGhEJzW-OJ4TBip-QBB-z3SoSbwg557e_k",
+        "width": 1828,
+        "height": 1536
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF-HkLzmdsw2w/feedshare-image-high-res/B4EaJLw6MKGkAc-/0/1796567442454?e=1798675200&v=beta&t=Yy6NGkib_358t7ZadsKRc0coidcxULSuoQ6wylom5ZE",
+        "width": 1828,
+        "height": 1536
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796610696619,
+      "date": "2026-12-07T02:31:36.619Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_tally-gets-43-of-its-new-users-from-ai-search-ugcPost-7535350015884668928-3AW1?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535531431272448000?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7535531431272448000%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=1sL%2B1bIYp0%2Fd5mYV5ZQC8Q%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7535531431272448000",
+    "shareUrn": "urn:li:ugcPost:7535350015884668928",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535350015884668928",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535350015884668928",
+      "likes": 11,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538034160641380352",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_your-ai-can-only-answer-gtm-questions-from-activity-7537973567347425280-huSW",
+    "content": "Your AI can only answer GTM questions from data it can actually see\n\nSo before we build anything with a client, we map every question the team asks each week to the 1 or 2 places the answer lives 👇\n\n1. Which accounts should we reach out to this week?\n↳ LinkedIn for new execs and job posts, Crunchbase for funding\n\n2. Why did this deal go quiet?\n↳ HubSpot for the last buyer activity, and the actual Gmail thread\n\n3. What did the buyer really say on the call?\n↳ The Zoom or Google Meet recording, not the rep's summary\n\n4. What do buyers hate about the tool we replace?\n↳ G2 reviews, plus the objections from your own calls\n\n5. Which pages bring in qualified signups?\n↳ Google Search Console for the searches, HubSpot for who became a deal\n\n6. Where is revenue actually coming from?\n↳ Stripe for what people pay, the lead source field for where they came from\n\n7. What are we allowed to say about pricing and results?\n↳ A Notion page that one person on the team actually owns\n\n8. Who needs to know about this today?\n↳ Slack, because nobody opens another dashboard\n\nIf you only do one thing from this list, I'd write the number 7 page this week, since it's what every AI tool should read before it writes anything about your pricing or your customers\n\nIt doesn't need to be fancy either, just the numbers, customer names and results you're allowed to use, each with a source",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797207393799,
+      "date": "2026-12-14T00:16:33.799Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHGWBF3eomaiQ/feedshare-image-high-res/B4EaJxDAhaKgAU-/0/1797192946460?e=1798675200&v=beta&t=DbIHvUVbE8pjV6qJ9QZ7WO1Tez_LciGMGE9pMiFDlSU",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1797207393799,
+      "date": "2026-12-14T00:16:33.799Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_your-ai-can-only-answer-gtm-questions-from-activity-7537973567347425280-huSW?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538034160641380352?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7538034160641380352%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=NPtC5Xyd2TTcj1KSLnT04g%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7538034160641380352",
+    "shareUrn": "urn:li:share:7537973566168797184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537973566168797184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537973567347425280",
+      "likes": 10,
+      "comments": 14,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7537573640750452736",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_every-ai-agent-on-your-gtm-team-should-be-activity-7537512768850022400-IONB",
+    "content": "Every AI agent on your GTM team should be reading from the same brain.\n\nRight now most teams give each tool its own prompt, so by the fifth one they're describing your product five different ways.\n\nI'm giving away how we build that brain for GTM teams at Protocol, for free.\n\nIt's the setup we put under every GTM system before we build a single agent.\n\nWhat's inside:\n\n- Who you sell to and who you don't, so every agent qualifies leads the same way\n- The words your buyers use, pulled straight from your sales call transcripts\n- Every proof point with its source, so no agent ever invents a number\n- How you win against each competitor, in the words your best rep uses\n- Pricing and the discounts you actually give, with who approves what\n- Your voice and banned phrases, so outbound, content and replies sound like one company\n- Mistakes into rules, so one correction reaches every agent\n- A head start for every new agent, so the 9th one starts where the 8th left off\n\nIt takes about 2 hours to set up, and you only do it once.\n\nFree access 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797097597301,
+      "date": "2026-12-12T17:46:37.301Z",
+      "postedAgoShort": "3d",
+      "postedAgoText": "3 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQE1-PWtnGFvTA/feedshare-shrink_1280/B4EaJqf5ZzHsAM-/0/1797083082990?e=1798675200&v=beta&t=CNllLZfwG9T6JbHr0QutaU_v6OZUSwLxNfxIIYstz1Y",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1797097597301,
+      "date": "2026-12-12T17:46:37.301Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_every-ai-agent-on-your-gtm-team-should-be-activity-7537512768850022400-IONB?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7537573640750452736?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7537573640750452736%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=wfYj%2BvG0FdIcrl%2BwFPus6w%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7537573640750452736",
+    "shareUrn": "urn:li:share:7537512767411535873",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537512767411535873",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537512768850022400",
+      "likes": 149,
+      "comments": 591,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 139
+        },
+        {
+          "type": "INTEREST",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535950441101209601",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_most-b2b-websites-get-updated-when-someone-activity-7535765910146641920-lDZL",
+    "content": "Most B2B websites get updated when someone finally has a free afternoon\n\nMeanwhile buyers ask new questions on sales calls, competitors change their pricing and some pages quietly stop converting\n\nSo here's the loop I'd set up once your site is in GitHub (a folder of files Claude can actually read and edit):\n\n1. Every Monday it reads what changed\n↳ New sales call transcripts, competitor pricing pages and last week's conversion numbers\n\n2. It picks at most 3 changes worth making\n↳ Like answering a new objection on the pricing page or adding a question buyers keep asking to the FAQ\n\n3. Each change is saved as a draft with a preview link\n↳ So you see the real page before anything touches your live site\n\n4. The preview lands in Slack\n↳ With what changed, why and where it came from (the call, the competitor page or the number)\n\n5. A person approves it or closes it\n↳ Nothing goes live on its own, and you can undo any change in one click\n\nMy favorite part is that the site finally learns from sales, since an objection from Tuesday's call can be answered on the pricing page by the next Monday",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796710596347,
+      "date": "2026-12-08T06:16:36.347Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFskiwrQorWOQ/feedshare-shrink_800/B4EaJRrKSMI8Ak-/0/1796666600086?e=1798675200&v=beta&t=c590EEshRcGEQARwBs1DFA_TmaULMKa2k1lRifaMJXI",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "repostedBy": {
+      "name": "Henry Hund",
+      "publicIdentifier": "henryhund",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "repostedAt": {
+      "timestamp": 1796710596347,
+      "date": "2026-12-08T06:16:36.347Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_most-b2b-websites-get-updated-when-someone-activity-7535765910146641920-lDZL?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535950441101209601?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7535950441101209601%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=FSAiznSE8gehi%2F1NnwE95Q%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "text": "Henry Hund reposted this"
+    },
+    "entityId": "7535950441101209601",
+    "shareUrn": "urn:li:share:7535765908313579520",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7535765908313579520",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535765910146641920",
+      "likes": 8,
+      "comments": 5,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7537173362230362112",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_y-combinators-ceo-explained-why-most-ai-activity-7537173362230362112-yekO",
+    "content": "Y Combinator's CEO explained why most AI agents disappoint\n\nAnd he wasn't even talking about sales\n\n\"The way to get agents to do real work is the same way humans have always done it, as a team, with roles, with process, with review\"\n\nGarry Tan was walking through the Claude setup he uses to write code (the clip's been all over X this week), but I'd show it to every GTM team that's been burned by an AI SDR\n\nMost of the agents I see in sales and marketing are one giant prompt that's supposed to research, write, follow up and update the CRM, with nobody checking what comes out\n\nHe also nails what happens next: \"Out of the box, the model wanders. It doesn't know your data well, so it guesses\"\n\nAnd in GTM, a guess usually looks like a very confident email to your best account with the wrong pricing in it 😅\n\nHere's how I'd use his 3 words on a GTM team:\n\n1. Roles\n↳ Split the work into jobs a person would recognize, like account researcher, call note taker and pipeline reporter\n\n2. Process\n↳ Write down the steps your best rep already follows, which sources they check and what a good result looks like\n\n3. Review\n↳ Decide who approves what before anything runs, so a rep reads every email and nothing reaches a buyer on its own\n\nThe part he only hints at is context, so I'd also put your ICP, pricing and what counts as a qualified lead in one file every role reads first\n\nI'd start with the account researcher, since it's one job, it never touches a buyer and it's easy for a manager to check",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797002163465,
+      "date": "2026-12-11T15:16:03.465Z",
+      "postedAgoShort": "4d",
+      "postedAgoText": "4 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQFYeP_V0oZwEA/videocover-high/B4EaJlrLiqGgBM-/0/1797002149569?e=1797955200&v=beta&t=eeSgzz5RhpFicmFYjCO7LDeuis3PzedGJKW7GWKXw6k",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQFYeP_V0oZwEA/CeJxzMnFN9Mop8sksdE93KdbVcULmB6LxQ9H4kWj8bF0A754ZOw?e=1797955200&v=beta&t=pXPOLK5CTcGel2ZwByNHsJ1C65I3q4XB_M81pOu8Rn4"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_y-combinators-ceo-explained-why-most-ai-activity-7537173362230362112-yekO?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7537173362230362112",
+    "shareUrn": "urn:li:ugcPost:7537173298049269760",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537173298049269760",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537173298049269760",
+      "likes": 6,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536788242080108544",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_openai-just-put-salesforce-hubspot-apollo-activity-7536788242080108544-3pgp",
+    "content": "OpenAI just put Salesforce, HubSpot, Apollo, Clay and Gong inside ChatGPT\n\nIt's called ChatGPT for Sales, and it launched with 30+ partner plugins plus an always-on agent that preps meeting briefs and tracks deal updates\n\nI'm as AI-pilled as anyone, so I think this is a big deal for lean sales teams, because the CRM, the call notes and the prospecting data finally sit in one chat\n\nBut plugging in every tool doesn't tell ChatGPT anything about your company\n\nIt still doesn't know who your best customers are, what has to be true for a deal to be in Proposal, or what your reps are allowed to promise on pricing\n\nSo you'll get a beautiful meeting brief that's plausible but wrong, which is the most dangerous kind of answer to walk into a sales call with\n\nBefore you turn it on, I'd write down 5 things once and put them in a project every rep uses:\n\n1. Your ICP, with 10 real customers who fit it and 5 who didn't\n2. Your deal stages, and what has to be true for a deal to be in each one\n3. Your pricing, and the discounts reps can and can't offer\n4. Your top 5 competitors, and who each one is honestly a better fit for\n5. The objections you hear most, with the answer that actually worked\n\nIt takes about a day, and it's the same set of files every AI tool you add after this will need anyway",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1796910343666,
+      "date": "2026-12-10T13:45:43.666Z",
+      "postedAgoShort": "5d",
+      "postedAgoText": "5 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGpLR1w7uuC3Q/feedshare-image-high-res/B4EaJgM9__IkAU-/0/1796910342397?e=1798675200&v=beta&t=Kcd53RGULedCtGTd9wmHZnf_pI5obdWNFJWjwtVt1pw",
+        "width": 1279,
+        "height": 980
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_openai-just-put-salesforce-hubspot-apollo-activity-7536788242080108544-3pgp?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536788242080108544",
+    "shareUrn": "urn:li:share:7536788241174413315",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536788241174413315",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536788242080108544",
+      "likes": 25,
+      "comments": 26,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 25
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7537973567347425280",
+    "linkedinUrl": "https://www.linkedin.com/posts/henryhund_your-ai-can-only-answer-gtm-questions-from-activity-7537973567347425280-huSW",
+    "content": "Your AI can only answer GTM questions from data it can actually see\n\nSo before we build anything with a client, we map every question the team asks each week to the 1 or 2 places the answer lives 👇\n\n1. Which accounts should we reach out to this week?\n↳ LinkedIn for new execs and job posts, Crunchbase for funding\n\n2. Why did this deal go quiet?\n↳ HubSpot for the last buyer activity, and the actual Gmail thread\n\n3. What did the buyer really say on the call?\n↳ The Zoom or Google Meet recording, not the rep's summary\n\n4. What do buyers hate about the tool we replace?\n↳ G2 reviews, plus the objections from your own calls\n\n5. Which pages bring in qualified signups?\n↳ Google Search Console for the searches, HubSpot for who became a deal\n\n6. Where is revenue actually coming from?\n↳ Stripe for what people pay, the lead source field for where they came from\n\n7. What are we allowed to say about pricing and results?\n↳ A Notion page that one person on the team actually owns\n\n8. Who needs to know about this today?\n↳ Slack, because nobody opens another dashboard\n\nIf you only do one thing from this list, I'd write the number 7 page this week, since it's what every AI tool should read before it writes anything about your pricing or your customers\n\nIt doesn't need to be fancy either, just the numbers, customer names and results you're allowed to use, each with a source",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "universalName": null,
+      "publicIdentifier": "henryhund",
+      "type": "profile",
+      "name": "Henry Hund",
+      "linkedinUrl": "https://www.linkedin.com/in/henryhund?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q",
+      "info": "AI systems that run the website, outbound and ads for B2B founders and small marketing teams | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+      "website": "https://www.protocolgtm.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQFsv9DyQD5wUg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1682943569243?e=1798675200&v=beta&t=dqnP_pxzywARvdkkLqzdBKUrIVddOGpe3wJhXkvP8Dg",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "6300868",
+      "profileId": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+    },
+    "postedAt": {
+      "timestamp": 1797192947232,
+      "date": "2026-12-13T20:15:47.232Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHGWBF3eomaiQ/feedshare-image-high-res/B4EaJxDAhaKgAU-/0/1797192946460?e=1798675200&v=beta&t=DbIHvUVbE8pjV6qJ9QZ7WO1Tez_LciGMGE9pMiFDlSU",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/henryhund_your-ai-can-only-answer-gtm-questions-from-activity-7537973567347425280-huSW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7537973567347425280",
+    "shareUrn": "urn:li:share:7537973566168797184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537973566168797184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7537973567347425280",
+      "likes": 10,
+      "comments": 14,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/henryhund",
+      "sessionId": "35ab8f47-e177-4036-906e-ab63155e8d36"
+    }
+  }
+]

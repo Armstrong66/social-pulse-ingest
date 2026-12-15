@@ -1,0 +1,2509 @@
+[
+  {
+    "type": "post",
+    "id": "7538531113921687552",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_how-long-does-a-buyer-wait-for-one-answer-activity-7538531113921687552-gWu7",
+    "content": "How long does a buyer wait for one answer?\n\nIn a sale, every question that sends someone digging through folders slows the whole deal. Deals lose momentum while answers are being found.\n\nI caught up with Maximilian Hofer, co-founder of Parsewise, whose AI shows where an answer came from. A buyer's team wants the same thing from a data room: the answer, with the source page beside it.\n\nMost young companies run on one person's memory. The founder knows why a contract has an odd clause or where a revenue figure came from. That works until someone outside starts checking. Then a fact only the founder can explain becomes a delay, and the founder is answering questions all day while still running the business.\n\nSpeed also works as a signal. A team that can produce the source for any claim looks well run. A team that has to go and look makes a buyer wonder how solid the numbers are.\n\nThe test I would use as an investor: list the questions you expect a buyer to ask about contracts and revenue, and check whether someone other than you can answer each one with the source open. Any that still need you are the ones to fix first.\n\nWhich answer in your company still takes a person a day to find?",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1797325876694,
+      "date": "2026-12-15T09:11:16.694Z",
+      "postedAgoShort": "6h",
+      "postedAgoText": "6 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQEo1dSflxeGwQ/image-shrink_1280/B56aJ4.GMGHoAY-/0/1797325874420?e=1797955200&v=beta&t=ieWvw2FlP7P8qiyk-ETz1ZF7f3pwPg3vEI6FT8e9-YA",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_how-long-does-a-buyer-wait-for-one-answer-activity-7538531113921687552-gWu7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538531113921687552",
+    "shareUrn": "urn:li:share:7538531111799259136",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538531111799259136",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538531113921687552",
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7533822322038890496",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_can-ai-learn-physics-just-by-watching-videos-activity-7533822322038890496-XBy8",
+    "content": "Can AI learn physics just by watching videos?\n\nAt the AE Global Summit in London last week, Katja Hofmann from Microsoft Research showed how video diffusion models can learn aspects of gravity and momentum without explicitly being taught physics. That moment set the tone for a room focused on the open problems in AI, not the usual hype.\n\nAcross the sessions, the conversation kept shifting away from brute-force scale towards getting more out of what we already have and confronting the gaps that bigger models alone cannot fix.\n\nThat same discipline showed up in the AWS and NVIDIA infrastructure panel, featuring Danyal Akarca and Orel Strassman, where the discussion turned towards output per GPU. From a commercial standpoint, customers pay for results, not hardware bills.\n\nAnd in his medicine keynote, Prof. Houman Ashrafian pointed to a different challenge entirely: much of the biological data we need hasn't even been generated yet, a gap no amount of scaling can close on its own.\n\nWalking out of Friends House, what stayed with me was how rare it is to get chip designers, biologists, mathematicians and founders in one room having an honest conversation about where the real limits are.\n\nA big thank you to Ruairidh Battleday, James Whittington, clare maguire and the Thinking About Thinking team for pulling this together.\n\nWe spent three years worshipping scale, and the next three will belong to whoever figures out what to do when bigger stops being the answer.",
+    "contentAttributes": [
+      {
+        "start": 92,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADIrTQB2NrBi1eXFYN_6W0NoHxT863Pl3g",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADIrTQB2NrBi1eXFYN_6W0NoHxT863Pl3g",
+          "firstName": "Katja",
+          "lastName": "Hofmann",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADIrTQB2NrBi1eXFYN_6W0NoHxT863Pl3g",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 617,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABcHasYBFnpfYwVLl03o4cq35g0682VTP-8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABcHasYBFnpfYwVLl03o4cq35g0682VTP-8",
+          "firstName": "Danyal",
+          "lastName": "Akarca",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABcHasYBFnpfYwVLl03o4cq35g0682VTP-8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 635,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA0b5McB2GWi2ba32C8BaJrD_M4U--n_syQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA0b5McB2GWi2ba32C8BaJrD_M4U--n_syQ",
+          "firstName": "Orel",
+          "lastName": "Strassman",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA0b5McB2GWi2ba32C8BaJrD_M4U--n_syQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 816,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACFeFtoB1sR_frJlxwooQDfFCsrk9uliIEc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACFeFtoB1sR_frJlxwooQDfFCsrk9uliIEc",
+          "firstName": "Houman",
+          "lastName": "Ashrafian",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACFeFtoB1sR_frJlxwooQDfFCsrk9uliIEc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1221,
+        "length": 18,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAGGc0LwBR_6QDSDrFU5YRdBU6PLpBRa5bew",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAGGc0LwBR_6QDSDrFU5YRdBU6PLpBRa5bew",
+          "firstName": "Ruairidh",
+          "lastName": "Battleday",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAGGc0LwBR_6QDSDrFU5YRdBU6PLpBRa5bew",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1241,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+          "firstName": "James",
+          "lastName": "Whittington",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1260,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1282,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796203213224,
+      "date": "2026-12-02T09:20:13.224Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D10AQFMVutZJ5uxQg/image-shrink_1280/B4DaI2DeaGHkAc-/0/1796203211572?e=1797955200&v=beta&t=PLTe1VMukkxeaT7k1EQwoM9MFfuBUeD3yZgxtvHjWw0",
+        "width": 1280,
+        "height": 1706
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_can-ai-learn-physics-just-by-watching-videos-activity-7533822322038890496-XBy8?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7533822322038890496",
+    "shareUrn": "urn:li:share:7533822318897340416",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533822318897340416",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7533822322038890496",
+      "likes": 12,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535629953304891392",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_the-ai-boom-has-a-heat-problem-i-backed-activity-7535629953304891392-y20D",
+    "content": "The AI boom has a heat problem.\nI backed a team turning that wasted heat into usable electricity.\n\nMaking the AE Global Summit startup final in London for the second year running is a great milestone for the whole Mater-AI team. Watching Jack Broad present on the main stage took me straight back to my first whiteboard session with Gatleen Bhambra.\n\nSeeing how fast they have pushed the science since then is impressive. Today, Mater-AI uses AI and atomic-scale simulations to evaluate 100 candidate material structures an hour, searching for safe, viable compounds that conduct electricity well while blocking the flow of heat.\n\nWhy this matters goes well beyond a pitch stage. In the UK alone, data centre electricity demand is projected to quadruple by 2030, and grid limits already dictate where new sites can be built. Cooling chips directly while capturing waste heat as power means not every extra gigawatt of demand has to be solved by generating new supply.\n\nThe same excited me as an early investor was how asymmetric this bet is. By restricting its AI to abundant, non-toxic elements that can actually be made in a lab, Mater-AI avoids the supply-chain traps that kill most hardware spinouts, while a single validated material unlocks compute, energy, and heavy industry at once.\n\nCongratulations to Jack, Gatleen and the whole Mater-AI team.\n\nSpecial thanks to clare maguire and Thinking About Thinking for continuing to champion early-stage deep-tech ventures.\n\nWatching how fast compute is scaling makes you wonder whether cooling limits will slow AI down before chip supply ever does.",
+    "contentAttributes": [
+      {
+        "start": 238,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAELARqYBY_I3ynH8eBGw4UwcPbc04h-FyeU",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAELARqYBY_I3ynH8eBGw4UwcPbc04h-FyeU",
+          "firstName": "Jack",
+          "lastName": "Broad",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAELARqYBY_I3ynH8eBGw4UwcPbc04h-FyeU",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 333,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAC9w8I0BqNpibHcrEoatbVEmlx9CrYPQnSM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAC9w8I0BqNpibHcrEoatbVEmlx9CrYPQnSM",
+          "firstName": "Gatleen",
+          "lastName": "Bhambra",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAC9w8I0BqNpibHcrEoatbVEmlx9CrYPQnSM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1340,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/100118430/",
+        "textLink": null,
+        "company": {
+          "id": "100118430",
+          "name": "Mater-AI",
+          "linkedinUrl": "https://www.linkedin.com/company/100118430/"
+        }
+      },
+      {
+        "start": 1374,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1392,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796634186102,
+      "date": "2026-12-07T09:03:06.102Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFKL5wEsU4mXw/image-shrink_1280/B56aJPvgeOJsAY-/0/1796634184275?e=1797955200&v=beta&t=8ErNmWbthmvZEJA3j3zVFs7MSpwuhi-0gaceQHUSjlc",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_the-ai-boom-has-a-heat-problem-i-backed-activity-7535629953304891392-y20D?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7535629953304891392",
+    "shareUrn": "urn:li:share:7535629952361152512",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7535629952361152512",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535629953304891392",
+      "likes": 23,
+      "comments": 1,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 18
+        },
+        {
+          "type": "EMPATHY",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7531295892344320001",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_one-founder-who-expected-to-grow-turned-a-activity-7531295892344320001-OdfV",
+    "content": "One founder who expected to grow turned a 3x deal into a 12x payout\n\nThat's the structure Erik Huberman uses at Hawke Media, which has bought 24 businesses.\n\nThere's no cash at closing. Everything is paid as an earnout, based on how the business performs after the sale. A founder who keeps the business steady earns roughly 3x EBITDA over three years. Shrink, and the payout shrinks with it. Grow, and the multiple grows. \n\nMost buyers do the opposite: around 20% upfront, plus milestones that are hard to hit.\n\nFrom the deal side, it's worth understanding why earnouts exist at all. They bridge the gap between what a buyer will pay today and what a founder believes the business is worth. They keep the founder engaged after the sale. And they move risk from the buyer to the seller.\n\nA full earnout takes that logic to its limit, and it has an interesting side effect: it filters sellers. A founder who plans to coast won't accept it. A founder who genuinely believes in the next three years will. Huberman's warning shows why that matters: deals go wrong when a founder promises growth during negotiations and stops pushing after closing.\n\nThe risk for the founder is control. An earnout pays on results, but after the sale you no longer set the budget, the hiring plan or the priorities alone. So the terms that matter most aren't the multiple. They're the definitions.\n\nHow exactly is EBITDA calculated, and can the buyer's costs be allocated to you?\n\nWhat do you control: hiring, pricing, spend?\n\nWhat happens to the earnout if the buyer restructures, merges your team or sells again?\n\nCash at close is certain. A full earnout is a bet on yourself. Hard milestones are the worst of both: a small upfront payment and targets you may not control.\n\nThe best structure isn't the biggest number. It's the one that pays you for what you can actually control.\n\nZero upfront with a shot at 12x, or 20% upfront with hard milestones. Which would you sign?",
+    "contentAttributes": [
+      {
+        "start": 90,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAHucDQBWvwyaXLUVNGGNgWFKHZLtWXqzOE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAHucDQBWvwyaXLUVNGGNgWFKHZLtWXqzOE",
+          "firstName": "Erik",
+          "lastName": "Huberman",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAHucDQBWvwyaXLUVNGGNgWFKHZLtWXqzOE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 112,
+        "length": 11,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/3260296/",
+        "textLink": null,
+        "company": {
+          "id": "3260296",
+          "name": "Hawke Media",
+          "linkedinUrl": "https://www.linkedin.com/company/3260296/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795600865446,
+      "date": "2026-11-25T10:01:05.446Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQF6Oh1_aCZMzw/image-shrink_1280/B56aISJszaJoAY-/0/1795600863168?e=1797955200&v=beta&t=se42Zz_-TzOkgc4Xvz-ulLgIMS0ePRgITQL9zc6os6c",
+        "width": 1280,
+        "height": 853
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_one-founder-who-expected-to-grow-turned-a-activity-7531295892344320001-OdfV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7531295892344320001",
+    "shareUrn": "urn:li:share:7531295889311850496",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7531295889311850496",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7531295892344320001",
+      "likes": 11,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7534186048281608192",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_congratulations-to-professor-adam-kucharski-activity-7534186048281608192-uuIQ",
+    "content": "Congratulations to Professor Adam Kucharski, Emily Kucharski and the Wholesum team on winning the AE Global Summit 2026 startup competition!\n\nOne moment from Adam's pitch stuck with me because I see founders and enterprise teams trip over this every single week.\n\nRight now, a lot of teams are pasting frontier LLM summaries straight into board decks and investment memos, assuming they have a complete picture of a market. When Adam showed how six runs of leading models on the exact same market question returned scattered, barely overlapping fragments of evidence, you could see why those tools quietly fail in the real world.\n\nAn LLM optimises to give you a confident paragraph, not to tell you what it missed or whether ten articles are just echoing the same single source. If you're allocating capital or making a product bet, a confident guess can be worse than having no data at all.\n\nWhat I like about Wholesum is that they're treating text with the same causal and statistical discipline we expect from hard financial data, not treating language as a quick summarisation shortcut.\n\nReal mathematical rigour getting the recognition it deserves in London.\n\nFor anyone using AI research tools for market or competitive analysis right now, how are you actually checking whether the model missed half the picture?\n\nCredit to clare maguire and Thinking About Thinking for giving mathematically rigorous innovation a platform like this.",
+    "contentAttributes": [
+      {
+        "start": 19,
+        "length": 24,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEAOwokBFpGqol0CmyQQdnQOXb3gdt7GXDk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEAOwokBFpGqol0CmyQQdnQOXb3gdt7GXDk",
+          "firstName": "Professor",
+          "lastName": "Adam Kucharski",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEAOwokBFpGqol0CmyQQdnQOXb3gdt7GXDk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 45,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAATPEU4BWEJXAsChXsitPk0lahLfJJx86KI",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAATPEU4BWEJXAsChXsitPk0lahLfJJx86KI",
+          "firstName": "Emily",
+          "lastName": "Kucharski",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAATPEU4BWEJXAsChXsitPk0lahLfJJx86KI",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 69,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/106476421/",
+        "textLink": null,
+        "company": {
+          "id": "106476421",
+          "name": "Wholesum",
+          "linkedinUrl": "https://www.linkedin.com/company/106476421/"
+        }
+      },
+      {
+        "start": 1330,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1348,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796289932318,
+      "date": "2026-12-03T09:25:32.318Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQHd7L53X-ljyQ/image-shrink_1280/B56aI7OSISJoAY-/0/1796289930698?e=1797955200&v=beta&t=am0XxgTaXubU99MigygTHQ-bjeY_1Zmi9EK4vkNA1ak",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_congratulations-to-professor-adam-kucharski-activity-7534186048281608192-uuIQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7534186048281608192",
+    "shareUrn": "urn:li:share:7534186047191142400",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7534186047191142400",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7534186048281608192",
+      "likes": 26,
+      "comments": 9,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 23
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7533096246589308928",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_america-has-finally-caught-up-with-european-activity-7533096246589308928-0SFk",
+    "content": "America has finally caught up with European innovation. Hooray!\n\nIn one of my meetings in Bay Area, I saw something that surprised me.\n\nBottled water… with a tethered cap.\n\nAmerica is finally adopting European ingenuity and innovation, courtesy of Article 6 of Directive (EU) 2019/904 (Single-Use Plastics Directive). \n\nWhats next? I think Space X should get some inspiration from this and do something with those darn single use rockets.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796030103347,
+      "date": "2026-11-30T09:15:03.347Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFu3eNLpDe95g/image-shrink_1280/B56aIrvHv4IQAY-/0/1796030102703?e=1797955200&v=beta&t=zvhrnwjZCl9UKGRSro9nBYw45NTmYXZdOg6rydsLYV4",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_america-has-finally-caught-up-with-european-activity-7533096246589308928-0SFk?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7533096246589308928",
+    "shareUrn": "urn:li:share:7533096245662507008",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533096245662507008",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7533096246589308928",
+      "likes": 7,
+      "comments": 10,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536724327266865169",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_you-can-sequence-the-entire-genome-of-a-cancer-activity-7536724327266865169-pJji",
+    "content": "You can sequence the entire genome of a cancer cell and still miss some of the physical forces driving its behaviour.\n\nI particularly enjoyed Mechanome Bio's pitch at the AE Global Summit in London, Agata Nygayga and her team are building a Human Mechanome Atlas covering over 25 million cells across oncology and fibrosis, mapping a relatively underexplored dimension of human biology.\n\nThe sequence in which they're building the business is particularly interesting. They're generating proprietary biological data, experimentally validating new drug targets and building a foundation model around these discoveries, with commercial partnerships forming part of the strategy.\n\nWhen evaluating early-stage deep-tech businesses, I'm particularly interested in how scientific IP translates into a sustainable commercial advantage.\n\nIn Mechanome Bio's case, the opportunity lies in generating biological insights that pharmaceutical companies may struggle to access through conventional research methods.\n\nIf those insights reveal viable new drug targets, the team could be creating an entirely new source of commercial value within an established industry.\n\nThat's the kind of deep-tech proposition I'd like to see more of. Science with a clearly identifiable route to commercialisation.\n\nThanks to clare maguire and Thinking About Thinking for giving research-led biotech founders a platform to connect with investors.",
+    "contentAttributes": [
+      {
+        "start": 142,
+        "length": 13,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/104879187/",
+        "textLink": null,
+        "company": {
+          "id": "104879187",
+          "name": "Mechanome Bio",
+          "linkedinUrl": "https://www.linkedin.com/company/104879187/"
+        }
+      },
+      {
+        "start": 199,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAYsKKoBZnyDGE33XGpPfssAGjaXYk1uB4I",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAYsKKoBZnyDGE33XGpPfssAGjaXYk1uB4I",
+          "firstName": "Agata",
+          "lastName": "Nyga",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAYsKKoBZnyDGE33XGpPfssAGjaXYk1uB4I",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1297,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1315,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796895105187,
+      "date": "2026-12-10T09:31:45.187Z",
+      "postedAgoShort": "5d",
+      "postedAgoText": "5 days ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D10AQHL5crV0rnNRA/image-shrink_1280/B4DaJfS1c8J4Ac-/0/1796895103393?e=1797955200&v=beta&t=UoZ4GxBfLgNIG0yH_U1cgsL9cSmu7gv4oq_zM4j6zTE",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_you-can-sequence-the-entire-genome-of-a-cancer-activity-7536724327266865169-pJji?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536724327266865169",
+    "shareUrn": "urn:li:share:7536724326092259328",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536724326092259328",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536724327266865169",
+      "likes": 7,
+      "comments": 2,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7531013881033375744",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_the-question-i-always-like-to-ask-deep-tech-activity-7531013881033375744-OfeQ",
+    "content": "The question I always like to ask deep-tech founders is:\nWho is your first paying customer?\n\nI've sat across from founders coming out of Imperial, Oxford and Cambridge with extraordinary science and world-class teams. More often than I'd like, that question doesn't have a clear answer yet. The longer it stays unanswered, the weaker their position becomes when a well-resourced overseas partner shows up.\n\nThe UK has never lacked great research. It has always struggled to commercialise it.\n\nThis week, I'm at the AE Global Summit at Friends House in London. Ruairidh Battleday, James Whittington and clare maguire at Thinking About Thinking have brought researchers, founders and investors together for 3 days to discuss how scientific research can be turned into successful businesses.\n\nLooking forward to the sessions with Mandeep Singh and Scott Sage on what it actually takes to build in the UK.\n\nCome and say hello if you're there.",
+    "contentAttributes": [
+      {
+        "start": 560,
+        "length": 18,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA3bN9gBliWi_QDtkrk4OinPUFFhiM3-Uec",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA3bN9gBliWi_QDtkrk4OinPUFFhiM3-Uec",
+          "firstName": "Ruairidh",
+          "lastName": "Battleday",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA3bN9gBliWi_QDtkrk4OinPUFFhiM3-Uec",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 580,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+          "firstName": "James",
+          "lastName": "Whittington",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABTZ4ZIB6lYydndFWlpPhq8NhnH16zKyrSQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 602,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 827,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAE9DT8BoG21dkOWmjBTPHlr3AKPRItIEXs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAE9DT8BoG21dkOWmjBTPHlr3AKPRItIEXs",
+          "firstName": "Mandeep",
+          "lastName": "Singh",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAE9DT8BoG21dkOWmjBTPHlr3AKPRItIEXs",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 845,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABgl80B_-cEfEYHyqp1m2Ikd0LLZTR-8vE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABgl80B_-cEfEYHyqp1m2Ikd0LLZTR-8vE",
+          "firstName": "Scott",
+          "lastName": "Sage",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABgl80B_-cEfEYHyqp1m2Ikd0LLZTR-8vE",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795533628710,
+      "date": "2026-11-24T15:20:28.710Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQHARO9U3hXaiQ/image-shrink_1280/B56aIOJNscJsAY-/0/1795533626610?e=1797955200&v=beta&t=Z_mV1Iw2jvFqfZDcZ08VBQ2uEkoOcHPUlSW0XZiumdc",
+        "width": 1280,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_the-question-i-always-like-to-ask-deep-tech-activity-7531013881033375744-OfeQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7531013881033375744",
+    "shareUrn": "urn:li:share:7531013879192137728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7531013879192137728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7531013881033375744",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7532009076432650240",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_would-you-give-a-new-hire-the-company-card-activity-7532009076432650240-Pehh",
+    "content": "Would you give a new hire the company card on their first day?\n\nI met this one at TechCrunch Disrupt. Bow tie, three conference lanyards, better dressed than most of the humans on the show floor. All the credentials, none of the judgement yet.\n\nGiving an AI agent the same access as the person who set it up is roughly the same thing, minus the bow tie.\n\nMost of the conversation about agents is about capability: what they can execute, decide and coordinate. Far less goes into authority, which is what they should be allowed to do without a person involved. Those are two very different things.\n\nCompanies already solved this for people. A new employee doesn't get unlimited spending power. Authority is granted by role, capped by limits, checked by approvals and recorded so it can be audited. Agents need the same structure, and it's very easy to skip when an agent just inherits its owner's logins.\n\nThe difference between a mistake and a disaster is usually whether it can be undone. A wrong answer in a chat window gets corrected. An unauthorised payment, a leaked file or a cancelled order that triggers a supplier penalty doesn't.\n\nSo I'd match an agent's authority to how reversible its actions are.\n\n- Actions that are easy to undo, like drafting, searching and summarising, can run freely.\n- Actions with a cost, like purchases, refunds and commitments to customers, need limits and a threshold above which a person approves.\n- Actions that can't be reversed need a named human owner every time.\n\nAnd everything an agent does should leave a record someone can check later.\n\nFor founders building agents, this isn't just risk management. It's how you get through procurement. A serious enterprise buyer will want to know what your agent is allowed to do, who is accountable when it's wrong, and how they can see what it did.\n\nThe most valuable agents won’t be the most autonomous. They’ll be the ones companies trust with real responsibility.\n\nThis one dressed for the job. Still waiting on the access card.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795770901783,
+      "date": "2026-11-27T09:15:01.783Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFPkgNMrBZCGg/image-shrink_1280/B56aIcSVstG4AU-/0/1795770899775?e=1797955200&v=beta&t=iQAydt2WsGazMhTYrvkkUpNmeLV6nOtsF-sluLn4BiU",
+        "width": 1096,
+        "height": 1630
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_would-you-give-a-new-hire-the-company-card-activity-7532009076432650240-Pehh?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7532009076432650240",
+    "shareUrn": "urn:li:share:7532009075610640384",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7532009075610640384",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7532009076432650240",
+      "likes": 7,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7529120643661955072",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_most-ai-agent-demos-are-curated-one-team-activity-7529120643661955072-htSk",
+    "content": "Most AI agent demos are curated. One team builds every agent and sets the rules, so of course it works.\n\nBut what happens when agents built by different teams, each with their own goals, share the same world?\n\nProf. Ramesh Raskar and the Project NANDA team at MIT are pushing this question beyond theory, exploring what it takes for independent AI agents to work together in the real world.\n\nFor me, it always comes back to trust: which agent is acting, what it’s allowed to do, and how a human steps in when it goes wrong.\n\nNext stop: Google in Mountain View, with Peter Danenberg (Google DeepMind) and the Gemini Meetup community.\n\nIn one afternoon you can:\n\n- get your agent to find another agent and complete a task\n- build a “watchtower” that lets a person see what agents are doing and step in\n- break something on purpose, then build the fix\n- walk into an early Roblox agent town and vote to change its rules\n\nFriday, 20th November | 3 to 7 PM PT\nBring your laptop and one small idea (preferably one that changes the world🚀)\n\nRegister here: https://luma.com/p9kh8qpb\n\nPeter Danenberg, Vedh Krishnan, Babak Hodjat, Rahul Todkar, Maria Gorskikh, Sharath Chandra, Ankit Kumar Nath",
+    "contentAttributes": [
+      {
+        "start": 216,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAW7s4BAOsX109nEYWdnQ-F77ibZElTGz4",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAW7s4BAOsX109nEYWdnQ-F77ibZElTGz4",
+          "firstName": "Ramesh",
+          "lastName": "Raskar",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAW7s4BAOsX109nEYWdnQ-F77ibZElTGz4",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1049,
+        "length": 25,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://luma.com/p9kh8qpb"
+      },
+      {
+        "start": 1076,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAEewmQBhqM-oOkYZXVTdLZhAoNhWjnJO7k",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAEewmQBhqM-oOkYZXVTdLZhAoNhWjnJO7k",
+          "firstName": "Peter",
+          "lastName": "Danenberg",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAEewmQBhqM-oOkYZXVTdLZhAoNhWjnJO7k",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1093,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAF2NvjQBewgMICqpc4BPGgRCNWHFmbabex8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAF2NvjQBewgMICqpc4BPGgRCNWHFmbabex8",
+          "firstName": "Vedh",
+          "lastName": "Krishnan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAF2NvjQBewgMICqpc4BPGgRCNWHFmbabex8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1108,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAACJkUB71w6mcCjzRXl1GaYrNbO7N5Yfpo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAACJkUB71w6mcCjzRXl1GaYrNbO7N5Yfpo",
+          "firstName": "Babak",
+          "lastName": "Hodjat",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAACJkUB71w6mcCjzRXl1GaYrNbO7N5Yfpo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1122,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABrujQBrKB3hU9feMS8wH0gXFPU8UKHn_o",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABrujQBrKB3hU9feMS8wH0gXFPU8UKHn_o",
+          "firstName": "Rahul",
+          "lastName": "Todkar",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABrujQBrKB3hU9feMS8wH0gXFPU8UKHn_o",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1136,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADNNqhsBV4bDhO9gF64JEjYv3NSuQEa4Dhc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADNNqhsBV4bDhO9gF64JEjYv3NSuQEa4Dhc",
+          "firstName": "Maria",
+          "lastName": "Gorskikh",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADNNqhsBV4bDhO9gF64JEjYv3NSuQEa4Dhc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1152,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAGvNoQB1d0M4hCC41HV9vJlk-iI2Ud1EN0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAGvNoQB1d0M4hCC41HV9vJlk-iI2Ud1EN0",
+          "firstName": "Sharath",
+          "lastName": "Chandra",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAGvNoQB1d0M4hCC41HV9vJlk-iI2Ud1EN0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1169,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACS7o_cBSFd8VHx72O3uOqt9em0U5irDgFs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACS7o_cBSFd8VHx72O3uOqt9em0U5irDgFs",
+          "firstName": "Ankit",
+          "lastName": "Kumar Nath",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACS7o_cBSFd8VHx72O3uOqt9em0U5irDgFs",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795082245746,
+      "date": "2026-11-19T09:57:25.746Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFlP2dn6__wlQ/image-shrink_1280/B56aHzPUxrKUAc-/0/1795082243547?e=1797955200&v=beta&t=qaem5KrQ5ZR976Ym3t5Uu-p9fsRNxAw-Nati2eMYVmE",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_most-ai-agent-demos-are-curated-one-team-activity-7529120643661955072-htSk?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7529120643661955072",
+    "shareUrn": "urn:li:share:7529120642747785216",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7529120642747785216",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7529120643661955072",
+      "likes": 11,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7528740052605227008",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_a-deep-tech-company-can-secure-over-600m-activity-7528740052605227008-wDqC",
+    "content": "A deep-tech company can secure over $600M in contracts yet sell for less than half that. \n\nAstrobotic, a Carnegie Mellon spin-out founded in 2007, is a prime example. It secured more than $600M from NASA and the US Department of Defense but was acquired by Voyager Technologies for up to $300M in July 2026, structured as follows:\n\n• $162M paid at closing  \n• $9M in assumed debt  \n• $129M contingent on future milestones  \n\nAfter nearly two decades of complex tech development and significant contract wins, 43% of its acquisition value relied on future performance.\n\nThis doesn't indicate failure; Astrobotic’s CEO called it the fastest way to scale the business. However, it emphasizes an important distinction: winning contracts vs. building enterprise value are different disciplines.\n\nThe $600M reflects total contract awards, not profit or guaranteed revenue. Buyers invest based on perceived future economics, not just past contracts.\n\nRecent PitchBook aerospace and defense data reveals more insights:\n\nIn Q2 2026: \n- Deal count rose 111%, from 53 to 112.\n- Total deal value fell by 58%, from $15.3B to $6.5B.\n- Defense deal values doubled to $2.4B.\n\nInterestingly, outside defense, transaction values dropped about 71%. \n\nOn exits over the last year:\n- Deals increased from 253 to 399.\n- Exits remained steady at around 86.\n- Strategic acquisitions decreased from 43 to just 26.\n- Buyouts rose from 41 to50.\n\nExit values hit $26.8B in H1 of '26 alone, already exceeding all of '25's totals ($17.7B). Money moves through this sector but liquidity routes are changing; financial buyers now dominate exits while strategic ones decline, a crucial shift for companies with long commercialisation timelines.\n\nFounders often focus intensely on technical milestones and funding rounds but should also consider who will own their business down the line: A strategic buyer seeking capabilities? A financial buyer after cash flows? Or an industry player able to scale technology?\n\nEach type assesses businesses differently and requires distinct strategies far ahead of any acquisition talks.\n\nMany deep-tech founders spend years determining who might buy their tech but neglect figuring out who will eventually purchase their company, a conversation worth having much earlier!",
+    "contentAttributes": [
+      {
+        "start": 91,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/229023/",
+        "textLink": null,
+        "company": {
+          "id": "229023",
+          "name": "Astrobotic",
+          "linkedinUrl": "https://www.linkedin.com/company/229023/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1794991505767,
+      "date": "2026-11-18T08:45:05.767Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFIxRSSPsKuUw/image-shrink_1280/B56aHt1LbaIsAc-/0/1794991503484?e=1797955200&v=beta&t=CcXCH2p_Oh4td2AiNc3cnLmIiXupykLU58c4nBUujJ4",
+        "width": 1074,
+        "height": 1430
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_a-deep-tech-company-can-secure-over-600m-activity-7528740052605227008-wDqC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7528740052605227008",
+    "shareUrn": "urn:li:share:7528740050889711616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7528740050889711616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7528740052605227008",
+      "likes": 10,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7531644303518113793",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_someone-on-linkedin-asked-whether-google-activity-7531644303518113793-9n-D",
+    "content": "Someone on LinkedIn asked whether Google was accepting new clients or fully booked for the quarter.\n\nI didn't respond.\n\nHe followed up offering to help Google to scale - within 48 business hours\n\nNow I'm genuinely tempted to take the call and ask how hounding works!\n\nJust to hear his growth strategy for Google.\n\nI have a feeling it'll start with:\n\n\"First, we need to get Google's name out there. Perhaps some SEO?\"",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795683933143,
+      "date": "2026-11-26T09:05:33.143Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFaoG2bNi39Qg/image-shrink_800/B56aIXGlJjHgAk-/0/1795683930992?e=1797955200&v=beta&t=LGQBUajcbJvtCpr79GRUkf07Ogv1PDVDMqP62SWSPk0",
+        "width": 589,
+        "height": 844
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_someone-on-linkedin-asked-whether-google-activity-7531644303518113793-9n-D?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7531644303518113793",
+    "shareUrn": "urn:li:share:7531644302482124800",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7531644302482124800",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7531644303518113793",
+      "likes": 25,
+      "comments": 7,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 8
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7530563571672305667",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_googlecloudvibecafe-sippromptcreate-vibecoding-activity-7530563571672305667-7Zj2",
+    "content": "Five minutes.\n\nThat’s how long Google Cloud says it takes to turn an idea into a working app, built with Gemini, over a coffee.\n\nOn 24 and 25 November, Google Cloud is taking over Grind Shoreditch for Vibe Café. You walk in with an idea, type it out like you’d explain it to a friend, and watch it turn into something that runs. You don’t need to register or have any coding background.\n\nWhat stands out to me is the shift underneath it. For years, the gap between having an idea and testing it was a developer, a budget and a few weeks. When that gap shrinks to the length of a coffee break, the bottleneck moves. It’s no longer who can build. It’s who can describe the problem clearly enough to build the right thing.\n\nThat’s a very different skill, and most teams haven’t started hiring for it yet.\n\nIf you’re a founder sitting on an idea you haven’t tested because “we’d need an engineer first”, this is a free way to find out whether it holds up.\n\n📍 Grind Shoreditch, 213 Old St, London EC1V 9NR\n🗓️ 24 and 25 November, 07:30 to 19:00\n\nIf you could build one app before your coffee goes cold, what would it be?\n\nAlex Rutter, Clíona Jordan, Ally Clegg, Google Cloud, Grind\n\n#GoogleCloudVibeCafe #SipPromptCreate #VibeCoding #Gemini #LondonPopUp",
+    "contentAttributes": [
+      {
+        "start": 1116,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAACCwtQBs_59q0Hlrj-mCwgPolqZ9_7ZFKE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAACCwtQBs_59q0Hlrj-mCwgPolqZ9_7ZFKE",
+          "firstName": "Alex",
+          "lastName": "Rutter",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAACCwtQBs_59q0Hlrj-mCwgPolqZ9_7ZFKE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1129,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAC96KYcBWy6qbDeA2oLVrBBN8i52B-3eNx0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAC96KYcBWy6qbDeA2oLVrBBN8i52B-3eNx0",
+          "firstName": "Clíona",
+          "lastName": "Jordan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAC96KYcBWy6qbDeA2oLVrBBN8i52B-3eNx0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1144,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAxSxhEB4xHlX9_2Ukgn4PorumOeYKA4pdw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAxSxhEB4xHlX9_2Ukgn4PorumOeYKA4pdw",
+          "firstName": "Ally",
+          "lastName": "Clegg",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAxSxhEB4xHlX9_2Ukgn4PorumOeYKA4pdw",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1170,
+        "length": 5,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2897597/",
+        "textLink": null,
+        "company": {
+          "id": "2897597",
+          "name": "Grind",
+          "linkedinUrl": "https://www.linkedin.com/company/2897597/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795426266592,
+      "date": "2026-11-23T09:31:06.592Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQEmrKAcBiKF6A/image-shrink_1280/B56aIHvqPuHwAY-/0/1795426264390?e=1797955200&v=beta&t=T6KU6EbWbgsUDciWEpRkKEVG6NpJpZaNva_i6pdrAPw",
+        "width": 1280,
+        "height": 426
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_googlecloudvibecafe-sippromptcreate-vibecoding-activity-7530563571672305667-7Zj2?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7530563571672305667",
+    "shareUrn": "urn:li:share:7530563570569355264",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7530563570569355264",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7530563571672305667",
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7529479674926927872",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_a16z-has-backed-a-company-offering-warehouse-activity-7529479674926927872--Y8G",
+    "content": "a16z has backed a company offering warehouse robots for $14 an hour.\n\nAlphabet's CapitalG and Emergence Capital have backed another that turns existing excavators into autonomous machines.\n\nBetween them, Tutor Intelligence and Bedrock Robotics have raised $675 million in these funding rounds.\n\nTwo very different businesses, but the economics are worth comparing.\n\nJosh Gruenstein's Tutor Intelligence raised $75 million to expand its warehouse robots. Customers pay $14-18 per robot-hour for palletising work, while Tutor provides the equipment, maintenance and software.\n\nAt 40 billable hours a week, that works out to approximately $29,000-$37,000 in annual usage revenue per robot.\n\nUseful revenue, but Tutor still has to recover the cost of manufacturing and deploying each machine, while providing remote human assistance when the AI needs help.\n\nThe interesting part is how those costs change as autonomy improves.\n\na16z reports that nearly a third of customers receiving Tutor robots over a 12-month period were existing customers installing more. That's encouraging evidence of repeat demand.\n\nBoris Sofman's Bedrock Robotics has raised $600 million at a $4.1 billion valuation.\n\nIts systems are already working on commercial construction projects, including a 1.2-million-cubic-yard earthworks project with Zachry Construction.\n\nFor contractors, the commercial appeal is getting more productive hours from machinery they already own, without investing in entirely new equipment.\n\nThe risks are different for each business.\n\nTutor needs enough paid robot-hours to recover its investment in each machine. Bedrock needs to demonstrate that productivity gains justify the cost of autonomy across different contractors, machines and sites.\n\nIn diligence, I'd be interested in the margins after deployment, maintenance and support, and how those margins change with scale.\n\nThe question is how much capital will be required to deliver profitable growth.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795167845470,
+      "date": "2026-11-20T09:44:05.470Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQGIRuvN-L-oqg/image-shrink_1280/B56aH4V3CWIwAY-/0/1795167842806?e=1797955200&v=beta&t=L_alRMybevnWX8ZXESpy81qvUZOH8AUMBfezaBBcarA",
+        "width": 1280,
+        "height": 853
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_a16z-has-backed-a-company-offering-warehouse-activity-7529479674926927872--Y8G?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7529479674926927872",
+    "shareUrn": "urn:li:share:7529479671810375681",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7529479671810375681",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7529479674926927872",
+      "likes": 3,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7534549079159209984",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-was-at-the-ae-global-summit-in-london-last-activity-7534549079159209984-6_hy",
+    "content": "I was at the AE Global Summit in London last week and caught Maximilian Hofer pitching Parsewise.\n\nIn a room full of big AI demos, theirs stood out because they're solving a real headache in commercial insurance: trust. Their agent, Navi, checks policies and claims, and links every single finding straight back to the exact page it came from.\n\nFrom my time in capital markets, one thing is obvious. In high-stakes work, an unverified answer is useless. If an underwriter or risk manager can't trace a number back to the source page in seconds, they end up redoing the whole check manually anyway.\n\nThat's why showing the source matters far more than raw model power. When we judge AI for finance or insurance, overall accuracy scores only tell half the story. What actually matters is how fast a person can verify the work.\n\nMaximilian and the team are building exactly what this space needs, something that holds up under real scrutiny.\n\nIf an AI is 95% accurate, yet you still have to read 100% of the pages to catch the 5% it missed, are you actually saving time?\n\nThanks to clare maguire and Thinking About Thinking for showcasing founders tackling real challenges in enterprise AI.",
+    "contentAttributes": [
+      {
+        "start": 61,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABCdt1QBrviRSs2FZG2l2Iu_ad_M3MgMXxM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABCdt1QBrviRSs2FZG2l2Iu_ad_M3MgMXxM",
+          "firstName": "Maximilian",
+          "lastName": "Hofer",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABCdt1QBrviRSs2FZG2l2Iu_ad_M3MgMXxM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 87,
+        "length": 9,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/106113709/",
+        "textLink": null,
+        "company": {
+          "id": "106113709",
+          "name": "Parsewise",
+          "linkedinUrl": "https://www.linkedin.com/company/106113709/"
+        }
+      },
+      {
+        "start": 1079,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1097,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796376485624,
+      "date": "2026-12-04T09:28:05.624Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQHZwfvZzA3wsQ/image-shrink_1280/B56aJAYdTKJQAY-/0/1796376483442?e=1797955200&v=beta&t=V-vWB4ym6TgSi6dmnmUxPtIvv3XYWA-K-NF79LRBs9U",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-was-at-the-ae-global-summit-in-london-last-activity-7534549079159209984-6_hy?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7534549079159209984",
+    "shareUrn": "urn:li:share:7534549078119006208",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7534549078119006208",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7534549079159209984",
+      "likes": 16,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536361148368031744",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_seeing-what-the-record-doesnt-say-caught-activity-7536361148368031744-PEE1",
+    "content": "\"Seeing what the record doesn't say\"\nCaught Dr Bernard P.H. Cho pitching Med Arcade on Day 3 of the AE Global Summit at Friends House.\n\nWatching their pitch highlighted the real reason so many B2B AI pilots stall before rollout: there is a mismatch between who gets the upside and who holds the liability.\n\nMost AI tools promise speed while leaving the human buyer 100% legally or professionally liable if the model gets something wrong. In high-stakes fields, no rational buyer trades a small speed boost for unbounded risk.\n\nMed Arcade flipped that dynamic. Instead of pitching an AI that makes clinical calls, which increases a doctor's liability, they built one that reduces it by catching the omissions buried across 20 years of fragmented records before a 10-minute consultation starts.\n\nIf you're selling AI into conservative industries, that's the shift that unlocks adoption: stop asking buyers to take on new risk to use your software, and start using AI to insure them against the risks they already carry.\n\nPerhaps we should be measuring enterprise AI's ROI in risks avoided, not just hours saved?\n\nThanks to clare maguire and Thinking About Thinking for putting together such an interesting startup showcase.",
+    "contentAttributes": [
+      {
+        "start": 44,
+        "length": 19,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACErGigBOeNU0SQqgBB6ifWANDWwdCvirdg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACErGigBOeNU0SQqgBB6ifWANDWwdCvirdg",
+          "firstName": "Dr",
+          "lastName": "Bernard P.H. Cho",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACErGigBOeNU0SQqgBB6ifWANDWwdCvirdg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 73,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/105391221/",
+        "textLink": null,
+        "company": {
+          "id": "105391221",
+          "name": "Med Arcade",
+          "linkedinUrl": "https://www.linkedin.com/company/105391221/"
+        }
+      },
+      {
+        "start": 1121,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1139,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796808516590,
+      "date": "2026-12-09T09:28:36.590Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFrEz8gnA2HYg/image-shrink_1280/B56aJaIhesGoAY-/0/1796808513999?e=1797955200&v=beta&t=NRwFR4QQOoHYjHl9tXxUO4gcJ3f9s7HDA0pDliMT-I0",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_seeing-what-the-record-doesnt-say-caught-activity-7536361148368031744-PEE1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536361148368031744",
+    "shareUrn": "urn:li:share:7536361145205469184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536361145205469184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7536361148368031744",
+      "likes": 20,
+      "comments": 3,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7533459618191093760",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_georgiatech-gtalumni-wecandothat-activity-7533459618191093760-NSE1",
+    "content": "What's the good word?\n\nEvery Georgia Tech grad knows the answer. Last Thursday, a small group of us gave it 4,000 miles from Tech Tower.\n\nI may have left Georgia Tech years ago, but I'm still very much a Yellow Jacket. Thanksgiving week, campus emptied and the dining halls closed, so those of us too far to fly home threw our own Friends-giving. Last Thursday, the table was BrewDog Paddington.\n\nGeorgia Tech shaped how I think and tackle difficult problems. But staying connected shouldn't have to wait until my next trip to Atlanta.\n\nThat's why I value our Georgia Tech alumni community in London. We don't need to have shared a classroom to have a reason to pull up a chair.\n\nThank you to Jerome Gilleron for adding London to his Georgia Tech alumni tour between Chicago and Dubai and organising the evening. The invitation encouraged Tech Tower sweaters and \"Feliz Bobby Dodd\" festive creations.\n\nNobody could mistake which alumni group was getting together!\n\nAkanksha Jhunjhunwala, Aurelien Cottet, Bruno Khan, Dennis Zubov, Grace Williams, Hardik Sangwan, Larry Tao, ACA, CFA and Supriya Mundra, it was great to spend the evening with you.\n\nFor me, these gatherings keep Georgia Institute of Technology part of my life now, rather than just somewhere I studied.\n\nTo everyone who joined our London celebration, I hope you had a wonderful evening and a fantastic Thanksgiving.\n\nAnd to all our American alumni and friends across Europe and beyond, Happy Thanksgiving!\n\nWhat's the good word? Still the Ramblin' Wreck. Always the Ramblin' Wreck.\n\nGo Jackets! 🐝\n\n#GeorgiaTech #GTAlumni #WeCanDoThat",
+    "contentAttributes": [
+      {
+        "start": 693,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA3UM74BdZe0ML9itfFA-0Cw9YWpukA5Qtw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA3UM74BdZe0ML9itfFA-0Cw9YWpukA5Qtw",
+          "firstName": "Jerome",
+          "lastName": "Gilleron",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA3UM74BdZe0ML9itfFA-0Cw9YWpukA5Qtw",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 965,
+        "length": 21,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACT4R6oBMg-XmhKscQ-z9sIhkV9oRFBtWz8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACT4R6oBMg-XmhKscQ-z9sIhkV9oRFBtWz8",
+          "firstName": "Akanksha",
+          "lastName": "Jhunjhunwala",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACT4R6oBMg-XmhKscQ-z9sIhkV9oRFBtWz8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 988,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABSvXwBTt7iLoP_ljtBcAqk_C5DmMPrdRM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABSvXwBTt7iLoP_ljtBcAqk_C5DmMPrdRM",
+          "firstName": "Aurelien",
+          "lastName": "Cottet",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABSvXwBTt7iLoP_ljtBcAqk_C5DmMPrdRM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1005,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAdQfkBkgCGFrtxg1XeYQOEEdnPnbcM9Fg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAdQfkBkgCGFrtxg1XeYQOEEdnPnbcM9Fg",
+          "firstName": "Bruno",
+          "lastName": "Khan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAdQfkBkgCGFrtxg1XeYQOEEdnPnbcM9Fg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1017,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADCRV8MBzkWuZm1IRp8CLH5GlU9iw5fRMkk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADCRV8MBzkWuZm1IRp8CLH5GlU9iw5fRMkk",
+          "firstName": "Dennis",
+          "lastName": "Zubov",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADCRV8MBzkWuZm1IRp8CLH5GlU9iw5fRMkk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1031,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABntY_EBuIwUcA4hy90pLL86RlJG_L2fsn4",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABntY_EBuIwUcA4hy90pLL86RlJG_L2fsn4",
+          "firstName": "Grace",
+          "lastName": "Williams",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABntY_EBuIwUcA4hy90pLL86RlJG_L2fsn4",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1047,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB0Kc1cB4F3zChalbl_b4gaAlRl1hmlCRTI",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB0Kc1cB4F3zChalbl_b4gaAlRl1hmlCRTI",
+          "firstName": "Hardik",
+          "lastName": "Sangwan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAB0Kc1cB4F3zChalbl_b4gaAlRl1hmlCRTI",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1063,
+        "length": 19,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAYm3qQBp294aGdqfoChT_e3Fe18LNSXqCk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAYm3qQBp294aGdqfoChT_e3Fe18LNSXqCk",
+          "firstName": "Larry",
+          "lastName": "Tao, ACA, CFA",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAYm3qQBp294aGdqfoChT_e3Fe18LNSXqCk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1087,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABXnDUBBargBmTZ94bLrEUw5b4jGOCAGrQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABXnDUBBargBmTZ94bLrEUw5b4jGOCAGrQ",
+          "firstName": "Supriya",
+          "lastName": "Mundra",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABXnDUBBargBmTZ94bLrEUw5b4jGOCAGrQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1178,
+        "length": 31,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/3558/",
+        "textLink": null,
+        "company": {
+          "id": "3558",
+          "name": "Georgia Institute of Technology",
+          "linkedinUrl": "https://www.linkedin.com/company/3558/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796116737888,
+      "date": "2026-12-01T09:18:57.888Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQFpMvFyA2Es8Q/image-shrink_800/B56aIw5ms0G0Ak-/0/1796116737170?e=1797955200&v=beta&t=hTPGRcd3T1yP-osonqTv3liFLhFVxKa0G_zEEEhs6xI",
+        "width": 800,
+        "height": 637
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_georgiatech-gtalumni-wecandothat-activity-7533459618191093760-NSE1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7533459618191093760",
+    "shareUrn": "urn:li:share:7533459617146658816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533459617146658816",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7533459618191093760",
+      "likes": 23,
+      "comments": 7,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        },
+        {
+          "type": "EMPATHY",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7530926458999832576",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-think-free-is-the-most-expensive-price-activity-7530926458999832576-JgWT",
+    "content": "I think free is the most expensive price in tech.\n\nDailyLook proved it by losing around 40% of its customers on purpose.\n\n10,000 people had signed up for its styling boxes. The team had already been cut from 100 to 30, and there were roughly three months of cash left. Then it introduced a $40 styling fee. Around 40% of customers walked. The ones who stayed paid, and kept the business alive.\n\nThe interesting part is why free survived so long in the first place. Free feels safe on both sides. The company gets growth it can show, and the customer gets something for nothing. Nobody is forced to make a decision, which is exactly the problem.\n\nMyth: free users prove demand.\nReality: free users prove curiosity. Demand is what's left when you ask people to pay.\n\nMyth: a free pilot with a big company is a foot in the door.\nReality: often it's a door held open with nobody walking through.\n\nThe enterprise version is the free pilot, and I see it most in companies built on research. A big name agreeing to test your technology feels like validation, and it is validation of the technology. It isn't validation of a business, because the people running the pilot often have no budget or authority to buy.\n\nMeanwhile the costs pile up quietly. Engineers spend months integrating with one customer's systems. Investors see a logo and assume pipeline. The team optimises for a buyer who was never going to buy.\n\nCharging, even a modest amount, forces three answers early: who owns the budget, how much of a priority this is, and what has to happen for it to become a contract. If nobody can answer those, you've learned something valuable cheaply.\n\nFree still has a place. A short, tightly scoped trial with agreed conversion criteria can be the right call. What fails is free with no end date and no decision attached.\n\nFree doesn't remove the cost. It just sends the bill later.\n\nIf you've been on the buying side, what usually killed a pilot before it became a contract?",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1795512785673,
+      "date": "2026-11-24T09:33:05.673Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQEnkf2EqrW0XQ/image-shrink_1280/B56aIM5s9PKoAY-/0/1795512783068?e=1797955200&v=beta&t=27dlXkt2Zi2X2tgA1EnC6MqK4jpt6E7yVuaTXiDaal8",
+        "width": 1074,
+        "height": 1430
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-think-free-is-the-most-expensive-price-activity-7530926458999832576-JgWT?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7530926458999832576",
+    "shareUrn": "urn:li:share:7530926455904456704",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7530926455904456704",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7530926458999832576",
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535994603536150528",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_would-you-announce-a-surprise-performance-activity-7535994603536150528-tw0u",
+    "content": "Would you announce a surprise performance review in advance? Apparently, that's how we're testing AI agents.\n\nMario Giulianelli and Gabriele Sarti presented ParallX at the AE Global Summit in London. They're building tools to examine an AI agent's internal beliefs, goals and plans, rather than judging it solely by its final output.\n\nTheir work raises an interesting problem: frontier models are beginning to show signs of \"evaluation awareness\". An agent may recognise when it's being tested, while its internal plans remain largely invisible to the evaluator.\n\nIf an agent knows it's being tested, how can we trust its benchmark scores without knowing whether that knowledge influenced its behaviour?\n\nConsider an agent completing 20 consecutive steps in a demonstration. We see the outcome, but not necessarily what the agent understood about the evaluation environment.\n\nHere's something I'm adding to how I evaluate AI companies: Who designed the benchmark? What did the agent know about the test? And would its performance hold up under independent evaluation?\n\nBut there's a trade-off. Independent evaluations require resources that early-stage companies may not have.\n\nGreat to see clare maguire and Thinking About Thinking making space for these important conversations around AI. \n\nShould we expect this level of scrutiny at the seed stage, or is that setting the bar too high too soon?",
+    "contentAttributes": [
+      {
+        "start": 110,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAtYriIBpy3E-KPWCYwDBYf7m0evNuVXHac",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAtYriIBpy3E-KPWCYwDBYf7m0evNuVXHac",
+          "firstName": "Mario",
+          "lastName": "Giulianelli",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAtYriIBpy3E-KPWCYwDBYf7m0evNuVXHac",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 132,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABvpbLoBfWW8ANxjlLuRSIw96lecb2Uzs_I",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABvpbLoBfWW8ANxjlLuRSIw96lecb2Uzs_I",
+          "firstName": "Gabriele",
+          "lastName": "Sarti",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABvpbLoBfWW8ANxjlLuRSIw96lecb2Uzs_I",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1191,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1209,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1796721125492,
+      "date": "2026-12-08T09:12:05.492Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D10AQE3ioAHka0SlA/image-shrink_1280/B4DaJU7JzwHIAY-/0/1796721123071?e=1797955200&v=beta&t=QnHUWPQVRxDl_njh-Qj4wYmyeOFaivLkzPsVvVeUCBY",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_would-you-announce-a-surprise-performance-activity-7535994603536150528-tw0u?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7535994603536150528",
+    "shareUrn": "urn:li:share:7535994600344346624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7535994600344346624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535994603536150528",
+      "likes": 26,
+      "comments": 7,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 22
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538166666178879488",
+    "linkedinUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-always-enjoy-hearing-from-founders-before-activity-7538166666178879488-xDF4",
+    "content": "I always enjoy hearing from founders before their ideas become industry talking points.\n\nI attended the startup competition at the AE Global Summit in London, where six finalists selected from around 100 applicants presented their work.\n\nCongratulations to all six teams: Mechanome Bio, Mater-AI, Parallax, Wholesum, Med Arcade, and Parsewise.\n\nOne of the best parts of watching these competitions is getting an early read on where technology is actually heading. The problems founders choose to spend their time on today tend to become the industries everyone is talking about a few years from now.\n\nIt was interesting seeing early teams given main-stage time in front of working scientists, researchers, and operators rather than being tucked away in a side room. I would love to see that become the norm across scientific conferences in the UK.\n\nThanks to Rupert Elston and Alexandre Béliard for hosting the competition, and to clare maguire and Thinking About Thinking for making early-stage entrepreneurship an integral part of a scientific conference.\n\nWishing all six teams plenty of momentum from here. Looking forward to seeing where they are in a couple of years.",
+    "contentAttributes": [
+      {
+        "start": 272,
+        "length": 13,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/104879187/",
+        "textLink": null,
+        "company": {
+          "id": "104879187",
+          "name": "Mechanome Bio",
+          "linkedinUrl": "https://www.linkedin.com/company/104879187/"
+        }
+      },
+      {
+        "start": 287,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/100118430/",
+        "textLink": null,
+        "company": {
+          "id": "100118430",
+          "name": "Mater-AI",
+          "linkedinUrl": "https://www.linkedin.com/company/100118430/"
+        }
+      },
+      {
+        "start": 307,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/106476421/",
+        "textLink": null,
+        "company": {
+          "id": "106476421",
+          "name": "Wholesum",
+          "linkedinUrl": "https://www.linkedin.com/company/106476421/"
+        }
+      },
+      {
+        "start": 317,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/105391221/",
+        "textLink": null,
+        "company": {
+          "id": "105391221",
+          "name": "Med Arcade",
+          "linkedinUrl": "https://www.linkedin.com/company/105391221/"
+        }
+      },
+      {
+        "start": 333,
+        "length": 9,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/106113709/",
+        "textLink": null,
+        "company": {
+          "id": "106113709",
+          "name": "Parsewise",
+          "linkedinUrl": "https://www.linkedin.com/company/106113709/"
+        }
+      },
+      {
+        "start": 859,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABwed90BtM0r8pmn3-Syh-DJpOxO_JzVbvk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABwed90BtM0r8pmn3-Syh-DJpOxO_JzVbvk",
+          "firstName": "Rupert",
+          "lastName": "Elston",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABwed90BtM0r8pmn3-Syh-DJpOxO_JzVbvk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 877,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADV1IBUBdsouqZGLKTbdd3j-DnxotEX23FE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADV1IBUBdsouqZGLKTbdd3j-DnxotEX23FE",
+          "firstName": "Alexandre",
+          "lastName": "Béliard",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADV1IBUBdsouqZGLKTbdd3j-DnxotEX23FE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 931,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "firstName": "clare",
+          "lastName": "maguire",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAEPtlLQBlhW9-WOfB49Q6bYf6k3KURpl7AE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 949,
+        "length": 23,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99246992/",
+        "textLink": null,
+        "company": {
+          "id": "99246992",
+          "name": "Thinking About Thinking",
+          "linkedinUrl": "https://www.linkedin.com/company/99246992/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "universalName": null,
+      "publicIdentifier": "gaurav-chawla",
+      "type": "profile",
+      "name": "Gaurav Chawla",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-chawla?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk",
+      "info": "Taking Scientific Ideas to Exit → Early-stage DeepTech and FinTech Operator and Investor. CEO. Exited Founder. Executor.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQEYwPIJBiDacQ/profile-displayphoto-crop_800_800/B4DZmqO2zrIEAM-/0/1759497646172?e=1798675200&v=beta&t=6ubTch4EdHmt4IiurtokiNS8EokpmmspNVxYWRUqOlo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "41888367",
+      "profileId": "ACoAAAJ_Km8Blp5ZUg6EeS_qtjapJ6Et98g7mMk"
+    },
+    "postedAt": {
+      "timestamp": 1797238985581,
+      "date": "2026-12-14T09:03:05.581Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQF5axt6b3J2IA/image-shrink_1280/B56aJzyoleJgAY-/0/1797238983623?e=1797955200&v=beta&t=si3riDachSxnt_CH7N6ra6snPy3Zvmsuih4eH_yhaGI",
+        "width": 1280,
+        "height": 960
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/gaurav-chawla_i-always-enjoy-hearing-from-founders-before-activity-7538166666178879488-xDF4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538166666178879488",
+    "shareUrn": "urn:li:share:7538166665423826945",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538166665423826945",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538166666178879488",
+      "likes": 14,
+      "comments": 7,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/gaurav-chawla",
+      "sessionId": "c75eb87a-1a5c-4d7d-aaf8-50139d39d034"
+    }
+  }
+]

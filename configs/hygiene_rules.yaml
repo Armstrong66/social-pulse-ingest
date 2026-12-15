@@ -1,0 +1,11 @@
+min_chars: 60
+maturity_hours: 48
+
+job_spam_patterns:
+  - '\b(we are hiring|we''re hiring|apply now|job opening|hiring for a|dm me your resume)\b'
+
+relevant_content_patterns:
+  - '\b(strategy|ai|gtm|go-to-market|go to market)\b'
+
+domain_patterns:
+  - '\b(gtm|go-to-market|go to market|b2b|marketing|growth|revops|revenue|demand gen|product marketing|sales|ai|agentic|llm|automation|saas)\b'

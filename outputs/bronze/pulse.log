@@ -1,0 +1,61 @@
+2026-12-15T12:08:56Z | INFO    | pulse_ingest | Bootstrap config: from_v1=outputs\stage2_enrich_and_rank.json | lists=configs\seed_sources.yaml | db=C:\Users\DELL\Downloads\PROJECTS\serpAPI-scrape\outputs\bronze\v2_state.sqlite
+2026-12-15T12:08:56Z | INFO    | pulse_ingest | Loaded 23 rows from V1 source: outputs\stage2_enrich_and_rank.json
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:henryhund (Henry Hund)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:gaurav-chawla (Gaurav Chawla)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: company:ai-for-strategy (AI for Strategy)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: company:llr-partners (LLR Partners)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:danielalvarez1994 (Daniel Alvarez)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:lipus (Rado Lipuš)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:jackcaragol (Jack Caragol)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:sales-development-leader (Rich Belson)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:carolhowley (Carol Howley)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:-sarthakgupta- (Sarthak Gupta)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:bensroom (Ben Walker)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:erensuner (Eren Suner)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:alper-yurder (Alper Yurder)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:sunilneurgaonkar (Sunil Neurgaonkar)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:jtylerphillips (Tyler Phillips)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:will-sullivan98 (Will Sullivan)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:prajawal-gurung (Prajawal Gurung)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:jaiyash-anmol (Jaiyash Anmol Ratn)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:williamstevens1000 (Will Stevens)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:eric-hirth (Eric Hirth)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:sazidmahmud11 (Sazid Mahmud)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: in:ashish-namdeo-eddytools (Ashish Kr. Namdeo)
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [v1]: company:ninepeaks (Nine Peaks Media)
+2026-12-15T12:08:56Z | INFO    | pulse_ingest | Loaded 6 curated entities from YAML: configs\seed_sources.yaml
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:clay-hq
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:gong-io
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:hubspot
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:6sense
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:langchain
+2026-12-15T12:08:56Z | DEBUG   | pulse_ingest | SEED INSERT [yaml]: company:anthropicresearch
+2026-12-15T12:08:56Z | INFO    | pulse_ingest | AUDIT [bootstrap | bootstrap_20261215T120856Z] fetched=29 inserted=29 updated=0 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T15:17:40Z | INFO    | pulse_ingest | Benchmark config: providers=['datamagnet', 'rapidapi', 'apify'] | sample=5 | max_posts=20
+2026-12-15T15:18:03Z | INFO    | pulse_ingest | AUDIT [benchmark:datamagnet | benchmark_20261215T151740Z_datamagnet] fetched=0 inserted=0 updated=0 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T15:18:15Z | WARNING | pulse_ingest | DROP [provider_error]: in:henryhund: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fhenryhund&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T15:19:15Z | WARNING | pulse_ingest | DROP [provider_error]: in:gaurav-chawla: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fgaurav-chawla&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T15:20:13Z | WARNING | pulse_ingest | DROP [provider_error]: company:ai-for-strategy: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-company-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fcompany%2Fai-for-strategy%2Fposts&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T15:20:54Z | WARNING | pulse_ingest | DROP [provider_error]: company:llr-partners: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-company-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fcompany%2Fllr-partners%2Fposts&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T15:21:31Z | WARNING | pulse_ingest | DROP [provider_error]: in:danielalvarez1994: Client error '403 Forbidden' for url 'https://fresh-linkedin-profile-data.p.rapidapi.com/get-profile-posts?linkedin_url=https%3A%2F%2Flinkedin.com%2Fin%2Fdanielalvarez1994&type=posts'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-15T15:21:31Z | INFO    | pulse_ingest | AUDIT [benchmark:rapidapi | benchmark_20261215T151740Z_rapidapi] fetched=0 inserted=0 updated=0 unchanged=0 skipped={} dropped={'provider_error': 5} anomalies=0
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7536130915878612993): Snowflake (2026-12-08T18:13:44.887000+00:00) vs API (2026-12-09T06:16:40.197000+00:00) drift=12.05h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7538255033608376320): Snowflake (2026-12-14T14:54:14.018000+00:00) vs API (2026-12-14T19:01:34.737000+00:00) drift=4.12h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7537173298049269760): Snowflake (2026-12-11T15:15:48.163000+00:00) vs API (2026-12-11T19:16:33.610000+00:00) drift=4.01h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7536440953826344960): Snowflake (2026-12-09T14:45:43.694000+00:00) vs API (2026-12-10T02:46:40.980000+00:00) drift=12.02h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7534996770133782528): Snowflake (2026-12-05T15:07:03.470000+00:00) vs API (2026-12-06T03:16:38.049000+00:00) drift=12.16h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7536788242080108544): Snowflake (2026-12-10T13:45:43.666000+00:00) vs API (2026-12-10T21:46:40.633000+00:00) drift=8.02h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7535350015884668928): Snowflake (2026-12-06T14:30:43.820000+00:00) vs API (2026-12-07T02:31:36.619000+00:00) drift=12.01h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7537973567347425280): Snowflake (2026-12-13T20:15:47.232000+00:00) vs API (2026-12-14T00:16:33.799000+00:00) drift=4.01h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7537512768850022400): Snowflake (2026-12-12T13:44:44.309000+00:00) vs API (2026-12-12T17:46:37.301000+00:00) drift=4.03h
+2026-12-15T15:21:41Z | WARNING | pulse_ingest | ANOMALY [timestamp_drift] (7535765910146641920): Snowflake (2026-12-07T18:03:20.739000+00:00) vs API (2026-12-08T06:16:36.347000+00:00) drift=12.22h
+2026-12-15T15:22:14Z | INFO    | pulse_ingest | AUDIT [benchmark:apify | benchmark_20261215T151740Z_apify] fetched=100 inserted=86 updated=14 unchanged=0 skipped={} dropped={} anomalies=10
+2026-12-15T17:05:46Z | INFO    | pulse_ingest | Bootstrap config: from_v1=outputs\stage2_enrich_and_rank.json | lists=configs\seed_sources.yaml | db=C:\Users\DELL\Downloads\PROJECTS\serpAPI-scrape\outputs\bronze\v2_state.sqlite
+2026-12-15T17:05:46Z | INFO    | pulse_ingest | Loaded 23 rows from V1 source: outputs\stage2_enrich_and_rank.json
+2026-12-15T17:05:46Z | INFO    | pulse_ingest | Loaded 14 curated entities from YAML: configs\seed_sources.yaml
+2026-12-15T17:05:46Z | INFO    | pulse_ingest | AUDIT [bootstrap | bootstrap_20261215T170546Z] fetched=37 inserted=8 updated=29 unchanged=0 skipped={} dropped={} anomalies=0

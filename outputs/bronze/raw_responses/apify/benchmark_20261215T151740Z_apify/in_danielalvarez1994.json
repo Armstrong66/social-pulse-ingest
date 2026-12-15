@@ -1,0 +1,2375 @@
+[
+  {
+    "type": "post",
+    "id": "7529675744512503809",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_last-night-jobrightai-hosted-ae-after-hours-activity-7529675744512503809-tHER",
+    "content": "This was such a fun event, connecting with AEs to learn more about them and for them to learn more about Fireworks. 🎆",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1795214592102,
+      "date": "2026-11-20T22:43:12.102Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7529628476073775105",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_last-night-jobrightai-hosted-ae-after-hours-activity-7529675744512503809-tHER?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7529675744512503809",
+    "shareUrn": "urn:li:ugcPost:7529675743736291328",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529675743736291328",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7529628476073775105",
+      "linkedinUrl": "https://www.linkedin.com/posts/activity-7529628476073775105-js8o",
+      "content": "Last night, Jobright.ai hosted AE After Hours at Merkado with Encord, Fireworks AI, Ivo, and Simple AI. 30 AEs, plus the sales leaders and GTM recruiters from each team.\n\nThis was our first time doing something smaller and more senior. Most of our events so far have been for engineers, so it was a different room for me. \n\nI spent most of the night just listening to people talk about their careers and what selling AI actually looks like day to day, and I came away with a lot I didn’t know.\n\nWe’re going to keep doing this. More formats, different rooms, for founders, recruiters, and candidates. If you want in on the next one, keep an eye here.\n\nThank you to everyone who came out last night. Jona L., Mike Bullard, Sophia O., Grace Goodley, Daniel Alvarez, Mary Crownhart, and Liesel Koehler it was great having you in the room!",
+      "contentAttributes": [
+        {
+          "start": 12,
+          "length": 11,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/91390405/",
+          "textLink": null,
+          "company": {
+            "id": "91390405",
+            "name": "Jobright.ai",
+            "linkedinUrl": "https://www.linkedin.com/company/91390405/"
+          }
+        },
+        {
+          "start": 62,
+          "length": 6,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/69557125/",
+          "textLink": null,
+          "company": {
+            "id": "69557125",
+            "name": "Encord",
+            "linkedinUrl": "https://www.linkedin.com/company/69557125/"
+          }
+        },
+        {
+          "start": 70,
+          "length": 12,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/91174981/",
+          "textLink": null,
+          "company": {
+            "id": "91174981",
+            "name": "Fireworks AI",
+            "linkedinUrl": "https://www.linkedin.com/company/91174981/"
+          }
+        },
+        {
+          "start": 84,
+          "length": 3,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/73064123/",
+          "textLink": null,
+          "company": {
+            "id": "73064123",
+            "name": "Ivo",
+            "linkedinUrl": "https://www.linkedin.com/company/73064123/"
+          }
+        },
+        {
+          "start": 93,
+          "length": 9,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/104147570/",
+          "textLink": null,
+          "company": {
+            "id": "104147570",
+            "name": "Simple AI",
+            "linkedinUrl": "https://www.linkedin.com/company/104147570/"
+          }
+        },
+        {
+          "start": 698,
+          "length": 7,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAB8bLkMBbglZywZcOy7-3C9bbFr5XGb8zhE",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAB8bLkMBbglZywZcOy7-3C9bbFr5XGb8zhE",
+            "firstName": "Jona",
+            "lastName": "L.",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAB8bLkMBbglZywZcOy7-3C9bbFr5XGb8zhE",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 707,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAcOkiwB8Gf-eOr2Wu8lxiIZ-WRvqIBSmf8",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAcOkiwB8Gf-eOr2Wu8lxiIZ-WRvqIBSmf8",
+            "firstName": "Mike",
+            "lastName": "Bullard",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAcOkiwB8Gf-eOr2Wu8lxiIZ-WRvqIBSmf8",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 721,
+          "length": 9,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAE-mmsABBhytkBk5S7NILdkNyJetLkTI7XI",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAE-mmsABBhytkBk5S7NILdkNyJetLkTI7XI",
+            "firstName": "Sophia",
+            "lastName": "O.",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAE-mmsABBhytkBk5S7NILdkNyJetLkTI7XI",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 732,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAACXQBE4ByX-LGi_dYC8d1jdkdbrlhzbZerw",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAACXQBE4ByX-LGi_dYC8d1jdkdbrlhzbZerw",
+            "firstName": "Grace",
+            "lastName": "Goodley",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAACXQBE4ByX-LGi_dYC8d1jdkdbrlhzbZerw",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 747,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+            "firstName": "Daniel",
+            "lastName": "Alvarez",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 763,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABGqHx4BjV54T_0q3Cb7ujjVCj-Dsera5Cg",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABGqHx4BjV54T_0q3Cb7ujjVCj-Dsera5Cg",
+            "firstName": "Mary",
+            "lastName": "Crownhart",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABGqHx4BjV54T_0q3Cb7ujjVCj-Dsera5Cg",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 783,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAACUoS8AB3te7kVYzqZL1o3wocH8jH_4b9_A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAACUoS8AB3te7kVYzqZL1o3wocH8jH_4b9_A",
+            "firstName": "Liesel",
+            "lastName": "Koehler",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAACUoS8AB3te7kVYzqZL1o3wocH8jH_4b9_A",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAADzkV9QB3cR2Dz4wbFbweSiC3LQ5kZ8e0TI",
+        "universalName": null,
+        "publicIdentifier": "jenny-zhou-",
+        "type": "profile",
+        "name": "Jenny Zhou",
+        "linkedinUrl": "https://www.linkedin.com/in/jenny-zhou-?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADzkV9QB3cR2Dz4wbFbweSiC3LQ5kZ8e0TI",
+        "info": "Head of Growth @Jobright.ai",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQGyb6mll5Kbig/profile-displayphoto-crop_800_800/B56aBFChWjIsAI-/0/1787864685058?e=1798675200&v=beta&t=orcqN2bRiHzu-99vAXSKi-DtJVGdYhQUa-Fc7wuG_lc",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "1021597652",
+        "profileId": "ACoAADzkV9QB3cR2Dz4wbFbweSiC3LQ5kZ8e0TI"
+      },
+      "postedAt": {
+        "timestamp": 1795203322428,
+        "date": "2026-11-20T19:35:22.428Z",
+        "postedAgoShort": "3w",
+        "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQHbS_YLhhghvQ/feedshare-image-high-res/B56aH6dMXmGgAQ-/0/1795203320618?e=1798675200&v=beta&t=2raF9oAfI7EGOtaRQCz8IVqnuqCsnG7_ZJKHCf9x8XU",
+          "width": 2048,
+          "height": 1361
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQHXwATvn5evVg/feedshare-image-high-res/B56aH6dMjbJEAU-/0/1795203320971?e=1798675200&v=beta&t=9FSAzJ2TspeUM2YIj1BODGrCyjlUpXKtbOYhpZGLDyM",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQEbQU0TZm1cXA/feedshare-image-high-res/B56aH6dMeQK8AU-/0/1795203320473?e=1798675200&v=beta&t=ZWuv2k4i9RTfD0HsqaucZs-zZ-2s-WnBLPanKcM_GQs",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQFjYJ5bnt6L6Q/feedshare-image-high-res/B56aH6dMR.K8AY-/0/1795203320081?e=1798675200&v=beta&t=M7mJz1lzSzjr1x3c15jxuKle0Zs0eNXm2TAaeF-z-mE",
+          "width": 1681,
+          "height": 1536
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQGmpb90GkpXSA/feedshare-image-high-res/B56aH6dMLJH0AQ-/0/1795203319398?e=1798675200&v=beta&t=WpZQ-TJcGpCnjK_H6r8b4xg30DTI0L50GJKtxYoN4l4",
+          "width": 2048,
+          "height": 1366
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/activity-7529628476073775105-js8o?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7529628476073775105",
+      "shareUrn": "urn:li:ugcPost:7529628474588839936",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529628474588839936",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7529628474588839936",
+        "likes": 31,
+        "comments": 7,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 25
+          },
+          {
+            "type": "PRAISE",
+            "count": 5
+          },
+          {
+            "type": "EMPATHY",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7529675743736291328",
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7513281129391693824",
+    "linkedinUrl": "https://www.linkedin.com/posts/forbes-magazine_a-new-breed-of-startups-is-emerging-to-help-activity-7513255353262813184-Kc4J",
+    "content": "A new breed of startups is emerging to help businesses use AI smarter and cheaper, shifting towards open Chinese models and giving the likes of OpenAI and Anthropic a run for their billions.\nRead more: https://lnkd.in/gCiFsHSS\n📸: Cody Pickens for Forbes and Getty Images",
+    "contentAttributes": [
+      {
+        "start": 202,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gCiFsHSS"
+      }
+    ],
+    "author": {
+      "id": "5597",
+      "universalName": "forbes-magazine",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Forbes",
+      "linkedinUrl": "https://www.linkedin.com/company/forbes-magazine/posts",
+      "info": "18,205,192 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQF67bPz45hiLw/company-logo_400_400/company-logo_400_400/0/1696813943410/forbes_magazine_logo?e=1798675200&v=beta&t=3gh3EDMySaB9M-dRkKuNcVkdYdHn_dncGIUc17wiPTA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "5597",
+      "companyId": "5597"
+    },
+    "postedAt": {
+      "timestamp": 1791305811260,
+      "date": "2026-10-06T16:56:51.260Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQGgpzK4JJJozA/image-shrink_1280/B56aERx7QOH8Ac-/0/1791299663154?e=1797955200&v=beta&t=hjiD3TnE2GvBxQD2DoYWfHg_VK-soqZO_qYSDJUHhvw",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "Daniel Alvarez",
+      "publicIdentifier": "danielalvarez1994",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "repostedAt": {
+      "timestamp": 1791305811260,
+      "date": "2026-10-06T16:56:51.260Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/forbes-magazine_a-new-breed-of-startups-is-emerging-to-help-activity-7513255353262813184-Kc4J?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7513281129391693824?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7513281129391693824%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=LGFqJ2YMXYq7gJGklzUewA%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "text": "Daniel Alvarez reposted this"
+    },
+    "entityId": "7513281129391693824",
+    "shareUrn": "urn:li:share:7513255352256290816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7513255352256290816",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7513255353262813184",
+      "likes": 443,
+      "comments": 13,
+      "shares": 43,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 381
+        },
+        {
+          "type": "PRAISE",
+          "count": 30
+        },
+        {
+          "type": "EMPATHY",
+          "count": 20
+        },
+        {
+          "type": "INTEREST",
+          "count": 9
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488990480848846848",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7488990480848846848-zjwe",
+    "content": "Manifesting this for myself and for all those who are looking! August will be a great one! \n#OpenToWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1785514469349,
+      "date": "2026-07-31T16:14:29.349Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG0Om-8RrO9tg/feedshare-shrink_1280/B56Z.49KItKYAM-/0/1785514468126?e=1798675200&v=beta&t=A55Ng2j0gougEvNVLMCI17f38zrUEuQDJqYfmVLri_0",
+        "width": 1260,
+        "height": 1021
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7488990480848846848-zjwe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488990480848846848",
+    "shareUrn": "urn:li:share:7488990479884234752",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488990479884234752",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7488990480848846848",
+      "likes": 16,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7516191392138797056",
+    "linkedinUrl": "https://www.linkedin.com/posts/julianna-ziliotto_sdr-manager-activity-7516191174521708545-mWiW",
+    "content": "I joined Fireworks AI because I believe the future of AI is specialized intelligence, built on open models that every company can make its own.\n\nOne month in, it’s been amazing! I'm learning, building, and most importantly, having fun!\n\nNow I’m hiring an SDR Manager to help build our North American SDR team - located in SF or NYC🔥 You’ll help shape how sales development works here, from the playbooks to the people. \n\nAbout the role:\n→ Lead, coach, and grow a team of SDRs, and help them become future AEs\n→ Stand up programs that scale\n→ Build creative AI workflows that make every rep sharper and faster\n→ Partner closely with our AEs, Marketing, and RevOps to turn strong demand into pipeline\n\nIf that sounds like you (or someone you know) DM me or tag them below. Come join us! \n\nhttps://lnkd.in/gMqayhgU  \n\n#Hiring #SalesDevelopment #SDR #AI #OpenSource #sanfrancisco #newyork",
+    "contentAttributes": [
+      {
+        "start": 9,
+        "length": 12,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/91174981/",
+        "textLink": null,
+        "company": {
+          "id": "91174981",
+          "name": "Fireworks AI",
+          "linkedinUrl": "https://www.linkedin.com/company/91174981/"
+        }
+      },
+      {
+        "start": 787,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gMqayhgU"
+      }
+    ],
+    "author": {
+      "id": "ACoAABnJDDoBinG3WAS0PN7yJm5zjE7scV2lM0Y",
+      "universalName": null,
+      "publicIdentifier": "julianna-ziliotto",
+      "type": "profile",
+      "name": "Julianna Ziliotto",
+      "linkedinUrl": "https://www.linkedin.com/in/julianna-ziliotto?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABnJDDoBinG3WAS0PN7yJm5zjE7scV2lM0Y",
+      "info": "GTM Leadership at Fireworks",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQH_rKSRUciMJw/profile-displayphoto-crop_800_800/B56aAQ2AaEIcAI-/0/1786988988730?e=1798675200&v=beta&t=qVE3agpbuOsc2fW193-8rEhMjYskUt-EMJSCa8lh1IY",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "432606266",
+      "profileId": "ACoAABnJDDoBinG3WAS0PN7yJm5zjE7scV2lM0Y"
+    },
+    "postedAt": {
+      "timestamp": 1791999671969,
+      "date": "2026-10-14T17:41:11.969Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "SDR Manager",
+      "subtitle": "jobs.ashbyhq.com",
+      "link": "https://jobs.ashbyhq.com/fireworks/4974022d-f61a-4a70-802e-a1610c3e54f0",
+      "linkLabel": "Open article: SDR Manager by jobs.ashbyhq.com",
+      "description": null,
+      "image": null
+    },
+    "repostedBy": {
+      "name": "Daniel Alvarez",
+      "publicIdentifier": "danielalvarez1994",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "repostedAt": {
+      "timestamp": 1791999671969,
+      "date": "2026-10-14T17:41:11.969Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/julianna-ziliotto_sdr-manager-activity-7516191174521708545-mWiW?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7516191392138797056?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7516191392138797056%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=MlUrhSO4q9jDyWfszeGbLw%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "text": "Daniel Alvarez reposted this"
+    },
+    "entityId": "7516191392138797056",
+    "shareUrn": "urn:li:share:7516191173724606464",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7516191173724606464",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7516191174521708545",
+      "likes": 140,
+      "comments": 6,
+      "shares": 8,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 112
+        },
+        {
+          "type": "PRAISE",
+          "count": 15
+        },
+        {
+          "type": "EMPATHY",
+          "count": 8
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 4
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7518792279680016384",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-fireworks-ai-activity-7518792279680016384-fDTN",
+    "content": "Two roles I want to highlight here. We’re hiring AEs in both SF and NYC. More AEs means more leadership, so I’m excited to share that we’re also hiring Sales Managers in both locations. Please feel free to reach out to me or one of my colleagues.\nMai Nguyen Robert Reardon Sean Kelley Reed Putnam Diana Feroz\n#Hiring #Fireworks #AI #Sales #AINative\n\nSales Manager: https://lnkd.in/gscbZ-e2\nAE Role: https://lnkd.in/gn6YgAdq",
+    "contentAttributes": [
+      {
+        "start": 247,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+          "firstName": "Mai",
+          "lastName": "Nguyen",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 258,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAE2fD0B12Em3m1wQTgeT528qMhTncyy-vo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAE2fD0B12Em3m1wQTgeT528qMhTncyy-vo",
+          "firstName": "Robert",
+          "lastName": "Reardon",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAE2fD0B12Em3m1wQTgeT528qMhTncyy-vo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 273,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+          "firstName": "Sean",
+          "lastName": "Kelley",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 285,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+          "firstName": "Reed",
+          "lastName": "Putnam",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 297,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABZfpwgBNYIz6nLWfl30f6d_Y-CexLiPS54",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABZfpwgBNYIz6nLWfl30f6d_Y-CexLiPS54",
+          "firstName": "Diana",
+          "lastName": "Feroz",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABZfpwgBNYIz6nLWfl30f6d_Y-CexLiPS54",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 365,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gscbZ-e2"
+      },
+      {
+        "start": 399,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gn6YgAdq"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1792619771881,
+      "date": "2026-10-21T21:56:11.881Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEVUGIGf4Yzdg/feedshare-image-high-res/B56aFgdvDrHcAU-/0/1792619770390?e=1798675200&v=beta&t=5KOICrnvh7zeSowf8n1vpQRByvzoU6Clbq2_GT8T7BM",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-fireworks-ai-activity-7518792279680016384-fDTN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7518792279680016384",
+    "shareUrn": "urn:li:share:7518792278224687104",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7518792278224687104",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7518792279680016384",
+      "likes": 13,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7516202028583505920",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_httpslnkdingb9fdhs-excited-to-see-activity-7516202028583505920-K99w",
+    "content": "https://lnkd.in/gB9Fd_HS\n\nExcited to see Fireworks AI voted as a top 50 startup!\n\nWe are hiring!\nhttps://lnkd.in/g_4u2KbT",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gB9Fd_HS"
+      },
+      {
+        "start": 41,
+        "length": 12,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/91174981/",
+        "textLink": null,
+        "company": {
+          "id": "91174981",
+          "name": "Fireworks AI",
+          "linkedinUrl": "https://www.linkedin.com/company/91174981/"
+        }
+      },
+      {
+        "start": 97,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g_4u2KbT"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1792002207895,
+      "date": "2026-10-14T18:23:27.895Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "LinkedIn Top Startups 2026: The 50 U.S. companies on the rise",
+      "subtitle": "LinkedIn News",
+      "link": "https://www.linkedin.com/pulse/linkedin-top-startups-2026-50-us-companies-rise-linkedin-news-pzfoe?trackingId=dVNyAFHk2GqnPZvKTpDJfA%3D%3D",
+      "linkLabel": "Open article: LinkedIn Top Startups 2026: The 50 U.S. companies on the rise by LinkedIn News • 21 min read",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_httpslnkdingb9fdhs-excited-to-see-activity-7516202028583505920-K99w?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7516202028583505920",
+    "shareUrn": "urn:li:ugcPost:7516202028029603841",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516202028029603841",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7516202028029603841",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7529339486787538945",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_fireworks-accountexecutive-enterprise-activity-7529339486787538945-h3SP",
+    "content": "I asked AI to generate the entire Northeast in one photo, and the result came back historic, cozy and full of character. I’m so excited to share that I’m hiring for two new roles in the East Coast!\n#Fireworks #AccountExecutive #Enterprise #Northeast #Hiring #GTM #Sales\n\nEnterprise AE (NYC)-  https://lnkd.in/gQ-hN9_P\n\nEnterprise AE (NE)- https://lnkd.in/gD_EAR3J",
+    "contentAttributes": [
+      {
+        "start": 293,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gQ-hN9_P"
+      },
+      {
+        "start": 339,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gD_EAR3J"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1795134422013,
+      "date": "2026-11-20T00:27:02.013Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEYoEl1pOSNUA/feedshare-image-high-res/B56aH2WXS9H0AQ-/0/1795134420500?e=1798675200&v=beta&t=bWHW6RCjz6UIaOFPvtsT-0cWjXA1OxxPn2P3PkN03iM",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_fireworks-accountexecutive-enterprise-activity-7529339486787538945-h3SP?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7529339486787538945",
+    "shareUrn": "urn:li:share:7529339485822570496",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7529339485822570496",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7529339486787538945",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486463665051901952",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hungry-coachable-opentowork-activity-7486463665051901952-UykY",
+    "content": "Some honesty about the job market right now.\n\nI keep making it to final rounds. And I keep coming in second to recruiters with more years and more variety of roles under their belt. On paper, picking the more experienced candidate is the safe call. I get it.\n\nBut here's my pitch to hiring teams: the less experienced candidate can be your high upside hire. I have more to prove, to the company and to myself. That's not a weakness. That's fuel.\n\nDon't just interview me because of the logo on my resume. Interview me because you want someone who's hungry, coachable, and has everything to prove.\n\nI'll outwork the resume gap every single time.\n\nRejection Challenge: 18/1000\n#Hungry #Coachable #OpenToWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1784912029517,
+      "date": "2026-07-24T16:53:49.517Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hungry-coachable-opentowork-activity-7486463665051901952-UykY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7486463665051901952",
+    "shareUrn": "urn:li:share:7486463664120680449",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7486463664120680449",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7486463665051901952",
+      "likes": 69,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 58
+        },
+        {
+          "type": "PRAISE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7510784297809649664",
+    "linkedinUrl": "https://www.linkedin.com/posts/fireworks-ai_fireworks-is-at-the-ai-conference-this-activity-7510783404527984640-b7Lq",
+    "content": "Fireworks is at The AI Conference!\n\nThis is one of the largest gatherings for agentic AI, frontier models, and applied enterprise AI, bringing together 5,500+ attendees and 150+ speakers across five tracks.\n\nHere's where to find us:\n- Visit us at Booth #245 in Shed A for live demos and conversations with our team.\n- Stop by the Fireworks Coffee Lounge in the Innovation Hub for a coffee and a chat throughout the event.\n- Catch Jetashree Ravi's breakout session on Day One diving into applied AI.\n- Hear from Rob Ferguson during the Day Two keynote as he shares Fireworks' perspective on where the industry is heading.\n\nWe can't wait to connect with builders, researchers, and AI leaders from across the industry. Come say hello!",
+    "contentAttributes": [
+      {
+        "start": 16,
+        "length": 17,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/16194128/",
+        "textLink": null,
+        "company": {
+          "id": "16194128",
+          "name": "The AI Conference",
+          "linkedinUrl": "https://www.linkedin.com/company/16194128/"
+        }
+      },
+      {
+        "start": 430,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB8IfBMBTAb29J7gOyzayPBFoqWXhaJ9yto",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB8IfBMBTAb29J7gOyzayPBFoqWXhaJ9yto",
+          "firstName": "Jetashree",
+          "lastName": "Ravi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAB8IfBMBTAb29J7gOyzayPBFoqWXhaJ9yto",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 511,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABI-5IBQHQ0IJvjPch_W2LVUNFLt2KKr3M",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABI-5IBQHQ0IJvjPch_W2LVUNFLt2KKr3M",
+          "firstName": "Rob",
+          "lastName": "Ferguson",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABI-5IBQHQ0IJvjPch_W2LVUNFLt2KKr3M",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "91174981",
+      "universalName": "fireworks-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Fireworks AI",
+      "linkedinUrl": "https://www.linkedin.com/company/fireworks-ai/posts",
+      "info": "79,374 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHe9pt2ofl_vA/company-logo_400_400/B56aFmmS7BKoAU-/0/1792722677698/fireworks_ai_logo?e=1798675200&v=beta&t=uoiauKj2XbJ_rkLfRgf3vko4V4ouXZZWFjpzVm2mGko",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "91174981",
+      "companyId": "91174981"
+    },
+    "postedAt": {
+      "timestamp": 1790710520222,
+      "date": "2026-09-29T19:35:20.222Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGETf7-s0-sYg/feedshare-image-high-res/B56aDuptGqJ4AU-/0/1790710305542?e=1798675200&v=beta&t=ASouBzcW6te_zI4J0STwHrCxfEmjDaD2R-yIJlwqAhs",
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "repostedBy": {
+      "name": "Daniel Alvarez",
+      "publicIdentifier": "danielalvarez1994",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "repostedAt": {
+      "timestamp": 1790710520222,
+      "date": "2026-09-29T19:35:20.222Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/fireworks-ai_fireworks-is-at-the-ai-conference-this-activity-7510783404527984640-b7Lq?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7510784297809649664?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7510784297809649664%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=%2F%2FANgsvyE4%2BO4oB0iSbJdw%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "text": "Daniel Alvarez reposted this"
+    },
+    "entityId": "7510784297809649664",
+    "shareUrn": "urn:li:share:7510783401201733632",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7510783401201733632",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7510783404527984640",
+      "likes": 51,
+      "comments": 2,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 50
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7503205986183090176",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_new-chapter-ive-joined-fireworks-ai-as-activity-7503205986183090176-T-Qd",
+    "content": "New chapter: I've joined Fireworks AI as a GTM Recruiter! 🔥\n\nA few reasons I'm fired up about this one:\n\n🚀 The growth is hard to believe. $1.5B Series D at a $17.5B valuation, over $1B in ARR (5x in a year), and 40 trillion tokens served every day.\n\n🧠 The bet makes sense to me. Fireworks helps companies build AI on their own data instead of just renting a general model. Cursor, Notion, Uber, and Shopify already run on it.\n\n🤝 The people sealed it. Everyone I met was sharp and kind, and that is exactly who I want to build with. Special shout out to Zoe Z. , Sean Kelley, Kat McCormick Sweeney, Shashank Verma, Mai Nguyen , and Lavinia(Xiaolei) Liu, SHRM-SCP  for making my interview process a fantastic one. Also, excited for your leadership and guidance Reed Putnam.\n\nGetting to recruit top GTM talent for one of the fastest growing companies in AI is a pretty great way to start a new chapter. We're hiring a lot across GTM, so if you're thinking about your next move, reach out.\n\nLet's build. 🔥",
+    "contentAttributes": [
+      {
+        "start": 553,
+        "length": 6,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABOVIisBoLlddU32WgWxRTvEDuV_Ub200mg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABOVIisBoLlddU32WgWxRTvEDuV_Ub200mg",
+          "firstName": "Zoe",
+          "lastName": "Z.",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABOVIisBoLlddU32WgWxRTvEDuV_Ub200mg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 562,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+          "firstName": "Sean",
+          "lastName": "Kelley",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAjDVyoBkvM6OeGmZCA2UyT6YanBwbZd_dk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 575,
+        "length": 21,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAbcy_8Bs8yZY-BVUM3dtr5eSQqWqQAbiWo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAbcy_8Bs8yZY-BVUM3dtr5eSQqWqQAbiWo",
+          "firstName": "Kat",
+          "lastName": "McCormick Sweeney",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAbcy_8Bs8yZY-BVUM3dtr5eSQqWqQAbiWo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 598,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABHu-YBdBrTofHLCqdQyT2I1MDcEehFq84",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABHu-YBdBrTofHLCqdQyT2I1MDcEehFq84",
+          "firstName": "Shashank",
+          "lastName": "Verma",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABHu-YBdBrTofHLCqdQyT2I1MDcEehFq84",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 614,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+          "firstName": "Mai",
+          "lastName": "Nguyen",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAadoqsBC2bUpeAxkmRypIeIcUDV4o2YSy8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 631,
+        "length": 30,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAmd-BMBt2V_H1y8s3rSkUHSpEsmAWB5_BY",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAmd-BMBt2V_H1y8s3rSkUHSpEsmAWB5_BY",
+          "firstName": "Lavinia(Xiaolei)",
+          "lastName": "Liu, SHRM-SCP",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAmd-BMBt2V_H1y8s3rSkUHSpEsmAWB5_BY",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 759,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+          "firstName": "Reed",
+          "lastName": "Putnam",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAS2_iUBTNwY9I5S6AGvSFRg9PjNvNTgNpY",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1788903709932,
+      "date": "2026-09-08T21:41:49.932Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHf114K9mDrZw/feedshare-image-high-res/B56aCC.FTTJAAU-/0/1788903708171?e=1798675200&v=beta&t=oL-kXPf8wxkUXGQwGY_yyZvQ18b0t5iaDQZQMkosZ2c",
+        "width": 2048,
+        "height": 1151
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_new-chapter-ive-joined-fireworks-ai-as-activity-7503205986183090176-T-Qd?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7503205986183090176",
+    "shareUrn": "urn:li:share:7503205983909781504",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7503205983909781504",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7503205986183090176",
+      "likes": 238,
+      "comments": 44,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 149
+        },
+        {
+          "type": "PRAISE",
+          "count": 76
+        },
+        {
+          "type": "EMPATHY",
+          "count": 13
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7524542521482584065",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-sales-activity-7524542521482584065-Z9Fb",
+    "content": "2 months at Fireworks. It feels like 2 years, in the best way. 🚀\nIn two days I officially hit the 2-month mark. On paper that’s not long. In startup time, it’s a lot.\n\nHere’s what those 8 weeks looked like:\n🔹 Scaling our BDR team (my bread and butter)\n🔹 Being trusted to hire AEs and first-line leaders\n🔹 Building AI agents in Juicebox to give our hiring managers leverage\n🔹 Learning new skills, working through real challenges, and growing because of it\n\nWhat stands out most is how much trust and ownership I’ve been given this early. That only happens on a team that moves fast and believes in its people.\n\nI’m excited for the next 2 months, and the 2 after that, and so on.\n\nNow, the important part: I’m hiring GTM leaders who are ready to hop aboard this rocketship.\n\nIf you want to build, scale, and win in one of the fastest-moving spaces in AI, let’s talk. DM me or drop a comment below. 👇\n\nReady to join? 🚀 \n\n#Hiring #GTM #Sales #Startups #AI #FireworksAI",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1793990736361,
+      "date": "2026-11-06T18:45:36.361Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFT3H3VshYnfA/feedshare-shrink_1280/B56aGyLjLXGUAI-/0/1793990735431?e=1798675200&v=beta&t=rebSnH5pXE3Tqswub5k-Ss_NCjklm3cBdIE85ACuq_k",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-sales-activity-7524542521482584065-Z9Fb?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7524542521482584065",
+    "shareUrn": "urn:li:share:7524542519280422912",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7524542519280422912",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7524542521482584065",
+      "likes": 84,
+      "comments": 9,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 54
+        },
+        {
+          "type": "PRAISE",
+          "count": 16
+        },
+        {
+          "type": "EMPATHY",
+          "count": 14
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7490500237401223168",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_motivated-gtmrecruiter-opentowork-activity-7490500237401223168-JtZ3",
+    "content": "This week has been heavy, and it's only Tuesday. Rejections keep coming in, and there have been moments I wanted to just step away from the computer.\nThen someone sent me a message that pushed me right back to the drawing board, to figure out what to change, add, or improve until an offer gets signed.\nGrateful for the support, and for people who show up like that.\n#Motivated #GTMRecruiter #OpenToWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1785874423361,
+      "date": "2026-08-04T20:13:43.361Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHb4tWMEsfntg/feedshare-shrink_1280/B56Z_OaRgYKEAQ-/0/1785874422012?e=1798675200&v=beta&t=9xU1oi97PBajG0MKqqnzLrpkKkcCzWzYwAe-orURimI",
+        "width": 1260,
+        "height": 761
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_motivated-gtmrecruiter-opentowork-activity-7490500237401223168-JtZ3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7490500237401223168",
+    "shareUrn": "urn:li:share:7490500236210216960",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7490500236210216960",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7490500237401223168",
+      "likes": 33,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 15
+        },
+        {
+          "type": "EMPATHY",
+          "count": 8
+        },
+        {
+          "type": "PRAISE",
+          "count": 8
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7487724834467000321",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_jobsearch-opentowork-vibecoding-activity-7487724834467000321-ABU4",
+    "content": "Job searching in 2026 is a full-time job. Tracking it shouldn't be.\nIf you're mass applying (we've all been there), you know the moment: you open a posting and think… wait, did I already apply here? 😅\n\nSo with a bit of vibe coding with Claude, I built a free web app that does the remembering for me:\n📋 Every job you've applied to, in one place\n🎤 Upcoming interviews with calendar reminders\n✉️ Need to follow up? One tap drafts the email for you with recruiter's name, role, and stage already filled in\n💡 Instant company insights — funding, growth, how they make money\n📊 Your real stats: applied, interviews, rejected, and yes… ghosted 👻\n🤖 Ask Claude to scan your inbox for new applications you applied to and import them with one CSV\nNo logins, no cost, and your data never leaves your device.\nI built it for my own search. I'm not expecting anyone to use this, but I'm also not one to gatekeep. Whether you're a Recruiter, Solutions Architect, or Financial Analyst, it personalizes to you.\n\nTry it here: applydtracker.netlify.app\n\nJust looking to make the job hunt a little easier, given the challenges so many of us are facing right now. If it helps even one person land their next role, it was worth building.\nHappy hunting. 🎯\n#JobSearch #OpenToWork #VibeCoding #Claude #JobHunt #CareerTools",
+    "contentAttributes": [
+      {
+        "start": 1006,
+        "length": 25,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://applydtracker.netlify.app"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1785212715737,
+      "date": "2026-07-28T04:25:15.737Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQF_ReGmkwRtNA/feedshare-image-high-res/B56Z.m.D9YG4AY-/0/1785212715090?e=1798675200&v=beta&t=XeybjYXmVZOF4Riq8h8CLRSXUkfQ6yr6oVsBJ_5be8o",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_jobsearch-opentowork-vibecoding-activity-7487724834467000321-ABU4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7487724834467000321",
+    "shareUrn": "urn:li:share:7487724833007366145",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7487724833007366145",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7487724834467000321",
+      "likes": 37,
+      "comments": 10,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 34
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7514379316785213440",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-ae-activity-7514379316785213440-ed6b",
+    "content": "I love me a good Friday hiring post. \nWe are hiring across the GTM team! \n\nClick below to take a look:\nhttps://lnkd.in/g_4u2KbT\n#Hiring #GTM #AE #BDR #Leadership #Fireworks",
+    "contentAttributes": [
+      {
+        "start": 103,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g_4u2KbT"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1791567639538,
+      "date": "2026-10-09T17:40:39.538Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEqEN21F_NX8g/feedshare-shrink_1280/B56aEhwLAlIEAM-/0/1791567638987?e=1798675200&v=beta&t=Su0GxPUZ4O11sudeKN70kCBDRJdgGD1uv8XZ3TyLixM",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-ae-activity-7514379316785213440-ed6b?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7514379316785213440",
+    "shareUrn": "urn:li:share:7514379315774496768",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7514379315774496768",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7514379316785213440",
+      "likes": 19,
+      "comments": 1,
+      "shares": 4,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7511902368238759936",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_gtm-recruiting-contract-to-hire-activity-7511902368238759936-EA4Z",
+    "content": "The Fireworks GTM team is scaling, and we need to as well! We are hiring more GTM Recruiters (contract-to-hire).\n\nhttps://lnkd.in/gKWVz9yQ\n\nIf Interested, please don't hesitate to reach out! \n#Hiring #GTM #Recruiting #Fireworks",
+    "contentAttributes": [
+      {
+        "start": 114,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gKWVz9yQ"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1790977088985,
+      "date": "2026-10-02T21:38:08.985Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "GTM Recruiting [Contract to hire]",
+      "subtitle": "jobs.ashbyhq.com",
+      "link": "https://jobs.ashbyhq.com/fireworks/ece226e2-2880-48a8-b51a-2ee2c039d3af",
+      "linkLabel": "Open article: GTM Recruiting [Contract to hire] by jobs.ashbyhq.com",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_gtm-recruiting-contract-to-hire-activity-7511902368238759936-EA4Z?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7511902368238759936",
+    "shareUrn": "urn:li:share:7511902367764803584",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7511902367764803584",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7511902368238759936",
+      "likes": 26,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 23
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7509327599890808834",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-ai-sales-activity-7509327599890808834-N6BK",
+    "content": "\"The reason for the post today, LinkedIn, is that something just came across my desk. And it's perhaps the best thing I've seen in the last six months.\n\nthe role is AI Native Account Executive at Fireworks AI.\n\nNow, this is not an early-stage bet. $1.5B Series D. $17.5B valuation. Revenue up 5x in a year. The market has spoken, and it is speaking loudly.\nWhich means you are not being asked to find product-market fit. You're being asked to keep up with it.\n\nYou'll be selling inference that actually ships to builders.\n\nYou will not be reading a script. You'll be running discovery with engineers about latency, throughput, and cost per token, and you'll be expected to hold your own.\n\nYou will not be waiting for a territory. You'll be building one.\n\nI'm not asking you to take my word for it. I'm asking you to take a look.\"\nDrop me a note if you are interested in learning more. Role listed down below 👇\n\nRole: https://lnkd.in/gn6YgAdq\n\n#Hiring #AI #Sales #FireworksAI #AccountExecutive",
+    "contentAttributes": [
+      {
+        "start": 917,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gn6YgAdq"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1790363216374,
+      "date": "2026-09-25T19:06:56.374Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGmz5Y9h7JVyQ/feedshare-image-high-res/B56aDZ9qIxIUAU-/0/1790363214718?e=1798675200&v=beta&t=XgqaBo3Mkvh_3dVNrgoyrIA_UjCRMsDAyIrqCDpYOhA",
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-ai-sales-activity-7509327599890808834-N6BK?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7509327599890808834",
+    "shareUrn": "urn:li:share:7509327596875063297",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7509327596875063297",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7509327599890808834",
+      "likes": 23,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        },
+        {
+          "type": "PRAISE",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506825880585883649",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-accountexecutive-activity-7506825880585883649-yKBC",
+    "content": "Just 2 weeks into my role at Fireworks and I am already FIRED...........UP 🔥  to hire for the GTM team.  We are hiring across the GTM team in San Francisco and New York! Feel free to apply down below:\n\nAccount Executive Roles:\n\nAI Native: https://lnkd.in/gyU47e4P\n\nStrategic Pursuits: https://lnkd.in/gBymvmPX\n\nEnterprise: https://lnkd.in/gcVuTXS9\n\nBusiness Development Representative:\n\nSF: https://lnkd.in/grDDXShv\n\nNYC:https://lnkd.in/gYiid9sB\n\n#Hiring #GTM #AccountExecutive #BDR #FireworksAI",
+    "contentAttributes": [
+      {
+        "start": 239,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gyU47e4P"
+      },
+      {
+        "start": 285,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gBymvmPX"
+      },
+      {
+        "start": 323,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gcVuTXS9"
+      },
+      {
+        "start": 391,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/grDDXShv"
+      },
+      {
+        "start": 421,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gYiid9sB"
+      }
+    ],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1789766760012,
+      "date": "2026-09-18T21:26:00.012Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFKJ3WgvYB20Q/feedshare-image-high-res/B56aC2aW4lJMAU-/0/1789766758259?e=1798675200&v=beta&t=lIoD-XWqyCiHfBCj-4D_SXnqlScruxGhsurYtUZ31Vw",
+        "width": 1148,
+        "height": 1371
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-gtm-accountexecutive-activity-7506825880585883649-yKBC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7506825880585883649",
+    "shareUrn": "urn:li:share:7506825879247851521",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506825879247851521",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7506825880585883649",
+      "likes": 116,
+      "comments": 6,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 74
+        },
+        {
+          "type": "PRAISE",
+          "count": 18
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 16
+        },
+        {
+          "type": "EMPATHY",
+          "count": 7
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7483227787785289729",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_gtmrecruiting-opentowork-activity-7483227787785289729-pPPZ",
+    "content": "Now that I’m back from a quick trip, I’m excited to share publicly that I’m officially looking for my next opportunity.\n\nI loved my time at Databricks. I got to help scale and grow teams within the BDR org, even back when I was a Recruiting Coordinator. I stayed creative, found new ways to attract talent, and made sure every candidate got a world class experience.\n\nI have so many people to thank for my time there. Too many to name, but they know exactly who they are. I’m leaving on the best note possible, and Databricks will forever have a place in my heart.\n\nMy mom has worked 6 days a week for as long as I can remember. Watching her taught me what it means to keep pushing, no matter what. That’s the mindset I bring to everything I do.\n\nThat said, I’m ready to keep building and scaling. If your team is hiring for a GTM Recruiter, I’d love to show you why I’m your top choice.\n\nLet’s connect. 🤝\n#GTMRecruiting #OpenToWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1784140536257,
+      "date": "2026-07-15T18:35:36.257Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_gtmrecruiting-opentowork-activity-7483227787785289729-pPPZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7483227787785289729",
+    "shareUrn": "urn:li:share:7483227786740944897",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7483227786740944897",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7483227787785289729",
+      "likes": 179,
+      "comments": 63,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 123
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 26
+        },
+        {
+          "type": "EMPATHY",
+          "count": 21
+        },
+        {
+          "type": "PRAISE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7519525207846465536",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-swag-accountexecutives-activity-7519525207846465536-nPdw",
+    "content": "The #1 question AEs tend to ask me is \"What does the swag look like at Fireworks?\" I am here to share the answer! 😉 😜  \n\nI am hiring AI Native AEs at Fireworks! Lets chat!\n#Hiring #Swag #AccountExecutives #Fireworks",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1792794515573,
+      "date": "2026-10-23T22:28:35.573Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGza_SHY0a8pA/feedshare-shrink_1280/B56aFq4U_PJ8AM-/0/1792794514477?e=1798675200&v=beta&t=mENeA1FpLDQmOPq06z60iPnQu26NwGccWEuZ6yT0pdo",
+        "width": 1280,
+        "height": 1706
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_hiring-swag-accountexecutives-activity-7519525207846465536-nPdw?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7519525207846465536",
+    "shareUrn": "urn:li:share:7519525206814576640",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7519525206814576640",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7519525207846465536",
+      "likes": 38,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 25
+        },
+        {
+          "type": "EMPATHY",
+          "count": 9
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500269782223507456",
+    "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7500269782223507456-siBB",
+    "content": "Wanted to share this before the month ends: August was indeed a great one! 🎉 I start my new challenge next week and couldn’t be more excited. I’ll share more on my first day! 😁",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "universalName": null,
+      "publicIdentifier": "danielalvarez1994",
+      "type": "profile",
+      "name": "Daniel Alvarez",
+      "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+      "info": "GTM Recruiter at Fireworks AI",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "249828554",
+      "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+    },
+    "postedAt": {
+      "timestamp": 1788203664356,
+      "date": "2026-08-31T19:14:24.356Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7488990480848846848",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7500269782223507456-siBB?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500269782223507456",
+    "shareUrn": "urn:li:share:7500269781665746944",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7500269781665746944",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7488990480848846848",
+      "linkedinUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7488990480848846848-zjwe",
+      "content": "Manifesting this for myself and for all those who are looking! August will be a great one! \n#OpenToWork",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+        "universalName": null,
+        "publicIdentifier": "danielalvarez1994",
+        "type": "profile",
+        "name": "Daniel Alvarez",
+        "linkedinUrl": "https://www.linkedin.com/in/danielalvarez1994?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA",
+        "info": "GTM Recruiter at Fireworks AI",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C5603AQHdVJ-17sTZYg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1569435716610?e=1798675200&v=beta&t=TWRBJmrhAtdsW4UalG93FtVcQPYQHNEjFN-7P6Xkwc0",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "249828554",
+        "profileId": "ACoAAA7kFMoBCHXPw61kesaWCozT-O_Z0lGqFFA"
+      },
+      "postedAt": {
+        "timestamp": 1785514469349,
+        "date": "2026-07-31T16:14:29.349Z",
+        "postedAgoShort": "4mo",
+        "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQG0Om-8RrO9tg/feedshare-shrink_1280/B56Z.49KItKYAM-/0/1785514468126?e=1798675200&v=beta&t=A55Ng2j0gougEvNVLMCI17f38zrUEuQDJqYfmVLri_0",
+          "width": 1260,
+          "height": 1021
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/danielalvarez1994_opentowork-activity-7488990480848846848-zjwe?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7488990480848846848",
+      "shareUrn": "urn:li:share:7488990479884234752",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488990479884234752",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7488990480848846848",
+        "likes": 16,
+        "comments": 0,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 7
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 5
+          },
+          {
+            "type": "EMPATHY",
+            "count": 3
+          },
+          {
+            "type": "PRAISE",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7500269782223507456",
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/danielalvarez1994",
+      "sessionId": "82bc3ec4-4535-422b-bc7b-81748f1fc4ef"
+    }
+  }
+]

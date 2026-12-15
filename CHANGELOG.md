@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest` + V1 pipeline) are documented here.
+
+## [0.2.1] - 2026-12-15
+### Fixed
+- **Datamagnet company feed parsing (`DatamagnetAdapter`):** Mapped Datamagnet's actual `message` array, `cursor`, `credit_used`, `created_at`, `author` object, `reactions` count list, and `urn:li:activity:<id>` URLs (discovered by inspecting Bronze raw JSON responses).
+- **Snowflake URN colon extraction (`extract_post_id`):** Updated URL regex to match both hyphen (`activity-123`) and colon (`urn:li:activity:123`) LinkedIn URN formats.
+- **Snowflake drift threshold:** Raised `timestamp_drift` warning threshold from `2h` to `24h` to avoid false-positive warnings from provider timezone offsets.
+
+### Added
+- **Per-seed & per-provider contribution logging:** `pulse benchmark` now logs exact `fetched`, `inserted`, and `updated` counts per `entity_id` (`source`) and per provider, and persists `per_seed` breakdowns in `outputs/bronze/run_audits/*.json`.
+- **Expanded curated seed registry (`configs/seed_sources.yaml`):** Added top AI, B2B, and media entities (`Google`, `OpenAI`, `Microsoft`, `NVIDIA`, `Salesforce`, `McKinsey & Company`, `Forbes`, `World Economic Forum`).
+- **`CHANGELOG.md`:** Added ongoing project changelog.
+
+## [0.2.0] - 2026-12-15 (Phase 1 Foundation)
+### Added
+- **`social-pulse-ingest` (`pulse` CLI) package:** Scaffolded `pyproject.toml`, `src/pulse_ingest/`, `configs/`, and `tests/`.
+- **SQLite WAL Bronze state (`outputs/bronze/v2_state.sqlite`):** Added `seed_entities`, `raw_posts` (with `platform` and `author_name`/`author_profile_url`/`author_headline` snapshots), and `fetch_runs` ledger.
+- **Core utilities:** Empirically verified LinkedIn Snowflake UTC decoder (`int(post_id) >> 22`), `NFKC` Unicode folding, `RunAudit` JSON reports, and `outputs/bronze/pulse.log`.
+- **Provider adapters & CLI:** Implemented `DatamagnetAdapter`, `RapidAPIFreshAdapter`, and `ApifyProfileAdapter` (`harvestapi~linkedin-profile-posts`), plus `pulse bootstrap`, `pulse benchmark`, and `pulse status`.
+
+## [0.1.0] - 2026-12-08 (V1 Hardened POC)
+### Added & Fixed
+- Switched V1 Stage 2 default actor to `apimaestro~linkedin-post-detail` with `--fallback-actor-id` auto-switching and Apify run-log tailing.
+- Fixed `VP/SVP` vs. `C-Suite/Founder` seniority regex precedence, `pd.read_csv` 19-digit `post_id` string typing, `repost_with_thoughts` empty-text fallback, and `OR` parentheses in Stage 1 SerpAPI queries.
+- Added atomic writes with `.pending.csv` Excel lock fallback and populated `outputs/` with 75 Stage 1 candidates and 23 clean Stage 2 posts.

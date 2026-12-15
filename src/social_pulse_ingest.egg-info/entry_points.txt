@@ -1,0 +1,2 @@
+[console_scripts]
+pulse = pulse_ingest.cli:app

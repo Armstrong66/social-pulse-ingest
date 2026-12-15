@@ -1,0 +1,95 @@
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Protocol
+
+
+@dataclass
+class NormalizedRawPost:
+    """Provider-agnostic Bronze post DTO preserving raw & author snapshot fields."""
+
+    post_id: str
+    post_url: str
+    entity_id: str
+    platform: str = "linkedin"
+    api_published_at: str = ""
+    post_type: str = "original"
+    original_post_id: str = ""
+    original_author_url: str = ""
+    author_name: str = ""
+    author_profile_url: str = ""
+    author_headline: str = ""
+    full_text: str = ""
+    repost_thoughts: str = ""
+    reactions: int = 0
+    comments: int = 0
+    reposts: int = 0
+    is_pinned: bool = False
+    is_truncated: bool = False
+    raw_payload: dict = field(default_factory=dict)
+
+
+@dataclass
+class FetchPageResult:
+    """Standardized response returned by every profile/company feed adapter."""
+
+    provider: str
+    entity_id: str
+    posts: list[NormalizedRawPost]
+    next_cursor: str = ""
+    credits_used: float = 1.0
+    raw_json_path: str = ""
+    error: str = ""
+
+
+class BaseProfileAdapter(Protocol):
+    provider_name: str
+
+    def is_configured(self) -> bool: ...
+
+    def fetch_page(
+        self,
+        entity: dict,
+        cursor: str = "",
+        max_posts: int = 20,
+        bronze_dir: Path | None = None,
+        run_id: str = "",
+    ) -> FetchPageResult: ...
+
+
+def save_raw_bronze_json(
+    bronze_dir: Path | None,
+    provider: str,
+    run_id: str,
+    entity_id: str,
+    payload: object,
+) -> str:
+    """Persist untouched API JSON response to Bronze before parsing."""
+    if bronze_dir is None:
+        return ""
+    safe_entity = entity_id.replace(":", "_").replace("/", "_")
+    target_dir = bronze_dir / "raw_responses" / provider / (run_id or "manual")
+    target_dir.mkdir(parents=True, exist_ok=True)
+    target_path = target_dir / f"{safe_entity}.json"
+    target_path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    return str(target_path)
+
+
+def safe_int(value: object) -> int:
+    if isinstance(value, dict):
+        return sum(safe_int(v) for v in value.values())
+    if isinstance(value, list):
+        return len(value)
+    if value is None or value == "":
+        return 0
+    try:
+        return max(0, int(float(str(value).replace(",", ""))))
+    except (TypeError, ValueError, OverflowError):
+        return 0
+
+
+def looks_truncated(text: str) -> bool:
+    stripped = (text or "").strip().lower()
+    return stripped.endswith("...") or stripped.endswith("…see more") or stripped.endswith("see more")

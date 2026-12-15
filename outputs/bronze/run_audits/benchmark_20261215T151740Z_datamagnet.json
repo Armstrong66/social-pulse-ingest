@@ -1,0 +1,14 @@
+{
+  "run_id": "benchmark_20261215T151740Z_datamagnet",
+  "stage": "benchmark:datamagnet",
+  "started_at": "2026-12-15T15:17:40.739872+00:00",
+  "finished_at": "2026-12-15T15:18:03.369108+00:00",
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": []
+}
