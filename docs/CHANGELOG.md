@@ -2,6 +2,16 @@
 
 All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest` + V1 pipeline) are documented here.
 
+## [0.4.0] - 2026-12-15 (Multi-Branch Architecture, Bright Data & High-Volume Ceilings)
+### Added
+- **Multi-Branch Provider Config & Router (`configs/providers.yaml`, `core/router.py`):** Separated `sustainable` recurring providers (`brightdata_posts`, `apify_profile`, `serpapi_xray`) from `burst` trials (`datamagnet_activity`), with SQLite `vendor_usage` tracking and automatic failover.
+- **Bright Data Posts Adapter (`adapters/brightdata.py`):** Implemented REST v3 batch trigger/poll/download (`gd_lyy3tktm25m4avu764`, `auto_create_zones=False` behavior), item-by-item poison-pill isolation, and `/in/` profile batch filtering.
+- **SerpAPI X-Ray Seed Discovery (`pulse discover-seeds`):** Added `adapters/serpapi_xray.py` (`10x` seed yield per SERP call).
+- **Zero-Cost Snowballing (`pulse snowball` & `--snowball`):** Automatically promotes reposted/mentioned LinkedIn authors from `raw_posts` into `seed_entities` at `$0` API cost.
+- **Monotonic SQLite `UPSERT` & Attribution Report:** Added additive `source_vendor`/`provider_branch`/`first_seen_vendor`/`last_updated_vendor` columns, `MAX()` engagement protection, `provider_attribution_report.json`, and `--include-provenance`.
+- **Raised Ingestion Ceilings:** Raised `pulse harvest` defaults to `mode=backfill`, `max_pages=10`, `max_posts=100`, `max_credits=4900.0`, `batch_size=25`.
+- **Docs Organization:** Moved all documentation `.md` files (except `README.md`) into `docs/`.
+
 ## [0.3.0] - 2026-12-15 (Phase 2: Harvest & Silver Export)
 ### Added
 - **Resumable Harvester (`pulse harvest`):** Added `src/pulse_ingest/pipelines/harvest.py` supporting `delta` and `backfill` modes, `auto` provider routing (companies -> `datamagnet`, persons -> `apify`), pinned-post/3-known-ID stop watermarks, `--max-credits` & 5-error circuit breakers, and automatic `weekly`/`quarterly` seed cadence updates.

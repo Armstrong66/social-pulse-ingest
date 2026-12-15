@@ -1,4 +1,6 @@
+import json
 import logging
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -7,6 +9,7 @@ import pandas as pd
 from pulse_ingest.core.exporter import (
     JUNK_COLUMNS,
     OUTPUT_COLUMNS,
+    atomic_write_text,
     export_silver_datasets,
 )
 from pulse_ingest.core.hygiene import evaluate_junk_reason, extract_hashtags
@@ -30,8 +33,9 @@ def run_export_silver(
     dedupe_pure_reposts: bool = True,
     filter_non_english: bool = False,
     filter_domain: bool = False,
+    include_provenance: bool = False,
 ) -> dict[str, object]:
-    """Transform Bronze SQLite posts into the frozen 18-column Silver CSV, JSON, and Parquet."""
+    """Transform Bronze SQLite posts into the frozen 18-column Silver CSV, JSON, Parquet + attribution report."""
     run_id = f"silver_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
     audit = RunAudit(run_id=run_id, stage="export_silver")
     now = datetime.now(timezone.utc)
@@ -42,12 +46,17 @@ def run_export_silver(
     clean_records: list[dict] = []
     junk_records: list[dict] = []
     seen_pure_repost_hashes: set[str] = set()
+    vendor_stats: dict[str, dict[str, int | str]] = defaultdict(
+        lambda: {"branch": "unknown", "clean": 0, "junk": 0, "total": 0}
+    )
 
     for raw in raw_rows:
         audit.fetched += 1
         post_type = raw.get("post_type") or "original"
         full_text = normalize_nfkc(raw.get("full_text", ""))
         repost_thoughts = normalize_nfkc(raw.get("repost_thoughts", ""))
+        vendor = raw.get("source_vendor") or "legacy_or_benchmark"
+        v_branch = raw.get("provider_branch") or "sustainable"
 
         if dedupe_pure_reposts and post_type == "pure_repost":
             body_key = f"{raw.get('original_post_id') or ''}::{full_text[:150].lower()}"
@@ -56,9 +65,14 @@ def run_export_silver(
                 continue
             seen_pure_repost_hashes.add(body_key)
 
-        author_name = normalize_nfkc(raw.get("author_name") or raw.get("seed_display_name") or "Unknown") or "Unknown"
+        author_name = (
+            normalize_nfkc(raw.get("author_name") or raw.get("seed_display_name") or "Unknown")
+            or "Unknown"
+        )
         author_profile_url = raw.get("author_profile_url") or raw.get("seed_profile_url") or ""
-        author_headline = normalize_nfkc(raw.get("author_headline") or raw.get("seed_headline") or "")
+        author_headline = normalize_nfkc(
+            raw.get("author_headline") or raw.get("seed_headline") or ""
+        )
         author_type = "company" if raw.get("seed_entity_type") == "company" else "person"
 
         seniority, icp_tier = classify_author(author_headline, author_type, author_profile_url)
@@ -90,6 +104,12 @@ def run_export_silver(
             "velocity_score": velocity_score,
             "engagement_tier": "Low",
         }
+        if include_provenance:
+            row["source_vendor"] = vendor
+            row["provider_branch"] = v_branch
+
+        vendor_stats[vendor]["branch"] = v_branch
+        vendor_stats[vendor]["total"] = int(vendor_stats[vendor]["total"]) + 1
 
         junk_reason = evaluate_junk_reason(
             full_text,
@@ -102,11 +122,14 @@ def run_export_silver(
         if junk_reason:
             audit.record_drop(junk_reason, f"post_id={row['post_id']}", logger)
             junk_records.append({**row, "junk_reason": junk_reason})
+            vendor_stats[vendor]["junk"] = int(vendor_stats[vendor]["junk"]) + 1
         else:
             audit.inserted += 1
             clean_records.append(row)
+            vendor_stats[vendor]["clean"] = int(vendor_stats[vendor]["clean"]) + 1
 
-    clean_df = pd.DataFrame(clean_records, columns=OUTPUT_COLUMNS)
+    cols = [*OUTPUT_COLUMNS, "source_vendor", "provider_branch"] if include_provenance else OUTPUT_COLUMNS
+    clean_df = pd.DataFrame(clean_records, columns=cols)
     if not clean_df.empty:
         assign_engagement_tiers(clean_df)
         clean_df = clean_df.sort_values(
@@ -114,8 +137,28 @@ def run_export_silver(
             ascending=[False, False],
         ).reset_index(drop=True)
 
-    junk_df = pd.DataFrame(junk_records, columns=JUNK_COLUMNS)
+    junk_cols = [*cols, "junk_reason"] if include_provenance else JUNK_COLUMNS
+    junk_df = pd.DataFrame(junk_records, columns=junk_cols)
     paths = export_silver_datasets(clean_df, junk_df, out_dir, logger)
+
+    attribution_report = {
+        "generated_at": now.isoformat(),
+        "total_clean_posts": len(clean_df),
+        "total_junk_posts": len(junk_df),
+        "by_vendor": {
+            v: {
+                **stats,
+                "clean_yield_pct": round(100 * int(stats["clean"]) / int(stats["total"]), 1)
+                if int(stats["total"])
+                else 0.0,
+            }
+            for v, stats in vendor_stats.items()
+        },
+        "vendor_usage_ledger": db.get_all_vendor_usage(),
+    }
+    attr_path = out_dir / "provider_attribution_report.json"
+    atomic_write_text(attr_path, json.dumps(attribution_report, indent=2), encoding="utf-8")
+    paths["attribution_report"] = str(attr_path)
 
     audit.write_report(audit_dir)
     audit.log_summary(logger)

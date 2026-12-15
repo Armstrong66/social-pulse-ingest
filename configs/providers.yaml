@@ -1,0 +1,38 @@
+default_mode: "sustainable_only"   # Options: sustainable_only | all_enabled | burst_only
+
+routing:
+  post_harvest_order:
+    - brightdata_posts
+    - apify_profile
+    - datamagnet_activity
+  seed_discovery_order:
+    - serpapi_xray
+
+providers:
+  brightdata_posts:
+    adapter: "pulse_ingest.adapters.brightdata:BrightDataPostsAdapter"
+    branch: "sustainable"
+    enabled: true
+    monthly_credit_cap: 4900        # 100% of 5K free monthly pool dedicated to LinkedIn posts
+    dataset_id: "gd_lyy3tktm25m4avu764"
+    sdk_options:
+      auto_create_zones: false
+
+  apify_profile:
+    adapter: "pulse_ingest.adapters.apify_profile:ApifyProfileAdapter"
+    branch: "sustainable"
+    enabled: true
+    monthly_credit_cap: 2500        # Posts cap inside $5/mo recurring free credit
+    actor_id: "harvestapi~linkedin-profile-posts"
+
+  serpapi_xray:
+    adapter: "pulse_ingest.adapters.serpapi_xray:SerpApiXrayAdapter"
+    branch: "sustainable"
+    enabled: true
+    monthly_credit_cap: 240         # Inside 250/mo free tier
+
+  datamagnet_activity:
+    adapter: "pulse_ingest.adapters.datamagnet:DatamagnetAdapter"
+    branch: "burst"
+    enabled: true                   # High-yield for company feeds (20 posts/credit); flip false once 10 credits end
+    lifetime_credit_cap: 10

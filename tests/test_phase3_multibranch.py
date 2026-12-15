@@ -1,0 +1,189 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+from pulse_ingest.adapters.brightdata import BrightDataPostsAdapter
+from pulse_ingest.core.logging_utils import setup_logging
+from pulse_ingest.core.router import ProviderRouter
+from pulse_ingest.pipelines.export_silver import run_export_silver
+from pulse_ingest.storage.state_db import BronzeStateDB
+
+
+class MultiBranchRedFlagTests(unittest.TestCase):
+    def test_monotonic_upsert_prevents_zero_overwrite_across_vendors(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {
+                        "entity_id": "in:vp",
+                        "entity_type": "person",
+                        "profile_url": "https://linkedin.com/in/vp",
+                    }
+                )
+                now_iso = datetime.now(timezone.utc).isoformat()
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7538590376757108736",
+                        "content_hash": "h1",
+                        "entity_id": "in:vp",
+                        "post_url": "https://linkedin.com/posts/vp_activity-7538590376757108736",
+                        "scraped_at": now_iso,
+                        "author_headline": "VP of GTM",
+                        "full_text": "Bright Data post body " * 5,
+                        "reactions": 120,
+                        "reposts": 42,
+                        "source_vendor": "brightdata_posts",
+                        "provider_branch": "sustainable",
+                    }
+                )
+                # Second vendor returns degraded 0 reactions/reposts and empty headline
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7538590376757108736",
+                        "content_hash": "h1",
+                        "entity_id": "in:vp",
+                        "post_url": "https://linkedin.com/posts/vp_activity-7538590376757108736",
+                        "scraped_at": now_iso,
+                        "author_headline": "",
+                        "full_text": "Bright Data post body " * 5,
+                        "reactions": 0,
+                        "reposts": 0,
+                        "source_vendor": "apify",
+                        "provider_branch": "sustainable",
+                    }
+                )
+                row = db.conn.execute(
+                    "SELECT reactions, reposts, author_headline, first_seen_vendor, last_updated_vendor "
+                    "FROM raw_posts WHERE post_id = '7538590376757108736'"
+                ).fetchone()
+                self.assertEqual(row["reactions"], 120)
+                self.assertEqual(row["reposts"], 42)
+                self.assertEqual(row["author_headline"], "VP of GTM")
+                self.assertEqual(row["first_seen_vendor"], "brightdata_posts")
+                self.assertEqual(row["last_updated_vendor"], "apify")
+
+    def test_brightdata_isolates_poison_pill_errors_and_maps_out_of_order_urls(self):
+        adapter = BrightDataPostsAdapter(api_key="test-bd-key")
+        entities_by_id = {
+            "in:alice": {"entity_id": "in:alice", "profile_url": "https://linkedin.com/in/alice", "display_name": "Alice"},
+            "in:bob": {"entity_id": "in:bob", "profile_url": "https://linkedin.com/in/bob", "display_name": "Bob"},
+        }
+        raw_items = [
+            {"input": {"url": "https://www.linkedin.com/in/bob/"}, "error": "404 Profile not found"},
+            {
+                "input": {"url": "https://uk.linkedin.com/in/Alice/?trk=1"},
+                "user_url": "https://www.linkedin.com/in/alice/",
+                "url": "https://www.linkedin.com/posts/alice_activity-7538590376757108736",
+                "post_text": "Scaling agentic AI workflows in B2B marketing.",
+                "user_title": "CMO at Acme",
+                "num_likes": 88,
+                "num_comments": 12,
+                "num_shares": 7,
+            },
+        ]
+        posts, failed = adapter._parse_items(raw_items, entities_by_id)
+        self.assertEqual(len(failed), 1)
+        self.assertEqual(failed[0]["entity_id"], "in:bob")
+        self.assertEqual(len(posts), 1)
+        self.assertEqual(posts[0].entity_id, "in:alice")
+        self.assertEqual(posts[0].reactions, 88)
+
+    def test_provider_router_enforces_monthly_and_lifetime_caps(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cfg_path = root / "providers.yaml"
+            cfg_path.write_text(
+                """
+default_mode: "sustainable_only"
+routing:
+  post_harvest_order: [brightdata_posts, datamagnet_activity]
+providers:
+  brightdata_posts:
+    adapter: "pulse_ingest.adapters.brightdata:BrightDataPostsAdapter"
+    branch: "sustainable"
+    enabled: true
+    monthly_credit_cap: 100
+  datamagnet_activity:
+    adapter: "pulse_ingest.adapters.datamagnet:DatamagnetAdapter"
+    branch: "burst"
+    enabled: true
+    lifetime_credit_cap: 10
+""",
+                encoding="utf-8",
+            )
+            router = ProviderRouter(cfg_path)
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                db.record_vendor_usage("brightdata_posts", "sustainable", credits_used=100.0)
+                db.record_vendor_usage("datamagnet_activity", "burst", credits_used=5.0)
+                # Both caps checked: brightdata_posts exhausted (100>=100), datamagnet_activity still has 5/10
+                import os
+                old_bd, old_dm = os.environ.get("BRIGHTDATA_API_KEY"), os.environ.get("DATAMAGNET_API_KEY")
+                os.environ["BRIGHTDATA_API_KEY"] = "bd-key"
+                os.environ["DATAMAGNET_API_KEY"] = "dm-key"
+                try:
+                    sus = router.get_eligible_harvesters(db, branch_filter="sustainable")
+                    all_b = router.get_eligible_harvesters(db, branch_filter="all")
+                finally:
+                    if old_bd is None: os.environ.pop("BRIGHTDATA_API_KEY", None)
+                    else: os.environ["BRIGHTDATA_API_KEY"] = old_bd
+                    if old_dm is None: os.environ.pop("DATAMAGNET_API_KEY", None)
+                    else: os.environ["DATAMAGNET_API_KEY"] = old_dm
+
+                self.assertEqual(sus, [])
+                self.assertEqual([cfg.name for cfg, _ in all_b], ["datamagnet_activity"])
+
+    def test_snowball_promotes_authors_referenced_by_multiple_seeds_at_zero_cost(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logger = setup_logging(verbose=False)
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                for sid in ("in:seed1", "in:seed2"):
+                    db.upsert_seed_entity(
+                        {"entity_id": sid, "entity_type": "person", "profile_url": f"https://linkedin.com/{sid.replace(':', '/')}"}
+                    )
+                now_iso = datetime.now(timezone.utc).isoformat()
+                # Both seed1 and seed2 repost/mention target_leader; only seed1 mentions one_off
+                db.upsert_raw_post(
+                    {
+                        "post_id": "1",
+                        "content_hash": "h1",
+                        "entity_id": "in:seed1",
+                        "post_url": "https://linkedin.com/posts/s1_activity-1",
+                        "scraped_at": now_iso,
+                        "original_author_url": "https://linkedin.com/in/target-leader",
+                        "full_text": "Great insight from https://www.linkedin.com/in/one-off on AI marketing. " * 2,
+                        "source_vendor": "apify",
+                        "provider_branch": "sustainable",
+                    }
+                )
+                db.upsert_raw_post(
+                    {
+                        "post_id": "2",
+                        "content_hash": "h2",
+                        "entity_id": "in:seed2",
+                        "post_url": "https://linkedin.com/posts/s2_activity-2",
+                        "scraped_at": now_iso,
+                        "original_author_url": "https://www.linkedin.com/in/target-leader/",
+                        "full_text": "Sharing this post on agentic GTM workflows. " * 2,
+                        "source_vendor": "brightdata_posts",
+                        "provider_branch": "sustainable",
+                    }
+                )
+                res = db.snowball_seeds_from_posts(min_refs=2)
+                self.assertEqual(res["promoted_seeds"], 1)
+                active_ids = {s["entity_id"] for s in db.list_active_seeds()}
+                self.assertIn("in:target-leader", active_ids)
+                self.assertNotIn("in:one-off", active_ids)
+
+                summary = run_export_silver(db, root / "silver", root / "audits", logger)
+                attr_path = Path(summary["paths"]["attribution_report"])
+                self.assertTrue(attr_path.exists())
+                attr = json.loads(attr_path.read_text(encoding="utf-8"))
+                self.assertIn("apify", attr["by_vendor"])
+                self.assertIn("brightdata_posts", attr["by_vendor"])
+
+
+if __name__ == "__main__":
+    unittest.main()

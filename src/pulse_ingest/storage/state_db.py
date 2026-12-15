@@ -53,6 +53,17 @@ CREATE INDEX IF NOT EXISTS idx_raw_posts_content_hash ON raw_posts(content_hash)
 CREATE INDEX IF NOT EXISTS idx_raw_posts_entity_id ON raw_posts(entity_id);
 CREATE INDEX IF NOT EXISTS idx_raw_posts_published_at ON raw_posts(published_at);
 
+CREATE TABLE IF NOT EXISTS vendor_usage (
+    month_key TEXT NOT NULL,
+    provider_name TEXT NOT NULL,
+    branch TEXT NOT NULL DEFAULT 'sustainable',
+    credits_used REAL DEFAULT 0.0,
+    records_fetched INTEGER DEFAULT 0,
+    failed_calls INTEGER DEFAULT 0,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (month_key, provider_name)
+);
+
 CREATE TABLE IF NOT EXISTS fetch_runs (
     run_id TEXT PRIMARY KEY,
     provider TEXT NOT NULL,
@@ -78,9 +89,37 @@ class BronzeStateDB:
         self.conn = sqlite3.connect(self.db_path)
         self.conn.row_factory = sqlite3.Row
         self.conn.execute("PRAGMA journal_mode=WAL;")
+        self.conn.execute("PRAGMA busy_timeout=15000;")
         self.conn.execute("PRAGMA foreign_keys=ON;")
         self.conn.executescript(SCHEMA_SQL)
+        self._run_migrations()
         self.conn.commit()
+
+    def _run_migrations(self) -> None:
+        """Additive, non-destructive schema migrations for multi-branch provenance."""
+        migrations = {
+            "raw_posts": (
+                ("source_vendor", "TEXT DEFAULT ''"),
+                ("provider_branch", "TEXT DEFAULT ''"),
+                ("first_seen_vendor", "TEXT DEFAULT ''"),
+                ("last_updated_vendor", "TEXT DEFAULT ''"),
+                ("adapter_version", "TEXT DEFAULT ''"),
+            ),
+            "seed_entities": (
+                ("source_vendor", "TEXT DEFAULT ''"),
+                ("provider_branch", "TEXT DEFAULT ''"),
+            ),
+        }
+        for table, cols in migrations.items():
+            existing_cols = {
+                row["name"]
+                for row in self.conn.execute(f"PRAGMA table_info({table})").fetchall()
+            }
+            for col_name, col_def in cols:
+                if col_name not in existing_cols:
+                    self.conn.execute(
+                        f"ALTER TABLE {table} ADD COLUMN {col_name} {col_def}"
+                    )
 
     def close(self) -> None:
         self.conn.close()
@@ -104,8 +143,9 @@ class BronzeStateDB:
                 """
                 INSERT INTO seed_entities (
                     entity_id, member_urn, entity_type, profile_url, display_name,
-                    headline, icp_tier, source, status, sync_cadence, created_at, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    headline, icp_tier, source, source_vendor, provider_branch,
+                    status, sync_cadence, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     entity["entity_id"],
@@ -116,6 +156,8 @@ class BronzeStateDB:
                     entity.get("headline", ""),
                     entity.get("icp_tier", "Tier_3_Other"),
                     entity.get("source", "manual"),
+                    entity.get("source_vendor", ""),
+                    entity.get("provider_branch", ""),
                     entity.get("status", "active"),
                     entity.get("sync_cadence", "weekly"),
                     now,
@@ -148,10 +190,37 @@ class BronzeStateDB:
         return "updated"
 
     def upsert_raw_post(self, post: dict) -> str:
-        """Insert or update a raw post; returns 'inserted' or 'updated'."""
+        """Monotonic, non-destructive insert/update; preserves MAX engagement and non-empty metadata."""
+        entity_id = post["entity_id"]
+        if (
+            self.conn.execute(
+                "SELECT 1 FROM seed_entities WHERE entity_id = ?", (entity_id,)
+            ).fetchone()
+            is None
+        ):
+            profile_url = post.get("author_profile_url") or (
+                f"https://linkedin.com/{entity_id.replace(':', '/')}"
+                if ":" in entity_id
+                else post.get("post_url", "")
+            )
+            self.upsert_seed_entity(
+                {
+                    "entity_id": entity_id,
+                    "entity_type": "company" if "/company/" in profile_url else "person",
+                    "profile_url": profile_url,
+                    "display_name": post.get("author_name", ""),
+                    "headline": post.get("author_headline", ""),
+                    "source": "auto_discovered",
+                    "source_vendor": post.get("source_vendor", ""),
+                    "provider_branch": post.get("provider_branch", ""),
+                }
+            )
+
         existing = self.conn.execute(
             "SELECT post_id FROM raw_posts WHERE post_id = ?", (post["post_id"],)
         ).fetchone()
+        vendor = post.get("source_vendor", "")
+        branch = post.get("provider_branch", "")
 
         if existing is None:
             self.conn.execute(
@@ -161,8 +230,9 @@ class BronzeStateDB:
                     scraped_at, post_type, original_post_id, original_author_url,
                     author_name, author_profile_url, author_headline,
                     full_text, repost_thoughts, hashtags, reactions, comments, reposts,
-                    lang, junk_reason, raw_json_path
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    lang, junk_reason, raw_json_path,
+                    source_vendor, provider_branch, first_seen_vendor, last_updated_vendor, adapter_version
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     post["post_id"],
@@ -187,6 +257,11 @@ class BronzeStateDB:
                     post.get("lang", ""),
                     post.get("junk_reason", ""),
                     post.get("raw_json_path", ""),
+                    vendor,
+                    branch,
+                    post.get("first_seen_vendor", vendor),
+                    post.get("last_updated_vendor", vendor),
+                    post.get("adapter_version", "0.3.0"),
                 ),
             )
             self.conn.commit()
@@ -195,8 +270,16 @@ class BronzeStateDB:
         self.conn.execute(
             """
             UPDATE raw_posts
-            SET reactions = ?, comments = ?, reposts = ?, scraped_at = ?,
+            SET reactions = MAX(reactions, ?),
+                comments = MAX(comments, ?),
+                reposts = MAX(reposts, ?),
+                scraped_at = ?,
+                author_name = COALESCE(NULLIF(?, ''), author_name),
+                author_profile_url = COALESCE(NULLIF(?, ''), author_profile_url),
                 author_headline = COALESCE(NULLIF(?, ''), author_headline),
+                original_post_id = COALESCE(NULLIF(?, ''), original_post_id),
+                original_author_url = COALESCE(NULLIF(?, ''), original_author_url),
+                last_updated_vendor = COALESCE(NULLIF(?, ''), last_updated_vendor),
                 raw_json_path = COALESCE(NULLIF(?, ''), raw_json_path)
             WHERE post_id = ?
             """,
@@ -205,7 +288,12 @@ class BronzeStateDB:
                 int(post.get("comments", 0)),
                 int(post.get("reposts", 0)),
                 post["scraped_at"],
+                post.get("author_name", ""),
+                post.get("author_profile_url", ""),
                 post.get("author_headline", ""),
+                post.get("original_post_id", ""),
+                post.get("original_author_url", ""),
+                vendor,
                 post.get("raw_json_path", ""),
                 post["post_id"],
             ),
@@ -274,6 +362,128 @@ class BronzeStateDB:
         ORDER BY rp.published_at DESC, rp.post_id DESC
         """
         return [dict(row) for row in self.conn.execute(sql).fetchall()]
+
+    def record_vendor_usage(
+        self,
+        provider_name: str,
+        branch: str,
+        *,
+        credits_used: float = 0.0,
+        records_fetched: int = 0,
+        failed_calls: int = 0,
+        month_key: str | None = None,
+    ) -> None:
+        now = datetime.now(timezone.utc)
+        mkey = month_key or now.strftime("%Y-%m")
+        self.conn.execute(
+            """
+            INSERT INTO vendor_usage (
+                month_key, provider_name, branch, credits_used, records_fetched, failed_calls, updated_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(month_key, provider_name) DO UPDATE SET
+                credits_used = credits_used + excluded.credits_used,
+                records_fetched = records_fetched + excluded.records_fetched,
+                failed_calls = failed_calls + excluded.failed_calls,
+                updated_at = excluded.updated_at
+            """,
+            (mkey, provider_name, branch, float(credits_used), int(records_fetched), int(failed_calls), now.isoformat()),
+        )
+        self.conn.commit()
+
+    def get_vendor_credits_used(self, provider_name: str, branch: str, month_key: str | None = None) -> float:
+        if branch == "burst":
+            row = self.conn.execute(
+                "SELECT COALESCE(SUM(credits_used), 0.0) FROM vendor_usage WHERE provider_name = ?",
+                (provider_name,),
+            ).fetchone()
+            return float(row[0])
+        mkey = month_key or datetime.now(timezone.utc).strftime("%Y-%m")
+        row = self.conn.execute(
+            "SELECT COALESCE(credits_used, 0.0) FROM vendor_usage WHERE month_key = ? AND provider_name = ?",
+            (mkey, provider_name),
+        ).fetchone()
+        return float(row[0]) if row else 0.0
+
+    def get_provider_attribution(self) -> list[dict]:
+        rows = self.conn.execute(
+            """
+            SELECT
+                COALESCE(NULLIF(source_vendor, ''), 'unknown') AS vendor,
+                COALESCE(NULLIF(provider_branch, ''), 'unknown') AS branch,
+                COUNT(*) AS total_posts
+            FROM raw_posts
+            GROUP BY vendor, branch
+            ORDER BY total_posts DESC
+            """
+        ).fetchall()
+        return [dict(r) for r in rows]
+
+    def get_all_vendor_usage(self) -> list[dict]:
+        rows = self.conn.execute(
+            "SELECT * FROM vendor_usage ORDER BY month_key DESC, provider_name ASC"
+        ).fetchall()
+        return [dict(r) for r in rows]
+
+    def snowball_seeds_from_posts(self, min_refs: int = 2) -> dict[str, int]:
+        """Extract reposted/mentioned LinkedIn authors from raw_posts at $0 cost."""
+        import re
+        from collections import defaultdict
+        from pulse_ingest.core.urls import canonical_url, extract_entity_id
+
+        mention_re = re.compile(
+            r"https?://(?:[a-z]{2}\.|www\.)?linkedin\.com/(?:in|company)/[A-Za-z0-9_-]+",
+            re.IGNORECASE,
+        )
+        known_ids = {
+            r[0] for r in self.conn.execute("SELECT entity_id FROM seed_entities").fetchall()
+        }
+        refs_by_candidate: dict[str, set[str]] = defaultdict(set)
+        url_by_candidate: dict[str, str] = {}
+
+        rows = self.conn.execute(
+            "SELECT entity_id, original_author_url, full_text, repost_thoughts FROM raw_posts"
+        ).fetchall()
+        for row in rows:
+            src_entity = row["entity_id"]
+            candidates: list[str] = []
+            if row["original_author_url"]:
+                candidates.append(row["original_author_url"])
+            text = f"{row['full_text'] or ''}\n{row['repost_thoughts'] or ''}"
+            candidates.extend(mention_re.findall(text))
+
+            for raw_url in candidates:
+                norm = canonical_url(raw_url)
+                if not ("/in/" in norm or "/company/" in norm):
+                    continue
+                cid = extract_entity_id(norm)
+                if cid == src_entity or cid in known_ids:
+                    continue
+                refs_by_candidate[cid].add(src_entity)
+                url_by_candidate[cid] = norm
+
+        inserted = 0
+        for cid, src_set in refs_by_candidate.items():
+            if len(src_set) < min_refs:
+                continue
+            url = url_by_candidate[cid]
+            etype = "company" if "/company/" in url else "person"
+            self.upsert_seed_entity(
+                {
+                    "entity_id": cid,
+                    "entity_type": etype,
+                    "profile_url": url,
+                    "display_name": cid.split(":", 1)[-1].replace("-", " ").title(),
+                    "icp_tier": "Tier_2_Practitioner",
+                    "source": "snowball",
+                    "source_vendor": "snowball_free",
+                    "provider_branch": "sustainable",
+                }
+            )
+            inserted += 1
+        return {
+            "candidates_found": len(refs_by_candidate),
+            "promoted_seeds": inserted,
+        }
 
     def record_fetch_run(self, run: dict) -> None:
         self.conn.execute(

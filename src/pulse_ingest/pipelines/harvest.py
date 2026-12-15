@@ -3,7 +3,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from pulse_ingest.adapters.base import BaseProfileAdapter
+from pulse_ingest.adapters.brightdata import BrightDataPostsAdapter, QuotaExhaustedError
 from pulse_ingest.core.logging_utils import RunAudit
+from pulse_ingest.core.router import ProviderRouter
 from pulse_ingest.core.snowflake import resolve_published_at
 from pulse_ingest.core.urls import compute_content_hash, normalize_nfkc
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY
@@ -20,9 +22,9 @@ def _select_adapter_for_entity(
         return adapter if (adapter and adapter.is_configured()) else None
 
     if entity.get("entity_type") == "company":
-        order = ("datamagnet", "apify", "rapidapi")
+        order = ("brightdata_posts", "datamagnet", "apify", "rapidapi")
     else:
-        order = ("apify", "rapidapi", "datamagnet")
+        order = ("brightdata_posts", "apify", "rapidapi", "datamagnet")
 
     for name in order:
         adapter = adapters.get(name)
@@ -31,22 +33,76 @@ def _select_adapter_for_entity(
     return None
 
 
+def _commit_post(
+    db: BronzeStateDB,
+    post,
+    *,
+    entity_id: str,
+    vendor_name: str,
+    branch: str,
+    raw_json_path: str,
+    now: datetime,
+    audit: RunAudit,
+    logger: logging.Logger,
+) -> str:
+    published_at, drift_note = resolve_published_at(
+        post.post_id, post.api_published_at, now=now
+    )
+    if drift_note:
+        audit.record_anomaly("timestamp_drift", post.post_id, drift_note, logger)
+
+    clean_body = normalize_nfkc(post.full_text)
+    content_hash = compute_content_hash(entity_id, clean_body)
+    return db.upsert_raw_post(
+        {
+            "post_id": post.post_id,
+            "content_hash": content_hash,
+            "entity_id": entity_id,
+            "platform": post.platform,
+            "post_url": post.post_url,
+            "published_at": published_at,
+            "scraped_at": now.isoformat(),
+            "post_type": post.post_type,
+            "original_post_id": post.original_post_id,
+            "original_author_url": post.original_author_url,
+            "author_name": post.author_name,
+            "author_profile_url": post.author_profile_url,
+            "author_headline": post.author_headline,
+            "full_text": clean_body,
+            "repost_thoughts": normalize_nfkc(post.repost_thoughts),
+            "reactions": post.reactions,
+            "comments": post.comments,
+            "reposts": post.reposts,
+            "raw_json_path": raw_json_path,
+            "source_vendor": vendor_name,
+            "provider_branch": branch,
+            "first_seen_vendor": vendor_name,
+            "last_updated_vendor": vendor_name,
+        }
+    )
+
+
 def run_harvest(
     db: BronzeStateDB,
     *,
     provider: str = "auto",
-    mode: str = "delta",
-    max_pages: int = 1,
-    max_posts: int = 20,
-    max_credits: float = 500.0,
+    branch: str = "sustainable",
+    mode: str = "backfill",
+    max_pages: int = 10,
+    max_posts: int = 100,
+    max_credits: float = 4900.0,
+    batch_size: int = 25,
     cadence: str = "",
     limit_seeds: int = 0,
+    snowball: bool = True,
+    snowball_min_refs: int = 2,
+    config_path: Path | None = None,
     bronze_dir: Path,
     audit_dir: Path,
     logger: logging.Logger,
     adapters_override: dict[str, BaseProfileAdapter] | None = None,
 ) -> RunAudit:
-    """Harvest profile/company feeds into Bronze SQLite with watermark & credit guardrails."""
+    """High-volume, multi-branch harvester with failover, watermark stops, and $0 snowballing."""
     run_id = f"harvest_{mode}_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
     audit = RunAudit(run_id=run_id, stage=f"harvest:{provider}:{mode}")
     now = datetime.now(timezone.utc)
@@ -54,8 +110,22 @@ def run_harvest(
     adapters: dict[str, BaseProfileAdapter] = (
         adapters_override
         if adapters_override is not None
-        else {name: cls() for name, cls in ADAPTER_REGISTRY.items()}
+        else {
+            **{name: cls() for name, cls in ADAPTER_REGISTRY.items()},
+            "brightdata_posts": BrightDataPostsAdapter(),
+        }
     )
+
+    if config_path and config_path.exists() and provider == "auto" and adapters_override is None:
+        router = ProviderRouter(config_path)
+        eligible = router.get_eligible_harvesters(db, branch_filter=branch)
+        if eligible:
+            logger.info(
+                "Router active (%s): order=%s",
+                branch,
+                [cfg.name for cfg, _ in eligible],
+            )
+
     seeds = db.list_active_seeds(limit=limit_seeds, cadence=cadence)
     if not seeds:
         logger.warning("No active seeds matched (cadence=%r). Run `pulse bootstrap` first.", cadence)
@@ -67,25 +137,101 @@ def run_harvest(
     profiles_fetched = 0
     provider_totals: dict[str, dict[str, float]] = {}
 
-    for entity in seeds:
-        if total_credits >= max_credits:
-            logger.warning(
-                "CIRCUIT BREAKER: Reached --max-credits %.2f; stopping harvest cleanly.",
-                max_credits,
+    # Fast batch path when BrightDataPostsAdapter is selected in auto/explicit mode
+    bd_adapter = adapters.get("brightdata_posts")
+    use_bd_batch = (
+        bd_adapter is not None
+        and bd_adapter.is_configured()
+        and provider in {"auto", "brightdata_posts"}
+        and isinstance(bd_adapter, BrightDataPostsAdapter)
+        and adapters_override is None
+    )
+
+    remaining_seeds = list(seeds)
+    if use_bd_batch and bd_adapter is not None:
+        bd_eligible = [s for s in remaining_seeds if s.get("entity_type") != "company"]
+        company_overflow = [s for s in remaining_seeds if s.get("entity_type") == "company"]
+        p_stats = provider_totals.setdefault(
+            bd_adapter.provider_name,
+            {"seeds": 0, "fetched": 0, "inserted": 0, "updated": 0, "credits": 0.0, "errors": 0},
+        )
+        for start in range(0, len(bd_eligible), max(1, batch_size)):
+            if total_credits >= max_credits:
+                logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f.", max_credits)
+                bd_eligible = []
+                break
+            batch = bd_eligible[start : start + max(1, batch_size)]
+            try:
+                batch_res = bd_adapter.fetch_batch(
+                    batch, bronze_dir=bronze_dir, run_id=run_id
+                )
+            except QuotaExhaustedError as exc:
+                logger.warning("FAILOVER: %s; routing remaining seeds to secondary providers.", exc)
+                remaining_seeds = bd_eligible[start:] + company_overflow
+                break
+            except Exception as exc:
+                consecutive_errors += 1
+                p_stats["errors"] += 1
+                audit.record_drop("provider_error", f"brightdata_batch: {exc}", logger)
+                if consecutive_errors >= 3:
+                    logger.warning("FAILOVER: Bright Data batch errors; routing remaining seeds to secondary.")
+                    remaining_seeds = bd_eligible[start:] + company_overflow
+                    break
+                continue
+
+            consecutive_errors = 0
+            total_credits += batch_res.credits_used
+            p_stats["credits"] += batch_res.credits_used
+            p_stats["seeds"] += len(batch)
+            profiles_fetched += len(batch)
+            db.record_vendor_usage(
+                bd_adapter.provider_name,
+                bd_adapter.branch,
+                credits_used=batch_res.credits_used,
+                records_fetched=len(batch_res.posts),
+                failed_calls=len(batch_res.failed_entities),
             )
+
+            for fail in batch_res.failed_entities:
+                p_stats["errors"] += 1
+                audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
+
+            for post in batch_res.posts:
+                audit.fetched += 1
+                p_stats["fetched"] += 1
+                outcome = _commit_post(
+                    db,
+                    post,
+                    entity_id=post.entity_id,
+                    vendor_name=bd_adapter.provider_name,
+                    branch=bd_adapter.branch,
+                    raw_json_path=batch_res.raw_json_path,
+                    now=now,
+                    audit=audit,
+                    logger=logger,
+                )
+                if outcome == "inserted":
+                    audit.inserted += 1
+                    p_stats["inserted"] += 1
+                else:
+                    audit.updated += 1
+                    p_stats["updated"] += 1
+        else:
+            remaining_seeds = company_overflow if provider == "auto" else []
+
+    for entity in remaining_seeds:
+        if total_credits >= max_credits:
+            logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f; stopping.", max_credits)
             break
 
         adapter = _select_adapter_for_entity(entity, provider, adapters)
         if adapter is None:
-            audit.record_drop(
-                "no_configured_adapter",
-                f"{entity['entity_id']} (provider={provider})",
-                logger,
-            )
+            audit.record_drop("no_configured_adapter", f"{entity['entity_id']} (provider={provider})", logger)
             continue
 
         entity_id = entity["entity_id"]
         seed_source = entity.get("source", "unknown")
+        adapter_branch = getattr(adapter, "branch", "sustainable" if adapter.provider_name in {"apify", "brightdata_posts"} else "burst")
         cursor = ""
         seed_fetched = 0
         seed_inserted = 0
@@ -116,6 +262,7 @@ def run_harvest(
                 p_stats["errors"] += 1
                 audit.record_seed_stats(entity_id, seed_source, errors=1)
                 audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
+                db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
                 if consecutive_errors >= 5:
                     logger.error("CIRCUIT BREAKER: 5 consecutive provider errors; aborting run.")
                     break
@@ -124,6 +271,12 @@ def run_harvest(
             consecutive_errors = 0
             total_credits += page.credits_used
             p_stats["credits"] += page.credits_used
+            db.record_vendor_usage(
+                adapter.provider_name,
+                adapter_branch,
+                credits_used=page.credits_used,
+                records_fetched=len(page.posts),
+            )
             new_on_page = 0
 
             for idx, post in enumerate(page.posts):
@@ -131,7 +284,6 @@ def run_harvest(
                 seed_fetched += 1
                 p_stats["fetched"] += 1
 
-                # Ignore pinned posts and first 3 items of Page 1 for stop logic
                 is_pinned_zone = post.is_pinned or (page_idx == 1 and idx < 3)
                 already_known = db.has_post(post.post_id)
                 if already_known and not is_pinned_zone:
@@ -140,39 +292,16 @@ def run_harvest(
                     known_streak = 0
                     new_on_page += 1
 
-                published_at, drift_note = resolve_published_at(
-                    post.post_id, post.api_published_at, now=now
-                )
-                if drift_note:
-                    audit.record_anomaly("timestamp_drift", post.post_id, drift_note, logger)
-                if published_at:
-                    newest_dt = max(newest_dt, published_at)
-                    oldest_dt = min(oldest_dt, published_at) if oldest_dt else published_at
-
-                clean_body = normalize_nfkc(post.full_text)
-                content_hash = compute_content_hash(entity_id, clean_body)
-                outcome = db.upsert_raw_post(
-                    {
-                        "post_id": post.post_id,
-                        "content_hash": content_hash,
-                        "entity_id": entity_id,
-                        "platform": post.platform,
-                        "post_url": post.post_url,
-                        "published_at": published_at,
-                        "scraped_at": now.isoformat(),
-                        "post_type": post.post_type,
-                        "original_post_id": post.original_post_id,
-                        "original_author_url": post.original_author_url,
-                        "author_name": post.author_name,
-                        "author_profile_url": post.author_profile_url,
-                        "author_headline": post.author_headline,
-                        "full_text": clean_body,
-                        "repost_thoughts": normalize_nfkc(post.repost_thoughts),
-                        "reactions": post.reactions,
-                        "comments": post.comments,
-                        "reposts": post.reposts,
-                        "raw_json_path": page.raw_json_path,
-                    }
+                outcome = _commit_post(
+                    db,
+                    post,
+                    entity_id=entity_id,
+                    vendor_name=adapter.provider_name,
+                    branch=adapter_branch,
+                    raw_json_path=page.raw_json_path,
+                    now=now,
+                    audit=audit,
+                    logger=logger,
                 )
                 if outcome == "inserted":
                     audit.inserted += 1
@@ -230,6 +359,15 @@ def run_harvest(
             ps["updated"],
             ps["errors"],
             ps["credits"],
+        )
+
+    if snowball:
+        sb = db.snowball_seeds_from_posts(min_refs=snowball_min_refs)
+        logger.info(
+            "SNOWBALL ($0): candidates_found=%d promoted_new_seeds=%d (min_refs=%d)",
+            sb["candidates_found"],
+            sb["promoted_seeds"],
+            snowball_min_refs,
         )
 
     db.record_fetch_run(

@@ -1,0 +1,194 @@
+    <!-- ==================== HEADER & ROLE LEGEND ==================== -->
+    <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="Unified LinkedIn Content Intelligence &amp; Hybrid ML Pipeline (3-Engineer Blueprint)" vertex="1">
+      <mxGeometry height="35" width="660" x="20" y="18" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_data" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;fontColor=#1e3a8a;fontStyle=1;fontSize=11;" value="Owner: Data Eng &amp; GNN (You)" vertex="1">
+      <mxGeometry height="28" width="195" x="725" y="22" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_bert" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontColor=#14532d;fontStyle=1;fontSize=11;" value="Owner: BERTopic Track" vertex="1">
+      <mxGeometry height="28" width="180" x="935" y="22" as="geometry" />
+    </mxCell>
+    <mxCell id="leg_llm" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;fontColor=#78350f;fontStyle=1;fontSize=11;" value="Owner: LLM Track" vertex="1">
+      <mxGeometry height="28" width="180" x="1130" y="22" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== SWIMLANE CONTAINERS ==================== -->
+    <mxCell id="g1" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#0f172a;" value="1. Prepare the Posts  —  Cookieless Data Acquisition, Cleaning &amp; Engagement Scoring" vertex="1">
+      <mxGeometry height="185" width="1300" x="20" y="75" as="geometry" />
+    </mxCell>
+    <mxCell id="g2" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#f4faf3;strokeColor=#82b366;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#14532d;" value="2. Build the Taxonomy &amp; Semantic Signals  —  BERTopic Clustering + LLM Labeling &amp; Sentiment" vertex="1">
+      <mxGeometry height="205" width="1300" x="20" y="285" as="geometry" />
+    </mxCell>
+    <mxCell id="g3" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#fffaf3;strokeColor=#d79b00;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#78350f;" value="3. Trends, Hybrid ML Prediction &amp; Actionable Content Generation" vertex="1">
+      <mxGeometry height="255" width="1300" x="20" y="515" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 1 NODES ==================== -->
+    <mxCell id="serp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;1a. URL Discovery &amp; Dedup&lt;/b&gt;&lt;br&gt;SerpApi / SerperAPI&lt;br&gt;(X-ray + Activity ID Regex)" vertex="1">
+      <mxGeometry height="62" width="165" x="40" y="115" as="geometry" />
+    </mxCell>
+    <mxCell id="apify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;1b. Enrich Posts &amp; Metrics&lt;/b&gt;&lt;br&gt;Cookieless Apify Actor&lt;br&gt;(Full Text, Likes, Comments)" vertex="1">
+      <mxGeometry height="62" width="175" x="240" y="115" as="geometry" />
+    </mxCell>
+    <mxCell id="media" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;dashed=1;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;1c. Media Metadata&lt;/b&gt;&lt;br&gt;Capture Type &amp; URLs&lt;br&gt;(PDF / Video OCR = Ph. 2)" vertex="1">
+      <mxGeometry height="62" width="165" x="450" y="115" as="geometry" />
+    </mxCell>
+    <mxCell id="score" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;1d. Engagement Scoring&lt;/b&gt;&lt;br&gt;Weighted Eng. Score &amp;&lt;br&gt;Age-Normalized Velocity" vertex="1">
+      <mxGeometry height="62" width="175" x="650" y="115" as="geometry" />
+    </mxCell>
+    <mxCell id="junk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;1e. Clean &amp; Filter Junk&lt;/b&gt;&lt;br&gt;Strip Boilerplate &amp;&lt;br&gt;Drop Thin Posts (&amp;lt;120 ch)" vertex="1">
+      <mxGeometry height="62" width="165" x="860" y="115" as="geometry" />
+    </mxCell>
+    <mxCell id="junkout" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#94a3b8;dashed=1;fontColor=#475569;fontSize=11;" value="Junk / Thin Reposts&lt;br&gt;(Set aside in junk.json)" vertex="1">
+      <mxGeometry height="42" width="165" x="860" y="202" as="geometry" />
+    </mxCell>
+    <mxCell id="contract" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#1e293b;strokeColor=#0f172a;fontColor=#ffffff;fontStyle=1;fontSize=11;" value="Shared Data Contract&lt;br&gt;clean_posts.parquet / .json&lt;br&gt;&lt;font style=&quot;font-weight:normal;font-size:10px;&quot;&gt;(Replaces Synthetic Data)&lt;/font&gt;" vertex="1">
+      <mxGeometry height="72" width="215" x="1075" y="110" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 2 NODES ==================== -->
+    <mxCell id="embed" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;2a. Dense Embeddings&lt;/b&gt;&lt;br&gt;OpenAI / Sentence-Trans.&lt;br&gt;(Shared Vector Space)" vertex="1">
+      <mxGeometry height="62" width="175" x="40" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="groups" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;2b. Cluster Topics&lt;/b&gt;&lt;br&gt;BERTopic Core&lt;br&gt;(UMAP + HDBSCAN + c-TF-IDF)" vertex="1">
+      <mxGeometry height="62" width="195" x="265" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="name" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;2c. Name Topics&lt;/b&gt;&lt;br&gt;LLM Representation Model&lt;br&gt;(Clean Business Labels)" vertex="1">
+      <mxGeometry height="62" width="185" x="510" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="approve" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;2d. Review &amp; Approve&lt;/b&gt;&lt;br&gt;Human-in-the-Loop Gate&lt;br&gt;(Merge / Lock Hierarchy)" vertex="1">
+      <mxGeometry height="62" width="185" x="745" y="325" as="geometry" />
+    </mxCell>
+    <mxCell id="taxonomy" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.2;fillColor=#16a34a;strokeColor=#14532d;fontColor=#ffffff;fontStyle=1;fontSize=12;" value="Approved Taxonomy&lt;br&gt;(Topics + Subtopics)" vertex="1">
+      <mxGeometry height="72" width="200" x="985" y="320" as="geometry" />
+    </mxCell>
+    <mxCell id="sentiment" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;2e. Parallel LLM Semantic Extraction&lt;/b&gt;&lt;br&gt;Sentiment Polarity, Tone (Hype vs. Practical), Hook Type &amp; CTA Rubric" vertex="1">
+      <mxGeometry height="56" width="420" x="510" y="415" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 3 NODES ==================== -->
+    <mxCell id="assign" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;3a. Assign Topics&lt;/b&gt;&lt;br&gt;BERTopic .transform()&lt;br&gt;(Map Posts to Taxonomy)" vertex="1">
+      <mxGeometry height="64" width="160" x="40" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="count" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;3b. Temporal Volume&lt;/b&gt;&lt;br&gt;Count per Month &amp;&lt;br&gt;Dynamic Topic Velocity" vertex="1">
+      <mxGeometry height="64" width="175" x="240" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="trends" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#16a34a;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;3c. Trend Signals&lt;/b&gt;&lt;br&gt;Rising, Falling, New &amp;&lt;br&gt;Under-Posted Gaps" vertex="1">
+      <mxGeometry height="64" width="175" x="455" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="gnn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;strokeWidth=2;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;3d. Inductive GNN + Hybrid Ranker&lt;/b&gt;&lt;br&gt;Post &amp;harr; Topic &amp;harr; Author &amp;harr; Sentiment&lt;br&gt;(Predict Top Engagement Tier)" vertex="1">
+      <mxGeometry height="64" width="215" x="675" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="draft" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;fontSize=11;fontColor=#0f172a;" value="&lt;b&gt;3e. LLM Draft Optimizer&lt;/b&gt;&lt;br&gt;Generate LinkedIn Drafts&lt;br&gt;&amp;amp; Pre-Score via Hybrid" vertex="1">
+      <mxGeometry height="64" width="175" x="930" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="report" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#0f172a;fontColor=#ffffff;fontStyle=1;fontSize=12;" value="Client POC App &amp;&lt;br&gt;Actionable Report" vertex="1">
+      <mxGeometry height="64" width="155" x="1145" y="560" as="geometry" />
+    </mxCell>
+    <mxCell id="unassigned" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#94a3b8;dashed=1;fontColor=#475569;fontSize=11;" value="Unassigned / Outliers&lt;br&gt;(Emergent Sub-topics)" vertex="1">
+      <mxGeometry height="58" width="160" x="40" y="675" as="geometry" />
+    </mxCell>
+    <mxCell id="feedback" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#3b82f6;dashed=1;fontColor=#1e3a8a;fontStyle=1;fontSize=11;" value="Closed Feedback Loop: Weekly SerpApi + Apify Refresh &amp;rarr; Retrain BERTopic &amp;amp; GNN on Live Performance" vertex="1">
+      <mxGeometry height="48" width="625" x="675" y="680" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 1 EDGES ==================== -->
+    <mxCell id="e1" edge="1" parent="1" source="serp" target="apify" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e2" edge="1" parent="1" source="apify" target="media" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e3" edge="1" parent="1" source="media" target="score" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e4" edge="1" parent="1" source="score" target="junk" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e5" edge="1" parent="1" source="junk" target="contract" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#0f172a;strokeWidth=2;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e6" edge="1" parent="1" source="junk" target="junkout" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#94a3b8;dashed=1;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 1 -> LANE 2 EDGES ==================== -->
+    <mxCell id="e7" edge="1" parent="1" source="contract" target="embed" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#0f172a;strokeWidth=2;exitX=0.35;exitY=1;entryX=0.5;entryY=0;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1150" y="272" />
+          <mxPoint x="128" y="272" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e7b" edge="1" parent="1" source="contract" target="sentiment" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#d97706;strokeWidth=1.5;exitX=0.8;exitY=1;entryX=1;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1247" y="443" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- ==================== LANE 2 EDGES ==================== -->
+    <mxCell id="e8" edge="1" parent="1" source="embed" target="groups" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e9" edge="1" parent="1" source="groups" target="name" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e10" edge="1" parent="1" source="name" target="approve" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e11" edge="1" parent="1" source="approve" target="taxonomy" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#16a34a;strokeWidth=2;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 2 -> LANE 3 EDGES ==================== -->
+    <mxCell id="e12" edge="1" parent="1" source="taxonomy" target="assign" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#16a34a;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1085" y="502" />
+          <mxPoint x="120" y="502" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e12b" edge="1" parent="1" source="sentiment" target="gnn" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#d97706;strokeWidth=1.5;exitX=0.65;exitY=1;entryX=0.5;entryY=0;" value="node features">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== LANE 3 EDGES ==================== -->
+    <mxCell id="e13" edge="1" parent="1" source="assign" target="count" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e14" edge="1" parent="1" source="count" target="trends" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#334155;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e15" edge="1" parent="1" source="trends" target="gnn" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2563eb;strokeWidth=2;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e16" edge="1" parent="1" source="gnn" target="draft" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2563eb;strokeWidth=2;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e17" edge="1" parent="1" source="draft" target="report" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#0f172a;strokeWidth=2;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ==================== OUTLIER & FEEDBACK LOOPS ==================== -->
+    <mxCell id="e18" edge="1" parent="1" source="assign" target="unassigned" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#94a3b8;dashed=1;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e19" edge="1" parent="1" source="unassigned" target="groups" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#94a3b8;dashed=1;fontColor=#475569;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" value="new topics">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="220" y="704" />
+          <mxPoint x="220" y="425" />
+          <mxPoint x="362" y="425" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="e20" edge="1" parent="1" source="report" target="feedback" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3b82f6;dashed=1;exitX=0.5;exitY=1;entryX=0.88;entryY=0;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

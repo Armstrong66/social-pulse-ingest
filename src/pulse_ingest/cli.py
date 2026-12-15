@@ -4,6 +4,7 @@ from pathlib import Path
 import typer
 from dotenv import load_dotenv
 
+from pulse_ingest.adapters.serpapi_xray import SerpApiXrayAdapter
 from pulse_ingest.core.logging_utils import setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
@@ -85,46 +86,111 @@ def benchmark(
     typer.echo(json.dumps(summary, indent=2))
 
 
+@app.command("discover-seeds")
+def discover_seeds(
+    pages: int = typer.Option(2, "--pages", help="Google pages per X-Ray query."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Discover new LinkedIn profile/company seeds via SerpAPI X-Ray (10x higher yield than /posts/)."""
+    bronze_dir, db_path, _ = _default_paths()
+    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    adapter = SerpApiXrayAdapter()
+    if not adapter.is_configured():
+        raise typer.BadParameter("SERPAPI_KEY is not configured in .env.")
+    seeds, calls_used = adapter.discover_seeds(pages=pages)
+    inserted = 0
+    with BronzeStateDB(db_path) as db:
+        for s in seeds:
+            if db.upsert_seed_entity(s) == "inserted":
+                inserted += 1
+        db.record_vendor_usage(
+            adapter.provider_name,
+            adapter.branch,
+            credits_used=float(calls_used),
+            records_fetched=len(seeds),
+        )
+    logger.info(
+        "SerpAPI X-Ray: calls=%d discovered=%d newly_inserted=%d",
+        calls_used,
+        len(seeds),
+        inserted,
+    )
+    typer.echo(json.dumps({"calls_used": calls_used, "discovered": len(seeds), "inserted": inserted}, indent=2))
+
+
+@app.command()
+def snowball(
+    min_refs: int = typer.Option(2, "--min-refs", help="Min distinct referring seeds to promote an author."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Promote reposted/mentioned authors from raw_posts into seed_entities at $0 API cost."""
+    bronze_dir, db_path, _ = _default_paths()
+    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    with BronzeStateDB(db_path) as db:
+        res = db.snowball_seeds_from_posts(min_refs=min_refs)
+    logger.info("Snowball ($0): %s", res)
+    typer.echo(json.dumps(res, indent=2))
+
+
 @app.command()
 def harvest(
     provider: str = typer.Option(
         "auto",
         "--provider",
-        help="Provider to use: auto, apify, datamagnet, or rapidapi.",
+        help="Provider to use: auto, brightdata_posts, apify, datamagnet, or rapidapi.",
+    ),
+    branch: str = typer.Option(
+        "sustainable",
+        "--branch",
+        help="Branch filter: sustainable, all, or burst.",
     ),
     mode: str = typer.Option(
-        "delta",
+        "backfill",
         "--mode",
-        help="Harvest mode: delta (Page 1 weekly sync) or backfill (multi-page).",
+        help="Harvest mode: backfill (multi-page) or delta (Page 1 weekly sync).",
     ),
-    max_pages: int = typer.Option(3, "--max-pages", help="Max pages per seed in backfill mode."),
-    max_posts: int = typer.Option(20, "--max-posts", help="Max posts per page."),
-    max_credits: float = typer.Option(500.0, "--max-credits", help="Global credit circuit breaker."),
+    max_pages: int = typer.Option(10, "--max-pages", help="Max pages per seed in backfill mode."),
+    max_posts: int = typer.Option(100, "--max-posts", help="Max posts per profile/company batch."),
+    max_credits: float = typer.Option(4900.0, "--max-credits", help="Global credit circuit breaker."),
+    batch_size: int = typer.Option(25, "--batch-size", help="Profiles per batch for batch-capable providers."),
     cadence: str = typer.Option("", "--cadence", help="Filter seeds by cadence (weekly/quarterly)."),
     limit_seeds: int = typer.Option(0, "--limit-seeds", help="Optional cap on active seeds (0=all)."),
+    snowball_after: bool = typer.Option(
+        True,
+        "--snowball/--no-snowball",
+        help="Run $0 snowball seed promotion after harvesting.",
+    ),
+    snowball_min_refs: int = typer.Option(2, "--snowball-min-refs", help="Min distinct refs for snowball promotion."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
-    """Harvest profile/company feeds into Bronze SQLite with watermark & credit guardrails."""
+    """Harvest profile/company feeds into Bronze SQLite with failover, caps & $0 snowballing."""
     bronze_dir, db_path, audit_dir = _default_paths()
     logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
     logger.info(
-        "Harvest config: provider=%s | mode=%s | max_pages=%d | max_posts=%d | max_credits=%.1f",
+        "Harvest config: provider=%s | branch=%s | mode=%s | max_pages=%d | max_posts=%d | max_credits=%.1f | batch_size=%d",
         provider,
+        branch,
         mode,
         max_pages,
         max_posts,
         max_credits,
+        batch_size,
     )
     with BronzeStateDB(db_path) as db:
         audit = run_harvest(
             db,
             provider=provider,
+            branch=branch,
             mode=mode,
             max_pages=max_pages,
             max_posts=max_posts,
             max_credits=max_credits,
+            batch_size=batch_size,
             cadence=cadence,
             limit_seeds=limit_seeds,
+            snowball=snowball_after,
+            snowball_min_refs=snowball_min_refs,
+            config_path=Path("configs/providers.yaml"),
             bronze_dir=bronze_dir,
             audit_dir=audit_dir,
             logger=logger,
@@ -155,6 +221,11 @@ def export_silver(
         "--filter-domain",
         help="Optional strict domain regex filter (OFF by default).",
     ),
+    include_provenance: bool = typer.Option(
+        False,
+        "--include-provenance",
+        help="Append source_vendor and provider_branch columns (off by default to keep 18 cols).",
+    ),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
     """Export Bronze SQLite posts to the frozen 18-column Silver handoff."""
@@ -162,12 +233,13 @@ def export_silver(
     logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
     logger.info(
         "Export-Silver config: out=%s | min_chars=%d | dedupe_pure_reposts=%s | "
-        "filter_non_english=%s | filter_domain=%s",
+        "filter_non_english=%s | filter_domain=%s | include_provenance=%s",
         out,
         min_chars,
         dedupe_pure_reposts,
         filter_non_english,
         filter_domain,
+        include_provenance,
     )
     with BronzeStateDB(db_path) as db:
         summary = run_export_silver(
@@ -179,6 +251,7 @@ def export_silver(
             dedupe_pure_reposts=dedupe_pure_reposts,
             filter_non_english=filter_non_english,
             filter_domain=filter_domain,
+            include_provenance=include_provenance,
         )
     typer.echo(json.dumps(summary, indent=2))
 

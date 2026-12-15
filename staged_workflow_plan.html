@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>End-to-End LinkedIn Scraping to AI Recommendation Pipeline</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+
+      --scrape-bg: #eff6ff;
+      --scrape-border: #3b82f6;
+      --scrape-text: #1d4ed8;
+
+      --agent-bg: #ecfdf5;
+      --agent-border: #10b981;
+      --agent-text: #047857;
+
+      --ml-bg: #f5f3ff;
+      --ml-border: #8b5cf6;
+      --ml-text: #6d28d9;
+
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+      --shadow-md: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding: 24px 20px 40px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .title-block h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .title-block p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filter-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-light);
+      margin-right: 4px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill:hover {
+      border-color: #94a3b8;
+      color: var(--text-main);
+    }
+
+    .pill.active {
+      background: var(--text-main);
+      border-color: var(--text-main);
+      color: #ffffff;
+    }
+
+    .pill[data-filter="Scraping Layer"].active {
+      background: var(--scrape-border);
+      border-color: var(--scrape-border);
+    }
+
+    .pill[data-filter="Client AI Agent"].active {
+      background: var(--agent-border);
+      border-color: var(--agent-border);
+    }
+
+    .pill[data-filter="ML Team (3 Tracks)"].active {
+      background: var(--ml-border);
+      border-color: var(--ml-border);
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .step-btn:hover:not(:disabled) {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+
+    .step-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .step-counter {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      min-width: 72px;
+      text-align: center;
+    }
+
+    /* Pipeline Track */
+    .pipeline-wrapper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 18px 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pipeline-flow {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+
+    .stage-node {
+      flex: 1 1 0;
+      min-width: 148px;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.2s ease, border-color 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+    }
+
+    .stage-node:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stage-node.dimmed {
+      opacity: 0.28;
+    }
+
+    .stage-node.owner-scrape {
+      border-top: 4px solid var(--scrape-border);
+    }
+    .stage-node.owner-agent {
+      border-top: 4px solid var(--agent-border);
+    }
+    .stage-node.owner-ml {
+      border-top: 4px solid var(--ml-border);
+    }
+
+    .stage-node.active.owner-scrape {
+      border-color: var(--scrape-border);
+      background: var(--scrape-bg);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+    .stage-node.active.owner-agent {
+      border-color: var(--agent-border);
+      background: var(--agent-bg);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+    .stage-node.active.owner-ml {
+      border-color: var(--ml-border);
+      background: var(--ml-bg);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+
+    .node-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .stage-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-light);
+    }
+
+    .owner-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+    .owner-scrape .owner-dot { background: var(--scrape-border); }
+    .owner-agent .owner-dot { background: var(--agent-border); }
+    .owner-ml .owner-dot { background: var(--ml-border); }
+
+    .node-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .node-owner {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #cbd5e1;
+      font-size: 1.15rem;
+      font-weight: 700;
+      user-select: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+      padding: 0 2px;
+    }
+
+    .arrow.lit {
+      color: var(--text-main);
+      transform: scale(1.15);
+    }
+
+    /* Feedback Loop Indicator */
+    .feedback-loop {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    .loop-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f1f5f9;
+      color: var(--text-muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.76rem;
+    }
+
+    /* Detail Inspection Panel */
+    .detail-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      transition: border-color 0.2s ease;
+    }
+
+    .detail-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .detail-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .detail-stage-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: var(--text-main);
+    }
+
+    .detail-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .detail-owner-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .badge-scrape {
+      background: var(--scrape-bg);
+      color: var(--scrape-text);
+      border: 1px solid #bfdbfe;
+    }
+
+    .badge-agent {
+      background: var(--agent-bg);
+      color: var(--agent-text);
+      border: 1px solid #a7f3d0;
+    }
+
+    .badge-ml {
+      background: var(--ml-bg);
+      color: var(--ml-text);
+      border: 1px solid #ddd6fe;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .meta-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-light);
+      margin-bottom: 5px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .why-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 10px;
+      padding: 15px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .why-box .meta-label {
+      color: #94a3b8;
+    }
+
+    .why-box .meta-value {
+      color: #ffffff;
+      font-size: 0.95rem;
+    }
+
+    .hint-footer {
+      margin-top: 14px;
+      text-align: right;
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-block">
+        <h1>End-to-End LinkedIn Scraping &amp; AI Recommendation Pipeline</h1>
+        <p>Low-cost SerpApi/SerperAPI discovery + cookieless Apify enrichment feeding the client's AI agent and 3-track ML engine</p>
+      </div>
+    </header>
+
+    <div class="controls-bar">
+      <div class="filters" role="group" aria-label="Filter stages by owner">
+        <span class="filter-label">Filter Layer:</span>
+        <button class="pill active" data-filter="All">All Stages</button>
+        <button class="pill" data-filter="Scraping Layer">Scraping Layer</button>
+        <button class="pill" data-filter="Client AI Agent">Client AI Agent</button>
+        <button class="pill" data-filter="ML Team (3 Tracks)">ML Team (3 Tracks)</button>
+      </div>
+
+      <div class="stepper">
+        <button class="step-btn" id="prevBtn">&larr; Prev</button>
+        <span class="step-counter" id="stepCounter">Stage 1 / 6</span>
+        <button class="step-btn" id="nextBtn">Next &rarr;</button>
+      </div>
+    </div>
+
+    <div class="pipeline-wrapper">
+      <div class="pipeline-flow" id="pipelineFlow"></div>
+      <div class="feedback-loop">
+        <span class="loop-badge">&#8634; Closed Feedback Loop: Stage 6 &rarr; Stage 1</span>
+        <span>Weekly scheduled SerpApi + Apify runs refresh fresh market winners and continuously retrain the ML models.</span>
+      </div>
+    </div>
+
+    <section class="detail-panel" id="detailPanel" aria-live="polite">
+      <div class="detail-header">
+        <div class="detail-title-group">
+          <span class="detail-stage-tag" id="dStage">Stage 1</span>
+          <h2 class="detail-title" id="dTitle">URL Discovery &amp; Dedup</h2>
+        </div>
+        <span class="detail-owner-badge badge-scrape" id="dOwner">Scraping Layer</span>
+      </div>
+
+      <div class="detail-grid">
+        <div class="meta-card">
+          <div class="meta-label">Tools &amp; Stack</div>
+          <div class="meta-value" id="dTools"></div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Input</div>
+          <div class="meta-value" id="dInput"></div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Output</div>
+          <div class="meta-value" id="dOutput"></div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Cost Profile</div>
+          <div class="meta-value" id="dCost"></div>
+        </div>
+      </div>
+
+      <div class="why-box">
+        <div class="meta-label">Why It Matters to the Client</div>
+        <div class="meta-value" id="dWhy"></div>
+      </div>
+    </section>
+
+    <div class="hint-footer">Tip: Click any stage card or use Left / Right arrow keys to walk through the flow during your presentation.</div>
+  </div>
+
+  <script>
+    const stages = [
+      {
+        id: 1,
+        stage: "Stage 1",
+        title: "URL Discovery & Dedup",
+        owner: "Scraping Layer",
+        ownerClass: "owner-scrape",
+        badgeClass: "badge-scrape",
+        tools: "SerpApi / SerperAPI + Python Regex",
+        input: "X-ray Boolean query + time window (tbs=qdr:m)",
+        output: "50 to 100 unique LinkedIn post URLs deduplicated by Activity ID",
+        cost: "Free tier / ~$0.01 per run",
+        why: "Cheaply filters the open web down to recent, domain-relevant posts without requiring LinkedIn logins or cookies. Easily reusable for X, Reddit, or YouTube."
+      },
+      {
+        id: 2,
+        stage: "Stage 2",
+        title: "Enrichment & Ranking",
+        owner: "Scraping Layer",
+        ownerClass: "owner-scrape",
+        badgeClass: "badge-scrape",
+        tools: "Cookieless Apify Actor + Python Scorer",
+        input: "Clean, deduplicated URL list from Stage 1",
+        output: "Full post text, author metadata, reactions, comments, reposts, weighted engagement & velocity scores",
+        cost: "~$0.05 to $0.20 per 100 enriched posts",
+        why: "Replaces truncated Google snippets with complete text and floats both proven high-engagement posts and fast-rising recent trends to the top."
+      },
+      {
+        id: 3,
+        stage: "Stage 3",
+        title: "Schema & Agent Handoff",
+        owner: "Client AI Agent",
+        ownerClass: "owner-agent",
+        badgeClass: "badge-agent",
+        tools: "Standardized CSV/JSON Contract or Apify MCP Server",
+        input: "Ranked post records filtered for quality (min 120 characters)",
+        output: "Flat, agent-ready dataset shared seamlessly by the client and the ML team",
+        cost: "Zero marginal cost",
+        why: "Lets the client drop clean data straight into their coding assistant today while establishing the exact schema the ML team needs without re-scraping."
+      },
+      {
+        id: 4,
+        stage: "Stage 4",
+        title: "Taxonomy & Sentiment",
+        owner: "Client AI Agent",
+        ownerClass: "owner-agent",
+        badgeClass: "badge-agent",
+        tools: "LLM Structured Output / Prompt Pipeline",
+        input: "Non-truncated full_text + engagement metadata",
+        output: "Two-level domain taxonomy tags, content format labels, sentiment & tone polarity",
+        cost: "Low token spend (top 100 to 300 posts only)",
+        why: "Directly answers which sub-topics, formats, and stances (hype vs. practical guide vs. contrarian take) actually drive audience discussion."
+      },
+      {
+        id: 5,
+        stage: "Stage 5",
+        title: "Hybrid ML Prediction",
+        owner: "ML Team (3 Tracks)",
+        ownerClass: "owner-ml",
+        badgeClass: "badge-ml",
+        tools: "BERTopic + LLM Features + Inductive GNN",
+        input: "Enriched corpus + taxonomy tags + normalized engagement targets",
+        output: "Topic velocity signals + predicted engagement tier for unseen draft posts",
+        cost: "Local / GPU compute",
+        why: "Moves the client beyond backward-looking summaries to forward-looking predictions of which topic, hook, and structure combinations will outperform next."
+      },
+      {
+        id: 6,
+        stage: "Stage 6",
+        title: "Post Generation & Loop",
+        owner: "Client AI Agent",
+        ownerClass: "owner-agent",
+        badgeClass: "badge-agent",
+        tools: "LLM Draft Optimizer + Weekly Scheduled Refresh",
+        input: "High-velocity topic gaps + Hybrid Ranker pre-publish scores",
+        output: "Pre-scored LinkedIn post drafts + live post-publish performance feedback",
+        cost: "Minimal weekly API refresh",
+        why: "Closes the loop so the client publishes data-backed posts with higher confidence and continuously adapts as LinkedIn trends shift."
+      }
+    ];
+
+    let activeIndex = 0;
+    let activeFilter = "All";
+
+    const flowEl = document.getElementById("pipelineFlow");
+    const stepCounterEl = document.getElementById("stepCounter");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    function renderFlow() {
+      flowEl.innerHTML = "";
+      stages.forEach((s, idx) => {
+        const isDimmed = activeFilter !== "All" && s.owner !== activeFilter;
+        const isActive = idx === activeIndex;
+
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `stage-node ${s.ownerClass} ${isActive ? "active" : ""} ${isDimmed ? "dimmed" : ""}`;
+        card.innerHTML = `
+          <div>
+            <div class="node-top">
+              <span class="stage-num">${s.stage}</span>
+              <span class="owner-dot"></span>
+            </div>
+            <div class="node-title">${s.title}</div>
+          </div>
+          <div class="node-owner">${s.owner}</div>
+        `;
+        card.addEventListener("click", () => {
+          activeIndex = idx;
+          updateUI();
+        });
+        flowEl.appendChild(card);
+
+        if (idx < stages.length - 1) {
+          const arrow = document.createElement("div");
+          arrow.className = `arrow ${idx === activeIndex ? "lit" : ""}`;
+          arrow.innerHTML = "&rarr;";
+          flowEl.appendChild(arrow);
+        }
+      });
+    }
+
+    function renderDetail() {
+      const s = stages[activeIndex];
+      document.getElementById("dStage").textContent = s.stage;
+      document.getElementById("dTitle").textContent = s.title;
+
+      const ownerEl = document.getElementById("dOwner");
+      ownerEl.textContent = s.owner;
+      ownerEl.className = `detail-owner-badge ${s.badgeClass}`;
+
+      document.getElementById("dTools").textContent = s.tools;
+      document.getElementById("dInput").textContent = s.input;
+      document.getElementById("dOutput").textContent = s.output;
+      document.getElementById("dCost").textContent = s.cost;
+      document.getElementById("dWhy").textContent = s.why;
+
+      stepCounterEl.textContent = `Stage ${activeIndex + 1} / ${stages.length}`;
+      prevBtn.disabled = activeIndex === 0;
+      nextBtn.disabled = activeIndex === stages.length - 1;
+    }
+
+    function updateUI() {
+      renderFlow();
+      renderDetail();
+    }
+
+    // Filter button handlers
+    document.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+
+        // If current active stage is dimmed by the filter, jump to the first matching stage
+        if (activeFilter !== "All" && stages[activeIndex].owner !== activeFilter) {
+          const firstMatch = stages.findIndex(s => s.owner === activeFilter);
+          if (firstMatch !== -1) activeIndex = firstMatch;
+        }
+        updateUI();
+      });
+    });
+
+    // Stepper buttons
+    prevBtn.addEventListener("click", () => {
+      if (activeIndex > 0) {
+        activeIndex--;
+        updateUI();
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      if (activeIndex < stages.length - 1) {
+        activeIndex++;
+        updateUI();
+      }
+    });
+
+    // Keyboard navigation for smooth presenting
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" && activeIndex < stages.length - 1) {
+        activeIndex++;
+        updateUI();
+      } else if (e.key === "ArrowLeft" && activeIndex > 0) {
+        activeIndex--;
+        updateUI();
+      }
+    });
+
+    updateUI();
+  </script>
+</body>
+</html>

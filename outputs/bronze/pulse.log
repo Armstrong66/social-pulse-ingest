@@ -96,3 +96,17 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 2026-12-15T18:39:16Z | INFO    | pulse_ingest | Export-Silver config: out=outputs\silver | min_chars=60 | dedupe_pure_reposts=True | filter_non_english=False | filter_domain=False
 2026-12-15T18:39:16Z | INFO    | pulse_ingest | Loaded 93 Bronze rows from SQLite for Silver export.
 2026-12-15T18:39:17Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261215T183916Z] fetched=93 inserted=93 updated=0 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-15T20:44:37Z | INFO    | pulse_ingest | Snowball ($0): {'candidates_found': 0, 'promoted_seeds': 0}
+2026-12-15T20:45:33Z | INFO    | pulse_ingest | SerpAPI X-Ray: calls=6 discovered=58 newly_inserted=58
+2026-12-15T20:46:13Z | INFO    | pulse_ingest | Harvest config: provider=brightdata_posts | branch=sustainable | mode=backfill | max_pages=10 | max_posts=100 | max_credits=500.0 | batch_size=10
+2026-12-15T20:46:14Z | WARNING | pulse_ingest | DROP [provider_error]: brightdata_batch: Client error '400 Bad Request' for url 'https://api.brightdata.com/datasets/v3/trigger?dataset_id=gd_lyy3tktm25m4avu764&include_errors=true&type=discover_new&discover_by=profile_url'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-12-15T20:46:14Z | INFO    | pulse_ingest | PROVIDER SUMMARY [brightdata_posts]: seeds=0 fetched=0 inserted=0 updated=0 errors=1 credits=0.00
+2026-12-15T20:46:14Z | INFO    | pulse_ingest | SNOWBALL ($0): candidates_found=0 promoted_new_seeds=0 (min_refs=1)
+2026-12-15T20:46:14Z | INFO    | pulse_ingest | AUDIT [harvest:brightdata_posts:backfill | harvest_backfill_20261215T204613Z] fetched=0 inserted=0 updated=0 unchanged=0 skipped={} dropped={'provider_error': 1} anomalies=0
+2026-12-15T20:47:17Z | INFO    | pulse_ingest | Harvest config: provider=brightdata_posts | branch=sustainable | mode=backfill | max_pages=10 | max_posts=100 | max_credits=500.0 | batch_size=10
+2026-12-15T20:51:03Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_this-was-such-a-fun-event-connecting-with-activity-7529675744512503809-a2c4: There is a Signup blocking page
+2026-12-15T20:52:22Z | INFO    | pulse_ingest | Snowball ($0): {'candidates_found': 0, 'promoted_seeds': 0}
+2026-12-15T20:52:27Z | INFO    | pulse_ingest | Export-Silver config: out=outputs\silver | min_chars=60 | dedupe_pure_reposts=True | filter_non_english=False | filter_domain=False | include_provenance=False
+2026-12-15T20:52:27Z | INFO    | pulse_ingest | Loaded 145 Bronze rows from SQLite for Silver export.
+2026-12-15T20:52:28Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261215T205227Z] fetched=145 inserted=145 updated=0 unchanged=0 skipped={} dropped={} anomalies=0

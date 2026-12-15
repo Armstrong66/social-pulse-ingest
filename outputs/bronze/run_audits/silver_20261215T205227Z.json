@@ -1,0 +1,15 @@
+{
+  "run_id": "silver_20261215T205227Z",
+  "stage": "export_silver",
+  "started_at": "2026-12-15T20:52:27.744720+00:00",
+  "finished_at": "2026-12-15T20:52:28.500236+00:00",
+  "fetched": 145,
+  "inserted": 145,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

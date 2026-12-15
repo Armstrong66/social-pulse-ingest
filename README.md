@@ -38,16 +38,19 @@ RAPIDAPI_KEY=your_rapidapi_key
 # 1. Bootstrap seeds from V1 outputs + configs/seed_sources.yaml into SQLite WAL
 .\.venv\Scripts\pulse.exe bootstrap --verbose
 
-# 2. Run $0 provider shootout with per-seed & per-provider contribution logs
-.\.venv\Scripts\pulse.exe benchmark --sample 5 --providers datamagnet,apify,rapidapi --verbose
+# 2. Expand seeds via SerpAPI X-Ray (`site:linkedin.com/in` & `/company`, 10x yield/call)
+.\.venv\Scripts\pulse.exe discover-seeds --pages 2 --verbose
 
-# 3. Harvest feeds into Bronze SQLite (`auto` routes companies -> datamagnet, persons -> apify)
-.\.venv\Scripts\pulse.exe harvest --provider auto --mode delta --max-credits 100 --verbose
+# 3. Promote reposted/mentioned authors into seed_entities at $0 API cost
+.\.venv\Scripts\pulse.exe snowball --min-refs 2 --verbose
 
-# 4. Export 18-column Silver handoff (CSV, JSON, Parquet, junk_posts.csv)
+# 4. High-volume harvest (`auto` routes /in/ -> Bright Data -> Apify; /company/ -> Datamagnet -> Apify)
+.\.venv\Scripts\pulse.exe harvest --provider auto --branch sustainable --mode backfill --max-pages 10 --max-posts 100 --max-credits 4900 --batch-size 25 --verbose
+
+# 5. Export 18-column Silver handoff + provider_attribution_report.json
 .\.venv\Scripts\pulse.exe export-silver --out outputs/silver --dedupe-pure-reposts --verbose
 
-# 5. Check Bronze SQLite totals (seeds, raw posts, fetch runs, credits)
+# 6. Check Bronze SQLite totals (seeds, raw posts, fetch runs, credits)
 .\.venv\Scripts\pulse.exe status
 ```
 
