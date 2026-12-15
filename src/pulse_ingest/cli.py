@@ -161,6 +161,11 @@ def harvest(
         help="Run $0 snowball seed promotion after harvesting.",
     ),
     snowball_min_refs: int = typer.Option(2, "--snowball-min-refs", help="Min distinct refs for snowball promotion."),
+    checkpoint_silver: bool = typer.Option(
+        False,
+        "--checkpoint-silver",
+        help="Write incremental outputs/silver/stage2_enrich_and_rank.pending.csv after each batch.",
+    ),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
     """Harvest profile/company feeds into Bronze SQLite with failover, caps & $0 snowballing."""
@@ -190,6 +195,7 @@ def harvest(
             limit_seeds=limit_seeds,
             snowball=snowball_after,
             snowball_min_refs=snowball_min_refs,
+            checkpoint_silver_dir=Path("outputs/silver") if checkpoint_silver else None,
             config_path=Path("configs/providers.yaml"),
             bronze_dir=bronze_dir,
             audit_dir=audit_dir,

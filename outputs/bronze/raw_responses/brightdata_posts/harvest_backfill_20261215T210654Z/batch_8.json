@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-12-15T21:23:30.292Z",
+    "input": {
+      "url": "https://linkedin.com/posts/carolhowley_around-90-of-b2b-buyers-end-up-purchasing-activity-7536087045216075780-wsyb"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:23:30.619Z",
+    "input": {
+      "url": "https://linkedin.com/posts/carolhowley_saasiest-b2bmarketing-ai-activity-7528379769575579649-lycl"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:23:31.829Z",
+    "input": {
+      "url": "https://linkedin.com/posts/jaredrobin_lovable-took-arr-from-100-million-to-over-activity-7536543732528152577-upqh"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:23:41.812Z",
+    "input": {
+      "url": "https://linkedin.com/posts/jackcaragol_i-want-to-thank-jay-po-john-boucher-mark-activity-7530685920963088384-6rw_"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:23:42.583Z",
+    "input": {
+      "url": "https://linkedin.com/posts/jackcaragol_gtm-salesleadership-ai-activity-7526717453238894592-wddv"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:23:42.893Z",
+    "input": {
+      "url": "https://linkedin.com/posts/carolhowley_at-the-start-of-this-year-our-marketing-team-activity-7533844461706080256-ayvo"
+    },
+    "error": "The navigation resulted in a dead page (404 status code)",
+    "error_code": "dead_page"
+  },
+  {
+    "timestamp": "2026-12-15T21:25:28.014Z",
+    "input": {
+      "url": "https://linkedin.com/posts/carolhowley_b2bmarketing-cmo-brand-activity-7529577999508074498-8y_0"
+    },
+    "error": "Crawler error: Minimal layout detected, retrying",
+    "error_code": "crawl_error"
+  },
+  {
+    "timestamp": "2026-12-15T21:26:02.250Z",
+    "input": {
+      "url": "https://linkedin.com/posts/kaihankrippendorff_big-ideas-bold-bets-and-brilliant-minds-activity-7525890060739649536-0zlm"
+    },
+    "error": "Crawler error: Minimal layout detected, retrying",
+    "error_code": "crawl_error"
+  }
+]

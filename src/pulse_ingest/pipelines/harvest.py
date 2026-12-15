@@ -2,6 +2,8 @@ import logging
 from datetime import datetime, timezone
 from pathlib import Path
 
+from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
+
 from pulse_ingest.adapters.base import BaseProfileAdapter
 from pulse_ingest.adapters.brightdata import BrightDataPostsAdapter, QuotaExhaustedError
 from pulse_ingest.core.logging_utils import RunAudit
@@ -16,15 +18,16 @@ def _select_adapter_for_entity(
     entity: dict,
     provider_mode: str,
     adapters: dict[str, BaseProfileAdapter],
+    branch: str = "sustainable",
 ) -> BaseProfileAdapter | None:
     if provider_mode != "auto":
         adapter = adapters.get(provider_mode)
         return adapter if (adapter and adapter.is_configured()) else None
 
     if entity.get("entity_type") == "company":
-        order = ("brightdata_posts", "datamagnet", "apify", "rapidapi")
+        order = ("datamagnet", "apify", "rapidapi") if branch == "all" else ("apify", "rapidapi")
     else:
-        order = ("brightdata_posts", "apify", "rapidapi", "datamagnet")
+        order = ("brightdata_posts", "apify", "rapidapi", "datamagnet") if branch == "all" else ("brightdata_posts", "apify")
 
     for name in order:
         adapter = adapters.get(name)
@@ -96,6 +99,7 @@ def run_harvest(
     limit_seeds: int = 0,
     snowball: bool = True,
     snowball_min_refs: int = 2,
+    checkpoint_silver_dir: Path | None = None,
     config_path: Path | None = None,
     bronze_dir: Path,
     audit_dir: Path,
@@ -155,76 +159,108 @@ def run_harvest(
             bd_adapter.provider_name,
             {"seeds": 0, "fetched": 0, "inserted": 0, "updated": 0, "credits": 0.0, "errors": 0},
         )
-        for start in range(0, len(bd_eligible), max(1, batch_size)):
-            if total_credits >= max_credits:
-                logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f.", max_credits)
-                bd_eligible = []
-                break
-            batch = bd_eligible[start : start + max(1, batch_size)]
-            try:
-                batch_res = bd_adapter.fetch_batch(
-                    batch, bronze_dir=bronze_dir, run_id=run_id
-                )
-            except QuotaExhaustedError as exc:
-                logger.warning("FAILOVER: %s; routing remaining seeds to secondary providers.", exc)
-                remaining_seeds = bd_eligible[start:] + company_overflow
-                break
-            except Exception as exc:
-                consecutive_errors += 1
-                p_stats["errors"] += 1
-                audit.record_drop("provider_error", f"brightdata_batch: {exc}", logger)
-                if consecutive_errors >= 3:
-                    logger.warning("FAILOVER: Bright Data batch errors; routing remaining seeds to secondary.")
+        total_batches = (len(bd_eligible) + max(1, batch_size) - 1) // max(1, batch_size)
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            BarColumn(),
+            TextColumn("{task.completed}/{task.total} batches"),
+            TimeElapsedColumn(),
+            transient=True,
+        ) as progress:
+            bd_task = progress.add_task("BrightData harvest", total=total_batches)
+            for start in range(0, len(bd_eligible), max(1, batch_size)):
+                if total_credits >= max_credits:
+                    logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f.", max_credits)
+                    bd_eligible = []
+                    break
+                batch = bd_eligible[start : start + max(1, batch_size)]
+                try:
+                    batch_res = bd_adapter.fetch_batch(
+                        batch, bronze_dir=bronze_dir, run_id=run_id
+                    )
+                except QuotaExhaustedError as exc:
+                    logger.warning("FAILOVER: %s; routing remaining seeds to secondary providers.", exc)
                     remaining_seeds = bd_eligible[start:] + company_overflow
                     break
-                continue
+                except Exception as exc:
+                    consecutive_errors += 1
+                    p_stats["errors"] += 1
+                    audit.record_drop("provider_error", f"brightdata_batch: {exc}", logger)
+                    if consecutive_errors >= 3:
+                        logger.warning("FAILOVER: Bright Data batch errors; routing remaining seeds to secondary.")
+                        remaining_seeds = bd_eligible[start:] + company_overflow
+                        break
+                    progress.advance(bd_task)
+                    continue
 
-            consecutive_errors = 0
-            total_credits += batch_res.credits_used
-            p_stats["credits"] += batch_res.credits_used
-            p_stats["seeds"] += len(batch)
-            profiles_fetched += len(batch)
-            db.record_vendor_usage(
-                bd_adapter.provider_name,
-                bd_adapter.branch,
-                credits_used=batch_res.credits_used,
-                records_fetched=len(batch_res.posts),
-                failed_calls=len(batch_res.failed_entities),
-            )
-
-            for fail in batch_res.failed_entities:
-                p_stats["errors"] += 1
-                audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
-
-            for post in batch_res.posts:
-                audit.fetched += 1
-                p_stats["fetched"] += 1
-                outcome = _commit_post(
-                    db,
-                    post,
-                    entity_id=post.entity_id,
-                    vendor_name=bd_adapter.provider_name,
-                    branch=bd_adapter.branch,
-                    raw_json_path=batch_res.raw_json_path,
-                    now=now,
-                    audit=audit,
-                    logger=logger,
+                consecutive_errors = 0
+                total_credits += batch_res.credits_used
+                p_stats["credits"] += batch_res.credits_used
+                p_stats["seeds"] += len(batch)
+                profiles_fetched += len(batch)
+                db.record_vendor_usage(
+                    bd_adapter.provider_name,
+                    bd_adapter.branch,
+                    credits_used=batch_res.credits_used,
+                    records_fetched=len(batch_res.posts),
+                    failed_calls=len(batch_res.failed_entities),
                 )
-                if outcome == "inserted":
-                    audit.inserted += 1
-                    p_stats["inserted"] += 1
-                else:
-                    audit.updated += 1
-                    p_stats["updated"] += 1
-        else:
-            remaining_seeds = company_overflow if provider == "auto" else []
+
+                for fail in batch_res.failed_entities:
+                    p_stats["errors"] += 1
+                    audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
+
+                for post in batch_res.posts:
+                    audit.fetched += 1
+                    p_stats["fetched"] += 1
+                    outcome = _commit_post(
+                        db,
+                        post,
+                        entity_id=post.entity_id,
+                        vendor_name=bd_adapter.provider_name,
+                        branch=bd_adapter.branch,
+                        raw_json_path=batch_res.raw_json_path,
+                        now=now,
+                        audit=audit,
+                        logger=logger,
+                    )
+                    if outcome == "inserted":
+                        audit.inserted += 1
+                        p_stats["inserted"] += 1
+                    else:
+                        audit.updated += 1
+                        p_stats["updated"] += 1
+
+                progress.advance(bd_task)
+                logger.info(
+                    "PROGRESS [brightdata_posts]: batch %d/%d | fetched=%d inserted=%d updated=%d | elapsed=%.1fs",
+                    (start // max(1, batch_size)) + 1,
+                    total_batches,
+                    audit.fetched,
+                    audit.inserted,
+                    audit.updated,
+                    audit.duration_seconds,
+                )
+                if checkpoint_silver_dir is not None:
+                    import csv as _csv
+                    import pandas as _pd
+                    from pulse_ingest.core.exporter import atomic_write_text
+                    checkpoint_silver_dir.mkdir(parents=True, exist_ok=True)
+                    snap_rows = db.fetch_posts_for_silver()
+                    atomic_write_text(
+                        checkpoint_silver_dir / "stage2_enrich_and_rank.pending.csv",
+                        _pd.DataFrame(snap_rows).to_csv(index=False, quoting=_csv.QUOTE_ALL),
+                    )
+            else:
+                remaining_seeds = company_overflow if provider == "auto" else []
 
     for entity in remaining_seeds:
         if total_credits >= max_credits:
             logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f; stopping.", max_credits)
             break
 
-        adapter = _select_adapter_for_entity(entity, provider, adapters)
+        adapter = _select_adapter_for_entity(entity, provider, adapters, branch=branch)
         if adapter is None:
             audit.record_drop("no_configured_adapter", f"{entity['entity_id']} (provider={provider})", logger)
             continue

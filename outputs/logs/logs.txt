@@ -1,0 +1,155 @@
+.\.venv\Scripts\pulse.exe harvest --provider auto --branch sustainable --mode backfill --batch-size 25 --max-credits 4900 --verbose
+2026-12-15T21:06:54Z | INFO    | pulse_ingest | Harvest config: provider=auto | branch=sustainable | mode=backfill | max_pages=10 | max_posts=100 | max_credits=4900.0 | batch_size=25
+2026-12-15T21:06:55Z | INFO    | pulse_ingest | Router active (sustainable): order=['brightdata_posts', 'apify_profile']
+2026-12-15T21:09:32Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_this-was-such-a-fun-event-connecting-with-activity-7529675744512503809-a2c4: There is a Signup blocking page        
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/he-put-all-three-of-her-kids-through-college-activity-7537816380407017472-owsz: There is a Signup blocking page
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/kucev_activity-7095342828284706816-3ssp: There is a Signup blocking page    
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/kucev_thanksgiving-is-just-one-more-day-to-say-activity-7001515089941954561-ui0q: There is a Signup blocking page
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/what-if-you-paid-for-your-most-advanced-ai-activity-7538524729716944896-hgp7: There is a Signup blocking page
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/kucev_celebrating-training-datas-remarkable-journey-activity-7101523231471251456-3fn0: There is a Signup blocking page
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/aiforgood-sustainability-climateresilience-activity-7535553763512709120-gxrk: There is a Signup blocking page
+2026-12-15T21:14:18Z | WARNING | pulse_ingest | DROP [provider_error]: in:noam-shazeer-3b27288: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_actively-gtm-sales-activity-7526411008031019008-jfou: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_linkedin-top-startups-2026-the-50-us-companies-activity-7516202028583505920-clow: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/neudata_happyholidays-neudata-celebrations-activity-7538226460264812544-wngn: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_hiring-swag-accountexecutives-activity-7519525207846465536-npdw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/brennashubin_7th-reinvent-in-the-books-and-somehow-this-activity-7536458381310578688-rwqt: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_hiring-fireworks-ai-activity-7518792279680016384-fdtn: The navigation resulted in a dead page (404 status code)     
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sdsrinagesh_the-opportunity-has-never-been-bigger-activity-7536554618059661312-ludn: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/forbes-magazine_a-new-breed-of-startups-is-emerging-to-help-activity-7513255353262813184-kc4j: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_fireworks-accountexecutive-enterprise-activity-7529339486787538945-h3sp: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/simile-ai-inc_were-excited-to-work-with-chime-a-financial-activity-7538271789517447168-cslo: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/julianna-ziliotto_sdr-manager-activity-7516191174521708545-mwiw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/actively-ai_today-were-introducing-salesbench-a-comprehensive-activity-7536198288161681408-ilfi: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/ethanj2_introducing-salesbench-activity-7536168156294438912-msjs: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_hiring-gtm-sales-activity-7524542521482584065-z9fb: The navigation resulted in a dead page (404 status code)        
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/yesterday-amd-closed-its-acquisition-of-activity-7528514386664202241-imca: There is a Signup blocking page
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/blockchain-activity-6760183883309961216-comt: There is a Signup blocking page
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/kalie-patterson_cheers-its-been-a-big-few-months-at-fireworks-activity-7534101575397429248-hf0i: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/danielalvarez1994_hiring-gtm-ae-activity-7514379316785213440-ed6b: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:19:10Z | WARNING | pulse_ingest | DROP [provider_error]: in:rakeshgohel01: Crawler error: Navigation failed for https://linkedin.com/in/rakeshgohel01?_l=en: reject element found
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sales-development-leader_where-do-you-see-yourself-in-12-months-time-activity-7536757970030821379-neal: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/vals-ai_salesbench-by-actively-by-mihir-garimella-activity-7536140782748119040-mvwh: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_you-can-sequence-the-entire-genome-of-a-cancer-activity-7536724327266865169-pjji: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_built-a-seller-command-center-skipped-the-activity-7526751214957637632-e-vo: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/andrew-dassori-0112898_it-was-a-pleasure-to-speak-with-melissa-anderson-activity-7537195049055375360-kh9t: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sales-development-leader_salesdevelopment-sdr-bdr-activity-7530757343857475585-hbaz: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/dowjones-newswires_dowjonesnewswires-geoeconomic-neudata-activity-7534330714973089793-komn: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/lipus_founding-ai-gtm-lead-activity-7533130545388769281-muga: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/agupta24_excited-about-the-latest-model-from-openai-activity-7536136451730747393-god4: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/henryhund_y-combinators-ceo-explained-why-most-ai-activity-7537173362230362112-yeko: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_sales-gtm-ai-activity-7527110747739316224-dwib: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_can-ai-learn-physics-just-by-watching-videos-activity-7533822322038890496-xby8: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/saeedamen_a-major-milestone-for-turnleaf-analytics-activity-7537497277679026176-8fsu: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/peter-small-97598056_founding-ai-gtm-lead-activity-7533117718670090241-imca: The navigation resulted in a dead page (404 status code) 
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/henryhund_every-gtm-job-now-falls-into-one-of-3-buckets-activity-7538607752982757377-ojx-: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_how-long-does-a-buyer-wait-for-one-answer-activity-7538531113921687552-gwu7: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_congratulations-to-professor-adam-kucharski-activity-7534186048281608192-uuiq: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/henryhund_the-founder-led-sales-playbook-for-claude-activity-7538255033608376320-thqz: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sales-development-leader_sales-sdr-leadership-activity-7530969318096920576-drtz: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/cameron-youngblood_the-work-anshul-gupta-and-team-have-done-activity-7536171403121733632-36mh: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/glg_investors-have-more-data-than-ever-and-greater-activity-7533994879262330880-fugf: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/neudata_neudata-holidaygala-dataindustry-activity-7536430746970783744-tsa2: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sales-development-leader_sales-retreat-leadership-activity-7538286638054117377-m_8m: Crawler error: Minimal layout detected, retrying 
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_the-2027-revenue-agenda-moving-the-ai-focus-activity-7519488998109646848-znrf: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:20:52Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_welcome-to-actively-appfolio-team-activity-7529591117923725312-205f: Crawler error: Minimal layout detected, retrying  
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/-sarthakgupta-_actively-gtavi-ai-activity-7528949551618183168-lduu: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_saasiest-gtm-ai-activity-7530284052528930816-6qn-: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/henryhund_your-ai-can-only-answer-gtm-questions-from-activity-7537973567347425280-husw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sydsloan_b2b-strategiccmos-activity-7536555276590804993-eoox: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/tgf-m_my-first-few-weeks-as-cro-of-neudata-have-activity-7531752654310387712-1lcw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/andersonnicola_cold-calling-events-and-partnerships-those-activity-7530516000128143360-kaej: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/neudata_neudata-alternativedata-newyork-activity-7536067123148705792-dzdy: The navigation resulted in a dead page (404 status code)   
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jackcaragol_anaplan-activity-7519076111616479233-5hlv: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/henryhund_every-ai-agent-on-your-gtm-team-should-be-activity-7537512768850022400-ionb: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/shanice-hicks-coffey-ab503613a_hiring-careers-neudata-activity-7536369124730531840-ic2e: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/sales-development-leader_sales-leadership-cotswolds-activity-7533530685647523841-vlap: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_one-day-to-go-until-saasiest-london-i-activity-7528741550504394752-0eyh: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_2027-customer-trust-benchmark-activity-7529297920290988033-kifu: The navigation resulted in a dead page (404 status code) 
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_the-ai-boom-has-a-heat-problem-i-backed-activity-7535629953304891392-y20d: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_at-the-start-of-2026-we-cut-the-leads-we-activity-7538594475640619008-yjew: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/tobyshevlane_20-forecasts-on-what-will-shape-chinas-near-activity-7538301612004442112-klzw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/victoria-stevenson-8094b580_corporate-ink-client-enhesa-is-in-dow-jones-activity-7528113593070985219-lsr2: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/zoe-kirsh_something-thats-been-resonating-a-lot-lately-activity-7536150820401164288-6fpw: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_i-always-enjoy-hearing-from-founders-before-activity-7538166666178879488-xdf4: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_seeing-what-the-record-doesnt-say-caught-activity-7536361148368031744-pee1: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jackcaragol_want-to-turn-departmental-leaders-into-collaborative-activity-7517983180629397505-h6up: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_i-was-at-the-ae-global-summit-in-london-last-activity-7534549079159209984-6_hy: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/enhesa_at-chemical-material-japan-2026-our-activity-7535993266484215809-qvzu: Crawler error: Minimal layout detected, retrying        
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/gaurav-chawla_would-you-announce-a-surprise-performance-activity-7535994603536150528-tw0u: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:23:26Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jackcaragol_after-a-very-rewarding-15-years-i-have-activity-7524523843496009728-ovmn: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_around-90-of-b2b-buyers-end-up-purchasing-activity-7536087045216075780-wsyb: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_saasiest-b2bmarketing-ai-activity-7528379769575579649-lycl: The navigation resulted in a dead page (404 status code)      
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jaredrobin_lovable-took-arr-from-100-million-to-over-activity-7536543732528152577-upqh: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jackcaragol_i-want-to-thank-jay-po-john-boucher-mark-activity-7530685920963088384-6rw_: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/jackcaragol_gtm-salesleadership-ai-activity-7526717453238894592-wddv: The navigation resulted in a dead page (404 status code)        
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_at-the-start-of-this-year-our-marketing-team-activity-7533844461706080256-ayvo: The navigation resulted in a dead page (404 status code)
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/carolhowley_b2bmarketing-cmo-brand-activity-7529577999508074498-8y_0: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: https://linkedin.com/posts/kaihankrippendorff_big-ideas-bold-bets-and-brilliant-minds-activity-7525890060739649536-0zlm: Crawler error: Minimal layout detected, retrying
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: company:ai-for-strategy: brightdata discover_by=profile_url supports /in/ profiles only
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=brightdata_posts | entity=company:ai-for-strategy | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: company:llr-partners: brightdata discover_by=profile_url supports /in/ profiles only
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=brightdata_posts | entity=company:llr-partners | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: company:ninepeaks: brightdata discover_by=profile_url supports /in/ profiles only
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=brightdata_posts | entity=company:ninepeaks | source=v1_bootstrap]: fetched=0 inserted=0 updated=0
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: company:clay-hq: brightdata discover_by=profile_url supports /in/ profiles only
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=brightdata_posts | entity=company:clay-hq | source=curated_company]: fetched=0 inserted=0 updated=0
+2026-12-15T21:26:06Z | WARNING | pulse_ingest | DROP [provider_error]: company:gong-io: brightdata discover_by=profile_url supports /in/ profiles only
+2026-12-15T21:26:06Z | ERROR   | pulse_ingest | CIRCUIT BREAKER: 5 consecutive provider errors; aborting run.       
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SEED CONTRIBUTION [provider=brightdata_posts | entity=company:gong-io | source=curated_company]: fetched=0 inserted=0 updated=0
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | PROVIDER SUMMARY [brightdata_posts]: seeds=138 fetched=696 inserted=621 updated=75 errors=90 credits=781.00
+2026-12-15T21:26:06Z | INFO    | pulse_ingest | SNOWBALL ($0): candidates_found=0 promoted_new_seeds=0 (min_refs=2) 
+2026-12-15T21:26:07Z | INFO    | pulse_ingest | AUDIT [harvest:auto:backfill | harvest_backfill_20261215T210654Z] fetched=696 inserted=621 updated=75 unchanged=0 skipped={} dropped={'provider_error': 90} anomalies=0
+{
+  "run_id": "harvest_backfill_20261215T210654Z",
+  "stage": "harvest:auto:backfill",
+  "started_at": "2026-12-15T21:06:54.997147+00:00",       
+  "finished_at": "2026-12-15T21:26:07.044459+00:00",      
+  "fetched": 696,
+  "inserted": 621,
+  "updated": 75,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 90
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "company:ai-for-strategy": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:llr-partners": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:ninepeaks": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:clay-hq": {
+      "source": "curated_company",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:gong-io": {
+      "source": "curated_company",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

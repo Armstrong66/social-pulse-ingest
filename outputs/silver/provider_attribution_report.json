@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T20:52:27.744778+00:00",
-  "total_clean_posts": 145,
-  "total_junk_posts": 0,
+  "generated_at": "2026-12-15T21:30:20.279516+00:00",
+  "total_clean_posts": 754,
+  "total_junk_posts": 10,
   "by_vendor": {
+    "brightdata_posts": {
+      "branch": "sustainable",
+      "clean": 661,
+      "junk": 10,
+      "total": 671,
+      "clean_yield_pct": 98.5
+    },
     "legacy_or_benchmark": {
       "branch": "sustainable",
       "clean": 93,
       "junk": 0,
       "total": 93,
-      "clean_yield_pct": 100.0
-    },
-    "brightdata_posts": {
-      "branch": "sustainable",
-      "clean": 52,
-      "junk": 0,
-      "total": 52,
       "clean_yield_pct": 100.0
     }
   },
@@ -23,10 +23,10 @@
       "month_key": "2026-12",
       "provider_name": "brightdata_posts",
       "branch": "sustainable",
-      "credits_used": 150.0,
-      "records_fetched": 148,
-      "failed_calls": 2,
-      "updated_at": "2026-12-15T20:51:56.311013+00:00"
+      "credits_used": 931.0,
+      "records_fetched": 844,
+      "failed_calls": 92,
+      "updated_at": "2026-12-15T21:26:06.944778+00:00"
     },
     {
       "month_key": "2026-12",

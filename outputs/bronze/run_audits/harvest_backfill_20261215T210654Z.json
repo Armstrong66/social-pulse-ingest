@@ -1,0 +1,53 @@
+{
+  "run_id": "harvest_backfill_20261215T210654Z",
+  "stage": "harvest:auto:backfill",
+  "started_at": "2026-12-15T21:06:54.997147+00:00",
+  "finished_at": "2026-12-15T21:26:07.001600+00:00",
+  "fetched": 696,
+  "inserted": 621,
+  "updated": 75,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 90
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "company:ai-for-strategy": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:llr-partners": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:ninepeaks": {
+      "source": "v1_bootstrap",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:clay-hq": {
+      "source": "curated_company",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:gong-io": {
+      "source": "curated_company",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

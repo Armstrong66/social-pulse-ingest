@@ -90,6 +90,7 @@ class Phase2HarvestAndSilverTests(unittest.TestCase):
                 audit = run_harvest(
                     db,
                     provider="auto",
+                    branch="all",
                     mode="delta",
                     max_credits=1.0,
                     bronze_dir=root / "bronze",

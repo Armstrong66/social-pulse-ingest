@@ -1,6 +1,7 @@
 import json
 import logging
 import sys
+import time
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -10,9 +11,10 @@ from pathlib import Path
 def setup_logging(
     verbose: bool = False,
     log_file: Path | None = None,
+    latest_log_file: Path | None = Path("outputs/logs/latest_run.log"),
     logger_name: str = "pulse_ingest",
 ) -> logging.Logger:
-    """Configure structured console + optional file logging for transparent pipeline debugging."""
+    """Configure console, append history log, and overwritable latest-run log file."""
     logger = logging.getLogger(logger_name)
     logger.setLevel(logging.DEBUG if verbose else logging.INFO)
     logger.handlers.clear()
@@ -34,18 +36,26 @@ def setup_logging(
         fh.setFormatter(formatter)
         logger.addHandler(fh)
 
+    if latest_log_file is not None:
+        latest_log_file.parent.mkdir(parents=True, exist_ok=True)
+        lfh = logging.FileHandler(latest_log_file, mode="w", encoding="utf-8")
+        lfh.setLevel(logging.DEBUG)
+        lfh.setFormatter(formatter)
+        logger.addHandler(lfh)
+
     return logger
 
 
 @dataclass
 class RunAudit:
-    """Tracks every ingested, updated, dropped, and conflicting item for full transparency."""
+    """Tracks ingested, updated, dropped, and anomalous items plus total run duration."""
 
     run_id: str
     stage: str
     started_at: str = field(
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
+    _start_mono: float = field(default_factory=time.monotonic, repr=False)
     fetched: int = 0
     inserted: int = 0
     updated: int = 0
@@ -54,6 +64,10 @@ class RunAudit:
     dropped: Counter = field(default_factory=Counter)
     anomalies: list[dict] = field(default_factory=list)
     per_seed: dict[str, dict] = field(default_factory=dict)
+
+    @property
+    def duration_seconds(self) -> float:
+        return round(time.monotonic() - self._start_mono, 2)
 
     def record_seed_stats(
         self,
@@ -98,6 +112,7 @@ class RunAudit:
             "stage": self.stage,
             "started_at": self.started_at,
             "finished_at": datetime.now(timezone.utc).isoformat(),
+            "duration_seconds": self.duration_seconds,
             "fetched": self.fetched,
             "inserted": self.inserted,
             "updated": self.updated,
@@ -117,10 +132,11 @@ class RunAudit:
 
     def log_summary(self, logger: logging.Logger) -> None:
         logger.info(
-            "AUDIT [%s | %s] fetched=%d inserted=%d updated=%d unchanged=%d "
+            "AUDIT [%s | %s] duration=%.2fs fetched=%d inserted=%d updated=%d unchanged=%d "
             "skipped=%s dropped=%s anomalies=%d",
             self.stage,
             self.run_id,
+            self.duration_seconds,
             self.fetched,
             self.inserted,
             self.updated,

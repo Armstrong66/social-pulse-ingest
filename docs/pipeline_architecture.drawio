@@ -1,0 +1,168 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T21:30:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="social-pulse-v2" name="V2 Multi-Branch Pipeline Architecture">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="🚀 Social Pulse Ingest (V2) — Multi-Branch Entity-First Data Pipeline (Bronze → Silver → Gold)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#0f172a;fontColor=#ffffff;fontSize=18;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1500" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 0: Seed Discovery & Bootstrapping -->
+        <mxCell id="lane0" value="🌱 STAGE 0: SEED DISCOVERY &amp; REGISTRY BOOTSTRAP" style="swimlane;startSize=32;fillColor=#f0fdf4;strokeColor=#16a34a;fontColor=#14532d;fontStyle=1;fontSize=13;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1500" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_v1" value="📄 V1 Outputs &amp; YAML&#xa;configs/seed_sources.yaml&#xa;(Top AI / B2B Leaders &amp; Cos)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontSize=11;fontStyle=1;" vertex="1" parent="lane0">
+          <mxGeometry x="30" y="55" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_xray" value="🔍 SerpAPI X-Ray&#xa;site:linkedin.com/in &amp; /company&#xa;(10x yield/call · Sustainable)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontSize=11;fontStyle=1;" vertex="1" parent="lane0">
+          <mxGeometry x="320" y="55" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_snow" value="❄️ $0 Snowball Engine&#xa;Extracts Reposted / Mentioned&#xa;Authors (min_refs ≥ 2)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontSize=11;fontStyle=1;" vertex="1" parent="lane0">
+          <mxGeometry x="1180" y="55" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_db" value="🗄️ seed_entities (SQLite WAL)&#xa;Normalized Slug PK (in: / company:)&#xa;Cadence: weekly ↔ quarterly" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#bbf7d0;strokeColor=#15803d;fontSize=11;fontStyle=1;" vertex="1" parent="lane0">
+          <mxGeometry x="660" y="45" width="270" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Layer 1: Multi-Branch Provider Router & Ingestion -->
+        <mxCell id="lane1" value="⚡ STAGE 1: CONFIG-DRIVEN MULTI-BRANCH HARVEST &amp; FAILOVER ROUTER (configs/providers.yaml)" style="swimlane;startSize=32;fillColor=#eff6ff;strokeColor=#2563eb;fontColor=#1e3a8a;fontStyle=1;fontSize=13;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="1500" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="router" value="🧭 ProviderRouter&#xa;• Pre-Flight Cap Check (vendor_usage)&#xa;• 5-Error &amp; --max-credits Circuit Breakers&#xa;• Auto-Failover + Rich Progress Bar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="30" y="75" width="290" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Branch A -->
+        <mxCell id="branchA" value="♻️ BRANCH A: SUSTAINABLE (Monthly Renewing)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f9ff;strokeColor=#0284c7;verticalAlign=top;fontStyle=1;fontSize=11;" vertex="1" parent="lane1">
+          <mxGeometry x="380" y="45" width="520" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="bd" value="🌐 Bright Data Posts API&#xa;(/in/ batches · 4,900 cap)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bae6fd;strokeColor=#0369a1;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="400" y="75" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="apify" value="🐝 Apify Profile Actor&#xa;(harvestapi · /in/ &amp; /company/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bae6fd;strokeColor=#0369a1;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="650" y="75" width="230" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Branch B -->
+        <mxCell id="branchB" value="💥 BRANCH B: BURST / ONE-TIME" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;verticalAlign=top;fontStyle=1;fontSize=11;" vertex="1" parent="lane1">
+          <mxGeometry x="380" y="165" width="520" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dm" value="🧲 Datamagnet API&#xa;(/company/posts · 20 posts/credit)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fed7aa;strokeColor=#c2410c;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="400" y="192" width="220" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="rapid" value="⚡ RapidAPI (Configurable)&#xa;(Optional / Toggleable)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fed7aa;strokeColor=#c2410c;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="650" y="192" width="230" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- Guardrails Box -->
+        <mxCell id="guard" value="🛡️ Ingestion Guardrails&#xa;• Poison-Pill Item Isolation&#xa;• Pinned-Post / 3-Known-ID Stop&#xa;• Snowflake UTC (id &gt;&gt; 22)&#xa;• Raw JSON Archive + latest_run.log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontSize=11;fontStyle=1;" vertex="1" parent="lane1">
+          <mxGeometry x="960" y="65" width="260" height="165" as="geometry" />
+        </mxCell>
+
+        <!-- Bronze Layer -->
+        <mxCell id="lane2" value="🥉 LAYER 2: BRONZE ARCHIVE (outputs/bronze/v2_state.sqlite · WAL Mode)" style="swimlane;startSize=32;fillColor=#fefce8;strokeColor=#ca8a04;fontColor=#713f12;fontStyle=1;fontSize=13;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="570" width="1500" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze_raw" value="📦 raw_posts (SQLite WAL)&#xa;Monotonic UPSERT (MAX engagement)&#xa;platform · author_headline · provenance" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#fef08a;strokeColor=#a16207;fontSize=11;fontStyle=1;" vertex="1" parent="lane2">
+          <mxGeometry x="250" y="45" width="320" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze_ledger" value="📊 vendor_usage &amp; fetch_runs&#xa;Monthly / Lifetime Caps&#xa;Run Audits &amp; Duration Logs" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#fef08a;strokeColor=#a16207;fontSize=11;fontStyle=1;" vertex="1" parent="lane2">
+          <mxGeometry x="660" y="45" width="270" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="bronze_files" value="🗂️ Immutable Raw Payloads&#xa;outputs/bronze/raw_responses/&#xa;outputs/logs/latest_run.log" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontSize=11;fontStyle=1;" vertex="1" parent="lane2">
+          <mxGeometry x="1020" y="55" width="250" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Silver Layer -->
+        <mxCell id="lane3" value="🥈 LAYER 3: SILVER HYGIENE &amp; FROZEN 18-COLUMN HANDOFF (outputs/silver/)" style="swimlane;startSize=32;fillColor=#f8fafc;strokeColor=#475569;fontColor=#0f172a;fontStyle=1;fontSize=13;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="750" width="1500" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="hygiene" value="🧹 Hygiene &amp; Scoring&#xa;• NFKC Unicode Folding&#xa;• Pure-Repost Dedupe&#xa;• VP/SVP &amp; ICP Tier Tagging&#xa;• Engagement &amp; Velocity Score" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#475569;fontSize=11;fontStyle=1;" vertex="1" parent="lane3">
+          <mxGeometry x="60" y="45" width="280" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="silver_out" value="✅ Frozen 18-Column Silver Handoff&#xa;stage2_enrich_and_rank.csv / .json / .parquet&#xa;(Atomic Write + .pending.csv Excel Lock Fallback)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cbd5e1;strokeColor=#334155;fontSize=11;fontStyle=1;" vertex="1" parent="lane3">
+          <mxGeometry x="450" y="45" width="360" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="junk_out" value="🗑️ Sidecar &amp; Attribution&#xa;junk_posts.csv (short / job_spam)&#xa;provider_attribution_report.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;fontSize=11;fontStyle=1;" vertex="1" parent="lane3">
+          <mxGeometry x="900" y="45" width="280" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Gold Layer -->
+        <mxCell id="lane4" value="🥇 LAYER 4: GOLD DOWNSTREAM CONSUMERS (Teammates)" style="swimlane;startSize=32;fillColor=#faf5ff;strokeColor=#9333ea;fontColor=#581c87;fontStyle=1;fontSize=13;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="930" width="1500" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gold_tax" value="🏷️ Stage 3: BERTopic + LLM Taxonomy&#xa;Appends topic_id, topic, subtopic_id, subtopic&#xa;(Pass-Through: Zero Joins Required)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#7e22ce;fontSize=11;fontStyle=1;" vertex="1" parent="lane4">
+          <mxGeometry x="250" y="42" width="380" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="gold_trend" value="📈 Stage 4: Trend Analysis &amp; GNN&#xa;Monthly Topic Velocity, Executive Voice Share &amp; Citations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#7e22ce;fontSize=11;fontStyle=1;" vertex="1" parent="lane4">
+          <mxGeometry x="760" y="42" width="420" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Connectors (Orthogonal, Cleanly Routed) -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="lane0" source="s0_v1" target="s0_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#16a34a;" edge="1" parent="lane0" source="s0_xray" target="s0_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#0284c7;dashed=1;" edge="1" parent="lane0" source="s0_snow" target="s0_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#1d4ed8;" edge="1" parent="1" source="s0_db" target="router">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="270" />
+              <mxPoint x="225" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#0284c7;" edge="1" parent="lane1" source="router" target="bd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#ea580c;dashed=1;" edge="1" parent="lane1" source="router" target="dm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#d97706;" edge="1" parent="lane1" source="branchA" target="guard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#d97706;" edge="1" parent="lane1" source="branchB" target="guard">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#a16207;" edge="1" parent="1" source="guard" target="bronze_raw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="558" />
+              <mxPoint x="450" y="558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="$0 Snowball Loop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#0284c7;dashed=1;fontStyle=1;" edge="1" parent="1" source="bronze_raw" target="s0_snow">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="558" />
+              <mxPoint x="1360" y="558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#475569;" edge="1" parent="1" source="bronze_raw" target="hygiene">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#334155;" edge="1" parent="lane3" source="hygiene" target="silver_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#dc2626;" edge="1" parent="lane3" source="silver_out" target="junk_out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#7e22ce;" edge="1" parent="1" source="silver_out" target="gold_tax">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=2;strokeColor=#7e22ce;" edge="1" parent="lane4" source="gold_tax" target="gold_trend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
