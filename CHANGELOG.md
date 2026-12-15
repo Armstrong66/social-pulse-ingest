@@ -2,6 +2,12 @@
 
 All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest` + V1 pipeline) are documented here.
 
+## [0.2.2] - 2026-12-15
+### Changed
+- **RapidAPI adapter (`RapidAPIFreshAdapter`):** Made host, endpoints, and parameter mode configurable via `.env` (`RAPIDAPI_HOST`, `RAPIDAPI_PROFILE_ENDPOINT`, `RAPIDAPI_COMPANY_ENDPOINT`, `RAPIDAPI_PARAM_MODE`), defaulting to `real-time-linkedin-scraper.p.rapidapi.com` with `username` slug mode and keeping `fresh-linkedin-profile-data.p.rapidapi.com` auto-detection.
+- **Git hygiene:** Untracked `src/social_pulse_ingest.egg-info/` and added `*.egg-info/`, `.pytest_cache/`, and `build/` to `.gitignore`.
+- **Documentation:** Updated `README.md` to reflect both the V2 `pulse` CLI and V1 SerpAPI seed-discovery/enrichment workflows.
+
 ## [0.2.1] - 2026-12-15
 ### Fixed
 - **Datamagnet company feed parsing (`DatamagnetAdapter`):** Mapped Datamagnet's actual `message` array, `cursor`, `credit_used`, `created_at`, `author` object, `reactions` count list, and `urn:li:activity:<id>` URLs (discovered by inspecting Bronze raw JSON responses).

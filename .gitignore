@@ -2,6 +2,9 @@
 .venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
 /top_linkedin_posts.csv
 /top_linkedin_posts.json
 /stage1_candidates.json

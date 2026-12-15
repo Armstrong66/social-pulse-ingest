@@ -212,6 +212,26 @@ class Phase1FoundationTests(unittest.TestCase):
         self.assertEqual(res.posts[0].reactions, 13)
         self.assertEqual(res.posts[0].reposts, 3)
 
+    def test_rapidapi_adapter_supports_realtime_and_fresh_hosts(self):
+        from pulse_ingest.adapters.rapidapi_fresh import RapidAPIFreshAdapter, _extract_slug
+
+        self.assertEqual(_extract_slug("https://linkedin.com/in/henryhund/"), "henryhund")
+        self.assertEqual(_extract_slug("https://linkedin.com/company/clay-hq"), "clay-hq")
+
+        rt = RapidAPIFreshAdapter(
+            api_key="test-key", host="real-time-linkedin-scraper.p.rapidapi.com"
+        )
+        self.assertEqual(rt.profile_endpoint, "/profile-posts")
+        self.assertEqual(rt.company_endpoint, "/company-posts")
+        self.assertEqual(rt.param_mode, "username")
+
+        fresh = RapidAPIFreshAdapter(
+            api_key="test-key", host="fresh-linkedin-profile-data.p.rapidapi.com"
+        )
+        self.assertEqual(fresh.profile_endpoint, "/get-profile-posts")
+        self.assertEqual(fresh.company_endpoint, "/get-company-posts")
+        self.assertEqual(fresh.param_mode, "url")
+
 
 if __name__ == "__main__":
     unittest.main()
