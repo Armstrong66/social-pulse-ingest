@@ -9,6 +9,10 @@ All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest`
 - **Unscraped-First Seed Ordering:** `BronzeStateDB.list_active_seeds()` now orders unscraped seeds (`last_scraped_at` empty) before already-scraped seeds across all providers, and `pulse harvest` logs the exact `unscraped` vs. `already_scraped` pool counts before starting.
 - **Stage Artifact & Total Count Logging:** Added `log_stage_artifacts()` across every `pulse` command (`bootstrap`, `benchmark`, `discover-seeds`, `harvest`, `recover-snapshots`, `snowball`, `export-silver`) to print exact log file paths, audit JSON path, SQLite DB path, `total_posts_in_db`, and `SILVER EXPORT TOTALS` (`clean_csv_rows`, `junk_csv_rows`).
 - **Conda Environment (`environment.yml`, `setup.ps1 -Conda`):** Added `pulse` Conda environment support so `pulse ...` can be invoked directly after `conda activate pulse`.
+### Fixed
+- **Windows `MAX_PATH` & Invalid `/posts/` Seed Filtering (`adapters/base.py`, `storage/state_db.py`):** Bounded `save_raw_bronze_json()` filenames with a SHA-256 suffix when `>80` chars to prevent `OSError: [Errno 22]` on long URLs, and automatically marked `auto_discovered` `/posts/` URL stubs as `status='invalid_post_url'` so `apify`/`datamagnet`/`rapidapi` only scrape real `/in/` and `/company/` seeds.
+- **Per-Entity Progress Bar (`pipelines/harvest.py`):** Added the Rich `SpinnerColumn`/`BarColumn`/`TimeElapsedColumn` progress bar and `progress=i/N elapsed=...s` logging to per-entity providers (`apify`, `datamagnet`, `rapidapi`) matching Bright Data batch mode.
+- **Isolated `latest_run.log` (`core/logging_utils.py`, `cli.py`):** Prevented `pytest` runs from overwriting `outputs/logs/latest_run.log`.
 
 ## [0.4.0] - 2026-12-15 (Multi-Branch Architecture, Bright Data & High-Volume Ceilings)
 ### Added

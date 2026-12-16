@@ -1,4 +1,6 @@
+import hashlib
 import json
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Protocol
@@ -67,7 +69,10 @@ def save_raw_bronze_json(
     """Persist untouched API JSON response to Bronze before parsing."""
     if bronze_dir is None:
         return ""
-    safe_entity = entity_id.replace(":", "_").replace("/", "_")
+    safe_entity = re.sub(r"[^a-zA-Z0-9._-]", "_", entity_id).strip("_") or "entity"
+    if len(safe_entity) > 80:
+        digest = hashlib.sha256(entity_id.encode("utf-8")).hexdigest()[:10]
+        safe_entity = f"{safe_entity[:64]}_{digest}"
     target_dir = bronze_dir / "raw_responses" / provider / (run_id or "manual")
     target_dir.mkdir(parents=True, exist_ok=True)
     target_path = target_dir / f"{safe_entity}.json"

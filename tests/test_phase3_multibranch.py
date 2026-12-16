@@ -277,6 +277,29 @@ providers:
                 self.assertEqual(json.loads(pending_file.read_text(encoding="utf-8")), [])
                 self.assertEqual([s["entity_id"] for s in db.list_active_seeds()], ["in:alice"])
 
+    def test_save_raw_bronze_json_bounds_long_entity_ids_and_excludes_post_url_seeds(self):
+        from pulse_ingest.adapters.base import save_raw_bronze_json
+
+        with tempfile.TemporaryDirectory() as tmp:
+            bronze_dir = Path(tmp) / "bronze"
+            long_id = "https://linkedin.com/posts/yotam-eliraz-977b0450_" + ("a" * 240)
+            saved = Path(save_raw_bronze_json(bronze_dir, "apify", "run1", long_id, {"ok": True}))
+            self.assertTrue(saved.exists())
+            self.assertLess(len(saved.name), 90)
+
+            with BronzeStateDB(bronze_dir / "v2.sqlite") as db:
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7532499359603519488",
+                        "content_hash": "abc",
+                        "entity_id": long_id,
+                        "post_url": long_id,
+                        "scraped_at": "2026-12-16T20:00:00Z",
+                        "full_text": "Post body",
+                    }
+                )
+                self.assertEqual(db.list_active_seeds(), [])
+
 
 if __name__ == "__main__":
     unittest.main()

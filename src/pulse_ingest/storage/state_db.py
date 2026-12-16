@@ -120,6 +120,14 @@ class BronzeStateDB:
                     self.conn.execute(
                         f"ALTER TABLE {table} ADD COLUMN {col_name} {col_def}"
                     )
+        self.conn.execute(
+            """
+            UPDATE seed_entities
+            SET status = 'invalid_post_url'
+            WHERE status = 'active'
+              AND (entity_id LIKE 'http%' OR profile_url LIKE '%/posts/%')
+            """
+        )
 
     def close(self) -> None:
         self.conn.close()
@@ -203,6 +211,7 @@ class BronzeStateDB:
                 if ":" in entity_id
                 else post.get("post_url", "")
             )
+            is_invalid_post_seed = entity_id.startswith("http") or "/posts/" in profile_url
             self.upsert_seed_entity(
                 {
                     "entity_id": entity_id,
@@ -210,6 +219,7 @@ class BronzeStateDB:
                     "profile_url": profile_url,
                     "display_name": post.get("author_name", ""),
                     "headline": post.get("author_headline", ""),
+                    "status": "invalid_post_url" if is_invalid_post_seed else "active",
                     "source": "auto_discovered",
                     "source_vendor": post.get("source_vendor", ""),
                     "provider_branch": post.get("provider_branch", ""),
@@ -308,7 +318,10 @@ class BronzeStateDB:
         entity_type: str = "",
         only_unscraped: bool = False,
     ) -> list[dict]:
-        sql = "SELECT * FROM seed_entities WHERE status = 'active'"
+        sql = (
+            "SELECT * FROM seed_entities WHERE status = 'active' "
+            "AND entity_id NOT LIKE 'http%' AND profile_url NOT LIKE '%/posts/%'"
+        )
         params: list = []
         if cadence:
             sql += " AND sync_cadence = ?"

@@ -393,147 +393,164 @@ def run_harvest(
             else:
                 remaining_seeds = company_overflow if provider == "auto" else []
 
-    for entity in remaining_seeds:
-        if total_credits >= max_credits:
-            logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f; stopping.", max_credits)
-            break
-
-        adapter = _select_adapter_for_entity(entity, provider, adapters, branch=branch)
-        if adapter is None:
-            audit.record_drop("no_configured_adapter", f"{entity['entity_id']} (provider={provider})", logger)
-            continue
-
-        entity_id = entity["entity_id"]
-        seed_source = entity.get("source", "unknown")
-        adapter_branch = getattr(adapter, "branch", "sustainable" if adapter.provider_name in {"apify", "brightdata_posts"} else "burst")
-        cursor = ""
-        seed_fetched = 0
-        seed_inserted = 0
-        seed_updated = 0
-        newest_dt = ""
-        oldest_dt = ""
-        known_streak = 0
-        profiles_fetched += 1
-        p_stats = provider_totals.setdefault(
-            adapter.provider_name,
-            {"seeds": 0, "fetched": 0, "inserted": 0, "updated": 0, "credits": 0.0, "errors": 0},
-        )
-        p_stats["seeds"] += 1
-
-        for page_idx in range(1, effective_max_pages + 1):
-            if total_credits >= max_credits:
-                break
-
-            page = adapter.fetch_page(
-                entity,
-                cursor=cursor,
-                max_posts=max_posts,
-                bronze_dir=bronze_dir,
-                run_id=run_id,
+    if remaining_seeds:
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            BarColumn(),
+            TextColumn("{task.completed}/{task.total} seeds"),
+            TimeElapsedColumn(),
+            transient=True,
+        ) as seed_progress:
+            seed_task = seed_progress.add_task(
+                f"Harvest ({provider})", total=len(remaining_seeds)
             )
-            if page.error:
-                consecutive_errors += 1
-                p_stats["errors"] += 1
-                bucket = _classify_provider_error(page.error)
-                error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
-                audit.record_seed_stats(entity_id, seed_source, errors=1)
-                audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
-                db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
-                if (
-                    bucket == "dead_404"
-                    and seed_fetched == 0
-                    and entity_id.startswith(("in:", "company:"))
-                ):
-                    if db.deactivate_seed(entity_id, reason="dead_404"):
-                        deactivated_404 += 1
-                if consecutive_errors >= error_limit:
-                    logger.error(
-                        "CIRCUIT BREAKER: %d consecutive provider errors; aborting run.",
-                        error_limit,
-                    )
+            for seed_idx, entity in enumerate(remaining_seeds, start=1):
+                if total_credits >= max_credits:
+                    logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f; stopping.", max_credits)
                     break
-                break
 
-            consecutive_errors = 0
-            total_credits += page.credits_used
-            p_stats["credits"] += page.credits_used
-            db.record_vendor_usage(
-                adapter.provider_name,
-                adapter_branch,
-                credits_used=page.credits_used,
-                records_fetched=len(page.posts),
-            )
-            new_on_page = 0
+                adapter = _select_adapter_for_entity(entity, provider, adapters, branch=branch)
+                if adapter is None:
+                    audit.record_drop("no_configured_adapter", f"{entity['entity_id']} (provider={provider})", logger)
+                    seed_progress.advance(seed_task)
+                    continue
 
-            for idx, post in enumerate(page.posts):
-                audit.fetched += 1
-                seed_fetched += 1
-                p_stats["fetched"] += 1
-
-                is_pinned_zone = post.is_pinned or (page_idx == 1 and idx < 3)
-                already_known = db.has_post(post.post_id)
-                if already_known and not is_pinned_zone:
-                    known_streak += 1
-                elif not already_known:
-                    known_streak = 0
-                    new_on_page += 1
-
-                outcome = _commit_post(
-                    db,
-                    post,
-                    entity_id=entity_id,
-                    vendor_name=adapter.provider_name,
-                    branch=adapter_branch,
-                    raw_json_path=page.raw_json_path,
-                    now=now,
-                    audit=audit,
-                    logger=logger,
+                entity_id = entity["entity_id"]
+                seed_source = entity.get("source", "unknown")
+                adapter_branch = getattr(adapter, "branch", "sustainable" if adapter.provider_name in {"apify", "brightdata_posts"} else "burst")
+                cursor = ""
+                seed_fetched = 0
+                seed_inserted = 0
+                seed_updated = 0
+                newest_dt = ""
+                oldest_dt = ""
+                known_streak = 0
+                profiles_fetched += 1
+                p_stats = provider_totals.setdefault(
+                    adapter.provider_name,
+                    {"seeds": 0, "fetched": 0, "inserted": 0, "updated": 0, "credits": 0.0, "errors": 0},
                 )
-                if outcome == "inserted":
-                    audit.inserted += 1
-                    seed_inserted += 1
-                    p_stats["inserted"] += 1
-                else:
-                    audit.updated += 1
-                    seed_updated += 1
-                    p_stats["updated"] += 1
+                p_stats["seeds"] += 1
 
-                if mode == "delta" and known_streak >= 3:
-                    logger.debug("STOP [known_streak>=3]: %s", entity_id)
+                for page_idx in range(1, effective_max_pages + 1):
+                    if total_credits >= max_credits:
+                        break
+
+                    page = adapter.fetch_page(
+                        entity,
+                        cursor=cursor,
+                        max_posts=max_posts,
+                        bronze_dir=bronze_dir,
+                        run_id=run_id,
+                    )
+                    if page.error:
+                        consecutive_errors += 1
+                        p_stats["errors"] += 1
+                        bucket = _classify_provider_error(page.error)
+                        error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
+                        audit.record_seed_stats(entity_id, seed_source, errors=1)
+                        audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
+                        db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
+                        if (
+                            bucket == "dead_404"
+                            and seed_fetched == 0
+                            and entity_id.startswith(("in:", "company:"))
+                        ):
+                            if db.deactivate_seed(entity_id, reason="dead_404"):
+                                deactivated_404 += 1
+                        if consecutive_errors >= error_limit:
+                            logger.error(
+                                "CIRCUIT BREAKER: %d consecutive provider errors; aborting run.",
+                                error_limit,
+                            )
+                            break
+                        break
+
+                    consecutive_errors = 0
+                    total_credits += page.credits_used
+                    p_stats["credits"] += page.credits_used
+                    db.record_vendor_usage(
+                        adapter.provider_name,
+                        adapter_branch,
+                        credits_used=page.credits_used,
+                        records_fetched=len(page.posts),
+                    )
+                    new_on_page = 0
+
+                    for idx, post in enumerate(page.posts):
+                        audit.fetched += 1
+                        seed_fetched += 1
+                        p_stats["fetched"] += 1
+
+                        is_pinned_zone = post.is_pinned or (page_idx == 1 and idx < 3)
+                        already_known = db.has_post(post.post_id)
+                        if already_known and not is_pinned_zone:
+                            known_streak += 1
+                        elif not already_known:
+                            known_streak = 0
+                            new_on_page += 1
+
+                        outcome = _commit_post(
+                            db,
+                            post,
+                            entity_id=entity_id,
+                            vendor_name=adapter.provider_name,
+                            branch=adapter_branch,
+                            raw_json_path=page.raw_json_path,
+                            now=now,
+                            audit=audit,
+                            logger=logger,
+                        )
+                        if outcome == "inserted":
+                            audit.inserted += 1
+                            seed_inserted += 1
+                            p_stats["inserted"] += 1
+                        else:
+                            audit.updated += 1
+                            seed_updated += 1
+                            p_stats["updated"] += 1
+
+                        if mode == "delta" and known_streak >= 3:
+                            logger.debug("STOP [known_streak>=3]: %s", entity_id)
+                            break
+
+                    if new_on_page == 0 and page_idx > 1:
+                        logger.debug("STOP [zero_new_ids]: %s page=%d", entity_id, page_idx)
+                        break
+                    if not page.next_cursor or (mode == "delta" and known_streak >= 3):
+                        break
+                    cursor = page.next_cursor
+
+                db.update_seed_watermark(
+                    entity_id,
+                    newest_post_at=newest_dt,
+                    oldest_post_at=oldest_dt,
+                    had_new_posts=(seed_inserted > 0),
+                )
+                audit.record_seed_stats(
+                    entity_id,
+                    seed_source,
+                    fetched=seed_fetched,
+                    inserted=seed_inserted,
+                    updated=seed_updated,
+                )
+                logger.info(
+                    "SEED CONTRIBUTION [provider=%s | entity=%s | source=%s]: "
+                    "fetched=%d inserted=%d updated=%d | progress=%d/%d elapsed=%.1fs",
+                    adapter.provider_name,
+                    entity_id,
+                    seed_source,
+                    seed_fetched,
+                    seed_inserted,
+                    seed_updated,
+                    seed_idx,
+                    len(remaining_seeds),
+                    audit.duration_seconds,
+                )
+                seed_progress.advance(seed_task)
+                if consecutive_errors >= error_limit:
                     break
-
-            if new_on_page == 0 and page_idx > 1:
-                logger.debug("STOP [zero_new_ids]: %s page=%d", entity_id, page_idx)
-                break
-            if not page.next_cursor or (mode == "delta" and known_streak >= 3):
-                break
-            cursor = page.next_cursor
-
-        db.update_seed_watermark(
-            entity_id,
-            newest_post_at=newest_dt,
-            oldest_post_at=oldest_dt,
-            had_new_posts=(seed_inserted > 0),
-        )
-        audit.record_seed_stats(
-            entity_id,
-            seed_source,
-            fetched=seed_fetched,
-            inserted=seed_inserted,
-            updated=seed_updated,
-        )
-        logger.info(
-            "SEED CONTRIBUTION [provider=%s | entity=%s | source=%s]: "
-            "fetched=%d inserted=%d updated=%d",
-            adapter.provider_name,
-            entity_id,
-            seed_source,
-            seed_fetched,
-            seed_inserted,
-            seed_updated,
-        )
-        if consecutive_errors >= error_limit:
-            break
 
     for pname, ps in provider_totals.items():
         logger.info(
