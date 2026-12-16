@@ -7,10 +7,12 @@ import typer
 from dotenv import load_dotenv
 from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
+from pulse_ingest.adapters.crustdata import DEFAULT_CRUSTDATA_KEYWORDS
 from pulse_ingest.adapters.serpapi_xray import SerpApiXrayAdapter, SerperXrayAdapter
 from pulse_ingest.core.logging_utils import log_stage_artifacts, setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
+from pulse_ingest.pipelines.burst import run_crustdata_burst, run_linkedin_post_enrich_burst
 from pulse_ingest.pipelines.export_silver import run_export_silver
 from pulse_ingest.pipelines.harvest import recover_pending_snapshots, run_harvest
 from pulse_ingest.storage.state_db import BronzeStateDB
@@ -425,6 +427,39 @@ def recover_snapshots(
             audit_dir,
             logger,
             snapshot_ids=snapshot_id or None,
+        )
+    typer.echo(json.dumps(audit.to_dict(), indent=2))
+
+
+@app.command("burst-crustdata")
+def burst_crustdata(
+    keyword: list[str] = typer.Option([], "--keyword", "-k", help="Keyword query (repeatable)."),
+    limit: int = typer.Option(20, "--limit", help="Posts per keyword request."),
+    pages: int = typer.Option(1, "--pages", help="Pages per keyword."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """One-time burst: pull LinkedIn posts & auto-seed authors via Crustdata ($20 trial)."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = _cli_logger(bronze_dir, verbose)
+    kws = tuple(keyword) if keyword else DEFAULT_CRUSTDATA_KEYWORDS
+    with BronzeStateDB(db_path) as db:
+        audit = run_crustdata_burst(
+            db, keywords=kws, limit=limit, pages=pages, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
+        )
+    typer.echo(json.dumps(audit.to_dict(), indent=2))
+
+
+@app.command("enrich-posts-burst")
+def enrich_posts_burst(
+    limit: int = typer.Option(100, "--limit", help="Max dormant /posts/ URLs to enrich."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """One-time burst: enrich dormant /posts/ URLs via linkedinscraperapi.com (1,000 free calls)."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = _cli_logger(bronze_dir, verbose)
+    with BronzeStateDB(db_path) as db:
+        audit = run_linkedin_post_enrich_burst(
+            db, limit=limit, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
         )
     typer.echo(json.dumps(audit.to_dict(), indent=2))
 

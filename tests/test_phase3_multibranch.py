@@ -393,6 +393,88 @@ providers:
         self.assertEqual(seeds[0]["provider_branch"], "burst")
         self.assertEqual(seeds[0]["source_vendor"], "serper_xray")
 
+    def test_burst_crustdata_and_linkedin_post_enrich_stay_isolated_and_commit(self):
+        import logging
+        from pulse_ingest.adapters.base import NormalizedRawPost
+        from pulse_ingest.adapters.crustdata import CrustdataPostAdapter
+        from pulse_ingest.adapters.linkedin_scraper_api import LinkedInScraperApiAdapter
+        from pulse_ingest.pipelines.burst import run_crustdata_burst, run_linkedin_post_enrich_burst
+
+        class FakeCrustdata(CrustdataPostAdapter):
+            def __init__(self):
+                super().__init__(api_key="test_crust")
+
+            def fetch_keyword_posts(self, keyword, *, limit=20, page=1, bronze_dir=None, run_id=""):
+                return (
+                    [
+                        NormalizedRawPost(
+                            post_id="7539777777777777777",
+                            post_url="https://www.linkedin.com/posts/bob_ai-activity-7539777777777777777-xxxx",
+                            entity_id="in:bob",
+                            api_published_at="2026-12-16T10:00:00Z",
+                            full_text="Crustdata burst post.",
+                            author_name="Bob",
+                            author_profile_url="https://www.linkedin.com/in/bob",
+                        )
+                    ],
+                    "bronze/crust.json",
+                )
+
+        class FakeLSA(LinkedInScraperApiAdapter):
+            def __init__(self):
+                super().__init__(api_key="test_lsa")
+
+            def fetch_post(self, post_url, *, bronze_dir=None, run_id=""):
+                return (
+                    NormalizedRawPost(
+                        post_id="7539666666666666666",
+                        post_url=post_url,
+                        entity_id="in:carol",
+                        api_published_at="2026-12-16T11:00:00Z",
+                        full_text="Enriched dormant /posts/ URL.",
+                        author_name="Carol",
+                        author_profile_url="https://www.linkedin.com/in/carol",
+                    ),
+                    "bronze/lsa.json",
+                )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logger = logging.getLogger("test_burst")
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                c_audit = run_crustdata_burst(
+                    db,
+                    keywords=("AI agents",),
+                    bronze_dir=root / "bronze",
+                    audit_dir=root / "audits",
+                    logger=logger,
+                    adapter_override=FakeCrustdata(),
+                )
+                self.assertEqual(c_audit.inserted, 1)
+
+                dormant_url = "https://linkedin.com/posts/carol_ai-activity-7539666666666666666-abcd"
+                db.upsert_seed_entity(
+                    {
+                        "entity_id": dormant_url,
+                        "entity_type": "person",
+                        "profile_url": dormant_url,
+                        "status": "invalid_post_url",
+                        "source": "v1_bootstrap",
+                    }
+                )
+                l_audit = run_linkedin_post_enrich_burst(
+                    db,
+                    limit=5,
+                    bronze_dir=root / "bronze",
+                    audit_dir=root / "audits",
+                    logger=logger,
+                    adapter_override=FakeLSA(),
+                )
+                self.assertEqual(l_audit.inserted, 1)
+                active_ids = {s["entity_id"] for s in db.list_active_seeds()}
+                self.assertIn("in:bob", active_ids)
+                self.assertIn("in:carol", active_ids)
+
 
 if __name__ == "__main__":
     unittest.main()

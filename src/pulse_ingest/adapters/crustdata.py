@@ -1,0 +1,121 @@
+import os
+from pathlib import Path
+
+import httpx
+from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
+
+from pulse_ingest.adapters.base import (
+    NormalizedRawPost,
+    looks_truncated,
+    safe_int,
+    save_raw_bronze_json,
+)
+from pulse_ingest.core.urls import canonical_url, extract_entity_id, extract_post_id
+
+DEFAULT_CRUSTDATA_KEYWORDS = (
+    "AI agents B2B",
+    "agentic AI enterprise",
+    "GTM automation AI",
+    "revenue intelligence AI",
+)
+
+
+class CrustdataPostAdapter:
+    """Isolated one-time burst adapter for Crustdata Social Post / Screener API."""
+
+    provider_name = "crustdata"
+    branch = "burst"
+    social_search_url = "https://api.crustdata.com/social_post/search"
+    legacy_search_url = "https://api.crustdata.com/screener/linkedin_posts/keyword_search"
+
+    def __init__(self, api_key: str | None = None) -> None:
+        self.api_key = api_key if api_key is not None else os.getenv("CRUSTDATA_API_KEY", "")
+
+    def is_configured(self) -> bool:
+        return bool(self.api_key) and self.api_key != "YOUR_CRUSTDATA_API_KEY"
+
+    @retry(
+        retry=retry_if_exception_type(httpx.TransportError),
+        stop=stop_after_attempt(2),
+        wait=wait_exponential(multiplier=1, min=1, max=4),
+        reraise=True,
+    )
+    def _search_keyword(self, client: httpx.Client, keyword: str, limit: int, page: int) -> list[dict]:
+        resp = client.post(
+            self.social_search_url,
+            headers={
+                "Authorization": f"Bearer {self.api_key}",
+                "x-api-version": "2025-11-01",
+                "Content-Type": "application/json",
+            },
+            json={
+                "filters": {
+                    "op": "and",
+                    "conditions": [{"field": "text", "operator": "contains", "value": keyword}],
+                },
+                "limit": limit,
+            },
+        )
+        if resp.status_code in {404, 405}:
+            resp = client.get(
+                self.legacy_search_url,
+                headers={"Authorization": f"Token {self.api_key}"},
+                params={"keyword": keyword, "page": page, "limit": limit, "sort_by": "date"},
+            )
+        resp.raise_for_status()
+        data = resp.json()
+        if isinstance(data, list):
+            return data
+        if isinstance(data, dict):
+            return data.get("posts") or data.get("data") or data.get("results") or []
+        return []
+
+    def fetch_keyword_posts(
+        self,
+        keyword: str,
+        *,
+        limit: int = 20,
+        page: int = 1,
+        bronze_dir: Path | None = None,
+        run_id: str = "",
+    ) -> tuple[list[NormalizedRawPost], str]:
+        with httpx.Client(timeout=60.0) as client:
+            raw_items = self._search_keyword(client, keyword, limit=limit, page=page)
+
+        raw_path = save_raw_bronze_json(
+            bronze_dir, self.provider_name, run_id, f"kw_{keyword[:30]}_p{page}", raw_items
+        )
+        posts: list[NormalizedRawPost] = []
+        for item in raw_items:
+            if not isinstance(item, dict):
+                continue
+            post_url = canonical_url(item.get("share_url") or item.get("url") or item.get("post_url") or "")
+            post_id = extract_post_id(post_url, item.get("backend_urn") or item.get("id") or "")
+            if not post_id:
+                continue
+            actor = item.get("actor") if isinstance(item.get("actor"), dict) else {}
+            author_url = canonical_url(
+                actor.get("linkedin_url") or actor.get("profile_url") or item.get("actor_url") or ""
+            )
+            entity_id = extract_entity_id(author_url or post_url)
+            text = str(item.get("text") or item.get("content") or "").strip()
+            posts.append(
+                NormalizedRawPost(
+                    post_id=post_id,
+                    post_url=post_url,
+                    entity_id=entity_id,
+                    platform="linkedin",
+                    api_published_at=str(item.get("date_posted") or item.get("posted_at") or ""),
+                    post_type="original",
+                    author_name=str(actor.get("name") or item.get("actor_name") or ""),
+                    author_profile_url=author_url,
+                    author_headline=str(actor.get("headline") or item.get("actor_headline") or ""),
+                    full_text=text,
+                    reactions=safe_int(item.get("total_reactions") or item.get("likes") or item.get("reactions")),
+                    comments=safe_int(item.get("total_comments") or item.get("comments")),
+                    reposts=safe_int(item.get("num_shares") or item.get("reposts") or item.get("shares")),
+                    is_truncated=looks_truncated(text),
+                    raw_payload=item,
+                )
+            )
+        return posts, raw_path
