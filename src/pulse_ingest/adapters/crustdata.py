@@ -6,6 +6,7 @@ from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_ex
 
 from pulse_ingest.adapters.base import (
     NormalizedRawPost,
+    format_http_error,
     looks_truncated,
     safe_int,
     save_raw_bronze_json,
@@ -51,9 +52,19 @@ class CrustdataPostAdapter:
             json={
                 "filters": {
                     "op": "and",
-                    "conditions": [{"field": "text", "operator": "contains", "value": keyword}],
+                    "conditions": [{"field": "text", "type": "[.]", "value": keyword}],
                 },
                 "limit": limit,
+                "sorts": [{"field": "date_posted", "order": "desc"}],
+                "fields": [
+                    "share_urn",
+                    "share_url",
+                    "text",
+                    "post_type",
+                    "actor",
+                    "date_posted",
+                    "engagement",
+                ],
             },
         )
         if resp.status_code in {404, 405}:
@@ -62,7 +73,10 @@ class CrustdataPostAdapter:
                 headers={"Authorization": f"Token {self.api_key}"},
                 params={"keyword": keyword, "page": page, "limit": limit, "sort_by": "date"},
             )
-        resp.raise_for_status()
+        try:
+            resp.raise_for_status()
+        except httpx.HTTPStatusError as exc:
+            raise RuntimeError(format_http_error(exc)) from exc
         data = resp.json()
         if isinstance(data, list):
             return data
@@ -90,7 +104,9 @@ class CrustdataPostAdapter:
             if not isinstance(item, dict):
                 continue
             post_url = canonical_url(item.get("share_url") or item.get("url") or item.get("post_url") or "")
-            post_id = extract_post_id(post_url, item.get("backend_urn") or item.get("id") or "")
+            post_id = extract_post_id(
+                post_url, item.get("share_urn") or item.get("backend_urn") or item.get("id") or ""
+            )
             if not post_id:
                 continue
             actor = item.get("actor") if isinstance(item.get("actor"), dict) else {}
@@ -99,6 +115,7 @@ class CrustdataPostAdapter:
             )
             entity_id = extract_entity_id(author_url or post_url)
             text = str(item.get("text") or item.get("content") or "").strip()
+            eng = item.get("engagement") if isinstance(item.get("engagement"), dict) else {}
             posts.append(
                 NormalizedRawPost(
                     post_id=post_id,
@@ -106,14 +123,16 @@ class CrustdataPostAdapter:
                     entity_id=entity_id,
                     platform="linkedin",
                     api_published_at=str(item.get("date_posted") or item.get("posted_at") or ""),
-                    post_type="original",
+                    post_type=str(item.get("post_type") or "original"),
                     author_name=str(actor.get("name") or item.get("actor_name") or ""),
                     author_profile_url=author_url,
                     author_headline=str(actor.get("headline") or item.get("actor_headline") or ""),
                     full_text=text,
-                    reactions=safe_int(item.get("total_reactions") or item.get("likes") or item.get("reactions")),
-                    comments=safe_int(item.get("total_comments") or item.get("comments")),
-                    reposts=safe_int(item.get("num_shares") or item.get("reposts") or item.get("shares")),
+                    reactions=safe_int(
+                        eng.get("total_likes") or item.get("total_reactions") or item.get("likes") or item.get("reactions")
+                    ),
+                    comments=safe_int(eng.get("total_comments") or item.get("total_comments") or item.get("comments")),
+                    reposts=safe_int(eng.get("total_shares") or item.get("num_shares") or item.get("reposts") or item.get("shares")),
                     is_truncated=looks_truncated(text),
                     raw_payload=item,
                 )

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
-from pulse_ingest.adapters.base import BaseProfileAdapter, is_quota_error
+from pulse_ingest.adapters.base import BaseProfileAdapter, is_auth_or_config_error, is_quota_error
 from pulse_ingest.adapters.brightdata import (
     BrightDataPostsAdapter,
     QuotaExhaustedError,
@@ -20,6 +20,8 @@ from pulse_ingest.storage.state_db import BronzeStateDB
 
 
 def _classify_provider_error(error_msg: str) -> str:
+    if is_auth_or_config_error(error_msg):
+        return "auth_or_config_error"
     if is_quota_error(error_msg):
         return "quota_exhausted"
     low = error_msg.lower()
@@ -470,13 +472,20 @@ def run_harvest(
                         audit.record_seed_stats(entity_id, seed_source, errors=1)
                         audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
                         db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
-                        if bucket == "quota_exhausted":
+                        if bucket in {"quota_exhausted", "auth_or_config_error"}:
                             exhausted_providers.add(adapter.provider_name)
-                            logger.warning(
-                                "QUOTA EXHAUSTED [%s]: %s; failing over / stopping cleanly.",
-                                adapter.provider_name,
-                                page.error,
-                            )
+                            if bucket == "auth_or_config_error":
+                                logger.error(
+                                    "API CONFIG / AUTH ERROR [%s]: Verify .env key, header, or endpoint — %s",
+                                    adapter.provider_name,
+                                    page.error,
+                                )
+                            else:
+                                logger.warning(
+                                    "QUOTA EXHAUSTED [%s]: %s; failing over / stopping cleanly.",
+                                    adapter.provider_name,
+                                    page.error,
+                                )
                             break
                         consecutive_errors += 1
                         if (

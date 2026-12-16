@@ -6,6 +6,7 @@ from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_ex
 
 from pulse_ingest.adapters.base import (
     NormalizedRawPost,
+    format_http_error,
     looks_truncated,
     safe_int,
     save_raw_bronze_json,
@@ -39,7 +40,10 @@ class LinkedInScraperApiAdapter:
             self.endpoint,
             params={"url": post_url, "api_key": self.api_key},
         )
-        resp.raise_for_status()
+        try:
+            resp.raise_for_status()
+        except httpx.HTTPStatusError as exc:
+            raise RuntimeError(format_http_error(exc)) from exc
         data = resp.json()
         return data if isinstance(data, dict) else {}
 

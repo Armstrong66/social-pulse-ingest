@@ -5,6 +5,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Protocol
 
+import httpx
+
 
 @dataclass
 class NormalizedRawPost:
@@ -116,5 +118,44 @@ def is_quota_error(error_msg: str) -> bool:
             "insufficient",
             "too many requests",
             "usage limit",
+        )
+    )
+
+
+def redact_secrets(text: str) -> str:
+    """Redact api_key/token query parameters from logged URLs and error strings."""
+    return re.sub(
+        r"([?&](?:api_key|apikey|token|key)=)[^&\s'\"]+",
+        r"\1<REDACTED>",
+        text or "",
+        flags=re.IGNORECASE,
+    )
+
+
+def format_http_error(exc: Exception) -> str:
+    """Format HTTPStatusError with status, redacted URL, and server error body."""
+    if isinstance(exc, httpx.HTTPStatusError):
+        body = (exc.response.text or "").strip().replace("\n", " ")[:300]
+        url = redact_secrets(str(exc.request.url))
+        return f"HTTP {exc.response.status_code} for {url}: {body}"
+    return redact_secrets(str(exc))
+
+
+def is_auth_or_config_error(error_msg: str) -> bool:
+    """Detect wrong/invalid API keys, missing auth, or malformed endpoint/payload config."""
+    low = (error_msg or "").lower()
+    return any(
+        token in low
+        for token in (
+            "http 401",
+            "401 unauthorized",
+            "invalid api key",
+            "invalid_api_key",
+            "invalid token",
+            "unauthorized",
+            "authentication",
+            "invalid_request",
+            "missing required field",
+            "do not have access to this api",
         )
     )

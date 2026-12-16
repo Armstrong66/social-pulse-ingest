@@ -4,7 +4,7 @@ from pathlib import Path
 
 from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
-from pulse_ingest.adapters.base import is_quota_error
+from pulse_ingest.adapters.base import is_auth_or_config_error, is_quota_error
 from pulse_ingest.adapters.crustdata import DEFAULT_CRUSTDATA_KEYWORDS, CrustdataPostAdapter
 from pulse_ingest.adapters.linkedin_scraper_api import LinkedInScraperApiAdapter
 from pulse_ingest.core.logging_utils import RunAudit, log_stage_artifacts
@@ -59,11 +59,18 @@ def run_crustdata_burst(
                             run_id=run_id,
                         )
                     except Exception as exc:
-                        audit.record_drop("provider_error", f"crustdata:{kw}: {exc}", logger)
+                        err_msg = str(exc)
+                        audit.record_drop("provider_error", f"crustdata:{kw}: {err_msg}", logger)
                         db.record_vendor_usage(adapter.provider_name, adapter.branch, failed_calls=1)
                         progress.advance(task)
-                        if is_quota_error(str(exc)):
-                            logger.warning("QUOTA EXHAUSTED [crustdata]: %s; stopping cleanly.", exc)
+                        if is_auth_or_config_error(err_msg):
+                            logger.error(
+                                "API CONFIG / AUTH ERROR [crustdata]: Verify CRUSTDATA_API_KEY or request payload — %s",
+                                err_msg,
+                            )
+                            stop_now = True
+                        elif is_quota_error(err_msg):
+                            logger.warning("QUOTA EXHAUSTED [crustdata]: %s; stopping cleanly.", err_msg)
                             stop_now = True
                         break
 
@@ -188,11 +195,18 @@ def run_linkedin_post_enrich_burst(
                 try:
                     post, raw_path = adapter.fetch_post(url, bronze_dir=bronze_dir, run_id=run_id)
                 except Exception as exc:
-                    audit.record_drop("provider_error", f"{url}: {exc}", logger)
+                    err_msg = str(exc)
+                    audit.record_drop("provider_error", f"{url}: {err_msg}", logger)
                     db.record_vendor_usage(adapter.provider_name, adapter.branch, failed_calls=1)
                     progress.advance(task)
-                    if is_quota_error(str(exc)):
-                        logger.warning("QUOTA EXHAUSTED [linkedin_scraper_api]: %s; stopping cleanly.", exc)
+                    if is_auth_or_config_error(err_msg):
+                        logger.error(
+                            "API CONFIG / AUTH ERROR [linkedin_scraper_api]: Verify LINKEDIN_SCRAPER_API_KEY or endpoint — %s",
+                            err_msg,
+                        )
+                        break
+                    if is_quota_error(err_msg):
+                        logger.warning("QUOTA EXHAUSTED [linkedin_scraper_api]: %s; stopping cleanly.", err_msg)
                         break
                     continue
 

@@ -475,6 +475,19 @@ providers:
                 self.assertIn("in:bob", active_ids)
                 self.assertIn("in:carol", active_ids)
 
+    def test_format_http_error_redacts_secrets_and_flags_auth_or_config_error(self):
+        import httpx
+        from pulse_ingest.adapters.base import format_http_error, is_auth_or_config_error
+
+        req = httpx.Request("GET", "https://api.example.com/post?url=x&api_key=secret_123")
+        resp = httpx.Response(401, request=req, text='{"error": "invalid api key"}')
+        exc = httpx.HTTPStatusError("401 Unauthorized", request=req, response=resp)
+        msg = format_http_error(exc)
+        self.assertNotIn("secret_123", msg)
+        self.assertIn("<REDACTED>", msg)
+        self.assertIn("invalid api key", msg)
+        self.assertTrue(is_auth_or_config_error(msg))
+
 
 if __name__ == "__main__":
     unittest.main()
