@@ -18,7 +18,7 @@ from pulse_ingest.core.icp_scorer import (
     classify_author,
     compute_scores,
 )
-from pulse_ingest.core.logging_utils import RunAudit
+from pulse_ingest.core.logging_utils import RunAudit, log_stage_artifacts
 from pulse_ingest.core.urls import normalize_nfkc
 from pulse_ingest.storage.state_db import BronzeStateDB
 
@@ -160,8 +160,25 @@ def run_export_silver(
     atomic_write_text(attr_path, json.dumps(attribution_report, indent=2), encoding="utf-8")
     paths["attribution_report"] = str(attr_path)
 
+    audit_path = audit_dir / f"{audit.run_id}.json"
     audit.write_report(audit_dir)
     audit.log_summary(logger)
+    total_db_posts = db.get_status_summary()["raw_posts_total"]
+    logger.info(
+        "SILVER EXPORT TOTALS: clean_csv_rows=%d junk_csv_rows=%d skipped_pure_reposts=%d total_posts_in_db=%d",
+        len(clean_df),
+        len(junk_df),
+        audit.skipped["duplicate_pure_repost"],
+        total_db_posts,
+    )
+    log_stage_artifacts(
+        logger,
+        stage="export_silver",
+        audit_path=audit_path,
+        db_path=db.db_path,
+        total_posts_in_db=total_db_posts,
+        outputs=paths,
+    )
     return {
         "clean_posts": len(clean_df),
         "junk_posts": len(junk_df),

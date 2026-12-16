@@ -145,3 +145,30 @@ class RunAudit:
             dict(self.dropped),
             len(self.anomalies),
         )
+
+
+def log_stage_artifacts(
+    logger: logging.Logger,
+    *,
+    stage: str,
+    audit_path: Path | None = None,
+    db_path: Path | None = None,
+    total_posts_in_db: int | None = None,
+    outputs: dict[str, str | Path] | None = None,
+) -> None:
+    """Log exact locations of logs, state DB, audit report, and stage outputs before a stage exits."""
+    log_files = [
+        h.baseFilename for h in logger.handlers if isinstance(h, logging.FileHandler)
+    ]
+    parts: list[str] = []
+    if total_posts_in_db is not None:
+        parts.append(f"total_posts_in_db={total_posts_in_db}")
+    if db_path is not None:
+        parts.append(f"db={db_path}")
+    if audit_path is not None:
+        parts.append(f"audit={audit_path}")
+    if log_files:
+        parts.append(f"logs={log_files}")
+    if outputs:
+        parts.append(f"outputs={ {k: str(v) for k, v in outputs.items()} }")
+    logger.info("STAGE ARTIFACTS [%s]: %s", stage, " | ".join(parts))

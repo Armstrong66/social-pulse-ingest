@@ -5,7 +5,7 @@ import typer
 from dotenv import load_dotenv
 
 from pulse_ingest.adapters.serpapi_xray import SerpApiXrayAdapter
-from pulse_ingest.core.logging_utils import setup_logging
+from pulse_ingest.core.logging_utils import log_stage_artifacts, setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
 from pulse_ingest.pipelines.export_silver import run_export_silver
@@ -53,6 +53,13 @@ def bootstrap(
     logger.info("Bootstrap config: from_v1=%s | lists=%s | db=%s", from_v1, lists, db_path)
     with BronzeStateDB(db_path) as db:
         run_bootstrap(db, from_v1, lists, audit_dir, logger)
+        log_stage_artifacts(
+            logger,
+            stage="bootstrap",
+            db_path=db_path,
+            total_posts_in_db=db.get_status_summary()["raw_posts_total"],
+            outputs={"seed_sources": lists},
+        )
 
 
 @app.command()
@@ -83,6 +90,13 @@ def benchmark(
     with BronzeStateDB(db_path) as db:
         summary = run_benchmark(
             db, requested, sample, max_posts, bronze_dir, audit_dir, logger
+        )
+        log_stage_artifacts(
+            logger,
+            stage="benchmark",
+            db_path=db_path,
+            total_posts_in_db=db.get_status_summary()["raw_posts_total"],
+            outputs={"audits_dir": audit_dir},
         )
     typer.echo(json.dumps(summary, indent=2))
 
@@ -160,6 +174,12 @@ def discover_seeds(
         total_discovered,
         total_inserted,
     )
+    log_stage_artifacts(
+        logger,
+        stage="discover-seeds",
+        db_path=db_path,
+        outputs={"seed_db": db_path},
+    )
     typer.echo(
         json.dumps(
             {
@@ -182,7 +202,15 @@ def snowball(
     logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
     with BronzeStateDB(db_path) as db:
         res = db.snowball_seeds_from_posts(min_refs=min_refs)
+        total_posts = db.get_status_summary()["raw_posts_total"]
     logger.info("Snowball ($0): %s", res)
+    log_stage_artifacts(
+        logger,
+        stage="snowball",
+        db_path=db_path,
+        total_posts_in_db=total_posts,
+        outputs={"seed_db": db_path},
+    )
     typer.echo(json.dumps(res, indent=2))
 
 

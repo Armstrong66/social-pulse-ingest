@@ -2,6 +2,14 @@
 
 All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest` + V1 pipeline) are documented here.
 
+## [0.4.1] - 2026-12-16 (Harvest Hardening, Snapshot Recovery & Conda Environment)
+### Added
+- **Bright Data Snapshot Recovery (`pulse recover-snapshots`):** Added `SnapshotTimeoutError`, `BrightDataPostsAdapter.fetch_snapshot()`, `outputs/bronze/pending_snapshots.json`, and `recover_pending_snapshots()` so timed-out Bright Data batches can be polled and ingested later at `$0` extra trigger cost (raised default `max_wait_s` from `300.0s` to `600.0s`, overridable via `BRIGHTDATA_MAX_WAIT_S`).
+- **Uniform `dead_404` Seed Deactivation:** Added `BronzeStateDB.deactivate_seed()` across both Bright Data batch mode and per-entity providers (`apify`, `datamagnet`, `rapidapi`) so permanently dead `/in/` or `/company/` 404 seeds (with 0 valid posts) are marked `status='dead_404'` and excluded from future runs, while individual deleted `/posts/` URLs do not falsely deactivate active authors.
+- **Unscraped-First Seed Ordering:** `BronzeStateDB.list_active_seeds()` now orders unscraped seeds (`last_scraped_at` empty) before already-scraped seeds across all providers, and `pulse harvest` logs the exact `unscraped` vs. `already_scraped` pool counts before starting.
+- **Stage Artifact & Total Count Logging:** Added `log_stage_artifacts()` across every `pulse` command (`bootstrap`, `benchmark`, `discover-seeds`, `harvest`, `recover-snapshots`, `snowball`, `export-silver`) to print exact log file paths, audit JSON path, SQLite DB path, `total_posts_in_db`, and `SILVER EXPORT TOTALS` (`clean_csv_rows`, `junk_csv_rows`).
+- **Conda Environment (`environment.yml`, `setup.ps1 -Conda`):** Added `pulse` Conda environment support so `pulse ...` can be invoked directly after `conda activate pulse`.
+
 ## [0.4.0] - 2026-12-15 (Multi-Branch Architecture, Bright Data & High-Volume Ceilings)
 ### Added
 - **Multi-Branch Provider Config & Router (`configs/providers.yaml`, `core/router.py`):** Separated `sustainable` recurring providers (`brightdata_posts`, `apify_profile`, `serpapi_xray`) from `burst` trials (`datamagnet_activity`), with SQLite `vendor_usage` tracking and automatic failover.

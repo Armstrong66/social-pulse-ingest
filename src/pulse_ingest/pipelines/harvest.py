@@ -11,7 +11,7 @@ from pulse_ingest.adapters.brightdata import (
     QuotaExhaustedError,
     SnapshotTimeoutError,
 )
-from pulse_ingest.core.logging_utils import RunAudit
+from pulse_ingest.core.logging_utils import RunAudit, log_stage_artifacts
 from pulse_ingest.core.router import ProviderRouter
 from pulse_ingest.core.snowflake import resolve_published_at
 from pulse_ingest.core.urls import compute_content_hash, normalize_nfkc
@@ -192,6 +192,15 @@ def run_harvest(
     if not seeds:
         logger.warning("No active seeds matched (cadence=%r). Run `pulse bootstrap` first.", cadence)
         return audit
+
+    unscraped_count = sum(1 for s in seeds if not s.get("last_scraped_at"))
+    already_scraped_count = len(seeds) - unscraped_count
+    logger.info(
+        "Seed pool matched: total_active=%d | unscraped=%d (prioritized first) | already_scraped=%d",
+        len(seeds),
+        unscraped_count,
+        already_scraped_count,
+    )
 
     effective_max_pages = 1 if mode == "delta" else max(1, max_pages)
     total_credits = 0.0
@@ -425,9 +434,18 @@ def run_harvest(
             if page.error:
                 consecutive_errors += 1
                 p_stats["errors"] += 1
+                bucket = _classify_provider_error(page.error)
+                error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
                 audit.record_seed_stats(entity_id, seed_source, errors=1)
                 audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
                 db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
+                if (
+                    bucket == "dead_404"
+                    and seed_fetched == 0
+                    and entity_id.startswith(("in:", "company:"))
+                ):
+                    if db.deactivate_seed(entity_id, reason="dead_404"):
+                        deactivated_404 += 1
                 if consecutive_errors >= error_limit:
                     logger.error(
                         "CIRCUIT BREAKER: %d consecutive provider errors; aborting run.",
@@ -554,8 +572,20 @@ def run_harvest(
             "audit_summary": audit.to_dict(),
         }
     )
-    audit.write_report(audit_dir)
+    audit_path = audit.write_report(audit_dir)
     audit.log_summary(logger)
+    total_db_posts = db.get_status_summary()["raw_posts_total"]
+    stage_outputs: dict[str, str | Path] = {"raw_bronze_dir": bronze_dir / "raw_responses"}
+    if checkpoint_silver_dir is not None:
+        stage_outputs["pending_csv"] = checkpoint_silver_dir / "stage2_enrich_and_rank.pending.csv"
+    log_stage_artifacts(
+        logger,
+        stage=audit.stage,
+        audit_path=audit_path,
+        db_path=db.db_path,
+        total_posts_in_db=total_db_posts,
+        outputs=stage_outputs,
+    )
     return audit
 
 
@@ -659,6 +689,14 @@ def recover_pending_snapshots(
         pending_path.parent.mkdir(parents=True, exist_ok=True)
         pending_path.write_text(json.dumps(still_pending, indent=2), encoding="utf-8")
 
-    audit.write_report(audit_dir)
+    audit_path = audit.write_report(audit_dir)
     audit.log_summary(logger)
+    log_stage_artifacts(
+        logger,
+        stage=audit.stage,
+        audit_path=audit_path,
+        db_path=db.db_path,
+        total_posts_in_db=db.get_status_summary()["raw_posts_total"],
+        outputs={"pending_snapshots": pending_path},
+    )
     return audit
