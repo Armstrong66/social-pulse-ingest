@@ -1,4 +1,5 @@
 import logging
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -191,13 +192,19 @@ def run_linkedin_post_enrich_burst(
         ) as progress:
             task = progress.add_task("Enrich /posts/ burst", total=len(targets))
             for idx, item in enumerate(targets, start=1):
-                url = item["profile_url"]
+                url = re.sub(r"^https?://linkedin\.com/https?/+", "https://", item["profile_url"])
                 try:
                     post, raw_path = adapter.fetch_post(url, bronze_dir=bronze_dir, run_id=run_id)
                 except Exception as exc:
                     err_msg = str(exc)
                     audit.record_drop("provider_error", f"{url}: {err_msg}", logger)
                     db.record_vendor_usage(adapter.provider_name, adapter.branch, failed_calls=1)
+                    if "http 404" in err_msg.lower() or "item_not_found" in err_msg.lower():
+                        db.conn.execute(
+                            "UPDATE seed_entities SET status = 'dead_404' WHERE entity_id = ?",
+                            (item["entity_id"],),
+                        )
+                        db.conn.commit()
                     progress.advance(task)
                     if is_auth_or_config_error(err_msg):
                         logger.error(

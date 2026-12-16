@@ -105,12 +105,11 @@ def looks_truncated(text: str) -> bool:
 def is_quota_error(error_msg: str) -> bool:
     """Detect HTTP 402/403/429 or explicit quota/credit exhaustion messages."""
     low = (error_msg or "").lower()
+    if re.search(r"(?:http\s+|client error\s+'|status\s+)(?:402|403|429)\b", low):
+        return True
     return any(
         token in low
         for token in (
-            "402",
-            "403",
-            "429",
             "payment required",
             "quota",
             "credit",

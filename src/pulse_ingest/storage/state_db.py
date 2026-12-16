@@ -123,6 +123,13 @@ class BronzeStateDB:
         self.conn.execute(
             """
             UPDATE seed_entities
+            SET profile_url = REPLACE(profile_url, 'https://linkedin.com/https///', 'https://')
+            WHERE profile_url LIKE 'https://linkedin.com/https///%'
+            """
+        )
+        self.conn.execute(
+            """
+            UPDATE seed_entities
             SET status = 'invalid_post_url'
             WHERE status = 'active'
               AND (entity_id LIKE 'http%' OR profile_url LIKE '%/posts/%')
@@ -207,9 +214,13 @@ class BronzeStateDB:
             is None
         ):
             profile_url = post.get("author_profile_url") or (
-                f"https://linkedin.com/{entity_id.replace(':', '/')}"
-                if ":" in entity_id
-                else post.get("post_url", "")
+                post["entity_id"]
+                if entity_id.startswith("http")
+                else (
+                    f"https://linkedin.com/{entity_id.replace(':', '/')}"
+                    if ":" in entity_id
+                    else post.get("post_url", "")
+                )
             )
             is_invalid_post_seed = entity_id.startswith("http") or "/posts/" in profile_url
             self.upsert_seed_entity(

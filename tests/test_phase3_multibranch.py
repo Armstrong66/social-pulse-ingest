@@ -488,6 +488,15 @@ providers:
         self.assertIn("invalid api key", msg)
         self.assertTrue(is_auth_or_config_error(msg))
 
+    def test_is_quota_error_ignores_digits_inside_post_ids(self):
+        from pulse_ingest.adapters.base import is_quota_error
+
+        self.assertFalse(
+            is_quota_error("HTTP 404 for https://api.example.com/post?url=ugcpost-7444612930978918402: item_not_found")
+        )
+        self.assertTrue(is_quota_error("HTTP 402 for https://api.example.com/post: payment required"))
+        self.assertTrue(is_quota_error("Client error '429 Too Many Requests'"))
+
 
 if __name__ == "__main__":
     unittest.main()
