@@ -13,6 +13,7 @@ All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest`
 - **Windows `MAX_PATH` & Invalid `/posts/` Seed Filtering (`adapters/base.py`, `storage/state_db.py`):** Bounded `save_raw_bronze_json()` filenames with a SHA-256 suffix when `>80` chars to prevent `OSError: [Errno 22]` on long URLs, and automatically marked `auto_discovered` `/posts/` URL stubs as `status='invalid_post_url'` so `apify`/`datamagnet`/`rapidapi` only scrape real `/in/` and `/company/` seeds.
 - **Per-Entity Progress Bar (`pipelines/harvest.py`):** Added the Rich `SpinnerColumn`/`BarColumn`/`TimeElapsedColumn` progress bar and `progress=i/N elapsed=...s` logging to per-entity providers (`apify`, `datamagnet`, `rapidapi`) matching Bright Data batch mode.
 - **Isolated `latest_run.log` (`core/logging_utils.py`, `cli.py`):** Prevented `pytest` runs from overwriting `outputs/logs/latest_run.log`.
+- **Quota-Exhaustion Failover & Graceful Shutdown (`adapters/base.py`, `pipelines/harvest.py`, `.env.example`):** Added `is_quota_error()` detection (`402`/`403`/`429`/quota messages) to immediately fail over to the next configured provider (or stop cleanly) without burning error-limit calls, wrapped `run_harvest()` in `try...finally` so partial SQLite state, run ledgers, and audit reports are always persisted on `Ctrl+C` or mid-run interruptions, and documented one-time/trial API presets in `.env.example`.
 
 ## [0.4.0] - 2026-12-15 (Multi-Branch Architecture, Bright Data & High-Volume Ceilings)
 ### Added

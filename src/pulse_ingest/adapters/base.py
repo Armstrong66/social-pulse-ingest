@@ -98,3 +98,23 @@ def safe_int(value: object) -> int:
 def looks_truncated(text: str) -> bool:
     stripped = (text or "").strip().lower()
     return stripped.endswith("...") or stripped.endswith("…see more") or stripped.endswith("see more")
+
+
+def is_quota_error(error_msg: str) -> bool:
+    """Detect HTTP 402/403/429 or explicit quota/credit exhaustion messages."""
+    low = (error_msg or "").lower()
+    return any(
+        token in low
+        for token in (
+            "402",
+            "403",
+            "429",
+            "payment required",
+            "quota",
+            "credit",
+            "limit exceeded",
+            "insufficient",
+            "too many requests",
+            "usage limit",
+        )
+    )

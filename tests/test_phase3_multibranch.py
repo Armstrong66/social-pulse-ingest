@@ -300,6 +300,75 @@ providers:
                 )
                 self.assertEqual(db.list_active_seeds(), [])
 
+    def test_harvest_quota_exhaustion_fails_over_cleanly_in_auto_mode(self):
+        import logging
+        from pulse_ingest.adapters.base import FetchPageResult, NormalizedRawPost
+        from pulse_ingest.pipelines.harvest import run_harvest
+
+        class QuotaFailAdapter:
+            provider_name = "datamagnet"
+            branch = "burst"
+
+            def is_configured(self) -> bool:
+                return True
+
+            def fetch_page(self, entity, cursor="", max_posts=20, bronze_dir=None, run_id=""):
+                return FetchPageResult(
+                    provider="datamagnet",
+                    entity_id=entity["entity_id"],
+                    posts=[],
+                    error="Client error '402 Payment Required': monthly quota exceeded",
+                )
+
+        class FallbackApifyAdapter:
+            provider_name = "apify"
+            branch = "sustainable"
+
+            def is_configured(self) -> bool:
+                return True
+
+            def fetch_page(self, entity, cursor="", max_posts=20, bronze_dir=None, run_id=""):
+                return FetchPageResult(
+                    provider="apify",
+                    entity_id=entity["entity_id"],
+                    posts=[
+                        NormalizedRawPost(
+                            post_id="7539888888888888888",
+                            post_url="https://www.linkedin.com/posts/acme_ai-activity-7539888888888888888-xxxx",
+                            entity_id=entity["entity_id"],
+                            api_published_at="2026-12-16T12:00:00Z",
+                            full_text="Fallback apify post after datamagnet quota hit.",
+                        )
+                    ],
+                    credits_used=1.0,
+                )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logger = logging.getLogger("test_quota_failover")
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "company:acme1", "entity_type": "company", "profile_url": "https://linkedin.com/company/acme1"}
+                )
+                db.upsert_seed_entity(
+                    {"entity_id": "company:acme2", "entity_type": "company", "profile_url": "https://linkedin.com/company/acme2"}
+                )
+                audit = run_harvest(
+                    db,
+                    provider="auto",
+                    branch="all",
+                    mode="backfill",
+                    snowball=False,
+                    bronze_dir=root / "bronze",
+                    audit_dir=root / "audits",
+                    logger=logger,
+                    adapters_override={"datamagnet": QuotaFailAdapter(), "apify": FallbackApifyAdapter()},
+                )
+                # First seed hit 402 on datamagnet -> marked exhausted; second seed automatically used apify
+                self.assertEqual(audit.fetched, 1)
+                self.assertEqual(audit.inserted, 1)
+                self.assertEqual(audit.dropped.get("provider_error"), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

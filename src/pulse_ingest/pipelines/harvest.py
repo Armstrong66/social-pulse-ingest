@@ -5,7 +5,7 @@ from pathlib import Path
 
 from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
-from pulse_ingest.adapters.base import BaseProfileAdapter
+from pulse_ingest.adapters.base import BaseProfileAdapter, is_quota_error
 from pulse_ingest.adapters.brightdata import (
     BrightDataPostsAdapter,
     QuotaExhaustedError,
@@ -20,6 +20,8 @@ from pulse_ingest.storage.state_db import BronzeStateDB
 
 
 def _classify_provider_error(error_msg: str) -> str:
+    if is_quota_error(error_msg):
+        return "quota_exhausted"
     low = error_msg.lower()
     if "404" in low or "dead page" in low:
         return "dead_404"
@@ -67,8 +69,12 @@ def _select_adapter_for_entity(
     provider_mode: str,
     adapters: dict[str, BaseProfileAdapter],
     branch: str = "sustainable",
+    exhausted_providers: set[str] | None = None,
 ) -> BaseProfileAdapter | None:
+    exhausted = exhausted_providers or set()
     if provider_mode != "auto":
+        if provider_mode in exhausted:
+            return None
         adapter = adapters.get(provider_mode)
         return adapter if (adapter and adapter.is_configured()) else None
 
@@ -78,6 +84,8 @@ def _select_adapter_for_entity(
         order = ("brightdata_posts", "apify", "rapidapi", "datamagnet") if branch == "all" else ("brightdata_posts", "apify")
 
     for name in order:
+        if name in exhausted:
+            continue
         adapter = adapters.get(name)
         if adapter and adapter.is_configured():
             return adapter
@@ -209,6 +217,7 @@ def run_harvest(
     deactivated_404 = 0
     error_breakdown: dict[str, int] = {}
     provider_totals: dict[str, dict[str, float]] = {}
+    exhausted_providers: set[str] = set()
 
     # Fast batch path when BrightDataPostsAdapter is selected in auto/explicit mode
     bd_adapter = adapters.get("brightdata_posts")
@@ -222,7 +231,8 @@ def run_harvest(
     )
 
     remaining_seeds = list(seeds)
-    if use_bd_batch and bd_adapter is not None:
+    try:
+      if use_bd_batch and bd_adapter is not None:
         bd_eligible = [s for s in remaining_seeds if s.get("entity_type") != "company"]
         company_overflow = [s for s in remaining_seeds if s.get("entity_type") == "company"]
         p_stats = provider_totals.setdefault(
@@ -393,7 +403,7 @@ def run_harvest(
             else:
                 remaining_seeds = company_overflow if provider == "auto" else []
 
-    if remaining_seeds:
+      if remaining_seeds:
         with Progress(
             SpinnerColumn(),
             TextColumn("[progress.description]{task.description}"),
@@ -410,10 +420,19 @@ def run_harvest(
                     logger.warning("CIRCUIT BREAKER: Reached --max-credits %.2f; stopping.", max_credits)
                     break
 
-                adapter = _select_adapter_for_entity(entity, provider, adapters, branch=branch)
+                adapter = _select_adapter_for_entity(
+                    entity, provider, adapters, branch=branch, exhausted_providers=exhausted_providers
+                )
                 if adapter is None:
-                    audit.record_drop("no_configured_adapter", f"{entity['entity_id']} (provider={provider})", logger)
+                    audit.record_drop(
+                        "no_configured_adapter",
+                        f"{entity['entity_id']} (provider={provider}, exhausted={sorted(exhausted_providers)})",
+                        logger,
+                    )
                     seed_progress.advance(seed_task)
+                    if provider != "auto" and provider in exhausted_providers:
+                        logger.warning("Stopping run cleanly: selected provider '%s' exhausted its quota.", provider)
+                        break
                     continue
 
                 entity_id = entity["entity_id"]
@@ -445,13 +464,21 @@ def run_harvest(
                         run_id=run_id,
                     )
                     if page.error:
-                        consecutive_errors += 1
                         p_stats["errors"] += 1
                         bucket = _classify_provider_error(page.error)
                         error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
                         audit.record_seed_stats(entity_id, seed_source, errors=1)
                         audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
                         db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
+                        if bucket == "quota_exhausted":
+                            exhausted_providers.add(adapter.provider_name)
+                            logger.warning(
+                                "QUOTA EXHAUSTED [%s]: %s; failing over / stopping cleanly.",
+                                adapter.provider_name,
+                                page.error,
+                            )
+                            break
+                        consecutive_errors += 1
                         if (
                             bucket == "dead_404"
                             and seed_fetched == 0
@@ -552,57 +579,60 @@ def run_harvest(
                 if consecutive_errors >= error_limit:
                     break
 
-    for pname, ps in provider_totals.items():
-        logger.info(
-            "PROVIDER SUMMARY [%s]: seeds=%d fetched=%d inserted=%d updated=%d errors=%d credits=%.2f deactivated_404=%d error_breakdown=%s",
-            pname,
-            ps["seeds"],
-            ps["fetched"],
-            ps["inserted"],
-            ps["updated"],
-            ps["errors"],
-            ps["credits"],
-            deactivated_404,
-            error_breakdown,
-        )
+    except KeyboardInterrupt:
+        logger.warning("INTERRUPTED (Ctrl+C): Saving partial Bronze state, run ledger, and audit report.")
+    finally:
+        for pname, ps in provider_totals.items():
+            logger.info(
+                "PROVIDER SUMMARY [%s]: seeds=%d fetched=%d inserted=%d updated=%d errors=%d credits=%.2f deactivated_404=%d error_breakdown=%s",
+                pname,
+                ps["seeds"],
+                ps["fetched"],
+                ps["inserted"],
+                ps["updated"],
+                ps["errors"],
+                ps["credits"],
+                deactivated_404,
+                error_breakdown,
+            )
 
-    if snowball:
-        sb = db.snowball_seeds_from_posts(min_refs=snowball_min_refs)
-        logger.info(
-            "SNOWBALL ($0): candidates_found=%d promoted_new_seeds=%d (min_refs=%d)",
-            sb["candidates_found"],
-            sb["promoted_seeds"],
-            snowball_min_refs,
-        )
+        if snowball:
+            sb = db.snowball_seeds_from_posts(min_refs=snowball_min_refs)
+            logger.info(
+                "SNOWBALL ($0): candidates_found=%d promoted_new_seeds=%d (min_refs=%d)",
+                sb["candidates_found"],
+                sb["promoted_seeds"],
+                snowball_min_refs,
+            )
 
-    db.record_fetch_run(
-        {
-            "run_id": run_id,
-            "provider": provider,
-            "mode": mode,
-            "started_at": audit.started_at,
-            "credits_used": total_credits,
-            "profiles_fetched": profiles_fetched,
-            "new_posts": audit.inserted,
-            "updated_posts": audit.updated,
-            "errors_count": sum(audit.dropped.values()),
-            "audit_summary": audit.to_dict(),
-        }
-    )
-    audit_path = audit.write_report(audit_dir)
-    audit.log_summary(logger)
-    total_db_posts = db.get_status_summary()["raw_posts_total"]
-    stage_outputs: dict[str, str | Path] = {"raw_bronze_dir": bronze_dir / "raw_responses"}
-    if checkpoint_silver_dir is not None:
-        stage_outputs["pending_csv"] = checkpoint_silver_dir / "stage2_enrich_and_rank.pending.csv"
-    log_stage_artifacts(
-        logger,
-        stage=audit.stage,
-        audit_path=audit_path,
-        db_path=db.db_path,
-        total_posts_in_db=total_db_posts,
-        outputs=stage_outputs,
-    )
+        db.record_fetch_run(
+            {
+                "run_id": run_id,
+                "provider": provider,
+                "mode": mode,
+                "started_at": audit.started_at,
+                "credits_used": total_credits,
+                "profiles_fetched": profiles_fetched,
+                "new_posts": audit.inserted,
+                "updated_posts": audit.updated,
+                "errors_count": sum(audit.dropped.values()),
+                "audit_summary": audit.to_dict(),
+            }
+        )
+        audit_path = audit.write_report(audit_dir)
+        audit.log_summary(logger)
+        total_db_posts = db.get_status_summary()["raw_posts_total"]
+        stage_outputs: dict[str, str | Path] = {"raw_bronze_dir": bronze_dir / "raw_responses"}
+        if checkpoint_silver_dir is not None:
+            stage_outputs["pending_csv"] = checkpoint_silver_dir / "stage2_enrich_and_rank.pending.csv"
+        log_stage_artifacts(
+            logger,
+            stage=audit.stage,
+            audit_path=audit_path,
+            db_path=db.db_path,
+            total_posts_in_db=total_db_posts,
+            outputs=stage_outputs,
+        )
     return audit
 
 
