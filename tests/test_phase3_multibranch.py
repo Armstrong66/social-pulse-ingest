@@ -184,6 +184,25 @@ providers:
                 self.assertIn("apify", attr["by_vendor"])
                 self.assertIn("brightdata_posts", attr["by_vendor"])
 
+    def test_list_active_seeds_filters_by_entity_type_and_only_unscraped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "in:scraped", "entity_type": "person", "profile_url": "https://linkedin.com/in/scraped"}
+                )
+                db.update_seed_watermark("in:scraped", had_new_posts=True)
+                db.upsert_seed_entity(
+                    {"entity_id": "in:fresh", "entity_type": "person", "profile_url": "https://linkedin.com/in/fresh"}
+                )
+                db.upsert_seed_entity(
+                    {"entity_id": "company:clay-hq", "entity_type": "company", "profile_url": "https://linkedin.com/company/clay-hq"}
+                )
+
+                unscraped_persons = db.list_active_seeds(entity_type="person", only_unscraped=True)
+                self.assertEqual([s["entity_id"] for s in unscraped_persons], ["in:fresh"])
+                companies = db.list_active_seeds(entity_type="company")
+                self.assertEqual([s["entity_id"] for s in companies], ["company:clay-hq"])
+
 
 if __name__ == "__main__":
     unittest.main()

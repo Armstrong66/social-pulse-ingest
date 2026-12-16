@@ -1,2 +1,2 @@
-2026-12-15T21:30:51Z | INFO    | pulse_ingest | Loaded 2 Bronze rows from SQLite for Silver export.
-2026-12-15T21:30:51Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261215T213051Z] duration=0.12s fetched=2 inserted=2 updated=0 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-16T12:11:12Z | INFO    | pulse_ingest | Loaded 2 Bronze rows from SQLite for Silver export.
+2026-12-16T12:11:12Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261216T121112Z] duration=0.09s fetched=2 inserted=2 updated=0 unchanged=0 skipped={} dropped={} anomalies=0

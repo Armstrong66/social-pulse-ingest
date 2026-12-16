@@ -301,12 +301,23 @@ class BronzeStateDB:
         self.conn.commit()
         return "updated"
 
-    def list_active_seeds(self, limit: int = 0, cadence: str = "") -> list[dict]:
+    def list_active_seeds(
+        self,
+        limit: int = 0,
+        cadence: str = "",
+        entity_type: str = "",
+        only_unscraped: bool = False,
+    ) -> list[dict]:
         sql = "SELECT * FROM seed_entities WHERE status = 'active'"
         params: list = []
         if cadence:
             sql += " AND sync_cadence = ?"
             params.append(cadence)
+        if entity_type:
+            sql += " AND entity_type = ?"
+            params.append(entity_type)
+        if only_unscraped:
+            sql += " AND (last_scraped_at = '' OR last_scraped_at IS NULL)"
         sql += " ORDER BY created_at ASC"
         if limit > 0:
             sql += f" LIMIT {int(limit)}"

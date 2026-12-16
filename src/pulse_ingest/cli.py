@@ -89,6 +89,13 @@ def benchmark(
 @app.command("discover-seeds")
 def discover_seeds(
     pages: int = typer.Option(2, "--pages", help="Google pages per X-Ray query."),
+    query: list[str] = typer.Option(
+        [],
+        "--query",
+        "-q",
+        help="Optional custom X-Ray query (repeatable). Defaults to 6 built-in B2B/AI queries.",
+    ),
+    max_calls: int = typer.Option(0, "--max-calls", help="Cap total SerpAPI calls (0=unlimited)."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
     """Discover new LinkedIn profile/company seeds via SerpAPI X-Ray (10x higher yield than /posts/)."""
@@ -97,7 +104,10 @@ def discover_seeds(
     adapter = SerpApiXrayAdapter()
     if not adapter.is_configured():
         raise typer.BadParameter("SERPAPI_KEY is not configured in .env.")
-    seeds, calls_used = adapter.discover_seeds(pages=pages)
+    queries = tuple(query) if query else adapter.discover_seeds.__defaults__[0]
+    seeds, calls_used = adapter.discover_seeds(
+        queries=queries, pages=pages, max_calls=max_calls
+    )
     inserted = 0
     with BronzeStateDB(db_path) as db:
         for s in seeds:
@@ -154,7 +164,12 @@ def harvest(
     max_credits: float = typer.Option(4900.0, "--max-credits", help="Global credit circuit breaker."),
     batch_size: int = typer.Option(25, "--batch-size", help="Profiles per batch for batch-capable providers."),
     cadence: str = typer.Option("", "--cadence", help="Filter seeds by cadence (weekly/quarterly)."),
+    entity_type: str = typer.Option("", "--entity-type", help="Filter seeds: person, company, or empty for all."),
+    only_unscraped: bool = typer.Option(False, "--only-unscraped", help="Only harvest seeds never scraped before."),
     limit_seeds: int = typer.Option(0, "--limit-seeds", help="Optional cap on active seeds (0=all)."),
+    error_limit: int = typer.Option(5, "--error-limit", help="Consecutive provider error circuit breaker."),
+    start_date: str = typer.Option("", "--start-date", help="Optional Bright Data start_date (YYYY-MM-DD)."),
+    end_date: str = typer.Option("", "--end-date", help="Optional Bright Data end_date (YYYY-MM-DD)."),
     snowball_after: bool = typer.Option(
         True,
         "--snowball/--no-snowball",
@@ -192,7 +207,12 @@ def harvest(
             max_credits=max_credits,
             batch_size=batch_size,
             cadence=cadence,
+            entity_type=entity_type,
+            only_unscraped=only_unscraped,
             limit_seeds=limit_seeds,
+            error_limit=error_limit,
+            start_date=start_date or None,
+            end_date=end_date or None,
             snowball=snowball_after,
             snowball_min_refs=snowball_min_refs,
             checkpoint_silver_dir=Path("outputs/silver") if checkpoint_silver else None,

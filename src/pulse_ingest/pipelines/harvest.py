@@ -96,7 +96,12 @@ def run_harvest(
     max_credits: float = 4900.0,
     batch_size: int = 25,
     cadence: str = "",
+    entity_type: str = "",
+    only_unscraped: bool = False,
     limit_seeds: int = 0,
+    error_limit: int = 5,
+    start_date: str | None = None,
+    end_date: str | None = None,
     snowball: bool = True,
     snowball_min_refs: int = 2,
     checkpoint_silver_dir: Path | None = None,
@@ -130,7 +135,12 @@ def run_harvest(
                 [cfg.name for cfg, _ in eligible],
             )
 
-    seeds = db.list_active_seeds(limit=limit_seeds, cadence=cadence)
+    seeds = db.list_active_seeds(
+        limit=limit_seeds,
+        cadence=cadence,
+        entity_type=entity_type,
+        only_unscraped=only_unscraped,
+    )
     if not seeds:
         logger.warning("No active seeds matched (cadence=%r). Run `pulse bootstrap` first.", cadence)
         return audit
@@ -146,6 +156,7 @@ def run_harvest(
     use_bd_batch = (
         bd_adapter is not None
         and bd_adapter.is_configured()
+        and branch in {"sustainable", "all"}
         and provider in {"auto", "brightdata_posts"}
         and isinstance(bd_adapter, BrightDataPostsAdapter)
         and adapters_override is None
@@ -177,7 +188,11 @@ def run_harvest(
                 batch = bd_eligible[start : start + max(1, batch_size)]
                 try:
                     batch_res = bd_adapter.fetch_batch(
-                        batch, bronze_dir=bronze_dir, run_id=run_id
+                        batch,
+                        start_date=start_date,
+                        end_date=end_date,
+                        bronze_dir=bronze_dir,
+                        run_id=run_id,
                     )
                 except QuotaExhaustedError as exc:
                     logger.warning("FAILOVER: %s; routing remaining seeds to secondary providers.", exc)
@@ -231,6 +246,12 @@ def run_harvest(
                     else:
                         audit.updated += 1
                         p_stats["updated"] += 1
+
+                for b_entity in batch:
+                    db.update_seed_watermark(
+                        b_entity["entity_id"],
+                        had_new_posts=(len(batch_res.posts) > 0),
+                    )
 
                 progress.advance(bd_task)
                 logger.info(
@@ -299,8 +320,11 @@ def run_harvest(
                 audit.record_seed_stats(entity_id, seed_source, errors=1)
                 audit.record_drop("provider_error", f"{entity_id}: {page.error}", logger)
                 db.record_vendor_usage(adapter.provider_name, adapter_branch, failed_calls=1)
-                if consecutive_errors >= 5:
-                    logger.error("CIRCUIT BREAKER: 5 consecutive provider errors; aborting run.")
+                if consecutive_errors >= error_limit:
+                    logger.error(
+                        "CIRCUIT BREAKER: %d consecutive provider errors; aborting run.",
+                        error_limit,
+                    )
                     break
                 break
 
@@ -382,7 +406,7 @@ def run_harvest(
             seed_inserted,
             seed_updated,
         )
-        if consecutive_errors >= 5:
+        if consecutive_errors >= error_limit:
             break
 
     for pname, ps in provider_totals.items():

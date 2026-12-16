@@ -8,7 +8,10 @@ from pulse_ingest.core.urls import canonical_url, extract_entity_id
 DEFAULT_XRAY_QUERIES = (
     'site:linkedin.com/in ("VP Marketing" OR "CMO" OR "Head of GTM" OR "CRO") ("AI" OR "Agentic" OR "B2B SaaS")',
     'site:linkedin.com/in ("Founder" OR "CEO" OR "CTO") ("AI agents" OR "agentic AI" OR "LLM")',
+    'site:linkedin.com/in ("VP Growth" OR "Head of Growth" OR "RevOps" OR "Product Marketing") ("AI" OR "GTM")',
+    'site:linkedin.com/in ("AI Engineer" OR "Head of AI" OR "Chief AI Officer") ("agents" OR "automation" OR "enterprise")',
     'site:linkedin.com/company ("AI agents" OR "agentic AI" OR "B2B SaaS" OR "go-to-market")',
+    'site:linkedin.com/company ("marketing automation" OR "revenue intelligence" OR "generative AI")',
 )
 
 
@@ -29,6 +32,7 @@ class SerpApiXrayAdapter:
         self,
         queries: tuple[str, ...] = DEFAULT_XRAY_QUERIES,
         pages: int = 2,
+        max_calls: int = 0,
     ) -> tuple[list[dict], int]:
         seeds: list[dict] = []
         seen_ids: set[str] = set()
@@ -37,6 +41,8 @@ class SerpApiXrayAdapter:
         with httpx.Client(timeout=30.0) as client:
             for query in queries:
                 for page in range(1, pages + 1):
+                    if max_calls > 0 and calls_used >= max_calls:
+                        return seeds, calls_used
                     resp = client.get(
                         self.endpoint,
                         params={
