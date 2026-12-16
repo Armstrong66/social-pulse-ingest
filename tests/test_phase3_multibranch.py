@@ -369,6 +369,30 @@ providers:
                 self.assertEqual(audit.inserted, 1)
                 self.assertEqual(audit.dropped.get("provider_error"), 1)
 
+    def test_serper_xray_adapter_parses_organic_results(self):
+        from pulse_ingest.adapters.serpapi_xray import SerperXrayAdapter
+
+        adapter = SerperXrayAdapter(api_key="test_serper_key")
+        adapter._fetch_page = lambda client, query, page: {
+            "organic_results": [
+                {
+                    "link": "https://www.linkedin.com/in/jane-doe",
+                    "title": "Jane Doe - VP Marketing",
+                    "snippet": "Scaling B2B AI.",
+                },
+                {
+                    "link": "https://www.linkedin.com/company/acme-ai",
+                    "title": "Acme AI | LinkedIn",
+                    "snippet": "Agentic AI platform.",
+                },
+            ]
+        }
+        seeds, calls = adapter.discover_seeds(queries=("test query",), pages=1)
+        self.assertEqual(calls, 1)
+        self.assertEqual([s["entity_id"] for s in seeds], ["in:jane-doe", "company:acme-ai"])
+        self.assertEqual(seeds[0]["provider_branch"], "burst")
+        self.assertEqual(seeds[0]["source_vendor"], "serper_xray")
+
 
 if __name__ == "__main__":
     unittest.main()

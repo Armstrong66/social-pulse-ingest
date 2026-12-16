@@ -96,7 +96,7 @@ class SerpApiXrayAdapter:
                             "display_name": display_name,
                             "headline": headline,
                             "icp_tier": "Tier_1_Leader" if entity_type == "person" else "Tier_2_Practitioner",
-                            "source": "serpapi_xray",
+                            "source": self.provider_name,
                             "source_vendor": self.provider_name,
                             "provider_branch": self.branch,
                         }
@@ -106,3 +106,36 @@ class SerpApiXrayAdapter:
                     if on_page:
                         on_page(page_seeds, calls_used, query, page)
         return seeds, calls_used
+
+
+class SerperXrayAdapter(SerpApiXrayAdapter):
+    """One-time burst Google X-Ray seed discovery via Serper.dev (2,500 free queries)."""
+
+    provider_name = "serper_xray"
+    branch = "burst"
+    endpoint = "https://google.serper.dev/search"
+
+    def __init__(self, api_key: str | None = None) -> None:
+        self.api_key = api_key if api_key is not None else os.getenv("SERPER_API_KEY", "")
+
+    def is_configured(self) -> bool:
+        return bool(self.api_key) and self.api_key != "YOUR_SERPER_API_KEY"
+
+    @retry(
+        retry=retry_if_exception_type(httpx.HTTPError),
+        stop=stop_after_attempt(3),
+        wait=wait_exponential(multiplier=1, min=2, max=8),
+        reraise=True,
+    )
+    def _fetch_page(self, client: httpx.Client, query: str, page: int) -> dict:
+        resp = client.post(
+            self.endpoint,
+            headers={
+                "X-API-KEY": self.api_key,
+                "Content-Type": "application/json",
+            },
+            json={"q": query, "num": 10, "page": page},
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        return {"organic_results": data.get("organic", [])}

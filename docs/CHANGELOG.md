@@ -14,6 +14,7 @@ All notable changes to the LinkedIn Data Ingestion Engine (`social-pulse-ingest`
 - **Per-Entity Progress Bar (`pipelines/harvest.py`):** Added the Rich `SpinnerColumn`/`BarColumn`/`TimeElapsedColumn` progress bar and `progress=i/N elapsed=...s` logging to per-entity providers (`apify`, `datamagnet`, `rapidapi`) matching Bright Data batch mode.
 - **Isolated `latest_run.log` (`core/logging_utils.py`, `cli.py`):** Prevented `pytest` runs from overwriting `outputs/logs/latest_run.log`.
 - **Quota-Exhaustion Failover & Graceful Shutdown (`adapters/base.py`, `pipelines/harvest.py`, `.env.example`):** Added `is_quota_error()` detection (`402`/`403`/`429`/quota messages) to immediately fail over to the next configured provider (or stop cleanly) without burning error-limit calls, wrapped `run_harvest()` in `try...finally` so partial SQLite state, run ledgers, and audit reports are always persisted on `Ctrl+C` or mid-run interruptions, and documented one-time/trial API presets in `.env.example`.
+- **X-Ray Progress Bar & Serper.dev Support (`adapters/serpapi_xray.py`, `cli.py`):** Added Rich progress bar + elapsed-time logging to `pulse discover-seeds`, added `SerperXrayAdapter` (`POST https://google.serper.dev/search`, 2,500 one-time free queries) with `--provider auto|serper|serpapi`, and documented verified `SERPER_API_KEY`, `CRUSTDATA_API_KEY`, and `LINKEDIN_SCRAPER_API_KEY` endpoints in `.env.example`.
 
 ## [0.4.0] - 2026-12-15 (Multi-Branch Architecture, Bright Data & High-Volume Ceilings)
 ### Added

@@ -1,11 +1,13 @@
 import json
 import logging
+import time
 from pathlib import Path
 
 import typer
 from dotenv import load_dotenv
+from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
-from pulse_ingest.adapters.serpapi_xray import SerpApiXrayAdapter
+from pulse_ingest.adapters.serpapi_xray import SerpApiXrayAdapter, SerperXrayAdapter
 from pulse_ingest.core.logging_utils import log_stage_artifacts, setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
@@ -113,72 +115,112 @@ def benchmark(
 @app.command("discover-seeds")
 def discover_seeds(
     pages: int = typer.Option(2, "--pages", help="Google pages per X-Ray query."),
+    provider: str = typer.Option(
+        "auto",
+        "--provider",
+        help="X-Ray provider: auto (prefers Serper.dev burst if configured), serper, or serpapi.",
+    ),
     query: list[str] = typer.Option(
         [],
         "--query",
         "-q",
         help="Optional custom X-Ray query (repeatable). Defaults to 6 built-in B2B/AI queries.",
     ),
-    max_calls: int = typer.Option(0, "--max-calls", help="Cap total SerpAPI calls (0=unlimited)."),
+    max_calls: int = typer.Option(0, "--max-calls", help="Cap total X-Ray calls (0=unlimited)."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
-    """Discover new LinkedIn profile/company seeds via SerpAPI X-Ray (10x higher yield than /posts/)."""
+    """Discover new LinkedIn profile/company seeds via SerpAPI or Serper.dev X-Ray."""
     bronze_dir, db_path, _ = _default_paths()
     logger = _cli_logger(bronze_dir, verbose)
-    adapter = SerpApiXrayAdapter()
+    serper = SerperXrayAdapter()
+    serpapi = SerpApiXrayAdapter()
+    if provider == "serper":
+        adapter: SerpApiXrayAdapter = serper
+    elif provider == "serpapi":
+        adapter = serpapi
+    else:
+        adapter = serper if serper.is_configured() else serpapi
     if not adapter.is_configured():
-        raise typer.BadParameter("SERPAPI_KEY is not configured in .env.")
+        raise typer.BadParameter("Neither SERPER_API_KEY nor SERPAPI_KEY is configured in .env.")
+
     queries = tuple(query) if query else adapter.discover_seeds.__defaults__[0]
+    planned_calls = len(queries) * pages
+    if max_calls > 0:
+        planned_calls = min(planned_calls, max_calls)
+
     logger.info(
-        "Discover-seeds config: queries=%d | pages=%d | max_calls=%s",
+        "Discover-seeds config: provider=%s | queries=%d | pages=%d | max_calls=%s | planned_calls=%d",
+        adapter.provider_name,
         len(queries),
         pages,
         max_calls or "unlimited",
+        planned_calls,
     )
 
     total_discovered = 0
     total_inserted = 0
     total_calls = 0
+    t0 = time.monotonic()
 
     with BronzeStateDB(db_path) as db:
-        def _commit_page(page_seeds: list[dict], calls_used: int, q: str, page_num: int) -> None:
-            nonlocal total_discovered, total_inserted, total_calls
-            total_calls = calls_used
-            page_inserted = 0
-            for s in page_seeds:
-                if db.upsert_seed_entity(s) == "inserted":
-                    page_inserted += 1
-            total_discovered += len(page_seeds)
-            total_inserted += page_inserted
-            logger.info(
-                "X-Ray progress: call=%d page=%d | page_seeds=%d inserted=%d | total_inserted=%d",
-                calls_used,
-                page_num,
-                len(page_seeds),
-                page_inserted,
-                total_inserted,
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            BarColumn(),
+            TextColumn("{task.completed}/{task.total} calls"),
+            TimeElapsedColumn(),
+            transient=True,
+        ) as xray_progress:
+            xray_task = xray_progress.add_task(
+                f"X-Ray ({adapter.provider_name})", total=max(1, planned_calls)
             )
 
-        try:
-            _, total_calls = adapter.discover_seeds(
-                queries=queries,
-                pages=pages,
-                max_calls=max_calls,
-                on_page=_commit_page,
-            )
-        except Exception as exc:
-            logger.warning("SerpAPI X-Ray interrupted after %d calls (%s); partial seeds already saved.", total_calls, exc)
-        finally:
-            if total_calls > 0:
-                db.record_vendor_usage(
+            def _commit_page(page_seeds: list[dict], calls_used: int, q: str, page_num: int) -> None:
+                nonlocal total_discovered, total_inserted, total_calls
+                total_calls = calls_used
+                page_inserted = 0
+                for s in page_seeds:
+                    if db.upsert_seed_entity(s) == "inserted":
+                        page_inserted += 1
+                total_discovered += len(page_seeds)
+                total_inserted += page_inserted
+                xray_progress.advance(xray_task)
+                logger.info(
+                    "X-Ray progress [%s]: call=%d/%d page=%d | page_seeds=%d inserted=%d | total_inserted=%d | elapsed=%.1fs",
                     adapter.provider_name,
-                    adapter.branch,
-                    credits_used=float(total_calls),
-                    records_fetched=total_discovered,
+                    calls_used,
+                    planned_calls,
+                    page_num,
+                    len(page_seeds),
+                    page_inserted,
+                    total_inserted,
+                    time.monotonic() - t0,
                 )
 
+            try:
+                _, total_calls = adapter.discover_seeds(
+                    queries=queries,
+                    pages=pages,
+                    max_calls=max_calls,
+                    on_page=_commit_page,
+                )
+            except KeyboardInterrupt:
+                logger.warning("INTERRUPTED (Ctrl+C) after %d calls; partial seeds already saved.", total_calls)
+            except Exception as exc:
+                logger.warning("X-Ray interrupted after %d calls (%s); partial seeds already saved.", total_calls, exc)
+            finally:
+                if total_calls > 0:
+                    db.record_vendor_usage(
+                        adapter.provider_name,
+                        adapter.branch,
+                        credits_used=float(total_calls),
+                        records_fetched=total_discovered,
+                    )
+
     logger.info(
-        "SerpAPI X-Ray complete: calls=%d discovered=%d newly_inserted=%d",
+        "X-Ray complete [%s]: duration=%.2fs calls=%d discovered=%d newly_inserted=%d",
+        adapter.provider_name,
+        time.monotonic() - t0,
         total_calls,
         total_discovered,
         total_inserted,
