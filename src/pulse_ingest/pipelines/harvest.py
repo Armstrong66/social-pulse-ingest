@@ -297,16 +297,15 @@ def run_harvest(
                     failed_calls=len(batch_res.failed_entities),
                 )
 
-                dead_in_batch: set[str] = set()
+                dead_candidates: set[str] = set()
                 for fail in batch_res.failed_entities:
                     p_stats["errors"] += 1
                     bucket = _classify_provider_error(str(fail.get("error", "")))
                     error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
                     audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
-                    if bucket == "dead_404" and fail.get("entity_id") not in {"", "unknown"}:
-                        dead_in_batch.add(fail["entity_id"])
-                        db.deactivate_seed(fail["entity_id"], reason="dead_404")
-                        deactivated_404 += 1
+                    eid = str(fail.get("entity_id", ""))
+                    if bucket == "dead_404" and eid.startswith(("in:", "company:")):
+                        dead_candidates.add(eid)
 
                 per_seed_batch: dict[str, dict[str, int]] = {
                     b["entity_id"]: {"fetched": 0, "inserted": 0, "updated": 0}
@@ -338,6 +337,13 @@ def run_harvest(
                         audit.updated += 1
                         p_stats["updated"] += 1
                         ps_entry["updated"] += 1
+
+                dead_in_batch: set[str] = set()
+                for eid in dead_candidates:
+                    if per_seed_batch.get(eid, {}).get("fetched", 0) == 0:
+                        if db.deactivate_seed(eid, reason="dead_404"):
+                            dead_in_batch.add(eid)
+                            deactivated_404 += 1
 
                 for b_entity in batch:
                     eid = b_entity["entity_id"]
@@ -603,12 +609,7 @@ def recover_pending_snapshots(
             still_pending.append(entry)
             continue
 
-        for fail in res.failed_entities:
-            bucket = _classify_provider_error(str(fail.get("error", "")))
-            audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
-            if bucket == "dead_404" and fail.get("entity_id") not in {"", "unknown"}:
-                db.deactivate_seed(fail["entity_id"], reason="dead_404")
-
+        per_seed_rec: dict[str, dict[str, int]] = {}
         for post in res.posts:
             audit.fetched += 1
             outcome = _commit_post(
@@ -622,10 +623,37 @@ def recover_pending_snapshots(
                 audit=audit,
                 logger=logger,
             )
+            ps_entry = per_seed_rec.setdefault(
+                post.entity_id, {"fetched": 0, "inserted": 0, "updated": 0}
+            )
+            ps_entry["fetched"] += 1
             if outcome == "inserted":
                 audit.inserted += 1
+                ps_entry["inserted"] += 1
             else:
                 audit.updated += 1
+                ps_entry["updated"] += 1
+
+        for eid, ps_entry in per_seed_rec.items():
+            audit.record_seed_stats(
+                eid,
+                "recovered_snapshot",
+                fetched=ps_entry["fetched"],
+                inserted=ps_entry["inserted"],
+                updated=ps_entry["updated"],
+            )
+            db.update_seed_watermark(eid, had_new_posts=(ps_entry["fetched"] > 0))
+
+        for fail in res.failed_entities:
+            bucket = _classify_provider_error(str(fail.get("error", "")))
+            audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
+            eid = str(fail.get("entity_id", ""))
+            if (
+                bucket == "dead_404"
+                and eid.startswith(("in:", "company:"))
+                and per_seed_rec.get(eid, {}).get("fetched", 0) == 0
+            ):
+                db.deactivate_seed(eid, reason="dead_404")
 
     if pending_path.exists() or still_pending:
         pending_path.parent.mkdir(parents=True, exist_ok=True)
