@@ -11,7 +11,7 @@ from pathlib import Path
 def setup_logging(
     verbose: bool = False,
     log_file: Path | None = None,
-    latest_log_file: Path | None = Path("outputs/logs/latest_run.log"),
+    latest_log_file: Path | None = None,
     logger_name: str = "pulse_ingest",
 ) -> logging.Logger:
     """Configure console, append history log, and overwritable latest-run log file."""

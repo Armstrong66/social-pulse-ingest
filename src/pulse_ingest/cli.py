@@ -1,4 +1,5 @@
 import json
+import logging
 from pathlib import Path
 
 import typer
@@ -28,6 +29,14 @@ def _default_paths() -> tuple[Path, Path, Path]:
     return bronze_dir, db_path, audit_dir
 
 
+def _cli_logger(bronze_dir: Path, verbose: bool) -> "logging.Logger":
+    return setup_logging(
+        verbose=verbose,
+        log_file=bronze_dir / "pulse.log",
+        latest_log_file=bronze_dir.parent / "logs" / "latest_run.log",
+    )
+
+
 @app.callback()
 def main_callback() -> None:
     load_dotenv(Path.cwd() / ".env")
@@ -49,7 +58,7 @@ def bootstrap(
 ) -> None:
     """Populate `seed_entities` in SQLite Bronze state from V1 outputs and YAML lists."""
     bronze_dir, db_path, audit_dir = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     logger.info("Bootstrap config: from_v1=%s | lists=%s | db=%s", from_v1, lists, db_path)
     with BronzeStateDB(db_path) as db:
         run_bootstrap(db, from_v1, lists, audit_dir, logger)
@@ -75,7 +84,7 @@ def benchmark(
 ) -> None:
     """Run a $0 free-tier shootout across providers and audit freshness & truncation."""
     bronze_dir, db_path, audit_dir = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     requested = [p.strip().lower() for p in providers.split(",") if p.strip()]
     unknown = [p for p in requested if p not in ADAPTER_REGISTRY]
     if unknown:
@@ -115,7 +124,7 @@ def discover_seeds(
 ) -> None:
     """Discover new LinkedIn profile/company seeds via SerpAPI X-Ray (10x higher yield than /posts/)."""
     bronze_dir, db_path, _ = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     adapter = SerpApiXrayAdapter()
     if not adapter.is_configured():
         raise typer.BadParameter("SERPAPI_KEY is not configured in .env.")
@@ -199,7 +208,7 @@ def snowball(
 ) -> None:
     """Promote reposted/mentioned authors from raw_posts into seed_entities at $0 API cost."""
     bronze_dir, db_path, _ = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     with BronzeStateDB(db_path) as db:
         res = db.snowball_seeds_from_posts(min_refs=min_refs)
         total_posts = db.get_status_summary()["raw_posts_total"]
@@ -257,7 +266,7 @@ def harvest(
 ) -> None:
     """Harvest profile/company feeds into Bronze SQLite with failover, caps & $0 snowballing."""
     bronze_dir, db_path, audit_dir = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     logger.info(
         "Harvest config: provider=%s | branch=%s | mode=%s | max_pages=%d | max_posts=%d | max_credits=%.1f | batch_size=%d",
         provider,
@@ -328,7 +337,7 @@ def export_silver(
 ) -> None:
     """Export Bronze SQLite posts to the frozen 18-column Silver handoff."""
     bronze_dir, db_path, audit_dir = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     logger.info(
         "Export-Silver config: out=%s | min_chars=%d | dedupe_pure_reposts=%s | "
         "filter_non_english=%s | filter_domain=%s | include_provenance=%s",
@@ -366,7 +375,7 @@ def recover_snapshots(
 ) -> None:
     """Poll and ingest any timed-out Bright Data snapshots without re-triggering."""
     bronze_dir, db_path, audit_dir = _default_paths()
-    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    logger = _cli_logger(bronze_dir, verbose)
     with BronzeStateDB(db_path) as db:
         audit = recover_pending_snapshots(
             db,
