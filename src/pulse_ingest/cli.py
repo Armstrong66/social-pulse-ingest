@@ -16,6 +16,7 @@ app = typer.Typer(
     name="pulse",
     help="Entity-first social media data ingestion & Bronze-to-Silver pipeline.",
     no_args_is_help=True,
+    pretty_exceptions_show_locals=False,
 )
 
 
@@ -105,27 +106,70 @@ def discover_seeds(
     if not adapter.is_configured():
         raise typer.BadParameter("SERPAPI_KEY is not configured in .env.")
     queries = tuple(query) if query else adapter.discover_seeds.__defaults__[0]
-    seeds, calls_used = adapter.discover_seeds(
-        queries=queries, pages=pages, max_calls=max_calls
-    )
-    inserted = 0
-    with BronzeStateDB(db_path) as db:
-        for s in seeds:
-            if db.upsert_seed_entity(s) == "inserted":
-                inserted += 1
-        db.record_vendor_usage(
-            adapter.provider_name,
-            adapter.branch,
-            credits_used=float(calls_used),
-            records_fetched=len(seeds),
-        )
     logger.info(
-        "SerpAPI X-Ray: calls=%d discovered=%d newly_inserted=%d",
-        calls_used,
-        len(seeds),
-        inserted,
+        "Discover-seeds config: queries=%d | pages=%d | max_calls=%s",
+        len(queries),
+        pages,
+        max_calls or "unlimited",
     )
-    typer.echo(json.dumps({"calls_used": calls_used, "discovered": len(seeds), "inserted": inserted}, indent=2))
+
+    total_discovered = 0
+    total_inserted = 0
+    total_calls = 0
+
+    with BronzeStateDB(db_path) as db:
+        def _commit_page(page_seeds: list[dict], calls_used: int, q: str, page_num: int) -> None:
+            nonlocal total_discovered, total_inserted, total_calls
+            total_calls = calls_used
+            page_inserted = 0
+            for s in page_seeds:
+                if db.upsert_seed_entity(s) == "inserted":
+                    page_inserted += 1
+            total_discovered += len(page_seeds)
+            total_inserted += page_inserted
+            logger.info(
+                "X-Ray progress: call=%d page=%d | page_seeds=%d inserted=%d | total_inserted=%d",
+                calls_used,
+                page_num,
+                len(page_seeds),
+                page_inserted,
+                total_inserted,
+            )
+
+        try:
+            _, total_calls = adapter.discover_seeds(
+                queries=queries,
+                pages=pages,
+                max_calls=max_calls,
+                on_page=_commit_page,
+            )
+        except Exception as exc:
+            logger.warning("SerpAPI X-Ray interrupted after %d calls (%s); partial seeds already saved.", total_calls, exc)
+        finally:
+            if total_calls > 0:
+                db.record_vendor_usage(
+                    adapter.provider_name,
+                    adapter.branch,
+                    credits_used=float(total_calls),
+                    records_fetched=total_discovered,
+                )
+
+    logger.info(
+        "SerpAPI X-Ray complete: calls=%d discovered=%d newly_inserted=%d",
+        total_calls,
+        total_discovered,
+        total_inserted,
+    )
+    typer.echo(
+        json.dumps(
+            {
+                "calls_used": total_calls,
+                "discovered": total_discovered,
+                "inserted": total_inserted,
+            },
+            indent=2,
+        )
+    )
 
 
 @app.command()

@@ -1,2 +1,24 @@
-2026-12-16T12:11:12Z | INFO    | pulse_ingest | Loaded 2 Bronze rows from SQLite for Silver export.
-2026-12-16T12:11:12Z | INFO    | pulse_ingest | AUDIT [export_silver | silver_20261216T121112Z] duration=0.09s fetched=2 inserted=2 updated=0 unchanged=0 skipped={} dropped={} anomalies=0
+2026-12-16T12:28:06Z | INFO    | pulse_ingest | Discover-seeds config: queries=6 | pages=5 | max_calls=30
+2026-12-16T12:28:08Z | INFO    | pulse_ingest | X-Ray progress: call=1 page=1 | page_seeds=10 inserted=2 | total_inserted=2
+2026-12-16T12:28:08Z | INFO    | pulse_ingest | X-Ray progress: call=2 page=2 | page_seeds=10 inserted=4 | total_inserted=6
+2026-12-16T12:28:08Z | INFO    | pulse_ingest | X-Ray progress: call=3 page=3 | page_seeds=0 inserted=0 | total_inserted=6
+2026-12-16T12:28:08Z | INFO    | pulse_ingest | X-Ray progress: call=4 page=4 | page_seeds=10 inserted=10 | total_inserted=16
+2026-12-16T12:28:08Z | INFO    | pulse_ingest | X-Ray progress: call=5 page=5 | page_seeds=10 inserted=10 | total_inserted=26
+2026-12-16T12:28:09Z | INFO    | pulse_ingest | X-Ray progress: call=6 page=1 | page_seeds=10 inserted=1 | total_inserted=27
+2026-12-16T12:28:09Z | INFO    | pulse_ingest | X-Ray progress: call=7 page=2 | page_seeds=10 inserted=5 | total_inserted=32
+2026-12-16T12:28:09Z | INFO    | pulse_ingest | X-Ray progress: call=8 page=3 | page_seeds=10 inserted=7 | total_inserted=39
+2026-12-16T12:28:09Z | INFO    | pulse_ingest | X-Ray progress: call=9 page=4 | page_seeds=10 inserted=10 | total_inserted=49
+2026-12-16T12:28:10Z | INFO    | pulse_ingest | X-Ray progress: call=10 page=5 | page_seeds=10 inserted=10 | total_inserted=59
+2026-12-16T12:28:10Z | INFO    | pulse_ingest | X-Ray progress: call=11 page=1 | page_seeds=10 inserted=10 | total_inserted=69
+2026-12-16T12:28:10Z | INFO    | pulse_ingest | X-Ray progress: call=12 page=2 | page_seeds=10 inserted=10 | total_inserted=79
+2026-12-16T12:28:10Z | INFO    | pulse_ingest | X-Ray progress: call=13 page=3 | page_seeds=10 inserted=10 | total_inserted=89
+2026-12-16T12:28:10Z | INFO    | pulse_ingest | X-Ray progress: call=14 page=4 | page_seeds=10 inserted=10 | total_inserted=99
+2026-12-16T12:28:11Z | INFO    | pulse_ingest | X-Ray progress: call=15 page=5 | page_seeds=10 inserted=10 | total_inserted=109
+2026-12-16T12:28:11Z | INFO    | pulse_ingest | X-Ray progress: call=16 page=1 | page_seeds=10 inserted=10 | total_inserted=119
+2026-12-16T12:28:11Z | INFO    | pulse_ingest | X-Ray progress: call=17 page=2 | page_seeds=10 inserted=10 | total_inserted=129
+2026-12-16T12:28:11Z | INFO    | pulse_ingest | X-Ray progress: call=18 page=3 | page_seeds=0 inserted=0 | total_inserted=129
+2026-12-16T12:28:13Z | INFO    | pulse_ingest | X-Ray progress: call=19 page=1 | page_seeds=10 inserted=7 | total_inserted=136
+2026-12-16T12:28:14Z | INFO    | pulse_ingest | X-Ray progress: call=20 page=2 | page_seeds=10 inserted=1 | total_inserted=137
+2026-12-16T12:28:26Z | INFO    | pulse_ingest | X-Ray progress: call=21 page=3 | page_seeds=9 inserted=7 | total_inserted=144
+2026-12-16T12:30:46Z | WARNING | pulse_ingest | SerpAPI X-Ray interrupted after 21 calls (The read operation timed out); partial seeds already saved.
+2026-12-16T12:30:46Z | INFO    | pulse_ingest | SerpAPI X-Ray complete: calls=21 discovered=189 newly_inserted=144

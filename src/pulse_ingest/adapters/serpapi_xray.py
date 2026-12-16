@@ -1,7 +1,9 @@
 import os
 import re
+from collections.abc import Callable
 
 import httpx
+from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
 
 from pulse_ingest.core.urls import canonical_url, extract_entity_id
 
@@ -28,38 +30,51 @@ class SerpApiXrayAdapter:
     def is_configured(self) -> bool:
         return bool(self.api_key) and self.api_key != "YOUR_SERPAPI_KEY"
 
+    @retry(
+        retry=retry_if_exception_type(httpx.HTTPError),
+        stop=stop_after_attempt(3),
+        wait=wait_exponential(multiplier=1, min=2, max=8),
+        reraise=True,
+    )
+    def _fetch_page(self, client: httpx.Client, query: str, page: int) -> dict:
+        resp = client.get(
+            self.endpoint,
+            params={
+                "api_key": self.api_key,
+                "engine": "google",
+                "q": query,
+                "num": 10,
+                "start": (page - 1) * 10,
+            },
+        )
+        resp.raise_for_status()
+        return resp.json()
+
     def discover_seeds(
         self,
         queries: tuple[str, ...] = DEFAULT_XRAY_QUERIES,
         pages: int = 2,
         max_calls: int = 0,
+        on_page: Callable[[list[dict], int, str, int], None] | None = None,
     ) -> tuple[list[dict], int]:
         seeds: list[dict] = []
         seen_ids: set[str] = set()
         calls_used = 0
 
-        with httpx.Client(timeout=30.0) as client:
+        with httpx.Client(timeout=45.0) as client:
             for query in queries:
                 for page in range(1, pages + 1):
                     if max_calls > 0 and calls_used >= max_calls:
                         return seeds, calls_used
-                    resp = client.get(
-                        self.endpoint,
-                        params={
-                            "api_key": self.api_key,
-                            "engine": "google",
-                            "q": query,
-                            "num": 10,
-                            "start": (page - 1) * 10,
-                        },
-                    )
                     calls_used += 1
-                    resp.raise_for_status()
-                    data = resp.json()
+                    data = self._fetch_page(client, query, page)
                     results = data.get("organic_results", [])
                     if not results:
+                        if on_page:
+                            on_page([], calls_used, query, page)
                         break
 
+                    page_seeds: list[dict] = []
                     for item in results:
                         url = canonical_url(item.get("link", ""))
                         if not ("linkedin.com/in/" in url or "linkedin.com/company/" in url):
@@ -74,17 +89,20 @@ class SerpApiXrayAdapter:
                         headline = str(item.get("snippet") or "")[:200]
                         entity_type = "company" if "/company/" in url else "person"
 
-                        seeds.append(
-                            {
-                                "entity_id": entity_id,
-                                "entity_type": entity_type,
-                                "profile_url": url,
-                                "display_name": display_name,
-                                "headline": headline,
-                                "icp_tier": "Tier_1_Leader" if entity_type == "person" else "Tier_2_Practitioner",
-                                "source": "serpapi_xray",
-                                "source_vendor": self.provider_name,
-                                "provider_branch": self.branch,
-                            }
-                        )
+                        seed = {
+                            "entity_id": entity_id,
+                            "entity_type": entity_type,
+                            "profile_url": url,
+                            "display_name": display_name,
+                            "headline": headline,
+                            "icp_tier": "Tier_1_Leader" if entity_type == "person" else "Tier_2_Practitioner",
+                            "source": "serpapi_xray",
+                            "source_vendor": self.provider_name,
+                            "provider_branch": self.branch,
+                        }
+                        page_seeds.append(seed)
+                        seeds.append(seed)
+
+                    if on_page:
+                        on_page(page_seeds, calls_used, query, page)
         return seeds, calls_used
