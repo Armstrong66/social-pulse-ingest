@@ -360,6 +360,19 @@ class BronzeStateDB:
         )
         self.conn.commit()
 
+    def deactivate_seed(self, entity_id: str, *, reason: str = "dead_404") -> None:
+        """Mark a permanently dead seed (e.g. 404 profile) inactive so future runs skip it."""
+        now = datetime.now(timezone.utc).isoformat()
+        self.conn.execute(
+            """
+            UPDATE seed_entities
+            SET status = ?, last_scraped_at = ?, updated_at = ?
+            WHERE entity_id = ?
+            """,
+            (reason, now, now, entity_id),
+        )
+        self.conn.commit()
+
     def fetch_posts_for_silver(self) -> list[dict]:
         sql = """
         SELECT

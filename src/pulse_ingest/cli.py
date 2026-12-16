@@ -9,7 +9,7 @@ from pulse_ingest.core.logging_utils import setup_logging
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY, run_benchmark
 from pulse_ingest.pipelines.bootstrap import run_bootstrap
 from pulse_ingest.pipelines.export_silver import run_export_silver
-from pulse_ingest.pipelines.harvest import run_harvest
+from pulse_ingest.pipelines.harvest import recover_pending_snapshots, run_harvest
 from pulse_ingest.storage.state_db import BronzeStateDB
 
 app = typer.Typer(
@@ -324,6 +324,30 @@ def export_silver(
             include_provenance=include_provenance,
         )
     typer.echo(json.dumps(summary, indent=2))
+
+
+@app.command("recover-snapshots")
+def recover_snapshots(
+    snapshot_id: list[str] = typer.Option(
+        [],
+        "--snapshot-id",
+        "-s",
+        help="Specific Bright Data snapshot ID(s) to recover (optional; defaults to pending_snapshots.json).",
+    ),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Poll and ingest any timed-out Bright Data snapshots without re-triggering."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = setup_logging(verbose=verbose, log_file=bronze_dir / "pulse.log")
+    with BronzeStateDB(db_path) as db:
+        audit = recover_pending_snapshots(
+            db,
+            bronze_dir,
+            audit_dir,
+            logger,
+            snapshot_ids=snapshot_id or None,
+        )
+    typer.echo(json.dumps(audit.to_dict(), indent=2))
 
 
 @app.command()

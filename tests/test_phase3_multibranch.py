@@ -203,6 +203,80 @@ providers:
                 companies = db.list_active_seeds(entity_type="company")
                 self.assertEqual([s["entity_id"] for s in companies], ["company:clay-hq"])
 
+    def test_deactivate_seed_excludes_from_active_seeds(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "in:dead", "entity_type": "person", "profile_url": "https://linkedin.com/in/dead"}
+                )
+                db.upsert_seed_entity(
+                    {"entity_id": "in:alive", "entity_type": "person", "profile_url": "https://linkedin.com/in/alive"}
+                )
+                db.deactivate_seed("in:dead", reason="dead_404")
+                active_ids = [s["entity_id"] for s in db.list_active_seeds()]
+                self.assertEqual(active_ids, ["in:alive"])
+                summary = db.get_status_summary()
+                self.assertEqual(summary["seed_entities_total"], 2)
+                self.assertEqual(summary["seed_entities_active"], 1)
+
+    def test_recover_pending_snapshots_ingests_and_clears(self):
+        import logging
+
+        from pulse_ingest.adapters.base import NormalizedRawPost
+        from pulse_ingest.adapters.brightdata import BatchFetchResult, BrightDataPostsAdapter
+        from pulse_ingest.pipelines.harvest import _record_pending_snapshot, recover_pending_snapshots
+
+        class FakeRecoverAdapter(BrightDataPostsAdapter):
+            def __init__(self):
+                super().__init__(api_key="test_key")
+
+            def fetch_snapshot(self, snapshot_id, entities_by_id=None, *, bronze_dir=None, run_id=""):
+                return BatchFetchResult(
+                    provider="brightdata_posts",
+                    branch="sustainable",
+                    posts=[
+                        NormalizedRawPost(
+                            post_id="7539999999999999999",
+                            post_url="https://www.linkedin.com/posts/alice_ai-activity-7539999999999999999-xxxx",
+                            entity_id="in:alice",
+                            api_published_at="2026-12-16T12:00:00Z",
+                            full_text="Recovered post from slow snapshot.",
+                            author_name="Alice",
+                        )
+                    ],
+                    failed_entities=[
+                        {"entity_id": "in:dead-user", "url": "https://linkedin.com/in/dead-user", "error": "The navigation resulted in a dead page (404 status code)"}
+                    ],
+                    credits_used=1.0,
+                    raw_json_path="outputs/bronze/fake.json",
+                )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bronze_dir = root / "bronze"
+            audit_dir = root / "audits"
+            logger = logging.getLogger("test_recover")
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "in:alice", "entity_type": "person", "profile_url": "https://linkedin.com/in/alice"}
+                )
+                db.upsert_seed_entity(
+                    {"entity_id": "in:dead-user", "entity_type": "person", "profile_url": "https://linkedin.com/in/dead-user"}
+                )
+                pending_file = _record_pending_snapshot(
+                    bronze_dir,
+                    snapshot_id="sd_test_recover",
+                    run_id="harvest_test",
+                    entity_ids=["in:alice", "in:dead-user"],
+                )
+                audit = recover_pending_snapshots(
+                    db, bronze_dir, audit_dir, logger, adapter_override=FakeRecoverAdapter()
+                )
+                self.assertEqual(audit.fetched, 1)
+                self.assertEqual(audit.inserted, 1)
+                self.assertEqual(json.loads(pending_file.read_text(encoding="utf-8")), [])
+                self.assertEqual([s["entity_id"] for s in db.list_active_seeds()], ["in:alice"])
+
 
 if __name__ == "__main__":
     unittest.main()

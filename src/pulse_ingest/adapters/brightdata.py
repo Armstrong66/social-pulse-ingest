@@ -24,6 +24,15 @@ class ProviderDownError(RuntimeError):
     """Raised when a provider returns persistent 429/5xx errors."""
 
 
+class SnapshotTimeoutError(ProviderDownError):
+    """Raised when a Bright Data snapshot exceeds max_wait_s; preserves snapshot_id for recovery."""
+
+    def __init__(self, snapshot_id: str, max_wait_s: float) -> None:
+        self.snapshot_id = snapshot_id
+        self.max_wait_s = max_wait_s
+        super().__init__(f"Bright Data snapshot {snapshot_id} timed out after {max_wait_s}s")
+
+
 @dataclass
 class BatchFetchResult:
     provider: str
@@ -47,7 +56,7 @@ class BrightDataPostsAdapter:
         api_key: str | None = None,
         dataset_id: str = "gd_lyy3tktm25m4avu764",
         poll_interval_s: float = 5.0,
-        max_wait_s: float = 300.0,
+        max_wait_s: float | None = None,
     ) -> None:
         self.api_key = (
             api_key
@@ -61,7 +70,11 @@ class BrightDataPostsAdapter:
         )
         self.dataset_id = dataset_id
         self.poll_interval_s = poll_interval_s
-        self.max_wait_s = max_wait_s
+        self.max_wait_s = (
+            float(max_wait_s)
+            if max_wait_s is not None
+            else float(os.getenv("BRIGHTDATA_MAX_WAIT_S", "600.0"))
+        )
 
     def is_configured(self) -> bool:
         return bool(self.api_key) and not self.api_key.startswith("YOUR_")
@@ -116,7 +129,7 @@ class BrightDataPostsAdapter:
                     raise ProviderDownError(f"Bright Data snapshot {snapshot_id} {status}")
             time.sleep(self.poll_interval_s)
         else:
-            raise ProviderDownError(f"Bright Data snapshot {snapshot_id} timed out after {self.max_wait_s}s")
+            raise SnapshotTimeoutError(snapshot_id, self.max_wait_s)
 
         dl = client.get(
             f"{self.base_url}/snapshot/{snapshot_id}",
@@ -271,6 +284,30 @@ class BrightDataPostsAdapter:
             branch=self.branch,
             posts=posts,
             failed_entities=[*skipped_failed, *failed],
+            credits_used=float(len(raw_items)),
+            raw_json_path=raw_path,
+        )
+
+    def fetch_snapshot(
+        self,
+        snapshot_id: str,
+        entities_by_id: dict[str, dict] | None = None,
+        *,
+        bronze_dir: Path | None = None,
+        run_id: str = "",
+    ) -> BatchFetchResult:
+        """Poll and download an already-triggered Bright Data snapshot by ID."""
+        with httpx.Client(timeout=60.0) as client:
+            raw_items = self._poll_and_download(client, snapshot_id)
+        raw_path = save_raw_bronze_json(
+            bronze_dir, self.provider_name, run_id or "recover", f"snapshot_{snapshot_id}", raw_items
+        )
+        posts, failed = self._parse_items(raw_items, entities_by_id or {})
+        return BatchFetchResult(
+            provider=self.provider_name,
+            branch=self.branch,
+            posts=posts,
+            failed_entities=failed,
             credits_used=float(len(raw_items)),
             raw_json_path=raw_path,
         )

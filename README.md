@@ -11,11 +11,20 @@ A two-track LinkedIn data ingestion and hygiene pipeline for B2B/GTM and AI-mark
 
 ## Setup (Windows PowerShell)
 
-1. Create/activate `.venv` and install `social-pulse-ingest` in editable mode:
+**Option A — Conda (recommended so `pulse` runs directly without `.venv\Scripts\pulse.exe`):**
+
+```powershell
+.\setup.ps1 -Conda
+conda activate pulse
+pulse --help
+```
+
+*(Or manually: `conda env create -f environment.yml`, then `conda activate pulse`.)*
+
+**Option B — Local `.venv`:**
 
 ```powershell
 .\setup.ps1
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
 ```
 
 2. Configure `.env` (created from `.env.example` on first setup):
@@ -36,24 +45,29 @@ RAPIDAPI_KEY=your_rapidapi_key
 
 ## V2 Entity-First Commands (`pulse`)
 
+*(With `conda activate pulse`, run `pulse ...` directly; if using `.venv`, replace `pulse` with `.\.venv\Scripts\pulse.exe`.)*
+
 ```powershell
 # 1. Bootstrap seeds from V1 outputs + configs/seed_sources.yaml into SQLite WAL
-.\.venv\Scripts\pulse.exe bootstrap --verbose
+pulse bootstrap --verbose
 
 # 2. Expand seeds via SerpAPI X-Ray (`site:linkedin.com/in` & `/company`, 10x yield/call)
-.\.venv\Scripts\pulse.exe discover-seeds --pages 2 --verbose
+pulse discover-seeds --pages 2 --verbose
 
 # 3. Promote reposted/mentioned authors into seed_entities at $0 API cost
-.\.venv\Scripts\pulse.exe snowball --min-refs 2 --verbose
+pulse snowball --min-refs 2 --verbose
 
 # 4. High-volume harvest (`auto` routes /in/ -> Bright Data -> Apify; /company/ -> Datamagnet -> Apify)
-.\.venv\Scripts\pulse.exe harvest --provider auto --branch sustainable --mode backfill --max-pages 10 --max-posts 100 --max-credits 4900 --batch-size 25 --verbose
+pulse harvest --provider auto --branch sustainable --mode backfill --max-pages 10 --max-posts 100 --max-credits 4900 --batch-size 25 --verbose
+
+# 4b. Recover any timed-out Bright Data snapshots without re-triggering or re-paying
+pulse recover-snapshots --verbose
 
 # 5. Export 18-column Silver handoff + provider_attribution_report.json
-.\.venv\Scripts\pulse.exe export-silver --out outputs/silver --dedupe-pure-reposts --verbose
+pulse export-silver --out outputs/silver --dedupe-pure-reposts --verbose
 
 # 6. Check Bronze SQLite totals (seeds, raw posts, fetch runs, credits)
-.\.venv\Scripts\pulse.exe status
+pulse status
 ```
 
 **Verified Provider Behavior:**

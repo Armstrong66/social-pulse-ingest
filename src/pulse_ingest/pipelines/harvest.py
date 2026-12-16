@@ -1,3 +1,4 @@
+import json
 import logging
 from datetime import datetime, timezone
 from pathlib import Path
@@ -5,13 +6,60 @@ from pathlib import Path
 from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeElapsedColumn
 
 from pulse_ingest.adapters.base import BaseProfileAdapter
-from pulse_ingest.adapters.brightdata import BrightDataPostsAdapter, QuotaExhaustedError
+from pulse_ingest.adapters.brightdata import (
+    BrightDataPostsAdapter,
+    QuotaExhaustedError,
+    SnapshotTimeoutError,
+)
 from pulse_ingest.core.logging_utils import RunAudit
 from pulse_ingest.core.router import ProviderRouter
 from pulse_ingest.core.snowflake import resolve_published_at
 from pulse_ingest.core.urls import compute_content_hash, normalize_nfkc
 from pulse_ingest.pipelines.benchmark import ADAPTER_REGISTRY
 from pulse_ingest.storage.state_db import BronzeStateDB
+
+
+def _classify_provider_error(error_msg: str) -> str:
+    low = error_msg.lower()
+    if "404" in low or "dead page" in low:
+        return "dead_404"
+    if "minimal layout" in low:
+        return "minimal_layout"
+    if "signup blocking" in low or "login" in low:
+        return "signup_wall"
+    if "timed out" in low or "timeout" in low:
+        return "timeout"
+    return "other"
+
+
+def _record_pending_snapshot(
+    bronze_dir: Path,
+    *,
+    snapshot_id: str,
+    run_id: str,
+    entity_ids: list[str],
+) -> Path:
+    pending_path = bronze_dir / "pending_snapshots.json"
+    pending_path.parent.mkdir(parents=True, exist_ok=True)
+    items: list[dict] = []
+    if pending_path.exists():
+        try:
+            loaded = json.loads(pending_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                items = loaded
+        except Exception:
+            items = []
+    if not any(it.get("snapshot_id") == snapshot_id for it in items):
+        items.append(
+            {
+                "snapshot_id": snapshot_id,
+                "run_id": run_id,
+                "entity_ids": entity_ids,
+                "recorded_at": datetime.now(timezone.utc).isoformat(),
+            }
+        )
+    pending_path.write_text(json.dumps(items, indent=2), encoding="utf-8")
+    return pending_path
 
 
 def _select_adapter_for_entity(
@@ -149,6 +197,8 @@ def run_harvest(
     total_credits = 0.0
     consecutive_errors = 0
     profiles_fetched = 0
+    deactivated_404 = 0
+    error_breakdown: dict[str, int] = {}
     provider_totals: dict[str, dict[str, float]] = {}
 
     # Fast batch path when BrightDataPostsAdapter is selected in auto/explicit mode
@@ -198,9 +248,34 @@ def run_harvest(
                     logger.warning("FAILOVER: %s; routing remaining seeds to secondary providers.", exc)
                     remaining_seeds = bd_eligible[start:] + company_overflow
                     break
+                except SnapshotTimeoutError as exc:
+                    consecutive_errors += 1
+                    p_stats["errors"] += 1
+                    bucket = _classify_provider_error(str(exc))
+                    error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
+                    pending_file = _record_pending_snapshot(
+                        bronze_dir,
+                        snapshot_id=exc.snapshot_id,
+                        run_id=run_id,
+                        entity_ids=[e["entity_id"] for e in batch],
+                    )
+                    audit.record_drop("provider_error", f"brightdata_batch: {exc}", logger)
+                    logger.warning(
+                        "Saved timed-out snapshot %s to %s (run `pulse recover-snapshots` later).",
+                        exc.snapshot_id,
+                        pending_file,
+                    )
+                    if consecutive_errors >= 3:
+                        logger.warning("FAILOVER: Bright Data batch timeouts; routing remaining seeds to secondary.")
+                        remaining_seeds = bd_eligible[start:] + company_overflow
+                        break
+                    progress.advance(bd_task)
+                    continue
                 except Exception as exc:
                     consecutive_errors += 1
                     p_stats["errors"] += 1
+                    bucket = _classify_provider_error(str(exc))
+                    error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
                     audit.record_drop("provider_error", f"brightdata_batch: {exc}", logger)
                     if consecutive_errors >= 3:
                         logger.warning("FAILOVER: Bright Data batch errors; routing remaining seeds to secondary.")
@@ -222,10 +297,21 @@ def run_harvest(
                     failed_calls=len(batch_res.failed_entities),
                 )
 
+                dead_in_batch: set[str] = set()
                 for fail in batch_res.failed_entities:
                     p_stats["errors"] += 1
+                    bucket = _classify_provider_error(str(fail.get("error", "")))
+                    error_breakdown[bucket] = error_breakdown.get(bucket, 0) + 1
                     audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
+                    if bucket == "dead_404" and fail.get("entity_id") not in {"", "unknown"}:
+                        dead_in_batch.add(fail["entity_id"])
+                        db.deactivate_seed(fail["entity_id"], reason="dead_404")
+                        deactivated_404 += 1
 
+                per_seed_batch: dict[str, dict[str, int]] = {
+                    b["entity_id"]: {"fetched": 0, "inserted": 0, "updated": 0}
+                    for b in batch
+                }
                 for post in batch_res.posts:
                     audit.fetched += 1
                     p_stats["fetched"] += 1
@@ -240,18 +326,34 @@ def run_harvest(
                         audit=audit,
                         logger=logger,
                     )
+                    ps_entry = per_seed_batch.setdefault(
+                        post.entity_id, {"fetched": 0, "inserted": 0, "updated": 0}
+                    )
+                    ps_entry["fetched"] += 1
                     if outcome == "inserted":
                         audit.inserted += 1
                         p_stats["inserted"] += 1
+                        ps_entry["inserted"] += 1
                     else:
                         audit.updated += 1
                         p_stats["updated"] += 1
+                        ps_entry["updated"] += 1
 
                 for b_entity in batch:
-                    db.update_seed_watermark(
-                        b_entity["entity_id"],
-                        had_new_posts=(len(batch_res.posts) > 0),
+                    eid = b_entity["entity_id"]
+                    ps_entry = per_seed_batch.get(eid, {"fetched": 0, "inserted": 0, "updated": 0})
+                    audit.record_seed_stats(
+                        eid,
+                        b_entity.get("source", "unknown"),
+                        fetched=ps_entry["fetched"],
+                        inserted=ps_entry["inserted"],
+                        updated=ps_entry["updated"],
                     )
+                    if eid not in dead_in_batch:
+                        db.update_seed_watermark(
+                            eid,
+                            had_new_posts=(ps_entry["fetched"] > 0),
+                        )
 
                 progress.advance(bd_task)
                 logger.info(
@@ -411,7 +513,7 @@ def run_harvest(
 
     for pname, ps in provider_totals.items():
         logger.info(
-            "PROVIDER SUMMARY [%s]: seeds=%d fetched=%d inserted=%d updated=%d errors=%d credits=%.2f",
+            "PROVIDER SUMMARY [%s]: seeds=%d fetched=%d inserted=%d updated=%d errors=%d credits=%.2f deactivated_404=%d error_breakdown=%s",
             pname,
             ps["seeds"],
             ps["fetched"],
@@ -419,6 +521,8 @@ def run_harvest(
             ps["updated"],
             ps["errors"],
             ps["credits"],
+            deactivated_404,
+            error_breakdown,
         )
 
     if snowball:
@@ -444,6 +548,89 @@ def run_harvest(
             "audit_summary": audit.to_dict(),
         }
     )
+    audit.write_report(audit_dir)
+    audit.log_summary(logger)
+    return audit
+
+
+def recover_pending_snapshots(
+    db: BronzeStateDB,
+    bronze_dir: Path,
+    audit_dir: Path,
+    logger: logging.Logger,
+    *,
+    snapshot_ids: list[str] | None = None,
+    adapter_override: BrightDataPostsAdapter | None = None,
+) -> RunAudit:
+    """Poll and ingest any timed-out Bright Data snapshots recorded in pending_snapshots.json."""
+    run_id = f"recover_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
+    audit = RunAudit(run_id=run_id, stage="recover:brightdata_posts")
+    now = datetime.now(timezone.utc)
+    adapter = adapter_override or BrightDataPostsAdapter()
+    if not adapter.is_configured():
+        logger.warning("Bright Data API key is not configured; cannot recover snapshots.")
+        return audit
+
+    pending_path = bronze_dir / "pending_snapshots.json"
+    pending: list[dict] = []
+    if pending_path.exists():
+        try:
+            loaded = json.loads(pending_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                pending = loaded
+        except Exception:
+            pending = []
+
+    if snapshot_ids:
+        existing_ids = {p.get("snapshot_id") for p in pending}
+        for sid in snapshot_ids:
+            if sid not in existing_ids:
+                pending.append({"snapshot_id": sid, "run_id": run_id, "entity_ids": []})
+
+    if not pending:
+        logger.info("No pending Bright Data snapshots to recover.")
+        return audit
+
+    still_pending: list[dict] = []
+    for entry in pending:
+        sid = str(entry.get("snapshot_id", "")).strip()
+        if not sid:
+            continue
+        try:
+            res = adapter.fetch_snapshot(sid, bronze_dir=bronze_dir, run_id=run_id)
+        except Exception as exc:
+            audit.record_drop("provider_error", f"snapshot:{sid}: {exc}", logger)
+            still_pending.append(entry)
+            continue
+
+        for fail in res.failed_entities:
+            bucket = _classify_provider_error(str(fail.get("error", "")))
+            audit.record_drop("provider_error", f"{fail['entity_id']}: {fail['error']}", logger)
+            if bucket == "dead_404" and fail.get("entity_id") not in {"", "unknown"}:
+                db.deactivate_seed(fail["entity_id"], reason="dead_404")
+
+        for post in res.posts:
+            audit.fetched += 1
+            outcome = _commit_post(
+                db,
+                post,
+                entity_id=post.entity_id,
+                vendor_name=adapter.provider_name,
+                branch=adapter.branch,
+                raw_json_path=res.raw_json_path,
+                now=now,
+                audit=audit,
+                logger=logger,
+            )
+            if outcome == "inserted":
+                audit.inserted += 1
+            else:
+                audit.updated += 1
+
+    if pending_path.exists() or still_pending:
+        pending_path.parent.mkdir(parents=True, exist_ok=True)
+        pending_path.write_text(json.dumps(still_pending, indent=2), encoding="utf-8")
+
     audit.write_report(audit_dir)
     audit.log_summary(logger)
     return audit
