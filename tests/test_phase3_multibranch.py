@@ -611,6 +611,43 @@ providers:
                 self.assertEqual(summary["off_domain_posts"], 1)
                 self.assertEqual(summary["junk_posts"], 1)
 
+    def test_iter_posts_for_silver_streams_chunks_and_polars_threshold_falls_back_cleanly(self):
+        import logging
+        from pulse_ingest.pipelines.export_silver import run_export_silver
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logger = logging.getLogger("test_streaming_polars")
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "in:alice", "entity_type": "person", "profile_url": "https://linkedin.com/in/alice"}
+                )
+                for idx in range(5):
+                    db.upsert_raw_post(
+                        {
+                            "post_id": f"753911111111111111{idx}",
+                            "content_hash": f"hc_{idx}",
+                            "entity_id": "in:alice",
+                            "post_url": f"https://linkedin.com/posts/alice_{idx}",
+                            "scraped_at": "2026-12-17T00:00:00Z",
+                            "full_text": f"Scaling enterprise B2B GTM and agentic AI workflows step {idx} cleanly.",
+                            "reactions": idx * 5,
+                        }
+                    )
+                chunks = list(db.iter_posts_for_silver(chunk_size=2))
+                self.assertEqual([len(c) for c in chunks], [2, 2, 1])
+                summary = run_export_silver(
+                    db,
+                    root / "silver",
+                    root / "audits",
+                    logger,
+                    engine="auto",
+                    polars_threshold=3,
+                    chunk_size=2,
+                )
+                self.assertEqual(summary["clean_posts"], 5)
+                self.assertIn(summary["export_engine"], {"pandas", "polars"})
+
 
 if __name__ == "__main__":
     unittest.main()

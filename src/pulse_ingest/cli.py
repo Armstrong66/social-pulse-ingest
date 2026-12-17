@@ -380,6 +380,16 @@ def export_silver(
         "--include-provenance",
         help="Append source_vendor and provider_branch columns (off by default to keep 18 cols).",
     ),
+    engine: str = typer.Option(
+        "auto",
+        "--engine",
+        help="Export DataFrame engine: auto (switches to Polars at threshold), pandas, or polars.",
+    ),
+    polars_threshold: int = typer.Option(
+        100_000,
+        "--polars-threshold",
+        help="Row threshold where --engine auto switches from Pandas to Polars (if installed).",
+    ),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
     """Export Bronze SQLite posts to the frozen 18-column Silver handoff."""
@@ -406,6 +416,8 @@ def export_silver(
             filter_non_english=filter_non_english,
             filter_domain=filter_domain,
             include_provenance=include_provenance,
+            engine=engine,
+            polars_threshold=polars_threshold,
         )
     typer.echo(json.dumps(summary, indent=2))
 

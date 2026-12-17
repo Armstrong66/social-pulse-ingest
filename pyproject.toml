@@ -22,6 +22,9 @@ dependencies = [
 dev = [
     "pytest>=8.0.0",
 ]
+scale = [
+    "polars>=1.0.0",
+]
 
 [project.scripts]
 pulse = "pulse_ingest.cli:app"

@@ -125,3 +125,92 @@ def export_silver_datasets(
         "parquet": str(parquet_path),
         "junk_csv": str(junk_written),
     }
+
+
+def export_silver_datasets_polars(
+    clean_records: list[dict],
+    junk_records: list[dict],
+    out_dir: Path,
+    logger: logging.Logger,
+    *,
+    clean_cols: list[str] | None = None,
+    junk_cols: list[str] | None = None,
+) -> dict[str, str]:
+    """High-scale Polars exporter preserving exact 18-col schema, post_id string precision, and round-trip parity."""
+    import json
+    import polars as pl
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    c_cols = clean_cols or OUTPUT_COLUMNS
+    j_cols = junk_cols or JUNK_COLUMNS
+
+    def _build_df(records: list[dict], cols: list[str]) -> pl.DataFrame:
+        if not records:
+            return pl.DataFrame({c: pl.Series(c, [], dtype=pl.Utf8) for c in cols})
+        df = pl.DataFrame(records, infer_schema_length=min(1000, len(records)))
+        for col in cols:
+            if col not in df.columns:
+                df = df.with_columns(pl.lit("").alias(col))
+        df = df.with_columns(pl.col("post_id").cast(pl.Utf8))
+        return df.select(cols)
+
+    clean_df = _build_df(clean_records, c_cols)
+    if clean_df.height > 0:
+        nonzero = clean_df.filter(pl.col("engagement_score") > 0)["engagement_score"]
+        if nonzero.len() > 0:
+            p90 = float(nonzero.quantile(0.90) or 0.0)
+            p50 = float(nonzero.quantile(0.50) or 0.0)
+            clean_df = clean_df.with_columns(
+                pl.when(pl.col("engagement_score") <= 0)
+                .then(pl.lit("Low"))
+                .when(pl.col("engagement_score") >= p90)
+                .then(pl.lit("Top_10_Pct"))
+                .when(pl.col("engagement_score") >= p50)
+                .then(pl.lit("Top_50_Pct"))
+                .otherwise(pl.lit("Low"))
+                .alias("engagement_tier")
+            )
+        clean_df = clean_df.sort(
+            by=["engagement_score", "velocity_score"],
+            descending=[True, True],
+        )
+
+    junk_df = _build_df(junk_records, j_cols)
+
+    json_path = out_dir / "stage2_enrich_and_rank.json"
+    atomic_write_text(
+        json_path,
+        json.dumps(clean_df.to_dicts(), indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    parquet_path = out_dir / "stage2_enrich_and_rank.parquet"
+    clean_df.write_parquet(parquet_path)
+
+    def _write_pl_csv(target: Path, df: pl.DataFrame) -> Path:
+        csv_text = df.write_csv(quote_style="always")
+        pending = target.with_suffix(".pending.csv")
+        try:
+            atomic_write_text(target, csv_text, encoding="utf-8")
+            if pending.exists():
+                pending.unlink()
+            return target
+        except PermissionError:
+            atomic_write_text(pending, csv_text, encoding="utf-8")
+            return pending
+
+    csv_written = _write_pl_csv(out_dir / "stage2_enrich_and_rank.csv", clean_df)
+    junk_written = _write_pl_csv(out_dir / "junk_posts.csv", junk_df)
+
+    verified_rows = pl.read_csv(csv_written, schema_overrides={"post_id": pl.Utf8}).height
+    if verified_rows != clean_df.height:
+        raise RuntimeError(
+            f"Silver CSV round-trip mismatch: expected {clean_df.height} rows, read {verified_rows}."
+        )
+
+    return {
+        "csv": str(csv_written),
+        "json": str(json_path),
+        "parquet": str(parquet_path),
+        "junk_csv": str(junk_written),
+    }

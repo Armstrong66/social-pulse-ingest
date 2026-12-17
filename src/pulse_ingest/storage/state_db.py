@@ -406,7 +406,8 @@ class BronzeStateDB:
         self.conn.commit()
         return cur.rowcount > 0
 
-    def fetch_posts_for_silver(self) -> list[dict]:
+    def iter_posts_for_silver(self, chunk_size: int = 10000):
+        """Stream Bronze posts joined with seed metadata in bounded-memory chunks."""
         sql = """
         SELECT
             rp.*,
@@ -418,7 +419,15 @@ class BronzeStateDB:
         LEFT JOIN seed_entities se ON rp.entity_id = se.entity_id
         ORDER BY rp.published_at DESC, rp.post_id DESC
         """
-        return [dict(row) for row in self.conn.execute(sql).fetchall()]
+        cur = self.conn.execute(sql)
+        while True:
+            batch = cur.fetchmany(max(1, int(chunk_size)))
+            if not batch:
+                break
+            yield [dict(row) for row in batch]
+
+    def fetch_posts_for_silver(self) -> list[dict]:
+        return [row for chunk in self.iter_posts_for_silver() for row in chunk]
 
     def record_vendor_usage(
         self,

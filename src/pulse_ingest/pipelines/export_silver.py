@@ -11,6 +11,7 @@ from pulse_ingest.core.exporter import (
     OUTPUT_COLUMNS,
     atomic_write_text,
     export_silver_datasets,
+    export_silver_datasets_polars,
 )
 from pulse_ingest.core.hygiene import DOMAIN_PATTERN, evaluate_junk_reason, extract_hashtags
 from pulse_ingest.core.icp_scorer import (
@@ -34,20 +35,24 @@ def run_export_silver(
     filter_non_english: bool = True,
     filter_domain: bool = False,
     include_provenance: bool = False,
+    engine: str = "auto",
+    polars_threshold: int = 100_000,
+    chunk_size: int = 10_000,
 ) -> dict[str, object]:
     """Transform Bronze SQLite posts into the frozen 18-column Silver CSV, JSON, Parquet + attribution report."""
     run_id = f"silver_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
     audit = RunAudit(run_id=run_id, stage="export_silver")
     now = datetime.now(timezone.utc)
+    total_db_posts = db.get_status_summary()["raw_posts_total"]
     logger.info(
         "Hygiene config: filter_non_english=%s (pass --no-filter-non-english to keep non-English posts) | "
-        "filter_domain=%s (non-destructive domain telemetry enabled)",
+        "filter_domain=%s (non-destructive domain telemetry enabled) | engine=%s (polars_threshold=%d)",
         filter_non_english,
         filter_domain,
+        engine,
+        polars_threshold,
     )
-
-    raw_rows = db.fetch_posts_for_silver()
-    logger.info("Loaded %d Bronze rows from SQLite for Silver export.", len(raw_rows))
+    logger.info("Streaming %d Bronze rows from SQLite in chunks of %d.", total_db_posts, chunk_size)
 
     clean_records: list[dict] = []
     junk_records: list[dict] = []
@@ -58,7 +63,7 @@ def run_export_silver(
         lambda: {"branch": "unknown", "clean": 0, "junk": 0, "total": 0}
     )
 
-    for raw in raw_rows:
+    for raw in (row for chunk in db.iter_posts_for_silver(chunk_size=chunk_size) for row in chunk):
         audit.fetched += 1
         post_type = raw.get("post_type") or "original"
         full_text = normalize_nfkc(raw.get("full_text", ""))
@@ -141,26 +146,53 @@ def run_export_silver(
                 off_domain_count += 1
 
     cols = [*OUTPUT_COLUMNS, "source_vendor", "provider_branch"] if include_provenance else OUTPUT_COLUMNS
-    clean_df = pd.DataFrame(clean_records, columns=cols)
-    if not clean_df.empty:
-        assign_engagement_tiers(clean_df)
-        clean_df = clean_df.sort_values(
-            by=["engagement_score", "velocity_score"],
-            ascending=[False, False],
-        ).reset_index(drop=True)
-
     junk_cols = [*cols, "junk_reason"] if include_provenance else JUNK_COLUMNS
-    junk_df = pd.DataFrame(junk_records, columns=junk_cols)
-    paths = export_silver_datasets(clean_df, junk_df, out_dir, logger)
 
+    use_polars = engine == "polars" or (engine == "auto" and total_db_posts >= polars_threshold)
+    active_engine = "pandas"
+    if use_polars:
+        try:
+            import polars as _pl  # noqa: F401
+            active_engine = "polars"
+        except ImportError:
+            logger.info(
+                "Polars requested/threshold met (%d >= %d), but `polars` is not installed (install `pip install '.[scale]'`); using Pandas.",
+                total_db_posts,
+                polars_threshold,
+            )
+
+    logger.info("Export engine selected: %s (rows=%d, threshold=%d)", active_engine, total_db_posts, polars_threshold)
+    if active_engine == "polars":
+        paths = export_silver_datasets_polars(
+            clean_records, junk_records, out_dir, logger, clean_cols=cols, junk_cols=junk_cols
+        )
+        icp_tiers: dict[str, int] = {}
+        for r in clean_records:
+            t = str(r.get("author_icp_tier") or "Tier_3_Other")
+            icp_tiers[t] = icp_tiers.get(t, 0) + 1
+    else:
+        clean_df = pd.DataFrame(clean_records, columns=cols)
+        if not clean_df.empty:
+            assign_engagement_tiers(clean_df)
+            clean_df = clean_df.sort_values(
+                by=["engagement_score", "velocity_score"],
+                ascending=[False, False],
+            ).reset_index(drop=True)
+        junk_df = pd.DataFrame(junk_records, columns=junk_cols)
+        paths = export_silver_datasets(clean_df, junk_df, out_dir, logger)
+        icp_tiers = clean_df["author_icp_tier"].value_counts().to_dict() if not clean_df.empty else {}
+
+    clean_count = len(clean_records)
+    junk_count = len(junk_records)
     attribution_report = {
         "generated_at": now.isoformat(),
+        "export_engine": active_engine,
         "filter_non_english": filter_non_english,
         "filter_domain": filter_domain,
-        "total_clean_posts": len(clean_df),
+        "total_clean_posts": clean_count,
         "domain_relevant_posts": domain_relevant_count,
         "off_domain_posts": off_domain_count,
-        "total_junk_posts": len(junk_df),
+        "total_junk_posts": junk_count,
         "by_vendor": {
             v: {
                 **stats,
@@ -181,11 +213,12 @@ def run_export_silver(
     audit.log_summary(logger)
     total_db_posts = db.get_status_summary()["raw_posts_total"]
     logger.info(
-        "SILVER EXPORT TOTALS: clean_csv_rows=%d (domain_relevant=%d, off_domain=%d) junk_csv_rows=%d skipped_pure_reposts=%d total_posts_in_db=%d",
-        len(clean_df),
+        "SILVER EXPORT TOTALS [%s]: clean_csv_rows=%d (domain_relevant=%d, off_domain=%d) junk_csv_rows=%d skipped_pure_reposts=%d total_posts_in_db=%d",
+        active_engine,
+        clean_count,
         domain_relevant_count,
         off_domain_count,
-        len(junk_df),
+        junk_count,
         audit.skipped["duplicate_pure_repost"],
         total_db_posts,
     )
@@ -198,13 +231,12 @@ def run_export_silver(
         outputs=paths,
     )
     return {
-        "clean_posts": len(clean_df),
+        "export_engine": active_engine,
+        "clean_posts": clean_count,
         "domain_relevant_posts": domain_relevant_count,
         "off_domain_posts": off_domain_count,
-        "junk_posts": len(junk_df),
+        "junk_posts": junk_count,
         "skipped_pure_reposts": audit.skipped["duplicate_pure_repost"],
-        "icp_tiers": (
-            clean_df["author_icp_tier"].value_counts().to_dict() if not clean_df.empty else {}
-        ),
+        "icp_tiers": icp_tiers,
         "paths": paths,
     }
