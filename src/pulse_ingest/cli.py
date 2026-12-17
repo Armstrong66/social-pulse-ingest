@@ -464,6 +464,129 @@ def enrich_posts_burst(
     typer.echo(json.dumps(audit.to_dict(), indent=2))
 
 
+@app.command("run-all")
+def run_all(
+    include_burst: bool = typer.Option(
+        True,
+        "--include-burst/--sustainable-only",
+        help="Include one-time burst APIs (Serper, Crustdata, LinkedInScraperAPI, DataMagnet).",
+    ),
+    discover_pages: int = typer.Option(3, "--discover-pages", help="X-Ray pages per query (0 to skip)."),
+    discover_max_calls: int = typer.Option(30, "--discover-max-calls", help="Max X-Ray calls."),
+    crustdata_limit: int = typer.Option(25, "--crustdata-limit", help="Posts per Crustdata keyword."),
+    enrich_limit: int = typer.Option(200, "--enrich-limit", help="Max dormant /posts/ URLs to enrich."),
+    max_posts: int = typer.Option(100, "--max-posts", help="Max posts per entity in harvest."),
+    max_credits: float = typer.Option(5000.0, "--max-credits", help="Harvest credit circuit breaker."),
+    batch_size: int = typer.Option(25, "--batch-size", help="Bright Data batch size."),
+    out: Path = typer.Option(Path("outputs/silver"), "--out", help="Silver export directory."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
+) -> None:
+    """Unattended end-to-end orchestrator: Bootstrap -> X-Ray -> Burst -> Harvest -> Recover -> Snowball -> Silver."""
+    bronze_dir, db_path, audit_dir = _default_paths()
+    logger = _cli_logger(bronze_dir, verbose)
+    t0 = time.monotonic()
+    branch_mode = "all" if include_burst else "sustainable"
+    logger.info(
+        "RUN-ALL START: branch=%s | discover_pages=%d | max_posts=%d | max_credits=%.1f",
+        branch_mode,
+        discover_pages,
+        max_posts,
+        max_credits,
+    )
+
+    with BronzeStateDB(db_path) as db:
+        # 1. Bootstrap curated YAML + V1 outputs
+        run_bootstrap(
+            db,
+            Path("outputs/stage2_enrich_and_rank.json"),
+            Path("configs/seed_sources.yaml"),
+            audit_dir,
+            logger,
+        )
+
+        # 2. X-Ray seed discovery (Serper burst if configured, else SerpAPI)
+        if discover_pages > 0:
+            serper = SerperXrayAdapter()
+            serpapi = SerpApiXrayAdapter()
+            xray = serper if (include_burst and serper.is_configured()) else serpapi
+            if xray.is_configured():
+                try:
+                    seeds, calls = xray.discover_seeds(
+                        pages=discover_pages,
+                        max_calls=discover_max_calls,
+                        on_page=lambda page_seeds, *_: [db.upsert_seed_entity(s) for s in page_seeds],
+                    )
+                    if calls > 0:
+                        db.record_vendor_usage(
+                            xray.provider_name, xray.branch, credits_used=float(calls), records_fetched=len(seeds)
+                        )
+                    logger.info("RUN-ALL [X-Ray %s]: calls=%d seeds=%d", xray.provider_name, calls, len(seeds))
+                except Exception as exc:
+                    logger.warning("RUN-ALL [X-Ray] failed safely (%s); continuing.", exc)
+
+        # 3. Optional one-time burst stages
+        if include_burst:
+            try:
+                run_crustdata_burst(
+                    db, limit=crustdata_limit, pages=1, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
+                )
+            except Exception as exc:
+                logger.warning("RUN-ALL [Crustdata] failed safely (%s); continuing.", exc)
+            try:
+                run_linkedin_post_enrich_burst(
+                    db, limit=enrich_limit, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
+                )
+            except Exception as exc:
+                logger.warning("RUN-ALL [LinkedInScraperAPI] failed safely (%s); continuing.", exc)
+
+        # 4. Multi-branch unscraped harvest with automatic failover
+        harvest_audit = run_harvest(
+            db,
+            provider="auto",
+            branch=branch_mode,
+            mode="backfill",
+            max_pages=10,
+            max_posts=max_posts,
+            max_credits=max_credits,
+            batch_size=batch_size,
+            only_unscraped=True,
+            snowball=False,
+            config_path=Path("configs/providers.yaml"),
+            bronze_dir=bronze_dir,
+            audit_dir=audit_dir,
+            logger=logger,
+        )
+
+        # 5. Recover any timed-out Bright Data snapshots
+        recover_pending_snapshots(db, bronze_dir, audit_dir, logger)
+
+        # 6. $0 Snowball + 7. Silver Export
+        sb = db.snowball_seeds_from_posts(min_refs=2)
+        logger.info("RUN-ALL [Snowball $0]: %s", sb)
+        silver_summary = run_export_silver(db, out, audit_dir, logger, dedupe_pure_reposts=True)
+        final_status = db.get_status_summary()
+
+    logger.info(
+        "RUN-ALL COMPLETE in %.2fs | total_posts_in_db=%d | clean_csv_rows=%d | junk_csv_rows=%d",
+        time.monotonic() - t0,
+        final_status["raw_posts_total"],
+        silver_summary["clean_posts"],
+        silver_summary["junk_posts"],
+    )
+    typer.echo(
+        json.dumps(
+            {
+                "duration_seconds": round(time.monotonic() - t0, 2),
+                "harvest": harvest_audit.to_dict(),
+                "snowball": sb,
+                "silver": silver_summary,
+                "status": final_status,
+            },
+            indent=2,
+        )
+    )
+
+
 @app.command()
 def status() -> None:
     """Print Bronze SQLite totals (seed entities, raw posts, fetch runs, credits)."""

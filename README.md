@@ -48,6 +48,11 @@ RAPIDAPI_KEY=your_rapidapi_key
 *(With `conda activate pulse`, run `pulse ...` directly; if using `.venv`, replace `pulse` with `.\.venv\Scripts\pulse.exe`.)*
 
 ```powershell
+# 0. (Recommended) Single unattended end-to-end run across all branches & stages:
+pulse run-all --include-burst --verbose
+# Or sustainable recurring providers only (Bright Data + Apify + SerpAPI):
+# pulse run-all --sustainable-only --verbose
+
 # 1. Bootstrap seeds from V1 outputs + configs/seed_sources.yaml into SQLite WAL
 pulse bootstrap --verbose
 

@@ -25,8 +25,10 @@ def _classify_provider_error(error_msg: str) -> str:
     if is_quota_error(error_msg):
         return "quota_exhausted"
     low = error_msg.lower()
-    if "404" in low or "dead page" in low:
+    if "dead page" in low or ("404" in low and "rapidapi.com" not in low):
         return "dead_404"
+    if "404" in low and "rapidapi.com" in low:
+        return "auth_or_config_error"
     if "minimal layout" in low:
         return "minimal_layout"
     if "signup blocking" in low or "login" in low:
