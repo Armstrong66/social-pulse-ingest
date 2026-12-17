@@ -474,6 +474,11 @@ def run_all(
         "--include-burst/--sustainable-only",
         help="Include one-time burst APIs (Serper, Crustdata, LinkedInScraperAPI, DataMagnet).",
     ),
+    skip_bootstrap: bool = typer.Option(
+        False,
+        "--skip-bootstrap",
+        help="Skip Stage 1 bootstrap when starting from pre-shared seeds or X-Ray only.",
+    ),
     discover_pages: int = typer.Option(3, "--discover-pages", help="X-Ray pages per query (0 to skip)."),
     discover_max_calls: int = typer.Option(30, "--discover-max-calls", help="Max X-Ray calls."),
     crustdata_limit: int = typer.Option(25, "--crustdata-limit", help="Posts per Crustdata keyword."),
@@ -498,17 +503,28 @@ def run_all(
     )
 
     with BronzeStateDB(db_path) as db:
-        # Stage 1: Bootstrap curated YAML + V1 outputs
+        # Stage 1: Bootstrap curated YAML + optional V1 outputs
         s1 = time.monotonic()
-        logger.info("[STAGE 1/7] STARTING: Bootstrap curated YAML + V1 seeds")
-        run_bootstrap(
-            db,
-            Path("outputs/stage2_enrich_and_rank.json"),
-            Path("configs/seed_sources.yaml"),
-            audit_dir,
-            logger,
-        )
-        logger.info("[STAGE 1/7] COMPLETE in %.2fs", time.monotonic() - s1)
+        v1_file = Path("outputs/stage2_enrich_and_rank.json")
+        yaml_file = Path("configs/seed_sources.yaml")
+        existing_active = db.get_status_summary()["seed_entities_active"]
+        if skip_bootstrap:
+            logger.info("[STAGE 1/7] SKIPPED (--skip-bootstrap); existing active seeds=%d", existing_active)
+        elif not v1_file.exists() and not yaml_file.exists():
+            logger.info(
+                "[STAGE 1/7] SKIPPED (no local seed files found); auto-resuming from Stage 2 (X-Ray discovery)."
+            )
+        else:
+            if not v1_file.exists():
+                logger.info(
+                    "[STAGE 1/7] STARTING: Fresh/client bootstrap (YAML=%s, existing_active=%d)",
+                    yaml_file,
+                    existing_active,
+                )
+            else:
+                logger.info("[STAGE 1/7] STARTING: Bootstrap curated YAML + V1 seeds")
+            run_bootstrap(db, v1_file, yaml_file, audit_dir, logger)
+            logger.info("[STAGE 1/7] COMPLETE in %.2fs", time.monotonic() - s1)
 
         # Stage 2: X-Ray seed discovery (resumes from saved page cursor to avoid re-fetching)
         s2 = time.monotonic()

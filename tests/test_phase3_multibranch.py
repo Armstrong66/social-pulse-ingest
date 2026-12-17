@@ -525,6 +525,24 @@ providers:
                 )
                 self.assertEqual(seen_pages, [1, 3])
 
+    def test_brightdata_fetch_batch_skips_empty_url_without_triggering_400(self):
+        from pulse_ingest.adapters.brightdata import BrightDataPostsAdapter
+
+        adapter = BrightDataPostsAdapter(api_key="bd_test")
+        triggered_inputs: list[list[dict]] = []
+        adapter._trigger_snapshot = lambda client, inputs: (triggered_inputs.append(inputs) or "sd_1")
+        adapter._poll_and_download = lambda client, sid: []
+
+        res = adapter.fetch_batch(
+            [
+                {"entity_id": "in:blank", "entity_type": "person", "profile_url": ""},
+                {"entity_id": "in:valid", "entity_type": "person", "profile_url": "https://linkedin.com/in/valid"},
+            ]
+        )
+        self.assertEqual(len(triggered_inputs[0]), 1)
+        self.assertEqual(triggered_inputs[0][0]["url"], "https://linkedin.com/in/valid")
+        self.assertEqual(res.failed_entities[0]["error"], "missing_or_invalid_profile_url")
+
     def test_snowball_extracts_post_url_author_slug_and_avoids_company_collision(self):
         with tempfile.TemporaryDirectory() as tmp:
             with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:

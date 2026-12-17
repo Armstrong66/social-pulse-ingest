@@ -247,17 +247,27 @@ class BrightDataPostsAdapter:
         entities_by_id: dict[str, dict] = {}
         skipped_failed: list[dict] = []
         for entity in entities:
-            if entity.get("entity_type") == "company" or "/company/" in entity.get("profile_url", "").lower():
+            profile_url = str(entity.get("profile_url") or "").strip()
+            if entity.get("entity_type") == "company" or "/company/" in profile_url.lower():
                 skipped_failed.append(
                     {
                         "entity_id": entity["entity_id"],
-                        "url": entity.get("profile_url", ""),
+                        "url": profile_url,
                         "error": "brightdata discover_by=profile_url supports /in/ profiles only",
                     }
                 )
                 continue
+            if not profile_url.startswith("http") or "/in/" not in profile_url.lower():
+                skipped_failed.append(
+                    {
+                        "entity_id": entity["entity_id"],
+                        "url": profile_url,
+                        "error": "missing_or_invalid_profile_url",
+                    }
+                )
+                continue
             entities_by_id[entity["entity_id"]] = entity
-            entry: dict = {"url": entity["profile_url"]}
+            entry: dict = {"url": profile_url}
             if start_date:
                 entry["start_date"] = start_date
             if end_date:

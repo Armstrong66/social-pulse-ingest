@@ -17,7 +17,7 @@ def _infer_entity_type(profile_url: str) -> str:
 
 def _load_v1_rows(v1_path: Path, logger: logging.Logger) -> list[dict]:
     if not v1_path.exists():
-        logger.warning("V1 source file not found, skipping: %s", v1_path)
+        logger.info("No V1 legacy file at %s (normal for fresh/client runs); skipping V1 import.", v1_path)
         return []
     if v1_path.suffix.lower() == ".json":
         data = json.loads(v1_path.read_text(encoding="utf-8-sig"))

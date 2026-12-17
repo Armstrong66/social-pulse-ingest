@@ -350,7 +350,7 @@ class BronzeStateDB:
             params.append(entity_type)
         if only_unscraped:
             sql += " AND (last_scraped_at = '' OR last_scraped_at IS NULL)"
-        sql += " ORDER BY CASE WHEN last_scraped_at = '' OR last_scraped_at IS NULL THEN 0 ELSE 1 END, created_at ASC"
+        sql += " ORDER BY CASE WHEN last_scraped_at = '' OR last_scraped_at IS NULL THEN 0 ELSE 1 END, empty_sync_streak ASC, created_at ASC"
         if limit > 0:
             sql += f" LIMIT {int(limit)}"
         return [dict(row) for row in self.conn.execute(sql, params).fetchall()]
