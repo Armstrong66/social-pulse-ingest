@@ -41,7 +41,12 @@ class CrustdataPostAdapter:
         wait=wait_exponential(multiplier=1, min=1, max=4),
         reraise=True,
     )
-    def _search_keyword(self, client: httpx.Client, keyword: str, limit: int, page: int) -> list[dict]:
+    def _search_keyword(
+        self, client: httpx.Client, keyword: str, limit: int, page: int, since_date: str = ""
+    ) -> list[dict]:
+        conditions = [{"field": "text", "type": "[.]", "value": keyword}]
+        if since_date:
+            conditions.append({"field": "date_posted", "type": ">", "value": since_date})
         resp = client.post(
             self.social_search_url,
             headers={
@@ -52,7 +57,7 @@ class CrustdataPostAdapter:
             json={
                 "filters": {
                     "op": "and",
-                    "conditions": [{"field": "text", "type": "[.]", "value": keyword}],
+                    "conditions": conditions,
                 },
                 "limit": limit,
                 "sorts": [{"field": "date_posted", "order": "desc"}],
@@ -90,11 +95,14 @@ class CrustdataPostAdapter:
         *,
         limit: int = 20,
         page: int = 1,
+        since_date: str = "",
         bronze_dir: Path | None = None,
         run_id: str = "",
     ) -> tuple[list[NormalizedRawPost], str]:
         with httpx.Client(timeout=60.0) as client:
-            raw_items = self._search_keyword(client, keyword, limit=limit, page=page)
+            raw_items = self._search_keyword(
+                client, keyword, limit=limit, page=page, since_date=since_date
+            )
 
         raw_path = save_raw_bronze_json(
             bronze_dir, self.provider_name, run_id, f"kw_{keyword[:30]}_p{page}", raw_items

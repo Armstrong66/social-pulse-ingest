@@ -129,6 +129,7 @@ def discover_seeds(
         help="Optional custom X-Ray query (repeatable). Defaults to 6 built-in B2B/AI queries.",
     ),
     max_calls: int = typer.Option(0, "--max-calls", help="Cap total X-Ray calls (0=unlimited)."),
+    reset_cursors: bool = typer.Option(False, "--reset-cursors", help="Restart X-Ray queries from page 1."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="Enable DEBUG logging."),
 ) -> None:
     """Discover new LinkedIn profile/company seeds via SerpAPI or Serper.dev X-Ray."""
@@ -184,6 +185,7 @@ def discover_seeds(
                 for s in page_seeds:
                     if db.upsert_seed_entity(s) == "inserted":
                         page_inserted += 1
+                db.set_xray_next_page(adapter.provider_name, q, page_num + 1)
                 total_discovered += len(page_seeds)
                 total_inserted += page_inserted
                 xray_progress.advance(xray_task)
@@ -204,6 +206,7 @@ def discover_seeds(
                     queries=queries,
                     pages=pages,
                     max_calls=max_calls,
+                    start_page_fn=None if reset_cursors else (lambda q: db.get_xray_next_page(adapter.provider_name, q)),
                     on_page=_commit_page,
                 )
             except KeyboardInterrupt:
@@ -495,7 +498,9 @@ def run_all(
     )
 
     with BronzeStateDB(db_path) as db:
-        # 1. Bootstrap curated YAML + V1 outputs
+        # Stage 1: Bootstrap curated YAML + V1 outputs
+        s1 = time.monotonic()
+        logger.info("[STAGE 1/7] STARTING: Bootstrap curated YAML + V1 seeds")
         run_bootstrap(
             db,
             Path("outputs/stage2_enrich_and_rank.json"),
@@ -503,43 +508,59 @@ def run_all(
             audit_dir,
             logger,
         )
+        logger.info("[STAGE 1/7] COMPLETE in %.2fs", time.monotonic() - s1)
 
-        # 2. X-Ray seed discovery (Serper burst if configured, else SerpAPI)
+        # Stage 2: X-Ray seed discovery (resumes from saved page cursor to avoid re-fetching)
+        s2 = time.monotonic()
+        logger.info("[STAGE 2/7] STARTING: X-Ray seed discovery (unvisited pages first)")
         if discover_pages > 0:
             serper = SerperXrayAdapter()
             serpapi = SerpApiXrayAdapter()
             xray = serper if (include_burst and serper.is_configured()) else serpapi
             if xray.is_configured():
                 try:
+                    def _xray_page(page_seeds: list[dict], calls_used: int, q: str, page_num: int) -> None:
+                        for s in page_seeds:
+                            db.upsert_seed_entity(s)
+                        db.set_xray_next_page(xray.provider_name, q, page_num + 1)
+
                     seeds, calls = xray.discover_seeds(
                         pages=discover_pages,
                         max_calls=discover_max_calls,
-                        on_page=lambda page_seeds, *_: [db.upsert_seed_entity(s) for s in page_seeds],
+                        start_page_fn=lambda q: db.get_xray_next_page(xray.provider_name, q),
+                        on_page=_xray_page,
                     )
                     if calls > 0:
                         db.record_vendor_usage(
                             xray.provider_name, xray.branch, credits_used=float(calls), records_fetched=len(seeds)
                         )
-                    logger.info("RUN-ALL [X-Ray %s]: calls=%d seeds=%d", xray.provider_name, calls, len(seeds))
+                    logger.info("[STAGE 2/7] COMPLETE (%s) in %.2fs | calls=%d seeds=%d", xray.provider_name, time.monotonic() - s2, calls, len(seeds))
                 except Exception as exc:
-                    logger.warning("RUN-ALL [X-Ray] failed safely (%s); continuing.", exc)
+                    logger.warning("[STAGE 2/7] X-Ray failed safely (%s); continuing.", exc)
+        else:
+            logger.info("[STAGE 2/7] SKIPPED (discover_pages=0)")
 
-        # 3. Optional one-time burst stages
+        # Stage 3: Optional one-time burst stages (newer Crustdata posts + unenriched /posts/ URLs)
+        s3 = time.monotonic()
+        logger.info("[STAGE 3/7] STARTING: One-time burst enrichment (include_burst=%s)", include_burst)
         if include_burst:
             try:
                 run_crustdata_burst(
                     db, limit=crustdata_limit, pages=1, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
                 )
             except Exception as exc:
-                logger.warning("RUN-ALL [Crustdata] failed safely (%s); continuing.", exc)
+                logger.warning("[STAGE 3/7] Crustdata failed safely (%s); continuing.", exc)
             try:
                 run_linkedin_post_enrich_burst(
                     db, limit=enrich_limit, bronze_dir=bronze_dir, audit_dir=audit_dir, logger=logger
                 )
             except Exception as exc:
-                logger.warning("RUN-ALL [LinkedInScraperAPI] failed safely (%s); continuing.", exc)
+                logger.warning("[STAGE 3/7] LinkedInScraperAPI failed safely (%s); continuing.", exc)
+        logger.info("[STAGE 3/7] COMPLETE in %.2fs", time.monotonic() - s3)
 
-        # 4. Multi-branch unscraped harvest with automatic failover
+        # Stage 4: Multi-branch unscraped harvest with automatic failover
+        s4 = time.monotonic()
+        logger.info("[STAGE 4/7] STARTING: Multi-branch harvest (only_unscraped=True, branch=%s)", branch_mode)
         harvest_audit = run_harvest(
             db,
             provider="auto",
@@ -556,15 +577,25 @@ def run_all(
             audit_dir=audit_dir,
             logger=logger,
         )
+        logger.info("[STAGE 4/7] COMPLETE in %.2fs | fetched=%d inserted=%d", time.monotonic() - s4, harvest_audit.fetched, harvest_audit.inserted)
 
-        # 5. Recover any timed-out Bright Data snapshots
+        # Stage 5: Recover any timed-out Bright Data snapshots
+        s5 = time.monotonic()
+        logger.info("[STAGE 5/7] STARTING: Timed-out Bright Data snapshot recovery")
         recover_pending_snapshots(db, bronze_dir, audit_dir, logger)
+        logger.info("[STAGE 5/7] COMPLETE in %.2fs", time.monotonic() - s5)
 
-        # 6. $0 Snowball + 7. Silver Export
+        # Stage 6: $0 Snowball + Stage 7: Silver Export
+        s6 = time.monotonic()
+        logger.info("[STAGE 6/7] STARTING: $0 Snowball seed promotion")
         sb = db.snowball_seeds_from_posts(min_refs=2)
-        logger.info("RUN-ALL [Snowball $0]: %s", sb)
+        logger.info("[STAGE 6/7] COMPLETE in %.2fs | %s", time.monotonic() - s6, sb)
+
+        s7 = time.monotonic()
+        logger.info("[STAGE 7/7] STARTING: 18-column Silver export & attribution report")
         silver_summary = run_export_silver(db, out, audit_dir, logger, dedupe_pure_reposts=True)
         final_status = db.get_status_summary()
+        logger.info("[STAGE 7/7] COMPLETE in %.2fs", time.monotonic() - s7)
 
     logger.info(
         "RUN-ALL COMPLETE in %.2fs | total_posts_in_db=%d | clean_csv_rows=%d | junk_csv_rows=%d",

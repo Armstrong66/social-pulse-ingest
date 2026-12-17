@@ -55,6 +55,7 @@ class SerpApiXrayAdapter:
         queries: tuple[str, ...] = DEFAULT_XRAY_QUERIES,
         pages: int = 2,
         max_calls: int = 0,
+        start_page_fn: Callable[[str], int] | None = None,
         on_page: Callable[[list[dict], int, str, int], None] | None = None,
     ) -> tuple[list[dict], int]:
         seeds: list[dict] = []
@@ -63,7 +64,8 @@ class SerpApiXrayAdapter:
 
         with httpx.Client(timeout=45.0) as client:
             for query in queries:
-                for page in range(1, pages + 1):
+                start_p = start_page_fn(query) if start_page_fn else 1
+                for page in range(start_p, start_p + pages):
                     if max_calls > 0 and calls_used >= max_calls:
                         return seeds, calls_used
                     calls_used += 1

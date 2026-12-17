@@ -36,6 +36,12 @@ def run_crustdata_burst(
     total_calls = 0
     total_credits = 0.0
     planned = len(keywords) * max(1, pages)
+    row = db.conn.execute(
+        "SELECT MAX(published_at) FROM raw_posts WHERE source_vendor = 'crustdata' AND published_at != ''"
+    ).fetchone()
+    since_date = str(row[0]) if (row and row[0]) else ""
+    if since_date:
+        logger.info("Crustdata incremental watermark: date_posted > %s (skipping older seen posts)", since_date)
     try:
         with Progress(
             SpinnerColumn(),
@@ -52,13 +58,15 @@ def run_crustdata_burst(
                     break
                 for page in range(1, max(1, pages) + 1):
                     try:
-                        posts, raw_path = adapter.fetch_keyword_posts(
-                            kw,
-                            limit=limit,
-                            page=page,
-                            bronze_dir=bronze_dir,
-                            run_id=run_id,
-                        )
+                        kwargs = {
+                            "limit": limit,
+                            "page": page,
+                            "bronze_dir": bronze_dir,
+                            "run_id": run_id,
+                        }
+                        if since_date:
+                            kwargs["since_date"] = since_date
+                        posts, raw_path = adapter.fetch_keyword_posts(kw, **kwargs)
                     except Exception as exc:
                         err_msg = str(exc)
                         audit.record_drop("provider_error", f"crustdata:{kw}: {err_msg}", logger)

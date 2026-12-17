@@ -77,6 +77,14 @@ CREATE TABLE IF NOT EXISTS fetch_runs (
     errors_count INTEGER DEFAULT 0,
     audit_summary_json TEXT DEFAULT '{}'
 );
+
+CREATE TABLE IF NOT EXISTS xray_cursors (
+    provider_name TEXT NOT NULL,
+    query TEXT NOT NULL,
+    next_page INTEGER NOT NULL DEFAULT 1,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (provider_name, query)
+);
 """
 
 
@@ -483,6 +491,7 @@ class BronzeStateDB:
             r"https?://(?:[a-z]{2}\.|www\.)?linkedin\.com/(?:in|company)/[A-Za-z0-9_-]+",
             re.IGNORECASE,
         )
+        post_slug_re = re.compile(r"linkedin\.com/posts/([a-zA-Z0-9-]+)_", re.IGNORECASE)
         known_ids = {
             r[0] for r in self.conn.execute("SELECT entity_id FROM seed_entities").fetchall()
         }
@@ -490,15 +499,26 @@ class BronzeStateDB:
         url_by_candidate: dict[str, str] = {}
 
         rows = self.conn.execute(
-            "SELECT entity_id, original_author_url, full_text, repost_thoughts FROM raw_posts"
+            "SELECT entity_id, post_url, original_author_url, author_profile_url, full_text, repost_thoughts FROM raw_posts"
         ).fetchall()
         for row in rows:
             src_entity = row["entity_id"]
             candidates: list[str] = []
             if row["original_author_url"]:
                 candidates.append(row["original_author_url"])
+            if row["author_profile_url"]:
+                candidates.append(row["author_profile_url"])
             text = f"{row['full_text'] or ''}\n{row['repost_thoughts'] or ''}"
             candidates.extend(mention_re.findall(text))
+            slug_match = post_slug_re.search(row["post_url"] or "")
+            if slug_match:
+                slug = slug_match.group(1).lower()
+                if (
+                    f"in:{slug}" not in known_ids
+                    and f"company:{slug}" not in known_ids
+                    and slug not in {"activity", "ugcpost", "share"}
+                ):
+                    candidates.append(f"https://www.linkedin.com/in/{slug}")
 
             for raw_url in candidates:
                 norm = canonical_url(raw_url)
@@ -506,6 +526,8 @@ class BronzeStateDB:
                     continue
                 cid = extract_entity_id(norm)
                 if cid == src_entity or cid in known_ids:
+                    continue
+                if cid.startswith("in:") and f"company:{cid.split(':', 1)[1]}" in known_ids:
                     continue
                 refs_by_candidate[cid].add(src_entity)
                 url_by_candidate[cid] = norm
@@ -555,6 +577,27 @@ class BronzeStateDB:
                 int(run.get("errors_count", 0)),
                 json.dumps(run.get("audit_summary", {})),
             ),
+        )
+        self.conn.commit()
+
+    def get_xray_next_page(self, provider_name: str, query: str) -> int:
+        row = self.conn.execute(
+            "SELECT next_page FROM xray_cursors WHERE provider_name = ? AND query = ?",
+            (provider_name, query),
+        ).fetchone()
+        return int(row[0]) if row else 1
+
+    def set_xray_next_page(self, provider_name: str, query: str, next_page: int) -> None:
+        now = datetime.now(timezone.utc).isoformat()
+        self.conn.execute(
+            """
+            INSERT INTO xray_cursors (provider_name, query, next_page, updated_at)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(provider_name, query) DO UPDATE SET
+                next_page = excluded.next_page,
+                updated_at = excluded.updated_at
+            """,
+            (provider_name, query, max(1, int(next_page)), now),
         )
         self.conn.commit()
 

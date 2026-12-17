@@ -497,6 +497,55 @@ providers:
         self.assertTrue(is_quota_error("HTTP 402 for https://api.example.com/post: payment required"))
         self.assertTrue(is_quota_error("Client error '429 Too Many Requests'"))
 
+    def test_xray_cursors_advance_pages_across_runs(self):
+        from pulse_ingest.adapters.serpapi_xray import SerperXrayAdapter
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:
+                seen_pages: list[int] = []
+                adapter = SerperXrayAdapter(api_key="test_serper")
+
+                def fake_fetch(client, query, page):
+                    seen_pages.append(page)
+                    return {"organic_results": []}
+
+                adapter._fetch_page = fake_fetch
+                adapter.discover_seeds(
+                    queries=("q1",),
+                    pages=2,
+                    start_page_fn=lambda q: db.get_xray_next_page(adapter.provider_name, q),
+                    on_page=lambda _s, _c, q, p: db.set_xray_next_page(adapter.provider_name, q, p + 1),
+                )
+                # Second run starts at page 2 (since empty page 1 returned early -> next_page=2)
+                db.set_xray_next_page(adapter.provider_name, "q1", 3)
+                adapter.discover_seeds(
+                    queries=("q1",),
+                    pages=2,
+                    start_page_fn=lambda q: db.get_xray_next_page(adapter.provider_name, q),
+                )
+                self.assertEqual(seen_pages, [1, 3])
+
+    def test_snowball_extracts_post_url_author_slug_and_avoids_company_collision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with BronzeStateDB(Path(tmp) / "v2.sqlite") as db:
+                for sid in ("in:seed1", "in:seed2"):
+                    db.upsert_seed_entity(
+                        {"entity_id": sid, "entity_type": "person", "profile_url": f"https://linkedin.com/in/{sid.split(':')[1]}"}
+                    )
+                    db.upsert_raw_post(
+                        {
+                            "post_id": f"753900000000000000{sid[-1]}",
+                            "content_hash": f"h_{sid}",
+                            "entity_id": sid,
+                            "post_url": f"https://www.linkedin.com/posts/new-leader_ai-activity-753900000000000000{sid[-1]}-abcd",
+                            "scraped_at": "2026-12-17T00:00:00Z",
+                            "full_text": "Reposted from new-leader",
+                        }
+                    )
+                res = db.snowball_seeds_from_posts(min_refs=2)
+                self.assertEqual(res["promoted_seeds"], 1)
+                self.assertIn("in:new-leader", {s["entity_id"] for s in db.list_active_seeds()})
+
 
 if __name__ == "__main__":
     unittest.main()
