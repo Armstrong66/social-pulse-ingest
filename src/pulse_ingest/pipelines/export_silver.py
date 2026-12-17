@@ -24,6 +24,66 @@ from pulse_ingest.core.urls import normalize_nfkc
 from pulse_ingest.storage.state_db import BronzeStateDB
 
 
+def _merge_existing_silver(
+    out_dir: Path,
+    clean_records: list[dict],
+    junk_records: list[dict],
+    cols: list[str],
+    junk_cols: list[str],
+    logger: logging.Logger,
+) -> tuple[list[dict], list[dict], int]:
+    """Merge newly exported DB rows into any existing Silver/junk files without overwriting historical rows."""
+    clean_by_id: dict[str, dict] = {}
+    preserved_clean = 0
+    existing_parquet = out_dir / "stage2_enrich_and_rank.parquet"
+    existing_csv = out_dir / "stage2_enrich_and_rank.csv"
+    if existing_parquet.exists():
+        ext_df = pd.read_parquet(existing_parquet)
+        ext_df["post_id"] = ext_df["post_id"].astype(str)
+        for rec in ext_df.to_dict(orient="records"):
+            pid = str(rec.get("post_id") or "")
+            if pid:
+                clean_by_id[pid] = {c: rec.get(c, "") for c in cols}
+    elif existing_csv.exists():
+        ext_df = pd.read_csv(existing_csv, dtype={"post_id": str})
+        for rec in ext_df.to_dict(orient="records"):
+            pid = str(rec.get("post_id") or "")
+            if pid:
+                clean_by_id[pid] = {c: rec.get(c, "") for c in cols}
+
+    new_clean_ids = {str(r["post_id"]) for r in clean_records}
+    new_junk_ids = {str(r["post_id"]) for r in junk_records}
+    for pid, rec in list(clean_by_id.items()):
+        if pid in new_junk_ids:
+            clean_by_id.pop(pid, None)
+        elif pid not in new_clean_ids:
+            preserved_clean += 1
+    for rec in clean_records:
+        clean_by_id[str(rec["post_id"])] = rec
+
+    junk_by_id: dict[str, dict] = {}
+    existing_junk_csv = out_dir / "junk_posts.csv"
+    if existing_junk_csv.exists():
+        j_df = pd.read_csv(existing_junk_csv, dtype={"post_id": str})
+        for rec in j_df.to_dict(orient="records"):
+            pid = str(rec.get("post_id") or "")
+            if pid and pid not in clean_by_id:
+                junk_by_id[pid] = {c: rec.get(c, "") for c in junk_cols}
+    for rec in junk_records:
+        pid = str(rec["post_id"])
+        if pid not in clean_by_id:
+            junk_by_id[pid] = rec
+
+    if preserved_clean > 0:
+        logger.info(
+            "Silver non-destructive merge: db_clean=%d + preserved_existing=%d -> merged_unique=%d",
+            len(clean_records),
+            preserved_clean,
+            len(clean_by_id),
+        )
+    return list(clean_by_id.values()), list(junk_by_id.values()), preserved_clean
+
+
 def run_export_silver(
     db: BronzeStateDB,
     out_dir: Path,
@@ -35,6 +95,7 @@ def run_export_silver(
     filter_non_english: bool = True,
     filter_domain: bool = False,
     include_provenance: bool = False,
+    overwrite: bool = False,
     engine: str = "auto",
     polars_threshold: int = 100_000,
     chunk_size: int = 10_000,
@@ -150,6 +211,11 @@ def run_export_silver(
 
     cols = [*OUTPUT_COLUMNS, "source_vendor", "provider_branch"] if include_provenance else OUTPUT_COLUMNS
     junk_cols = [*cols, "junk_reason"] if include_provenance else JUNK_COLUMNS
+    preserved_existing = 0
+    if not overwrite:
+        clean_records, junk_records, preserved_existing = _merge_existing_silver(
+            out_dir, clean_records, junk_records, cols, junk_cols, logger
+        )
 
     use_polars = engine == "polars" or (engine == "auto" and total_db_posts >= polars_threshold)
     active_engine = "pandas"

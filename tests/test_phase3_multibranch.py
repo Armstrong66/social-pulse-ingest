@@ -662,6 +662,50 @@ providers:
             "short_text",
         )
 
+    def test_export_silver_merges_and_dedups_existing_silver_without_overwriting(self):
+        import logging
+        import pandas as pd
+        from pulse_ingest.pipelines.export_silver import run_export_silver
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            silver_dir = root / "silver"
+            logger = logging.getLogger("test_silver_merge")
+            with BronzeStateDB(root / "db1.sqlite") as db1:
+                db1.upsert_seed_entity(
+                    {"entity_id": "in:alice", "entity_type": "person", "profile_url": "https://linkedin.com/in/alice"}
+                )
+                db1.upsert_raw_post(
+                    {
+                        "post_id": "7539111111111111111",
+                        "content_hash": "h1",
+                        "entity_id": "in:alice",
+                        "post_url": "https://linkedin.com/posts/alice_1",
+                        "scraped_at": "2026-12-17T00:00:00Z",
+                        "full_text": "Historical Silver post from an earlier batch or external dataset.",
+                    }
+                )
+                run_export_silver(db1, silver_dir, root / "audits", logger)
+
+            with BronzeStateDB(root / "db2.sqlite") as db2:
+                db2.upsert_seed_entity(
+                    {"entity_id": "in:bob", "entity_type": "person", "profile_url": "https://linkedin.com/in/bob"}
+                )
+                db2.upsert_raw_post(
+                    {
+                        "post_id": "7539222222222222222",
+                        "content_hash": "h2",
+                        "entity_id": "in:bob",
+                        "post_url": "https://linkedin.com/posts/bob_2",
+                        "scraped_at": "2026-12-17T01:00:00Z",
+                        "full_text": "New Silver post from a second database that should append and dedup.",
+                    }
+                )
+                summary = run_export_silver(db2, silver_dir, root / "audits", logger)
+                self.assertEqual(summary["clean_posts"], 2)
+                merged_df = pd.read_parquet(silver_dir / "stage2_enrich_and_rank.parquet")
+                self.assertEqual(set(merged_df["post_id"].astype(str)), {"7539111111111111111", "7539222222222222222"})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -380,6 +380,11 @@ def export_silver(
         "--include-provenance",
         help="Append source_vendor and provider_branch columns (off by default to keep 18 cols).",
     ),
+    overwrite: bool = typer.Option(
+        False,
+        "--overwrite",
+        help="Overwrite existing Silver outputs instead of merging/deduplicating by post_id.",
+    ),
     engine: str = typer.Option(
         "auto",
         "--engine",
@@ -416,6 +421,7 @@ def export_silver(
             filter_non_english=filter_non_english,
             filter_domain=filter_domain,
             include_provenance=include_provenance,
+            overwrite=overwrite,
             engine=engine,
             polars_threshold=polars_threshold,
         )
