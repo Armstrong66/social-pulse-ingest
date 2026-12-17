@@ -131,6 +131,9 @@ def run_export_silver(
             min_chars=min_chars,
             filter_non_english=filter_non_english,
             filter_domain=filter_domain,
+            reactions=reactions,
+            comments=comments,
+            reposts=reposts,
         )
         if junk_reason:
             audit.record_drop(junk_reason, f"post_id={row['post_id']}", logger)

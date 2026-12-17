@@ -51,6 +51,9 @@ def is_likely_non_english(text: str) -> bool:
     return alpha_chars > 20 and (ascii_letters / alpha_chars) < 0.55
 
 
+STUB_TITLE_PATTERN = re.compile(r"^.{1,60}[’']s\s+post$", re.IGNORECASE)
+
+
 def evaluate_junk_reason(
     full_text: str,
     repost_thoughts: str,
@@ -59,6 +62,9 @@ def evaluate_junk_reason(
     min_chars: int = 60,
     filter_non_english: bool = False,
     filter_domain: bool = False,
+    reactions: int = 0,
+    comments: int = 0,
+    reposts: int = 0,
 ) -> str | None:
     """Return objective hygiene junk_reason, or None if the post passes Silver hygiene."""
     cleaned_full = normalize_nfkc(full_text)
@@ -67,9 +73,14 @@ def evaluate_junk_reason(
 
     if not cleaned_full:
         return "empty_text"
-    if len(cleaned_full) < min_chars and not (
-        post_type == "repost_with_thoughts" and len(cleaned_thoughts) >= min_chars
-    ):
+    has_good_engagement = reactions >= 10 or comments >= 3 or reposts >= 2
+    is_stub_title = bool(STUB_TITLE_PATTERN.match(cleaned_full)) and not cleaned_thoughts
+    passes_length = (
+        len(cleaned_full) >= min_chars
+        or (post_type == "repost_with_thoughts" and len(combined) >= min_chars)
+        or (has_good_engagement and not is_stub_title)
+    )
+    if not passes_length:
         return "short_text"
     if JOB_SPAM_PATTERN.search(combined) and not RELEVANT_CONTENT_PATTERN.search(combined):
         return "job_spam"

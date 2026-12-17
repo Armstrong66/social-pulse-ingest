@@ -648,6 +648,20 @@ providers:
                 self.assertEqual(summary["clean_posts"], 5)
                 self.assertIn(summary["export_engine"], {"pandas", "polars"})
 
+    def test_short_text_rescues_high_engagement_posts_but_keeps_stub_titles_in_junk(self):
+        from pulse_ingest.core.hygiene import evaluate_junk_reason
+
+        self.assertIsNone(
+            evaluate_junk_reason("Legacy SaaS trying to be AI native.", "", "original", reactions=25)
+        )
+        self.assertIsNone(
+            evaluate_junk_reason("Short core body text here.", "Short added thoughts here too for context.", "repost_with_thoughts")
+        )
+        self.assertEqual(
+            evaluate_junk_reason("Simon Sinek’s Post", "", "pure_repost", reactions=10915),
+            "short_text",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
