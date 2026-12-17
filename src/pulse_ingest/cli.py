@@ -366,9 +366,9 @@ def export_silver(
         help="Collapse identical pure_repost bodies across seeds.",
     ),
     filter_non_english: bool = typer.Option(
-        False,
-        "--filter-non-english",
-        help="Route clearly non-English posts to junk_posts.csv.",
+        True,
+        "--filter-non-english/--no-filter-non-english",
+        help="Route clearly non-English posts to junk_posts.csv (on by default; pass --no-filter-non-english to keep).",
     ),
     filter_domain: bool = typer.Option(
         False,
@@ -474,10 +474,20 @@ def run_all(
         "--include-burst/--sustainable-only",
         help="Include one-time burst APIs (Serper, Crustdata, LinkedInScraperAPI, DataMagnet).",
     ),
+    mode: str = typer.Option(
+        "backfill",
+        "--mode",
+        help="Harvest mode: backfill (unscraped seeds first) or delta (refresh active seeds).",
+    ),
     skip_bootstrap: bool = typer.Option(
         False,
         "--skip-bootstrap",
         help="Skip Stage 1 bootstrap when starting from pre-shared seeds or X-Ray only.",
+    ),
+    filter_non_english: bool = typer.Option(
+        True,
+        "--filter-non-english/--no-filter-non-english",
+        help="Route clearly non-English posts to junk_posts.csv (on by default).",
     ),
     discover_pages: int = typer.Option(3, "--discover-pages", help="X-Ray pages per query (0 to skip)."),
     discover_max_calls: int = typer.Option(30, "--discover-max-calls", help="Max X-Ray calls."),
@@ -581,12 +591,12 @@ def run_all(
             db,
             provider="auto",
             branch=branch_mode,
-            mode="backfill",
+            mode=mode,
             max_pages=10,
             max_posts=max_posts,
             max_credits=max_credits,
             batch_size=batch_size,
-            only_unscraped=True,
+            only_unscraped=(mode == "backfill"),
             snowball=False,
             config_path=Path("configs/providers.yaml"),
             bronze_dir=bronze_dir,
@@ -609,7 +619,14 @@ def run_all(
 
         s7 = time.monotonic()
         logger.info("[STAGE 7/7] STARTING: 18-column Silver export & attribution report")
-        silver_summary = run_export_silver(db, out, audit_dir, logger, dedupe_pure_reposts=True)
+        silver_summary = run_export_silver(
+            db,
+            out,
+            audit_dir,
+            logger,
+            dedupe_pure_reposts=True,
+            filter_non_english=filter_non_english,
+        )
         final_status = db.get_status_summary()
         logger.info("[STAGE 7/7] COMPLETE in %.2fs", time.monotonic() - s7)
 
@@ -632,6 +649,38 @@ def run_all(
             indent=2,
         )
     )
+
+
+@app.command()
+def doctor() -> None:
+    """Preflight check: API key readiness, cumulative vendor usage, and unscraped seed counts."""
+    import os
+    from pulse_ingest.adapters.crustdata import CrustdataPostAdapter
+    from pulse_ingest.adapters.linkedin_scraper_api import LinkedInScraperApiAdapter
+
+    _, db_path, _ = _default_paths()
+    checks = [
+        ("brightdata_posts", "sustainable", "BRIGHTDATA_API_KEY", bool(os.getenv("BRIGHTDATA_API_KEY") or os.getenv("BRIGHTDATA_TOKEN"))),
+        ("apify", "sustainable", "APIFY_TOKEN", bool(os.getenv("APIFY_TOKEN") and os.getenv("APIFY_TOKEN") != "YOUR_APIFY_TOKEN")),
+        ("serpapi_xray", "sustainable", "SERPAPI_KEY", SerpApiXrayAdapter().is_configured()),
+        ("serper_xray", "burst", "SERPER_API_KEY", SerperXrayAdapter().is_configured()),
+        ("crustdata", "burst", "CRUSTDATA_API_KEY", CrustdataPostAdapter().is_configured()),
+        ("linkedin_scraper_api", "burst", "LINKEDIN_SCRAPER_API_KEY", LinkedInScraperApiAdapter().is_configured()),
+        ("datamagnet", "burst", "DATAMAGNET_API_KEY", bool(os.getenv("DATAMAGNET_API_KEY") and os.getenv("DATAMAGNET_API_KEY") != "YOUR_DATAMAGNET_API_KEY")),
+        ("rapidapi", "burst", "RAPIDAPI_KEY", bool(os.getenv("RAPIDAPI_KEY") and os.getenv("RAPIDAPI_KEY") != "YOUR_RAPIDAPI_KEY")),
+    ]
+    report: dict = {
+        "providers": [{"provider": p, "branch": b, "env_var": env, "configured": ok} for p, b, env, ok in checks]
+    }
+    if db_path.exists():
+        with BronzeStateDB(db_path) as db:
+            report["status"] = db.get_status_summary()
+            report["unscraped_active"] = {
+                "person": len(db.list_active_seeds(entity_type="person", only_unscraped=True)),
+                "company": len(db.list_active_seeds(entity_type="company", only_unscraped=True)),
+            }
+            report["vendor_usage"] = db.get_all_vendor_usage()
+    typer.echo(json.dumps(report, indent=2))
 
 
 @app.command()

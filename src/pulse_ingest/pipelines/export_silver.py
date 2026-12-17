@@ -12,7 +12,7 @@ from pulse_ingest.core.exporter import (
     atomic_write_text,
     export_silver_datasets,
 )
-from pulse_ingest.core.hygiene import evaluate_junk_reason, extract_hashtags
+from pulse_ingest.core.hygiene import DOMAIN_PATTERN, evaluate_junk_reason, extract_hashtags
 from pulse_ingest.core.icp_scorer import (
     assign_engagement_tiers,
     classify_author,
@@ -31,7 +31,7 @@ def run_export_silver(
     *,
     min_chars: int = 60,
     dedupe_pure_reposts: bool = True,
-    filter_non_english: bool = False,
+    filter_non_english: bool = True,
     filter_domain: bool = False,
     include_provenance: bool = False,
 ) -> dict[str, object]:
@@ -39,6 +39,12 @@ def run_export_silver(
     run_id = f"silver_{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}"
     audit = RunAudit(run_id=run_id, stage="export_silver")
     now = datetime.now(timezone.utc)
+    logger.info(
+        "Hygiene config: filter_non_english=%s (pass --no-filter-non-english to keep non-English posts) | "
+        "filter_domain=%s (non-destructive domain telemetry enabled)",
+        filter_non_english,
+        filter_domain,
+    )
 
     raw_rows = db.fetch_posts_for_silver()
     logger.info("Loaded %d Bronze rows from SQLite for Silver export.", len(raw_rows))
@@ -46,6 +52,8 @@ def run_export_silver(
     clean_records: list[dict] = []
     junk_records: list[dict] = []
     seen_pure_repost_hashes: set[str] = set()
+    domain_relevant_count = 0
+    off_domain_count = 0
     vendor_stats: dict[str, dict[str, int | str]] = defaultdict(
         lambda: {"branch": "unknown", "clean": 0, "junk": 0, "total": 0}
     )
@@ -127,6 +135,10 @@ def run_export_silver(
             audit.inserted += 1
             clean_records.append(row)
             vendor_stats[vendor]["clean"] = int(vendor_stats[vendor]["clean"]) + 1
+            if DOMAIN_PATTERN.search(f"{full_text}\n{repost_thoughts}"):
+                domain_relevant_count += 1
+            else:
+                off_domain_count += 1
 
     cols = [*OUTPUT_COLUMNS, "source_vendor", "provider_branch"] if include_provenance else OUTPUT_COLUMNS
     clean_df = pd.DataFrame(clean_records, columns=cols)
@@ -143,7 +155,11 @@ def run_export_silver(
 
     attribution_report = {
         "generated_at": now.isoformat(),
+        "filter_non_english": filter_non_english,
+        "filter_domain": filter_domain,
         "total_clean_posts": len(clean_df),
+        "domain_relevant_posts": domain_relevant_count,
+        "off_domain_posts": off_domain_count,
         "total_junk_posts": len(junk_df),
         "by_vendor": {
             v: {
@@ -165,8 +181,10 @@ def run_export_silver(
     audit.log_summary(logger)
     total_db_posts = db.get_status_summary()["raw_posts_total"]
     logger.info(
-        "SILVER EXPORT TOTALS: clean_csv_rows=%d junk_csv_rows=%d skipped_pure_reposts=%d total_posts_in_db=%d",
+        "SILVER EXPORT TOTALS: clean_csv_rows=%d (domain_relevant=%d, off_domain=%d) junk_csv_rows=%d skipped_pure_reposts=%d total_posts_in_db=%d",
         len(clean_df),
+        domain_relevant_count,
+        off_domain_count,
         len(junk_df),
         audit.skipped["duplicate_pure_repost"],
         total_db_posts,
@@ -181,6 +199,8 @@ def run_export_silver(
     )
     return {
         "clean_posts": len(clean_df),
+        "domain_relevant_posts": domain_relevant_count,
+        "off_domain_posts": off_domain_count,
         "junk_posts": len(junk_df),
         "skipped_pure_reposts": audit.skipped["duplicate_pure_repost"],
         "icp_tiers": (

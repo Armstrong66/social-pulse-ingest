@@ -564,6 +564,53 @@ providers:
                 self.assertEqual(res["promoted_seeds"], 1)
                 self.assertIn("in:new-leader", {s["entity_id"] for s in db.list_active_seeds()})
 
+    def test_export_silver_filters_non_english_by_default_and_counts_domain_relevance(self):
+        import logging
+        from pulse_ingest.pipelines.export_silver import run_export_silver
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logger = logging.getLogger("test_silver_hygiene")
+            with BronzeStateDB(root / "v2.sqlite") as db:
+                db.upsert_seed_entity(
+                    {"entity_id": "in:alice", "entity_type": "person", "profile_url": "https://linkedin.com/in/alice"}
+                )
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7539111111111111111",
+                        "content_hash": "h1",
+                        "entity_id": "in:alice",
+                        "post_url": "https://linkedin.com/posts/alice_1",
+                        "scraped_at": "2026-12-17T00:00:00Z",
+                        "full_text": "We scaled B2B GTM and agentic AI automation across enterprise revenue teams this quarter.",
+                    }
+                )
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7539222222222222222",
+                        "content_hash": "h2",
+                        "entity_id": "in:alice",
+                        "post_url": "https://linkedin.com/posts/alice_2",
+                        "scraped_at": "2026-12-17T00:00:00Z",
+                        "full_text": "Morning coffee and a quiet walk in the park before starting the weekend with family and friends.",
+                    }
+                )
+                db.upsert_raw_post(
+                    {
+                        "post_id": "7539333333333333333",
+                        "content_hash": "h3",
+                        "entity_id": "in:alice",
+                        "post_url": "https://linkedin.com/posts/alice_3",
+                        "scraped_at": "2026-12-17T00:00:00Z",
+                        "full_text": "La inteligencia artificial para empresas en el mercado actual es una herramienta con una gran oportunidad.",
+                    }
+                )
+                summary = run_export_silver(db, root / "silver", root / "audits", logger)
+                self.assertEqual(summary["clean_posts"], 2)
+                self.assertEqual(summary["domain_relevant_posts"], 1)
+                self.assertEqual(summary["off_domain_posts"], 1)
+                self.assertEqual(summary["junk_posts"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()
