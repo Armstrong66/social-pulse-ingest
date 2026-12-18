@@ -75,8 +75,22 @@ def _merge_existing_silver(
             junk_by_id[pid] = rec
 
     if preserved_clean > 0:
+        from pulse_ingest.core.icp_scorer import compute_scores
+
+        now_ts = datetime.now(timezone.utc)
+        for rec in clean_by_id.values():
+            if str(rec.get("post_id")) not in new_clean_ids:
+                eng, vel = compute_scores(
+                    int(rec.get("reactions") or 0),
+                    int(rec.get("comments") or 0),
+                    int(rec.get("reposts") or 0),
+                    str(rec.get("published_at") or ""),
+                    now_ts,
+                )
+                rec["engagement_score"] = eng
+                rec["velocity_score"] = vel
         logger.info(
-            "Silver non-destructive merge: db_clean=%d + preserved_existing=%d -> merged_unique=%d",
+            "Silver non-destructive merge: db_clean=%d + preserved_existing=%d -> merged_unique=%d (velocity recomputed)",
             len(clean_records),
             preserved_clean,
             len(clean_by_id),

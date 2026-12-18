@@ -523,9 +523,11 @@ class BronzeStateDB:
             if slug_match:
                 slug = slug_match.group(1).lower()
                 if (
-                    f"in:{slug}" not in known_ids
+                    len(slug) >= 3
+                    and not slug.isdigit()
+                    and f"in:{slug}" not in known_ids
                     and f"company:{slug}" not in known_ids
-                    and slug not in {"activity", "ugcpost", "share"}
+                    and slug not in {"activity", "ugcpost", "share", "posts", "feed"}
                 ):
                     candidates.append(f"https://www.linkedin.com/in/{slug}")
 
