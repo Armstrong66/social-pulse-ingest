@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net" modified="2026-12-18T04:23:00.000Z" agent="SocialPulseIngest" version="24.7.0">
+  <diagram id="high-level-arch" name="High-Level Architecture (2 Layers)">
+    <mxGraphModel dx="1280" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="Social Pulse Ingest (V2) — High-Level Data Engineering Architecture&#xa;13,502 Raw Posts  |  12,997 Clean Silver Posts (96.5% Yield)  |  $0 Paid POC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#0d9488;strokeWidth=2;fontColor=#ffffff;fontSize=15;fontStyle=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1120" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- LAYER 1: Ingestion & Discovery -->
+        <mxCell id="layer1" value="LAYER 1 — DISCOVERY, MULTI-BRANCH INGESTION &amp; RESILIENCE  (pulse run-all)" style="swimlane;whiteSpace=wrap;html=1;startSize=34;fillColor=#f0fdfa;strokeColor=#0d9488;strokeWidth=2;fontColor=#0f172a;fontSize=13;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="105" width="1120" height="235" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l1_seed" value="1. Seed Discovery &amp; Growth&#xa;&#xa;• X-Ray (Serper.dev / SerpAPI)&#xa;  Resumes via page cursors&#xa;• $0 Snowballing (min_refs=2)&#xa;  1,524 candidates -&gt; 128 seeds&#xa;• Curated YAML + V1 Bootstrap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0d9488;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer1">
+          <mxGeometry x="30" y="55" width="320" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l1_harvest" value="2. Multi-Branch Harvesting&#xa;&#xa;• Sustainable Branch:&#xa;  Bright Data (/in/) + Apify (/in/, /company/)&#xa;• Burst Trial Branch:&#xa;  DataMagnet + Crustdata + ScraperAPI&#xa;• Weekly Delta Mode (Page 1, 3-known stop)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer1">
+          <mxGeometry x="400" y="55" width="330" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l1_resilience" value="3. Fault Tolerance &amp; Guardrails&#xa;&#xa;• Auto Quota Failover (401/402/403/429)&#xa;• Smart 404 Deactivation (dead profiles)&#xa;• Snapshot Timeout Recovery ($0 re-poll)&#xa;• Preflight Check (pulse doctor)&#xa;• Ctrl+C Safe WAL Commits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d97706;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer1">
+          <mxGeometry x="780" y="55" width="310" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0f172a;strokeWidth=2;endArrow=classic;" edge="1" parent="layer1" source="l1_seed" target="l1_harvest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0f172a;strokeWidth=2;endArrow=classic;" edge="1" parent="layer1" source="l1_harvest" target="l1_resilience">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- LAYER 2: Bronze-to-Silver Storage, Hygiene & Handoff -->
+        <mxCell id="layer2" value="LAYER 2 — BRONZE-TO-SILVER STORAGE, HYGIENE &amp; CLIENT HANDOFF" style="swimlane;whiteSpace=wrap;html=1;startSize=34;fillColor=#eff6ff;strokeColor=#2563eb;strokeWidth=2;fontColor=#0f172a;fontSize=13;fontStyle=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="385" width="1120" height="245" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l2_bronze" value="4. Bronze State &amp; Archive&#xa;&#xa;• SQLite WAL (v2_state.sqlite)&#xa;  Monotonic UPSERT (MAX metrics)&#xa;• Untouched Raw JSON Archive&#xa;  Preserved indefinitely for replay&#xa;• Chunked Streaming (fetchmany 10k)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer2">
+          <mxGeometry x="30" y="55" width="320" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l2_hygiene" value="5. Hygiene, Scoring &amp; Tiers&#xa;&#xa;• English Hygiene ON (--no-filter toggle)&#xa;• High-Engagement Short-Text Rescue&#xa;• Non-Destructive Domain Telemetry&#xa;• Author ICP Tiers (Leader / Practitioner)&#xa;• Engagement Velocity &amp; Percentiles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer2">
+          <mxGeometry x="400" y="55" width="330" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l2_silver" value="6. Silver Handoff (18-Col Frozen)&#xa;&#xa;• Non-Destructive Merge by post_id&#xa;• Parquet (19-digit ID safe) + CSV + JSON&#xa;• Polars Auto-Threshold (100k+ rows)&#xa;• junk_posts.csv + Attribution Report&#xa;• Ready for Taxonomy &amp; Trend LLMs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0f172a;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="layer2">
+          <mxGeometry x="780" y="55" width="310" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0f172a;strokeWidth=2;endArrow=classic;" edge="1" parent="layer2" source="l2_bronze" target="l2_hygiene">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0f172a;strokeWidth=2;endArrow=classic;" edge="1" parent="layer2" source="l2_hygiene" target="l2_silver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Cross-layer flow: Layer 1 Harvest -> Layer 2 Bronze -->
+        <mxCell id="e_cross" value="Monotonic Commit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0d9488;strokeWidth=2.5;endArrow=classic;fontColor=#0f172a;fontSize=11;fontStyle=1;" edge="1" parent="1" source="l1_harvest" target="l2_bronze">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
