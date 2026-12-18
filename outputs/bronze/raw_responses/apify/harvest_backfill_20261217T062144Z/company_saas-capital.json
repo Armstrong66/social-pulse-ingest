@@ -1,0 +1,1373 @@
+[
+  {
+    "type": "post",
+    "id": "7538624239260778496",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_the-vast-majority-of-companies-are-using-activity-7538624239260778496-Qsey",
+    "content": "\"The vast majority of companies are using AI in their operations, but this has not yet translated to greater efficiency as proxied by revenue per employee. Companies using AI in operations report lower revenue per employee across multiple revenue sizes compared to companies not using AI in operations.\"\n\nNew analysis from Evan Tuck - AI Usage and its Impacts on Revenue per Employee and Revenue Growth Rates Among Private SaaS Companies\n\nhttps://lnkd.in/g93RtvHU",
+    "contentAttributes": [
+      {
+        "start": 323,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "firstName": "Evan",
+          "lastName": "Tuck",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 439,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g93RtvHU"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1797348079505,
+      "date": "2026-12-15T15:21:19.505Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEblFer2w9aSw/feedshare-shrink_1280/B56aJ6SzFoKAAI-/0/1797348078186?e=1799280000&v=beta&t=jjLowH_Srb86vq7c9xlsbkYE_YgS7q5bn38EZGSGmBQ",
+        "width": 606,
+        "height": 396
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_the-vast-majority-of-companies-are-using-activity-7538624239260778496-Qsey?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538624239260778496",
+    "shareUrn": "urn:li:share:7538624238350409728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538624238350409728",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538624239260778496",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7429957149881135104",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_growth-is-still-happening-in-b2b-saas-but-activity-7429957149881135104-hZkg",
+    "content": "Join Randall Lucas and the team at Maxio next week for a discussion about growth",
+    "contentAttributes": [
+      {
+        "start": 5,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "firstName": "Randall",
+          "lastName": "Lucas",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 35,
+        "length": 5,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/84002358/",
+        "textLink": null,
+        "company": {
+          "id": "84002358",
+          "name": "Maxio",
+          "linkedinUrl": "https://www.linkedin.com/company/84002358/"
+        }
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1771439826460,
+      "date": "2026-02-18T18:37:06.460Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7429932763820240896",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_growth-is-still-happening-in-b2b-saas-but-activity-7429957149881135104-hZkg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7429957149881135104",
+    "shareUrn": "urn:li:share:7429957149071511553",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7429957149071511553",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7429932763820240896",
+      "linkedinUrl": "https://www.linkedin.com/posts/wearemaxio_growth-is-still-happening-in-b2b-saas-but-activity-7429932763820240896-F3Hn",
+      "content": "Growth is still happening in B2B SaaS. But it’s no longer evenly distributed.\n\nWe analyzed $40B+ in SaaS billings and thousands of operator insights to uncover what’s driving growth now, what’s stalling, and what top performers are doing differently.\n\nJoin Maxio COO Alan Taylor and Randall Lucas (Managing Director at SaaS Capital) as they unpack the data behind the 2026 B2B Growth Report, including:\n\n→ The 2025 growth landscape, and what it signals for 2026\n→ Where growth compresses first, and why it happens earlier than expected\n→ Why averages hide volatility, and how to interpret benchmarks correctly\n→ What the data says about AI’s role in growth, and where fundamentals still win\n→ How to pressure-test assumptions using real performance benchmarks\n\n📅 Feb 25 at 1 PM ET\n🎥 Register for the live webinar: https://lnkd.in/gm7aAhH5",
+      "contentAttributes": [
+        {
+          "start": 267,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAnTeSkBLt3P1ETsVG9A2JvZ8aKDNkJRT6I",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAnTeSkBLt3P1ETsVG9A2JvZ8aKDNkJRT6I",
+            "firstName": "Alan",
+            "lastName": "Taylor",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAnTeSkBLt3P1ETsVG9A2JvZ8aKDNkJRT6I",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 283,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+            "firstName": "Randall",
+            "lastName": "Lucas",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 814,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gm7aAhH5"
+        }
+      ],
+      "author": {
+        "id": "84002358",
+        "universalName": "wearemaxio",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Maxio",
+        "linkedinUrl": "https://www.linkedin.com/company/wearemaxio/posts",
+        "info": "26,597 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4E0BAQE361-JB8cBLA/company-logo_400_400/company-logo_400_400/0/1649952212473/wearemaxio_logo?e=1799280000&v=beta&t=mtBU3A1uD9rN-5XXPCsjWRYcl_gfKgPNBuNNEJB6C5A",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "84002358",
+        "companyId": "84002358"
+      },
+      "postedAt": {
+        "timestamp": 1771434012370,
+        "date": "2026-02-18T17:00:12.370Z",
+        "postedAgoShort": "9mo",
+        "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQGrWIyz5cOPrQ/feedshare-shrink_1280/B56ZxxX5LVJ4Ac-/0/1771428615118?e=1799280000&v=beta&t=gBHwlg_x-Vq8p5H3JfmpAmVSEnMrWLekww638laIQvA",
+          "width": 1200,
+          "height": 780
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/wearemaxio_growth-is-still-happening-in-b2b-saas-but-activity-7429932763820240896-F3Hn?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7429932763820240896",
+      "shareUrn": "urn:li:share:7429910128004411392",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7429910128004411392",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7429932763820240896",
+        "likes": 19,
+        "comments": 1,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 18
+          },
+          {
+            "type": "EMPATHY",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7429957149881135104",
+      "likes": 7,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7536815769322639360",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_evan-tuck-explains-why-anthropic-isnt-a-activity-7536815769322639360-7ERK",
+    "content": "Evan Tuck explains why Anthropic isn't a good fit for the SaaS Capital Index. \n\n\"Anthropic may become an essential ingredient for, or have a material impact on, many publicly traded B2B SaaS companies, but including it in the SCI would detract from the index’s value in tracking the performance and valuation of the public SaaS industry.\"\n\nhttps://lnkd.in/gXgcDDtz",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "firstName": "Evan",
+          "lastName": "Tuck",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 340,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gXgcDDtz"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1796916906672,
+      "date": "2026-12-10T15:35:06.672Z",
+      "postedAgoShort": "6d",
+      "postedAgoText": "6 days ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_evan-tuck-explains-why-anthropic-isnt-a-activity-7536815769322639360-7ERK?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7536815769322639360",
+    "shareUrn": "urn:li:share:7536815768580169729",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7536815768580169729",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7536815769322639360",
+      "likes": 1,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7434686384797442048",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_saas-capital-2026-survey-activity-7434686384797442048-Ds1m",
+    "content": "Our 15th annual SaaS metrics survey closes this Friday at noon Pacific time. If you would like to compare your company's growth, retention, spending, and use of AI with 1,000+ of your peers, then please submit your responses in the next 72 hours.\n\nhttps://lnkd.in/e56-y8xt",
+    "contentAttributes": [
+      {
+        "start": 248,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e56-y8xt"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1772567363929,
+      "date": "2026-03-03T19:49:23.929Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "SaaS Capital 2026 Survey",
+      "subtitle": "surveymonkey.com",
+      "link": "https://www.surveymonkey.com/r/SaaS-Survey-2026-sm",
+      "linkLabel": "Open article: SaaS Capital 2026 Survey by surveymonkey.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGAbyUh8tADiA/feedshare-image-high-res/B4EZy1P1sXGcAU-/0/1772567354370?e=1799280000&v=beta&t=KzQz4et0ho1sDVUvEC-FVy3x_Woq1n18rihx5dSIZOQ",
+        "width": 1035,
+        "height": 587
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_saas-capital-2026-survey-activity-7434686384797442048-Ds1m?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7434686384797442048",
+    "shareUrn": "urn:li:share:7434686383975358464",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7434686383975358464",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7434686384797442048",
+      "likes": 8,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7439749329688412161",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_for-the-first-time-in-more-than-a-decade-activity-7439749329688412161-EI7g",
+    "content": "\"For the first time in more than a decade, the median company in the SCI is generating an operating profit. From a nadir of -21% in mid-2022, the median operating margin increased to +3% as of February 2026. World-beating this is not. But it does represent a noteworthy and sustained trend.\"\n\nThis post from Evan Tuck - https://lnkd.in/eTCDZHq2 - examines the relationship to interest rates, and what it means for evaluating which companies are best positioned to navigate an uncertain environment.",
+    "contentAttributes": [
+      {
+        "start": 308,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "firstName": "Evan",
+          "lastName": "Tuck",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 320,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eTCDZHq2"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1773774464056,
+      "date": "2026-03-17T19:07:44.056Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQG5JzGvnuotfQ/feedshare-shrink_800/B4EZz9Ml9HJcAc-/0/1773774463094?e=1799280000&v=beta&t=5GlWuziq06MKrpAIZaTZTZzfGjCCQsyge9m6IBDGosU",
+        "width": 683,
+        "height": 470
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_for-the-first-time-in-more-than-a-decade-activity-7439749329688412161-EI7g?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7439749329688412161",
+    "shareUrn": "urn:li:share:7439749328295886848",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7439749328295886848",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7439749329688412161",
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7428132997771649025",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_discussing-ai-has-become-almost-impossible-activity-7428132997771649025-MDMQ",
+    "content": "AI is not one thing. It's at least seven different conversations happening at the same time, and treating them as one makes every discussion less productive. Breaking \"AI\" into distinct categories, each with different stakeholders, timelines, and risk profiles, can help focus AI conversations.",
+    "contentAttributes": [],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1771004914706,
+      "date": "2026-02-13T17:48:34.706Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7428111413816098816",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_discussing-ai-has-become-almost-impossible-activity-7428132997771649025-MDMQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7428132997771649025",
+    "shareUrn": "urn:li:ugcPost:7428132997339512832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7428132997339512832",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7428111413816098816",
+      "linkedinUrl": "https://www.linkedin.com/posts/nickperry_discussing-ai-has-become-almost-impossible-activity-7428111413816098816-9d0x",
+      "content": "Discussing AI has become almost impossible because we keep lumping seven different things into one AI-shaped blob.\n\nA marketer worried about losing search traffic is having a completely different conversation than a CFO wondering if a $200/month AI tool can replace a $200K software contract. A developer shipping code faster with AI has nothing in common with a Wall Street analyst panic-selling SaaS stocks.\n\nSo I tried to untangle it.\n\nI put together a framework that breaks \"AI\" into seven distinct categories, each with different stakeholders, timelines, and risk profiles:\n\n1. AI Overviews (the search traffic problem)\n2. AI Optimization / GEO (what's new vs. rebadged SEO)\n3. AI Agents (task automation and the Cowork selloff)\n4. Vibe Coding (fast and dangerous)\n5. SaaS Disruption (AI replacing entire product categories)\n6. AI Productivity (the boring, real stuff)\n7. The AI Arms Race (model competition and pace of change)\n\nFor each one, I looked at the perceived risks and then checked how accurate those perceptions actually are based on current data.\n\nA few things worth noting: these are my opinions, shaped by years of working in and around B2B SaaS but not representative of anyone else's views. This is also a first iteration. The categories made sense as of February 2026. Some of them will need updating by the time you read this, and that's sort of the point. The space moves faster than any framework can keep up with.\n\nIf nothing else, I hope it gives you a better starting question for your next AI conversation: which AI are we actually talking about?",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ",
+        "universalName": null,
+        "publicIdentifier": "nickperry",
+        "type": "profile",
+        "name": "Nick Perry",
+        "linkedinUrl": "https://www.linkedin.com/in/nickperry?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ",
+        "info": "Digital marketing and AI. Hands-on execution. Strategy, analytics, optimization, and copywriting.",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C5103AQFqRxu5qBHcYA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516357695480?e=1799280000&v=beta&t=FIo8DMN-3875oNhLwMe1dItnFFfp5q8ZMiShLWUP2Bc",
+          "width": 200,
+          "height": 200
+        },
+        "urn": "5588053",
+        "profileId": "ACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ"
+      },
+      "postedAt": {
+        "timestamp": 1770999768690,
+        "date": "2026-02-13T16:22:48.690Z",
+        "postedAgoShort": "10mo",
+        "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "Untangling AI: A 7-Category Framework for B2B SaaS",
+        "subtitle": "Nick Perry",
+        "link": "https://www.linkedin.com/pulse/untangling-ai-7-category-framework-b2b-saas-nick-perry-3ylze?trackingId=mj7ZH9dPkNBTvSGPzKwxEA%3D%3D",
+        "linkLabel": "Open article: Untangling AI: A 7-Category Framework for B2B SaaS by Nick Perry • 10 min read",
+        "description": "AI is not one thing. It’s at least seven different conversations happening simultaneously (and conflating them makes every discussion less productive)",
+        "image": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E12AQFRTVsjIfQxdA/article-cover_image-shrink_600_2000/B4EZxXyekpIkAQ-/0/1770999376536?e=1799280000&v=beta&t=3URDoYeYrtHDTYAyOXW73TXaPFj4TF4AN_g27k4FRD8",
+          "width": 796,
+          "height": 448
+        }
+      },
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/nickperry_discussing-ai-has-become-almost-impossible-activity-7428111413816098816-9d0x?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7428111413816098816",
+      "shareUrn": "urn:li:ugcPost:7428111411760766976",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7428111411760766976",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7428111411760766976",
+        "likes": 11,
+        "comments": 1,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 10
+          },
+          {
+            "type": "INTEREST",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7428132997339512832",
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7473386484440547329",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_trust-is-the-true-moat-what-ai-is-actually-activity-7473386484440547329-rOi1",
+    "content": "Thoughts on AI from Randall Lucas: Trust is the True Moat: What AI is Actually Changing for SaaS\n\n\"Instead of AI eating SaaS like a leopard eating a gazelle, however, we believe SaaS will 'eat' AI somewhat more like one amoeba eats another. SaaS and AI together then morph into some kind of hybrid software-AI solution provider, just like traditional software 'ate' cloud computing and thereby morphed into SaaS.\"\n\nhttps://lnkd.in/eQ2ur2xt",
+    "contentAttributes": [
+      {
+        "start": 20,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "firstName": "Randall",
+          "lastName": "Lucas",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 415,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eQ2ur2xt"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1781794186697,
+      "date": "2026-06-18T14:49:46.697Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Trust is the True Moat: What AI is Actually Changing for SaaS - SaaS Capital",
+      "subtitle": "saas-capital.com",
+      "link": "https://www.saas-capital.com/blog-posts/trust-is-the-true-moat-what-ai-is-actually-changing-for-saas/",
+      "linkLabel": "Open article: Trust is the True Moat: What AI is Actually Changing for SaaS - SaaS Capital by saas-capital.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQGiQKEvNezMxA/articleshare-shrink_1280_800/B4EZ7bMTjBJEAg-/0/1781793897072?e=1798095600&v=beta&t=FjescsmC3YQ5ADhIaJ568thtX6pHTUroAt2KAfkyyYc",
+        "width": 600,
+        "height": 403
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_trust-is-the-true-moat-what-ai-is-actually-activity-7473386484440547329-rOi1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7473386484440547329",
+    "shareUrn": "urn:li:share:7473386483475906560",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7473386483475906560",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7473386484440547329",
+      "likes": 13,
+      "comments": 4,
+      "shares": 4,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7431711809356730369",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_b2b-growth-report-webinar-activity-7431711809356730369--HmW",
+    "content": "Randall Lucas is joining our friends at Maxio on Wednesday for a webinar on growth. \n\nYou can find the details here: \n\nhttps://lnkd.in/gm7aAhH5\n\nWe hope you can join us.",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "firstName": "Randall",
+          "lastName": "Lucas",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 40,
+        "length": 5,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/84002358/",
+        "textLink": null,
+        "company": {
+          "id": "84002358",
+          "name": "Maxio",
+          "linkedinUrl": "https://www.linkedin.com/company/84002358/"
+        }
+      },
+      {
+        "start": 119,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gm7aAhH5"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1771858169879,
+      "date": "2026-02-23T14:49:29.879Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "B2B Growth Report Webinar",
+      "subtitle": "maxio.com",
+      "link": "https://www.maxio.com/resources/b2b-growth-report-webinar-feb-2026",
+      "linkLabel": "Open article: B2B Growth Report Webinar by maxio.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEFKm6endWVcg/feedshare-shrink_1280/B4EZyK.f1bGcAc-/0/1771858165542?e=1799280000&v=beta&t=vtOYi-McN-VriwkU7zMJJjUMe3_qXcjhA-6bj6WjdrU",
+        "width": 800,
+        "height": 520
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_b2b-growth-report-webinar-activity-7431711809356730369--HmW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7431711809356730369",
+    "shareUrn": "urn:li:share:7431711808123555840",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7431711808123555840",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7431711809356730369",
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7528929701751476225",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_find-out-where-the-market-is-before-you-lock-activity-7528929701751476225-tKfV",
+    "content": "Join Randall Lucas tomorrow for new data on growth.",
+    "contentAttributes": [
+      {
+        "start": 5,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "firstName": "Randall",
+          "lastName": "Lucas",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1795036721647,
+      "date": "2026-11-18T21:18:41.647Z",
+      "postedAgoShort": "4w",
+      "postedAgoText": "0 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7526661125313089536",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_find-out-where-the-market-is-before-you-lock-activity-7528929701751476225-tKfV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7528929701751476225",
+    "shareUrn": "urn:li:share:7528929700954619904",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7528929700954619904",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7526661125313089536",
+      "linkedinUrl": "https://www.linkedin.com/posts/wearemaxio_find-out-where-the-market-is-before-you-lock-activity-7526661125313089536-gPgr",
+      "content": "Find out where the market is before you lock your 2027 numbers. \n\nYour feed says everyone is growing. Billing data from Maxio’s thousands of B2B software companies and SaaS Capital’s lending portfolio tell a different story.\n\nRandall Lucas, Managing Director of SaaS Capital, and Jon Cochrane, CPA, CFO of Maxio, will walk through what both data sets show.\n\nOn the agenda:\n→  Benchmarks you can defend line by line in your 2027 plan\n→  Why companies at $1–3M ARR are cutting sales and marketing at nearly twice the rate of larger peers\n→  How interest rates and AI each slowed growth, and why they play out on different timelines\n→  What recovering public valuations and tight private capital mean for raising and spending over the next one to three years\n\n📅 Thursday, Nov. 19\n🕐 1 pm ET\n\nSave your seat: https://lnkd.in/gqveT5-y",
+      "contentAttributes": [
+        {
+          "start": 226,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+            "firstName": "Randall",
+            "lastName": "Lucas",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABjAc8Bx_riA1GhHVKMJN275t2pvasWTxg",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 262,
+          "length": 12,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/533588/",
+          "textLink": null,
+          "company": {
+            "id": "533588",
+            "name": "SaaS Capital",
+            "linkedinUrl": "https://www.linkedin.com/company/533588/"
+          }
+        },
+        {
+          "start": 280,
+          "length": 17,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAjFnMwBlrjZodSaYmUSRppnyL9jNGAr8ro",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAjFnMwBlrjZodSaYmUSRppnyL9jNGAr8ro",
+            "firstName": "Jon",
+            "lastName": "Cochrane, CPA",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAjFnMwBlrjZodSaYmUSRppnyL9jNGAr8ro",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 804,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gqveT5-y"
+        }
+      ],
+      "author": {
+        "id": "84002358",
+        "universalName": "wearemaxio",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Maxio",
+        "linkedinUrl": "https://www.linkedin.com/company/wearemaxio/posts",
+        "info": "26,597 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4E0BAQE361-JB8cBLA/company-logo_400_400/company-logo_400_400/0/1649952212473/wearemaxio_logo?e=1799280000&v=beta&t=mtBU3A1uD9rN-5XXPCsjWRYcl_gfKgPNBuNNEJB6C5A",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "84002358",
+        "companyId": "84002358"
+      },
+      "postedAt": {
+        "timestamp": 1794495850876,
+        "date": "2026-11-12T15:04:10.876Z",
+        "postedAgoShort": "1mo",
+        "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQFx02zwnAk2Uw/feedshare-image-high-res/B56aHMjn6_IsAQ-/0/1794433253305?e=1799280000&v=beta&t=JNXugt12KTTothmWqFgTf4tvYTjdmSUCgsIT7SQIsRw",
+          "width": 1600,
+          "height": 1040
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/wearemaxio_find-out-where-the-market-is-before-you-lock-activity-7526661125313089536-gPgr?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7526661125313089536",
+      "shareUrn": "urn:li:share:7526398573715009542",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7526398573715009542",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7526661125313089536",
+        "likes": 18,
+        "comments": 1,
+        "shares": 6,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 17
+          },
+          {
+            "type": "EMPATHY",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7528929701751476225",
+      "likes": 3,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7421950040165814273",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_saas-capital-2026-survey-activity-7421950040165814273-KUAi",
+    "content": "SaaS Capital invites you to participate in our 15th annual SaaS metrics benchmarking survey! \n\nhttps://lnkd.in/e56-y8xt\n\nThis is an opportunity to compare your B2B company against your peers in areas like growth, departmental spending, and AI. \n\nResponses are COMPLETELY anonymous, and you will receive the results in a couple of weeks.",
+    "contentAttributes": [
+      {
+        "start": 95,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e56-y8xt"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1769530782739,
+      "date": "2026-01-27T16:19:42.739Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "SaaS Capital 2026 Survey",
+      "subtitle": "surveymonkey.com",
+      "link": "https://www.surveymonkey.com/r/SaaS-Survey-2026-sm",
+      "linkLabel": "Open article: SaaS Capital 2026 Survey by surveymonkey.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF9WnNLFaCN7w/feedshare-shrink_1280/B4EZwAQHsqKYAg-/0/1769530752147?e=1799280000&v=beta&t=2FHyBlBmqm0vbq4R_qna6jjw03yjGUD6tmMAXctiUrI",
+        "width": 1035,
+        "height": 587
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_saas-capital-2026-survey-activity-7421950040165814273-KUAi?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7421950040165814273",
+    "shareUrn": "urn:li:share:7421950039041781760",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7421950039041781760",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7421950040165814273",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7432463415962628096",
+    "linkedinUrl": "https://www.linkedin.com/posts/nickperry_ive-been-noticing-phantom-backlinks-to-saas-ugcPost-7432458191910715392-l5r_",
+    "content": "I've been noticing phantom backlinks to SaaS Capital pages that don't exist. Not spam, not typos. Well-formed URLs that look exactly like something we'd publish. Just... made up.\n\nTurns out AI content tools are generating plausible-looking links to pages that never existed.\n\nThe frustrating part? When I asked it to verify the links, it did. Immediately. It had the capability the whole time. It just didn't bother unless I explicitly asked.\n\nI wrote up what I found, why it happens, what it means for content workflows, and what I'm doing differently now. \n\nIf you're using AI for content, are you seeing the same? Feel free to chime in with your thoughts and experiences.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ",
+      "universalName": null,
+      "publicIdentifier": "nickperry",
+      "type": "profile",
+      "name": "Nick Perry",
+      "linkedinUrl": "https://www.linkedin.com/in/nickperry?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ",
+      "info": "Digital marketing and AI. Hands-on execution. Strategy, analytics, optimization, and copywriting.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5103AQFqRxu5qBHcYA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516357695480?e=1799280000&v=beta&t=FIo8DMN-3875oNhLwMe1dItnFFfp5q8ZMiShLWUP2Bc",
+        "width": 200,
+        "height": 200
+      },
+      "urn": "5588053",
+      "profileId": "ACoAAABVRFUBjNl8tBKNJqQh0CtFzNTrCXEK6VQ"
+    },
+    "postedAt": {
+      "timestamp": 1772037366858,
+      "date": "2026-02-25T16:36:06.858Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "My AI is Lazy: AI Created Fake Backlinks to Our Site. Here's What SaaS Marketers Need to Know",
+      "subtitle": "Nick Perry",
+      "link": "https://www.linkedin.com/pulse/my-ai-lazy-created-fake-backlinks-our-site-heres-what-nick-perry-juqme?trackingId=tQxnBoAYTo9GpxMV3NeO8A%3D%3D",
+      "linkLabel": "Open article: My AI is Lazy: AI Created Fake Backlinks to Our Site. Here's What SaaS Marketers Need to Know by Nick Perry • 12 min read",
+      "description": "I run a number of monitoring and analytics services that track the overall health of SaaS Capital's website. Traffic patterns, search rankings, site p",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E12AQGNWxckBcIAPA/article-cover_image-shrink_423_752/B4EZyViWaGJgAU-/0/1772035336235?e=1799280000&v=beta&t=SmPiabJSNKK1GMsNjwoe4-4muhLOCuKkSEnvIQgevCo",
+        "width": 681,
+        "height": 383
+      }
+    },
+    "repostedBy": {
+      "name": "SaaS Capital",
+      "publicIdentifier": null,
+      "universalName": "saas-capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A533588"
+    },
+    "repostedAt": {
+      "timestamp": 1772037366858,
+      "date": "2026-02-25T16:36:06.858Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/nickperry_ive-been-noticing-phantom-backlinks-to-saas-ugcPost-7432458191910715392-l5r_?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7432463415962628096?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7432463415962628096%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=tQxnBoAYTo9GpxMV3NeO8A%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/saas-capital/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A533588",
+      "text": "SaaS Capital reposted this"
+    },
+    "entityId": "7432463415962628096",
+    "shareUrn": "urn:li:ugcPost:7432458191910715392",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432458191910715392",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7432458191910715392",
+      "likes": 7,
+      "comments": 2,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7521942341247488000",
+    "linkedinUrl": "https://www.linkedin.com/posts/saas-capital_new-data-from-evan-tuck-ai-usage-and-its-activity-7521942341247488000-12Rj",
+    "content": "New data from Evan Tuck: AI Usage and its Impacts on Spending and Profitability Among Private SaaS Companies\n\nHighlights:\n\nOverall, companies utilizing AI in their operations are more likely to be breakeven or profitable than companies without AI in their operations. \n\nAI usage continues to increase in both operations and product.\n\nCompanies with $1-20 million in ARR that are using AI in operations and product are spending more on Marketing and R&D while spending less on G&A compared to similarly sized companies that are not using AI.\n\nhttps://lnkd.in/ecbv4FZm",
+    "contentAttributes": [
+      {
+        "start": 14,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "firstName": "Evan",
+          "lastName": "Tuck",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAah7XMBPcWuVV6em_8V-98yOKkqbYCodf0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 542,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ecbv4FZm"
+      }
+    ],
+    "author": {
+      "id": "533588",
+      "universalName": "saas-capital",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Capital",
+      "linkedinUrl": "https://www.linkedin.com/company/saas-capital/posts",
+      "info": "15,344 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQGg7r2_r2BYEg/company-logo_400_400/company-logo_400_400/0/1630565408014/saas_capital_logo?e=1799280000&v=beta&t=Zu55xQIJw_fR8ab6TUioGaCBSsy4aTEfD-u9hJzbqb0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "533588",
+      "companyId": "533588"
+    },
+    "postedAt": {
+      "timestamp": 1793370805084,
+      "date": "2026-10-30T14:33:25.084Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHEIChLeAuaJw/feedshare-shrink_800/B4EaGNOs8vIEAk-/0/1793370804250?e=1799280000&v=beta&t=dbjozz5Vabdx04M8cx7ECFw39E3fDPVqRDTFHg3efHA",
+        "width": 529,
+        "height": 127
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saas-capital_new-data-from-evan-tuck-ai-usage-and-its-activity-7521942341247488000-12Rj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7521942341247488000",
+    "shareUrn": "urn:li:share:7521942340081553409",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7521942340081553409",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7521942341247488000",
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saas-capital",
+      "sessionId": "8503f203-cadd-4307-acb7-dab1bfb31104"
+    }
+  }
+]

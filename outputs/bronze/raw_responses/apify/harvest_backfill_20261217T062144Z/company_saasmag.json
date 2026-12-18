@@ -1,0 +1,4061 @@
+[
+  {
+    "type": "post",
+    "id": "7530979375937183745",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasfounders-activity-7530979375937183745-AtNg",
+    "content": "Measure the time from first idea to coding start, then from coding start to the feature making money. If you are not measuring both, Stephan Schmidt says, all your process is theatre.\n\nAfter more than 1,200 coaching sessions with CTOs, he has a blunter claim too. Code review is the bottleneck now sitting in front of AI productivity gains. He calls it bottleneck 2.0.\n\nHis evidence is what review actually catches. Without a proper checklist, most of the discussion is naming and \"I would have done it differently\", while bugs and security problems go unaddressed.\n\nAnd teams buried in LLM-generated code are running more reviews than ever. It does not scale, and he says they do not even like it.\n\nRead the full article here: https://lnkd.in/d2SwUmsu\n#SaaS #SaaSFounders",
+    "contentAttributes": [
+      {
+        "start": 728,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d2SwUmsu"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1795525402054,
+      "date": "2026-11-24T13:03:22.054Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGofeGuQ8w7Dg/feedshare-image-high-res/B4DaINp1crHkAQ-/0/1795525400592?e=1799280000&v=beta&t=mIh1rnhxr8TGDnAkjw-47_FsNJyk9Nv3clpDaRLmEsc",
+        "width": 1200,
+        "height": 630
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasfounders-activity-7530979375937183745-AtNg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7530979375937183745",
+    "shareUrn": "urn:li:share:7530979372749438976",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7530979372749438976",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7530979375937183745",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7524087336737857538",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_in-september-2026-agents-started-110-million-activity-7524087336737857538-s4Dj",
+    "content": "In September 2026, agents started 110 million pull requests on GitHub. That was more than 40% of the month’s total against 17% in March, on GitHub’s own platform telemetry for public and private repositories.\n\nThe cost of that did not land where the forecasts said it would.\nGitHub’s platform telemetry shows 90% of agent-involved pull requests merging within two weeks in September, against about 86% for pull requests without detected agent involvement. LinearB’s own customer telemetry, from its analysis of 8.1+ million pull requests across 4,800+ organisations, reads the other way on a different metric: AI pull requests wait 4.6 times longer before review, and are accepted at 32.7% against 84.4% for manual pull requests. Different metrics, different populations, not comparable.\n\nMeanwhile SaaS Capital’s 2026 survey, completed in March 2026 with more than 1,000 private B2B SaaS companies self-reporting, puts median research and development at 22% of ARR, unchanged from the previous year. DevOps at 4% and hosting at 5%, both also unchanged.\n\nMore output moved through the same share of ARR. The piece traces where the work actually went.\nRead the full article here: https://lnkd.in/dJjPxH6C",
+    "contentAttributes": [
+      {
+        "start": 1179,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dJjPxH6C"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1793882211861,
+      "date": "2026-11-05T12:36:51.861Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQF5gOnTVyGzYw/feedshare-shrink_1280/B4DaGrtj9uLQAI-/0/1793882210403?e=1799280000&v=beta&t=ljwQ6_Ha1bkgGydfeSLyW-cSsJoiWftsieEUVUvmqY4",
+        "width": 1200,
+        "height": 630
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_in-september-2026-agents-started-110-million-activity-7524087336737857538-s4Dj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7524087336737857538",
+    "shareUrn": "urn:li:share:7524087333638467584",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7524087333638467584",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7524087336737857538",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454452828137377792",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-apifirst-techgrowth-activity-7454452828137377792-eZ2b",
+    "content": "The future of SaaS belongs to platforms that are built to connect, scale, and adapt.\nWhy API-first companies are pulling ahead in 2026.\nRead more: https://lnkd.in/dRn4Et9E\n\n#SaaS #APIFirst #TechGrowth #B2BSoftware",
+    "contentAttributes": [
+      {
+        "start": 147,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dRn4Et9E"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1777280051264,
+      "date": "2026-04-27T08:54:11.264Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFKq7AlCp-aDw/feedshare-image-high-res/B4DZ3OJV8vHIAU-/0/1777280049655?e=1799280000&v=beta&t=QKtYB-aKJDRcVwu2muIt27oUM3AE7NAjUACWEXwIGCc",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-apifirst-techgrowth-activity-7454452828137377792-eZ2b?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454452828137377792",
+    "shareUrn": "urn:li:share:7454452827189477376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7454452827189477376",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7454452828137377792",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7457775208909893632",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_embedded-finance-is-rewriting-saas-unit-economics-activity-7457775208909893632-msVX",
+    "content": "Toast earned $5 billion from financial services in 2025, more than 5x its software subscription revenue. It is not an outlier. Across vertical SaaS, companies embedding payments, lending, and banking into their platforms are seeing 2x to 5x revenue per customer, 2.5x higher retention rates, and a $185 billion market that is still mostly uncaptured. The trade-off? Blended gross margins drop, but gross profit dollars climb substantially. SaaS founders weighing their next growth lever need to understand this shift.\n\nRead the full article here: https://lnkd.in/dkjfC8Gz\n\n#SaaS #EmbeddedFinance #Fintech",
+    "contentAttributes": [
+      {
+        "start": 547,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dkjfC8Gz"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1778072168567,
+      "date": "2026-05-06T12:56:08.567Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Embedded Finance Is Rewriting SaaS Unit Economics - SaaS Mag",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/embedded-finance-rewriting-saas-unit-economics/",
+      "linkLabel": "Open article: Embedded Finance Is Rewriting SaaS Unit Economics - SaaS Mag by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQE-u8x3RDyIig/articleshare-shrink_1280_800/B4DZ39W2udI8AQ-/0/1778072120545?e=1798095600&v=beta&t=7U8zFq9f3dsS9woU3bzN9ZlqyBQ4f_5WjJke3HqK7-o",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_embedded-finance-is-rewriting-saas-unit-economics-activity-7457775208909893632-msVX?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7457775208909893632",
+    "shareUrn": "urn:li:share:7457775208075034624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457775208075034624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7457775208909893632",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7514310388214214656",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_a-b2b-saas-customer-paying-1200-dollars-activity-7514310388214214656-STOe",
+    "content": "A B2B SaaS customer paying 1,200 dollars a year costs 52.80 dollars to collect when you bill monthly on a domestic card, combining Stripe’s published 2.9 percent plus 30 cents, Billing at 0.7 percent and Tax Basic at 0.5 percent. The same customer billed once a year on ACH Direct Debit, where the published 0.8 percent rate is capped at 5.00 dollars, costs 19.40 dollars.\nThat is about 278 basis points of gross margin on identical revenue. No discount, no feature, no repricing.\nMost of the inputs underneath SaaS revenue are published. Mastercard’s April 2026 schedule shows Business Level 1 at 2.95 percent Standard and 1.90 percent at Data Rate II, on the same card. Baremetrics, looking at 119 US B2B SaaS companies using its own Recover product in May 2026, reported a median attempted failed-payment recovery rate of 12.7 percent.\nWe walked the whole stack: the rails, the acquirer, the billing software and the leakage.\nRead the full article here: https://lnkd.in/dZHqgvsG",
+    "contentAttributes": [
+      {
+        "start": 957,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dZHqgvsG"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1791551205686,
+      "date": "2026-10-09T13:06:45.686Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGzwLkvv5oTaA/feedshare-shrink_1280/B4DaEgxe1AIYAM-/0/1791551204909?e=1799280000&v=beta&t=n0TU5cyZH0BAJGqumYkIkc4VrHKeER2-bOyuh8tQnDs",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_a-b2b-saas-customer-paying-1200-dollars-activity-7514310388214214656-STOe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7514310388214214656",
+    "shareUrn": "urn:li:share:7514310387073253376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7514310387073253376",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7514310388214214656",
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7508180041130921984",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_in-april-and-may-two-us-federal-agencies-activity-7508180041130921984--YIV",
+    "content": "In April and May, two US federal agencies pushed their digital accessibility deadlines back by a full year.\n\nThen a survey of 2,530 professionals, fielded June to July 2026, found that 83% of organizations now require documented proof of accessibility before they buy software. The same report puts it at 75% a year earlier.\n\nThe legal deadline moved. The procurement gate did not.\n\nFor B2B SaaS the pressure was never really litigation. UsableNet's review of 2025 filings counted more than 5,000 digital accessibility lawsuits, with nearly 70% aimed at e-commerce defendants. The cost for software vendors shows up somewhere quieter: a stalled security review, and a renewal that moves to a competitor with a current conformance report.\n\nWe break down what HECVAT 4 actually asks vendors for, why GitLab and Atlassian publish their conformance reports in the open, and the six error types behind 96% of detected WCAG failures across the top million home pages.\n\nRead the full article here: https://lnkd.in/dywn5YPS",
+    "contentAttributes": [
+      {
+        "start": 991,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dywn5YPS"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1790089617045,
+      "date": "2026-09-22T15:06:57.045Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFYnCUDGEoRiA/feedshare-image-high-res/B4DaDJp9q7GYAU-/0/1790089616282?e=1799280000&v=beta&t=iHhjPiQVBPt5Jl2Lrfp7eBCPpnMjlyFaHWohCQJTJ5I",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_in-april-and-may-two-us-federal-agencies-activity-7508180041130921984--YIV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7508180041130921984",
+    "shareUrn": "urn:li:share:7508180039834972160",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7508180039834972160",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7508180041130921984",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7505906051091927041",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_865-subscription-gross-margin-755-total-activity-7505906051091927041-t4EY",
+    "content": "86.5% subscription gross margin. 75.5% total gross margin. Same company, same fiscal year.\n\nThat is Veeva, which posted the highest subscription margin and the lowest total margin of the four enterprise software companies we looked at. The whole gap is professional services: 16.0% of revenue at an 18.0% margin.\n\nSalesforce, ServiceNow and Workday each ran professional services at a GAAP gross loss in their most recent reported fiscal year. Not by accident. Pushing implementation to partners is a strategy, and Workday states it in its own 10-K.\n\nBlended gross margin is a revenue mix statistic, not a software quality statistic. We break down the three routes SaaS companies take with services, and the arithmetic behind each one.\n\nRead the full article here: https://lnkd.in/dZzhYJZB",
+    "contentAttributes": [
+      {
+        "start": 765,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dZzhYJZB"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1789547455571,
+      "date": "2026-09-16T08:30:55.571Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFAyLzHRzn5mw/feedshare-shrink_1280/B4DaCpVx82JcAM-/0/1789547454504?e=1799280000&v=beta&t=8n_KRedbhMnZE-Ilsp3ErANzkHs8o-dwTfEssPnVpPY",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_865-subscription-gross-margin-755-total-activity-7505906051091927041-t4EY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7505906051091927041",
+    "shareUrn": "urn:li:share:7505906048063561728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7505906048063561728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7505906051091927041",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453379637872758785",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-consolidation-wave-2026-ma-trends-activity-7453379637872758785-ZUVP",
+    "content": "2,698 SaaS M&A deals closed in 2025, a 28% jump and the highest count ever recorded. Q1 2026 kept the pace with 620+ deals worth over $95 billion.\n\nThree forces are behind it: $3.7 trillion in PE dry powder, CIOs cutting vendor counts by 20%, and AI rewriting every acquisition thesis. But the real story is the widening gap between premium SaaS assets commanding 6-8x ARR and undifferentiated players stuck at 3-4x.\n\nWhether you are building, buying, or selling, the consolidation wave is reshaping the competitive landscape for every SaaS company.\n\nRead the full article here: https://lnkd.in/ex4dEQeD\n\n#SaaS #MergersAndAcquisitions #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 579,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ex4dEQeD"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1777024182766,
+      "date": "2026-04-24T09:49:42.766Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "SaaS Consolidation Wave: 2026 M&A Trends and Data",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/saas-consolidation-ma-wave-2026/",
+      "linkLabel": "Open article: SaaS Consolidation Wave: 2026 M&A Trends and Data by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHZVbfBUpvnqg/articleshare-shrink_1280_800/B56Z4l9ydXJ0AY-/0/1778753416401?e=1798095600&v=beta&t=OzNGrIN8HTrYS--T_j2tJpP63ootlRt6OWOA14WQGYA",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-consolidation-wave-2026-ma-trends-activity-7453379637872758785-ZUVP?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453379637872758785",
+    "shareUrn": "urn:li:share:7453379637159776256",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7453379637159776256",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7453379637872758785",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7476161489041600512",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-cloudmarketplaces-gtm-activity-7476161489041600512-X79o",
+    "content": "What if 40% of your future SaaS revenue never touches your direct sales pipeline?\nThat is the world Canalys, Omdia, and Tackle are now forecasting for 2027. Buyers with hundreds of billions in committed cloud spend want to draw it down on third-party SaaS, and AWS, Azure, and Google Cloud marketplaces are the mechanism that lets them do it.\nForrester data shows marketplace deals close 40% faster and run 80% larger than direct. Channel Partner Private Offers are running 4 to 5x larger again. CrowdStrike, Snowflake, and Databricks are already booking marketplace ARR in the billions.\nThe question for SaaS founders is not whether to list. It is how fast to rebuild the GTM engine around it.\nRead the full piece: https://lnkd.in/e3KPZyJs\n#SaaS #CloudMarketplaces #GTM",
+    "contentAttributes": [
+      {
+        "start": 716,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e3KPZyJs"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1782455799351,
+      "date": "2026-06-26T06:36:39.351Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEqvBSfIlMfTw/feedshare-image-high-res/B4EZ8CpQgBIwAY-/0/1782455798393?e=1799280000&v=beta&t=9WKsleZKztv0-UphgY6px7y6wNulvSQCPtoqtCSO32M",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-cloudmarketplaces-gtm-activity-7476161489041600512-X79o?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7476161489041600512",
+    "shareUrn": "urn:li:share:7476161488156622848",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7476161488156622848",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7476161489041600512",
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495433146092666880",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_89-of-cfos-say-rising-cloud-costs-have-hurt-activity-7495433146092666880-8m36",
+    "content": "89% of CFOs say rising cloud costs have hurt their gross margins in the past year.\n\nThat number alone explains why FinOps, once a niche cost-cutting exercise, is now a $15.8 billion market. But the real shift is not about cutting costs. It is about knowing your cost-to-serve per customer, per feature, per AI query.\n\nSaaS companies tracking unit economics monthly achieve 2.3x better cloud cost efficiency than those watching aggregate bills. Yet only 22% of mature programs actually do this.\n\nWe break down how FOCUS 1.4 is standardizing multi-cloud cost data, why 40% of teams still cannot get engineers to optimize, and what board-level FinOps reporting should include.\n\nRead the full article here: https://lnkd.in/dhsHMeNf",
+    "contentAttributes": [
+      {
+        "start": 703,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dhsHMeNf"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1787050520442,
+      "date": "2026-08-18T10:55:20.442Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHxV-oPThkgkw/feedshare-image-high-res/B4DaAUguguHgAg-/0/1787050518883?e=1799280000&v=beta&t=Rnrlhe4ZAnSEYzKYYPGtUyLLnK9ZcogbTIqYPPHIDVg",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_89-of-cfos-say-rising-cloud-costs-have-hurt-activity-7495433146092666880-8m36?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495433146092666880",
+    "shareUrn": "urn:li:share:7495433145148776448",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7495433145148776448",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7495433146092666880",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7472214173226237952",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasfounders-privateequity-activity-7472214173226237952-d54a",
+    "content": "The most expensive mistake a SaaS founder can make in 2026 is waiting for 2021 to come back.\n \nIt won't, at least not on the same timeline. Free money and frantic public-market growth bidding are gone. What is back is something more durable: a market paying premium multiples for SaaS companies that grow and earn at the same time. NRR above 120 percent and Rule of 40 above 50 are closing at 7x to 9x ARR right now. NRR below 100 percent is closing at 3x.\n \nThe 2021-vintage unicorn cohort has roughly a 12-month optimal exit window from mid-2026. That asymmetry favors disciplined sellers who are ready to move first.\n \nRead the full article here: https://lnkd.in/dJueHEuS\n \n#SaaS #SaaSFounders #PrivateEquity",
+    "contentAttributes": [
+      {
+        "start": 650,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dJueHEuS"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1781514685923,
+      "date": "2026-06-15T09:11:25.923Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGQjhxWp_M-Tg/feedshare-image-high-res/B4DZ7KjMavIsAY-/0/1781514684679?e=1799280000&v=beta&t=VThx_fCf40FC8TR908aenqwEwmHbLarIRng3Nu50iTs",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasfounders-privateequity-activity-7472214173226237952-d54a?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7472214173226237952",
+    "shareUrn": "urn:li:share:7472214172240642048",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7472214172240642048",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7472214173226237952",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7508852539031703554",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_thirty-three-percent-of-b2b-software-companies-activity-7508852539031703554-3bkZ",
+    "content": "Thirty-three percent of B2B software companies now tie account executive variable pay to Net New Recurring Revenue, against 25 percent a year earlier. That is from ICONIQ's January 2026 survey of go-to-market executives at more than 150 B2B software companies.\n\nAcross the thirteen compensation metrics ICONIQ tracks, nothing else moved by more than five points.\n\nMeanwhile expansion ARR supplies 40 percent of total new ARR at the median, per Benchmarkit and Pavilion's 2025 B2B SaaS Performance Metrics benchmarks (583 companies, fiscal 2024 data). Sellers are still paid, overwhelmingly, on the other portion.\n\nWe break down what actually changed on the plan, why the definitions of bookings, TCV, gross new recurring revenue and net new recurring revenue do all the work, and the three places a retention-weighted plan falls apart.\n\nRead the full article here: https://lnkd.in/dHsUF4EP",
+    "contentAttributes": [
+      {
+        "start": 865,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dHsUF4EP"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1790249953039,
+      "date": "2026-09-24T11:39:13.039Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFBX6zuKN48ig/feedshare-image-high-res/B4DaDTNmMjJMAY-/0/1790249952257?e=1799280000&v=beta&t=htF604CLGSrHOgCk-77fNUI822zU_5XBzrGtczWX1Ak",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_thirty-three-percent-of-b2b-software-companies-activity-7508852539031703554-3bkZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7508852539031703554",
+    "shareUrn": "urn:li:share:7508852537886932993",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7508852537886932993",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7508852539031703554",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500138167451279361",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_atlassian-sells-999-uptime-on-premium-and-activity-7500138167451279361-J8h3",
+    "content": "Atlassian sells 99.9% uptime on Premium and 99.95% on Enterprise. Its Standard plan gets no uptime SLA at all.\n\nSlack's published SLA promises \"commercially reasonable efforts\" and no percentage whatsoever.\n\nReliability stopped being an engineering line item and became a packaging decision. Uptime Institute's 2026 analysis found 57% of major outages now cost more than $100,000, and for the second year running one in five topped $1 million.\n\nService credits are not the exposure. A customer whose outage cost $400,000 recovers half of one month of one subscription. The renewal conversation afterward is the real bill.\n\nInside: what the late 2025 hyperscaler failures changed in procurement, what another nine actually costs to engineer, and why multi-region resilience collides with expanding SaaS margins.\n\nRead the full article here: https://lnkd.in/dArqdNjC",
+    "contentAttributes": [
+      {
+        "start": 840,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dArqdNjC"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1788172284949,
+      "date": "2026-08-31T10:31:24.949Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFDBfHp-S98kg/feedshare-image-high-res/B4DaBXX699K0AU-/0/1788172284113?e=1799280000&v=beta&t=k72LzN2ti4erVA32bRghJDhWUKay4Xs4CRyr2LosJEk",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_atlassian-sells-999-uptime-on-premium-and-activity-7500138167451279361-J8h3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500138167451279361",
+    "shareUrn": "urn:li:share:7500138166171897856",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7500138166171897856",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7500138167451279361",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453017353879097344",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_plg-in-2026-product-led-growth-evolves-into-activity-7453017353879097344-ijCD",
+    "content": "58% of B2B SaaS companies now run a product-led growth motion. But PLG in 2026 is not the \"let the product sell itself\" playbook from a decade ago.\n\nCursor hit $2B ARR by February 2026 without hiring enterprise sales until past $200M. Then corporate buyers grew to 60% of revenue. Datadog crossed $3.4B with a land-and-expand model that starts free and scales into seven-figure contracts.\n\nThe pattern is clear: the best PLG companies are building full-stack GTM engines where the product opens the door and sales-assisted motions capture expansion. Companies using PQL frameworks see 3x higher conversion rates, yet 75% of PLG companies still have not adopted them.\n\nRead the full article here: https://lnkd.in/eThByQ8w\n\n#SaaS #ProductLedGrowth #PLG",
+    "contentAttributes": [
+      {
+        "start": 696,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eThByQ8w"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776937807531,
+      "date": "2026-04-23T09:50:07.531Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "PLG in 2026: Product-Led Growth Evolves Into Full-Stack GTM",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/product-led-growth-next-chapter-saas-2026/",
+      "linkLabel": "Open article: PLG in 2026: Product-Led Growth Evolves Into Full-Stack GTM by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQFbj1cXfySo9g/articleshare-shrink_1280_800/B4DZ5Jq6X.GQAY-/0/1779352447355?e=1798095600&v=beta&t=5Ux1qDSAcI4pWHhGh1Fzly5ehRjid11SAllJX9QRQLM",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_plg-in-2026-product-led-growth-evolves-into-activity-7453017353879097344-ijCD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453017353879097344",
+    "shareUrn": "urn:li:share:7453017353195302912",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7453017353195302912",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7453017353879097344",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452636935489007616",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-capital-efficiency-metrics-2026-benchmarks-activity-7452636935489007616-0GBD",
+    "content": "$2.00. That is what the median SaaS company now spends to acquire a single dollar of new ARR, up 14% since 2023.\n\nYet top-quartile companies are recovering those costs in under 12 months while running burn multiples below 1.0x. The gap between efficient operators and everyone else has never been wider.\n\nWe broke down six metrics that separate winners from the rest in 2026: CAC payback, burn multiple, Rule of 40, ARR per employee, LTV:CAC, and expansion revenue contribution. The benchmarks might surprise you.\n\nRead the full article here: https://lnkd.in/eGG2j4rc\n\n#SaaS #SaaSMetrics #B2BSaaS",
+    "contentAttributes": [
+      {
+        "start": 543,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eGG2j4rc"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776847108719,
+      "date": "2026-04-22T08:38:28.719Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "SaaS Capital Efficiency Metrics: 2026 Benchmarks Guide",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/saas-capital-efficiency-metrics/",
+      "linkLabel": "Open article: SaaS Capital Efficiency Metrics: 2026 Benchmarks Guide by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHadkrqkq9FjA/articleshare-shrink_1280_800/B4EZ20VrX6KYAQ-/0/1776847075550?e=1798095600&v=beta&t=pbIhG6lZ_YizqyLwGxJk7EvV86ieFGYGJNw2L-Y9K4A",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-capital-efficiency-metrics-2026-benchmarks-activity-7452636935489007616-0GBD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452636935489007616",
+    "shareUrn": "urn:li:share:7452636934687911936",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452636934687911936",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452636935489007616",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7462849067031621632",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasgrowth-activity-7462849067031621632-GL9x",
+    "content": "11 months in 2021. 18 months in 2026.\n\nThat is what happened to median B2B SaaS CAC payback while everyone was watching ARR growth.\n\nTop-quartile operators have held payback under 12 months. The companies pricing at premium multiples right now are pairing that with NRR above 120%. Everyone else is being told to fix it before the next round.\n\nThe 2026 SaaS scorecard is not about growth. It is about how fast a sales-and-marketing dollar comes back as gross-margin revenue.\n\nWe broke down the new benchmarks, the five levers operators are actually using to compress payback, and the two caveats most boards are missing.\n\nRead the full article here: https://lnkd.in/dYrukhnt\n\n#SaaS #SaaSMetrics #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 650,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dYrukhnt"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1779281870611,
+      "date": "2026-05-20T12:57:50.611Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHb9q-gC0GwRQ/feedshare-image-high-res/B4DZ5Fdrb4GQAU-/0/1779281869170?e=1799280000&v=beta&t=SmEXVJcpHrbx-z53o8w05xTkdbeOMb1a3tRABfkjtww",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasgrowth-activity-7462849067031621632-GL9x?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7462849067031621632",
+    "shareUrn": "urn:li:share:7462849065807114241",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462849065807114241",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7462849067031621632",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452297239361884160",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_why-vertical-saas-is-outperforming-horizontal-activity-7452297239361884160-L78L",
+    "content": "ServiceTitan IPO'd at $9 billion. Toast crossed $1.9 billion ARR. Veeva pulled in $2.45 billion in revenue. All three serve a single industry.\n\nVertical SaaS is now growing at nearly 2x the rate of horizontal platforms, and the gap is widening. The secret? It is not just subscriptions anymore. Embedded payments, lending, and AI trained on industry-specific data are turning vertical platforms into compounding revenue machines.\n\nThe next wave of billion-dollar SaaS companies will not look like another CRM or project management tool. They will own an entire industry's workflow.\n\nRead the full article here: https://lnkd.in/eYnBj8Pr\n\n#SaaS #VerticalSaaS #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 611,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eYnBj8Pr"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776766118851,
+      "date": "2026-04-21T10:08:38.851Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Why Vertical SaaS Is Outperforming Horizontal Platforms",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/vertical-saas-outperforming-horizontal-2026/",
+      "linkLabel": "Open article: Why Vertical SaaS Is Outperforming Horizontal Platforms by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHLfv-6lEXnyA/articleshare-shrink_1280_800/B4EZ2vgpuKGYAQ-/0/1776766067767?e=1798095600&v=beta&t=jCe9Kp0j0thKRHExC-5LNAakyU4tPu0IXFHRRUCAUvI",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_why-vertical-saas-is-outperforming-horizontal-activity-7452297239361884160-L78L?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452297239361884160",
+    "shareUrn": "urn:li:share:7452297238699077633",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452297238699077633",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452297239361884160",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7477368632247955456",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasinvesting-activity-7477368632247955456-wbfT",
+    "content": "3.4x. That is the public SaaS median revenue multiple in 2026.\n24x is what the AI cohort of the Bessemer Cloud 100 is trading at. Same product category. Same buyer pool. The label is doing the work.\nEighty-three percent of strategic and PE buyers say they are paying premium multiples for AI-native targets. The problem: every SaaS deck now claims \"AI-powered,\" and most do not survive a real diligence pass.\nThe SaaS Mag editorial breaks down the five-layer framework buyers are running in 2026. Architecture signals. Gross margin profile. Product behavior. Pricing model. Growth velocity. Plus the specific numbers from Harvey, Sierra, Cursor, Glean, Decagon, and the public comp set.\nRead the full article here: https://lnkd.in/dPNtJXxj\n#SaaS #SaaSMetrics #SaaSInvesting",
+    "contentAttributes": [
+      {
+        "start": 715,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dPNtJXxj"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1782743604719,
+      "date": "2026-06-29T14:33:24.719Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGdMner2LAP4A/feedshare-image-high-res/B4DZ8TzJfBJ4AU-/0/1782743604000?e=1799280000&v=beta&t=vSBSerR_Bem14QILVqCRylKwXIFUwWu1Ho2EoMjfLHA",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasinvesting-activity-7477368632247955456-wbfT?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7477368632247955456",
+    "shareUrn": "urn:li:share:7477368631182409728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7477368631182409728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7477368632247955456",
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500880378862309379",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_84-of-developers-say-ai-made-them-faster-activity-7500880378862309379-Lj9t",
+    "content": "84% of developers say AI made them faster this year. Only 20% of their companies can prove it.\n\nThat gap sits on top of the largest line in the SaaS model. Research and development runs at 22% of ARR for the median private SaaS company, ahead of selling costs at 15%, and it is the one line no board has a standard report for.\n\nThe evidence on self-reported speed is worse than most operators assume. METR's randomized trial found experienced developers took 19% longer to finish real issues with AI tools while believing they had gone 20% faster.\n\nWe break down the metric set boards are actually adopting, why internal platform quality matters more than tool procurement, and the one number that should never reach a performance review.\n\nRead the full article here: https://lnkd.in/dYepXygc",
+    "contentAttributes": [
+      {
+        "start": 768,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dYepXygc"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1788349241939,
+      "date": "2026-09-02T11:40:41.939Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGX8tkpWYT0Lg/feedshare-image-high-res/B4DaBh69XdJwAU-/0/1788349241193?e=1799280000&v=beta&t=JT7ZahKaYsSAUjxJsTh5brL0TP-RVzDfoxqZz7Cv6y0",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_84-of-developers-say-ai-made-them-faster-activity-7500880378862309379-Lj9t?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500880378862309379",
+    "shareUrn": "urn:li:share:7500880377927024640",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7500880377927024640",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7500880378862309379",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7511734193656258561",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_buying-for-keeps-how-tim-schumachers-saasgroup-activity-7511734193656258561-zk1r",
+    "content": "Buying for Keeps: How Tim Schumacher's saas.group Is Repricing Bootstrapped SaaS in the AI Era\" is long for the archive grid. A shorter alternative: saas.group's Tim Schumacher on Why Boring B2B Software Is Underpriced.\n\nRead full Article here:https://lnkd.in/deq2AFfk",
+    "contentAttributes": [
+      {
+        "start": 39,
+        "length": 10,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://saas.group"
+      },
+      {
+        "start": 149,
+        "length": 10,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://saas.group"
+      },
+      {
+        "start": 244,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/deq2AFfk"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1790936993040,
+      "date": "2026-10-02T10:29:53.040Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFA-7TFy8eUAw/feedshare-shrink_1280/B4DaD8KcYRLEAM-/0/1790936991496?e=1799280000&v=beta&t=WLAuUpblpNeWLZt-Bp-RJmHsPG99ckITQax5afSuwgg",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_buying-for-keeps-how-tim-schumachers-saasgroup-activity-7511734193656258561-zk1r?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7511734193656258561",
+    "shareUrn": "urn:li:share:7511734192536428544",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7511734192536428544",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7511734193656258561",
+      "likes": 20,
+      "comments": 4,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 18
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7518323226461040640",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_forty-three-percent-of-data-and-analytics-activity-7518323226461040640-FVxW",
+    "content": "Forty-three percent of data and analytics leaders at large enterprises name data readiness as their biggest challenge in aligning AI initiatives with business objectives. Not the model. That is the 2026 State of Data Integrity and AI Readiness report, an online survey of 505 data and analytics leaders conducted in the second half of 2025 by Drexel University’s LeBow College of Business with Precisely, at organisations with at least 1,000 employees or at least $250 million in US revenue.\nOnly 9% of organisations name IAM teams as the primary owner of AI agent identity and access. That is the Cloud Security Alliance’s Identity and Access Gaps in the Age of Autonomous AI, an online survey CSA ran in January 2026 with 228 responses from IT and security professionals, commissioned and financed by the identity vendor Aembit, which co-developed the questionnaire with CSA research analysts.\nAnd in Stack Overflow’s Annual Developer Survey 2026, over 30,000 responses from technologists across 169 countries with no fielding window stated in the 6 October 2026 release, AI features rank last of the four reasons named for endorsing a technology, at 2%.\nThe constraint on AI feature adoption is not the model. It is the queue between a feature existing and being allowed to run, and that queue sits inside your customer’s org chart.\nRead the full article here: https://lnkd.in/dRx5iq7x",
+    "contentAttributes": [
+      {
+        "start": 1364,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dRx5iq7x"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1792507940879,
+      "date": "2026-10-20T14:52:20.879Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHzch2q6Wsajw/feedshare-image-high-res/B4DaFZzIp2LAAU-/0/1792507939722?e=1799280000&v=beta&t=Mvs9E7kja2aG6NBoaNP9kTm1cb5h3BSfUoj8QURmrpw",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_forty-three-percent-of-data-and-analytics-activity-7518323226461040640-FVxW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7518323226461040640",
+    "shareUrn": "urn:li:share:7518323224578031616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7518323224578031616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7518323226461040640",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7483783675176865793",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ai-activity-7483783675176865793-ELzz",
+    "content": "Anthropic hit a $30B revenue run rate with roughly 5,000 people. Salesforce needed 79,000 to reach the same mark.\nThat gap is the story of 2026. For a decade the SaaS efficiency debate lived in margins and the Rule of 40. Revenue per employee is now the benchmark that actually separates the winners from the pack. The median private SaaS company runs about $130K per employee, the public median sits near $395K, and AI-native leaders like Lovable and Cursor are clearing several million per head.\nOur new editorial breaks down the benchmarks and how founders should redesign the org chart around capacity instead of headcount.\n\nRead the full article here: https://lnkd.in/dQpJYNvv\n\n#SaaS #SaaSMetrics #AI",
+    "contentAttributes": [
+      {
+        "start": 657,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dQpJYNvv"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1784273070139,
+      "date": "2026-07-17T07:24:30.139Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFEzsEyRyZtfA/feedshare-image-high-res/B4DZ9u9mMJK8AY-/0/1784273069477?e=1799280000&v=beta&t=UWIQ6RUBHhNyOzmQoz7m5lwV_q31VUL19hBvlvicCCE",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ai-activity-7483783675176865793-ELzz?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7483783675176865793",
+    "shareUrn": "urn:li:share:7483783674153484288",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7483783674153484288",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7483783675176865793",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7473296967138164737",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-ecommerce-privateequity-activity-7473296967138164737-LAcl",
+    "content": "Everyone is talking about agentic commerce. The smart money is buying something else.\nWhile AI shopping agents grab the headlines, strategics and PE sponsors are quietly rolling up the post-purchase layer: Klaviyo, Gorgias, Recharge, Loop, Yotpo, Postscript. Funding tripled vs 2020. M&A volume on record pace. These businesses have storefront-agnostic moats, 124% NRR, and 82% gross margins, exactly the profile premium buyers chase in a tight exit window.\nThe platform shift is not at checkout. It is everything that happens after.\nFull breakdown: https://lnkd.in/gguKtwd7\n#SaaS #Ecommerce #PrivateEquity",
+    "contentAttributes": [
+      {
+        "start": 550,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gguKtwd7"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1781772844109,
+      "date": "2026-06-18T08:54:04.109Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQExluforv6eSg/feedshare-image-high-res/B56Z7Z7_QhKsAU-/0/1781772842734?e=1799280000&v=beta&t=sr1Ma_P5J8RdrL9az6BvJa_lC0Kx2SRvzcxU5_6AsQQ",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-ecommerce-privateequity-activity-7473296967138164737-LAcl?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7473296967138164737",
+    "shareUrn": "urn:li:share:7473296964579655681",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7473296964579655681",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7473296967138164737",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7467857113428615168",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-startups-activity-7467857113428615168-wPTQ",
+    "content": "Rippling crossed $1B in ARR with ten product lines each above $1M, and new launches now hit that bar in five to six months.\nThe data behind it is starting to feel inevitable. Multi-product SaaS companies are growing 21% faster than single-product peers in 2026. Samsara has 96% of its >$100K customers using two or more products. HubSpot went from 83% to 110% net dollar retention by stacking Hubs on a shared data layer.\nThe compound startup thesis Parker Conrad has been preaching since 2019 is no longer contrarian. It's the operating model of every SaaS company growing above the median this year.\nThe hard question for single-product founders sitting at $10M to $30M ARR: what's your second product, and why isn't it shipping yet?\nRead the full breakdown, including when to launch a second product and the three failure modes operators get wrong: https://lnkd.in/dKsjtHTk\n#SaaS #SaaSGrowth #Startups",
+    "contentAttributes": [
+      {
+        "start": 852,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dKsjtHTk"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1780475881917,
+      "date": "2026-06-03T08:38:01.917Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFV4T66Y4Fo0g/feedshare-image-high-res/B4DZ6MoeFrJUAU-/0/1780475880383?e=1799280000&v=beta&t=6b4LD9NtqeIO9jPmjvLLxLRMOvSEpiLXo6bK1WGmrz4",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-startups-activity-7467857113428615168-wPTQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7467857113428615168",
+    "shareUrn": "urn:li:share:7467857112447184896",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7467857112447184896",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7467857113428615168",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7467117536690561024",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saaspricing-ai-activity-7467117536690561024-4ZIy",
+    "content": "Most SaaS founders are still treating pricing like a furniture decision. Set it once, leave it alone for two years.\n \nIn the age of AI, that's a quiet way to lose.\n \nWe sat down with Rob Litterst, cofounder of PricingSaaS, on the pricing experiments quietly driving upgrades in 2026, why hybrid is winning, and the new SaaS value ladder built on agents, skills, and execution.\n \nRead the full interview here: https://lnkd.in/dZ9DGt2z\n \n#SaaS #SaaSPricing #AI",
+    "contentAttributes": [
+      {
+        "start": 409,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dZ9DGt2z"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1780299553082,
+      "date": "2026-06-01T07:39:13.082Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHG60nFr8DADQ/feedshare-image-high-res/B4DZ6CH1LKKEAU-/0/1780299552194?e=1799280000&v=beta&t=9GJO5XZxNPHnB8lbvaYrD5rogWmika7FTCaKqd40ni0",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saaspricing-ai-activity-7467117536690561024-4ZIy?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7467117536690561024",
+    "shareUrn": "urn:li:share:7467117535746928640",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7467117535746928640",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7467117536690561024",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7475557760466788353",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-verticalai-techbusiness-activity-7475557760466788353-BTyn",
+    "content": "The fastest path to $100 million ARR in software history was not built by OpenAI, Anthropic, or any horizontal AI platform.\nIt was built by Legora, a legal AI company that hit the milestone in 18 months by training on partner-firm contract archives nobody else can access.\nThe pattern is showing up across categories. Sierra, Harvey, Abridge, EvenUp, Avoca. Vertical agents are pulling away because they own the one thing foundation models cannot acquire: permissioned data inside a specific workflow.\nFor SaaS founders, the question is no longer whether vertical AI will reshape the stack. The question is which vertical the next compounding business will be built in.\nRead the full article here: https://lnkd.in/g8xJ2ByB\n\n#SaaS #VerticalAI #TechBusiness #SaaSMag",
+    "contentAttributes": [
+      {
+        "start": 698,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g8xJ2ByB"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1782311859242,
+      "date": "2026-06-24T14:37:39.242Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG33vqVdRoA0g/feedshare-image-high-res/B56Z76EKizIUAY-/0/1782311857120?e=1799280000&v=beta&t=WYMH1oHebBKtgkFrILibOnXFvLlE3y3sKuxPtFnEWxo",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-verticalai-techbusiness-activity-7475557760466788353-BTyn?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7475557760466788353",
+    "shareUrn": "urn:li:share:7475557757375614976",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7475557757375614976",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7475557760466788353",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7471085928711761922",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-pricing-activity-7471085928711761922-I1gE",
+    "content": "The \"subscription is dead\" takes are wrong.\nSo are the \"consumption is a fad\" takes.\nLook at the actual 2026 NRR leaders and you find the same shape: a stable subscription floor that finance can plan around, plus a consumption layer that captures the upside when the product does more work.\nThat is the consumption gap, and closing it is the most important pricing decision your SaaS will make this year.\nFull breakdown with the operator playbook: https://lnkd.in/d8eCUwiB\n#SaaS #SaaSGrowth #Pricing",
+    "contentAttributes": [
+      {
+        "start": 448,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d8eCUwiB"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1781245691469,
+      "date": "2026-06-12T06:28:11.469Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQH4Wqw3yWIeLg/feedshare-image-high-res/B4DZ66hD.QH0AU-/0/1781245690467?e=1799280000&v=beta&t=80M5BR7YgcMrjKQvF82xEDZLp6ycPuyIuyQg12pTKHs",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-pricing-activity-7471085928711761922-I1gE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7471085928711761922",
+    "shareUrn": "urn:li:share:7471085927667429376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7471085927667429376",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7471085928711761922",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451954589416841216",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_growth-is-the-means-profitability-is-the-activity-7451954589416841216-GRra",
+    "content": "\"Growth is the means; profitability is the end.\"\n\nThat line comes from Adam Brodie, Co-Founder of Finerva (RouseFinerva), who spent a decade as a CFO and M&A advisor before building a firm that helps SaaS founders get their financials right.\n\nIn this interview, he breaks down what actually drives a premium SaaS valuation in 2026, why founders obsess over headline numbers at the expense of terms that matter more, and how AI is squeezing product-market fit from both sides.\n\nRead the full interview here: https://lnkd.in/epmZTiRJ",
+    "contentAttributes": [
+      {
+        "start": 71,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAWb2W8BYM_eL6pOrBKuYUuoPazZB_KGUDA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAWb2W8BYM_eL6pOrBKuYUuoPazZB_KGUDA",
+          "firstName": "Adam",
+          "lastName": "Brodie",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAWb2W8BYM_eL6pOrBKuYUuoPazZB_KGUDA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 98,
+        "length": 22,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/16239618/",
+        "textLink": null,
+        "company": {
+          "id": "16239618",
+          "name": "Finerva (RouseFinerva)",
+          "linkedinUrl": "https://www.linkedin.com/company/16239618/"
+        }
+      },
+      {
+        "start": 507,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/epmZTiRJ"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776684424738,
+      "date": "2026-04-20T11:27:04.738Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHyVxy_n0ZW3w/feedshare-shrink_1280/B56Z2qpNaVHAAM-/0/1776684423042?e=1799280000&v=beta&t=AwLtA0bgPulJ1ZPoZMOPrIY944-28baAI-kFAQM8sOU",
+        "width": 1000,
+        "height": 500
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_growth-is-the-means-profitability-is-the-activity-7451954589416841216-GRra?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451954589416841216",
+    "shareUrn": "urn:li:share:7451954588078800896",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7451954588078800896",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451954589416841216",
+      "likes": 17,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7464620828106706944",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-verticalsaas-saasgrowth-activity-7464620828106706944-Zft5",
+    "content": "46% of all SaaS M&A in Q2 2025 was vertical SaaS. That's not a coincidence.\nVertical SaaS companies are reporting 96% gross retention in fintech-led segments vs. 78–85% for horizontal SMB platforms. ServiceTitan went public at $9.6B with 10 consecutive quarters above 95% gross retention. Veeva crossed $2.75B in revenue serving just one industry.\nThe structural reason: vertical software becomes operational infrastructure, not just a subscription. When a platform owns scheduling, invoicing, dispatch, and payments for a trades business, the switching cost isn't a contract clause it's months of retraining and migration risk.\nAdd embedded fintech (which can double addressable revenue per customer) and proprietary data moats that compound with AI, and the case for going niche in 2026 is stronger than ever.\nRead the full article here: https://lnkd.in/d9nVUYPy\n#SaaS #VerticalSaaS #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 840,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d9nVUYPy"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1779704291369,
+      "date": "2026-05-25T10:18:11.369Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHI7ENgQKsBtw/feedshare-image-high-res/B4DZ5epFm.KEAc-/0/1779704290387?e=1799280000&v=beta&t=CO5FD0q6LlEWrJzhDrM8kctKt8Xk8ZvcEdfVSTh0cW8",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-verticalsaas-saasgrowth-activity-7464620828106706944-Zft5?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7464620828106706944",
+    "shareUrn": "urn:li:share:7464620825913171968",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7464620825913171968",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7464620828106706944",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455261483678093312",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-aistartups-b2bsaas-activity-7455261483678093312-oo80",
+    "content": "Lovable hit $100M ARR in eight months. Cursor blew past $2 billion in annualized revenue. Harvey closed at an $11B valuation.\nThese are not traditional SaaS companies with AI features bolted on. They are AI-native: the model IS the product. Remove the AI and the product ceases to exist.\nThe growth numbers are staggering. But the economics tell a more complicated story: 25% gross margins at early stage, 40% median gross retention, and inference costs that scale with every user.\nBessemer calls the fastest ones \"Supernovas,\" hitting $40M ARR in year one. The catch? Only 52% average gross margins expected across AI products in 2026, versus 75-80% for traditional SaaS.\nThe founders who win this era will treat margin engineering with the same intensity as product engineering.\nWe break down the speed records, the margin math, and what it means for founders and investors.\nRead the full article here: https://lnkd.in/di-8fumF\n\n#SaaS #AIStartups #B2BSaaS",
+    "contentAttributes": [
+      {
+        "start": 905,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/di-8fumF"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1777472849769,
+      "date": "2026-04-29T14:27:29.769Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGYyWag6QMyig/feedshare-image-high-res/B4DZ3Zoz.9JIAU-/0/1777472848623?e=1799280000&v=beta&t=IlXy9fOnoKiPPX0b4eAv5mXS7WDcPfMjO3KItzTrwtY",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-aistartups-b2bsaas-activity-7455261483678093312-oo80?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455261483678093312",
+    "shareUrn": "urn:li:share:7455261482633555969",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455261482633555969",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455261483678093312",
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452333949395124225",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasvaluation-mergersandacquisitions-activity-7452333949395124225-vUq7",
+    "content": "What separates a SaaS company that exits at 5x ARR from one that commands 9x? According to John Mecke, who has been on the buy side of 16+ acquisitions totaling over $300M, it comes down to the quality of your recurring revenue, not just the quantity.\n\nIn our latest expert interview, John Mecke breaks down the metrics that actually move the needle on valuation, the founder mistakes that silently destroy enterprise value, and why AI-readiness has become a real due diligence item in 2026.\n\nRead the full interview here: https://lnkd.in/dxAQz6XP\n\n#SaaS #SaaSValuation #MergersAndAcquisitions",
+    "contentAttributes": [
+      {
+        "start": 285,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAACJa4BQmH2smOG_SXVFy15ifeoYTzdgx8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAACJa4BQmH2smOG_SXVFy15ifeoYTzdgx8",
+          "firstName": "John",
+          "lastName": "Mecke",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAACJa4BQmH2smOG_SXVFy15ifeoYTzdgx8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 523,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dxAQz6XP"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776774871205,
+      "date": "2026-04-21T12:34:31.205Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHKvSi-KT5rbQ/feedshare-shrink_1280/B4DZ2wCPQ9I0AM-/0/1776774870322?e=1799280000&v=beta&t=AqjGQHwal7dJsndIpqEyJ-jJr4yd6l57tdCLNMzAUME",
+        "width": 1000,
+        "height": 500
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasvaluation-mergersandacquisitions-activity-7452333949395124225-vUq7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452333949395124225",
+    "shareUrn": "urn:li:share:7452333947889270785",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452333947889270785",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452333949395124225",
+      "likes": 8,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452655954908794880",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_embedded-finance-in-saas-payments-lending-activity-7452655954908794880-vIbc",
+    "content": "Toast's payments revenue hit $4.1 billion in 2024, nearly six times its subscription fees. Shopify Capital originated $4.2 billion in merchant loans in 2025 alone. These aren't fintech companies. They're SaaS platforms that made financial services a core product layer.\n\nBCG and Adyen peg the total embedded finance opportunity at $185 billion, with less than 20% captured so far. For SaaS founders, the question isn't whether to embed payments, lending, or banking. It's how deep to go and how fast to move.\n\nRead the full article here: https://lnkd.in/enMP-eAS\n\n#SaaS #EmbeddedFinance #Fintech",
+    "contentAttributes": [
+      {
+        "start": 538,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/enMP-eAS"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776851643302,
+      "date": "2026-04-22T09:54:03.302Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Embedded Finance in SaaS: Payments, Lending & Banking",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/embedded-finance-saas-payments-lending-banking/",
+      "linkLabel": "Open article: Embedded Finance in SaaS: Payments, Lending & Banking by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHc5O8IwdYYUA/articleshare-shrink_1280_800/B4EZ20m6HfGkAU-/0/1776851592027?e=1798095600&v=beta&t=R7KDyuc0zyGf2upDJkC7nZivgikhnQNuJGguvt-Wzik",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_embedded-finance-in-saas-payments-lending-activity-7452655954908794880-vIbc?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452655954908794880",
+    "shareUrn": "urn:li:share:7452655953595977728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452655953595977728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452655954908794880",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495078840587788288",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_port-just-raised-100m-at-an-800m-valuation-activity-7495078840587788288-BLYC",
+    "content": "Port just raised $100M at an $800M valuation to build internal developer portals. \nThree years ago, this category barely existed. \nToday, platform engineering is a $10.4 billion market growing at nearly 25% annually.\n\nHere is the surprising part: 80% of large engineering organizations now have dedicated platform teams, up from 45% in 2022. The companies that invested early report 40-60% faster developer onboarding and measurably lower cognitive load on product engineers.\n\nWe broke down who is winning (Backstage vs. Port vs. Cortex), the unit economics VCs love about this category, and why AI is accelerating adoption even faster.\n\nRead the full article here: https://lnkd.in/dpCvPgKa",
+    "contentAttributes": [
+      {
+        "start": 666,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dpCvPgKa"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1786966047427,
+      "date": "2026-08-17T11:27:27.427Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGRvtrjin3ZQQ/feedshare-image-high-res/B4DaAPefMRJsAU-/0/1786966045728?e=1799280000&v=beta&t=_d8HCvbuK8Ep_UZnccIA1Qt7DAX9lDdYYT7tLVbtljE",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_port-just-raised-100m-at-an-800m-valuation-activity-7495078840587788288-BLYC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495078840587788288",
+    "shareUrn": "urn:li:share:7495078839384023040",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7495078839384023040",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7495078840587788288",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7465688298787782656",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-customersuccess-activity-7465688298787782656-y0od",
+    "content": "14-day activation: 82% retention at month 12. 30+ day activation: 42% retention.\n\nTwo-thirds of annual SaaS churn now happens in the first 90 days. The retention battle has moved upstream from the renewal call to the first session.\n\nThe 2026 time-to-value benchmarks, the activation playbook the best operators are running, and what Slack, Notion, Figma and Superhuman did differently.\n\nFull article: https://lnkd.in/dd8jQsdV\n\n#SaaS #SaaSGrowth #CustomerSuccess",
+    "contentAttributes": [
+      {
+        "start": 401,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dd8jQsdV"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1779958796212,
+      "date": "2026-05-28T08:59:56.212Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQE23e3p78JwWQ/feedshare-image-high-res/B4DZ5tz8jjKUAU-/0/1779958795251?e=1799280000&v=beta&t=qB2Vm2F8VhFxsWH_gtWt7kifxfqyUN4kd0vC3LFRjkw",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasgrowth-customersuccess-activity-7465688298787782656-y0od?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7465688298787782656",
+    "shareUrn": "urn:li:share:7465688297701269504",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7465688297701269504",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7465688298787782656",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460218483017072641",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-ecosystemledgrowth-b2bsaas-activity-7460218483017072641-CBFR",
+    "content": "SaaS companies running ecosystem-led growth strategies close deals 3.6x more often than cold outreach, with deal cycles 28 days shorter. The data is striking: customers using four or more partner integrations are 58% less likely to churn. As CAC climbs and outbound response rates drop below 2%, your partner network is becoming your most capital-efficient growth channel.\nRead the full article here: https://lnkd.in/d3hNUiTZ\n\n#SaaS #EcosystemLedGrowth #B2BSaaS",
+    "contentAttributes": [
+      {
+        "start": 401,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d3hNUiTZ"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1778654690508,
+      "date": "2026-05-13T06:44:50.508Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGPUfzsvnZ8kw/feedshare-image-high-res/B4DZ4gFLMCIIAU-/0/1778654688684?e=1799280000&v=beta&t=-jxzSxPX3AYwxe5xuQ2ZUcsvadUYMeIK7kinijkaQls",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-ecosystemledgrowth-b2bsaas-activity-7460218483017072641-CBFR?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460218483017072641",
+    "shareUrn": "urn:li:share:7460218481100091392",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7460218481100091392",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460218483017072641",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7502740260372750336",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_klaviyo-lifted-its-non-us-revenue-share-from-activity-7502740260372750336-1Ilc",
+    "content": "Klaviyo lifted its non-US revenue share from 36.5% to 39.9% in two years. Its own 10-K says it still bills every customer in US dollars.\n\nDatadog went the other way. Sales presence in eight named cities outside North America, 44% of employees abroad, and its share of revenue from customers outside the United States slipped from 33.7% to 32.3% over the same window.\n\nBoth companies grew. Only one moved its geographic mix in the direction it wanted.\n\nWe read the latest filings from Atlassian, Datadog, Klaviyo and monday.com and traced what each did, in what order. The sequence that works is not the one most expansion plans assume.\n\nRead the full article here: https://lnkd.in/dcRkc4JX",
+    "contentAttributes": [
+      {
+        "start": 516,
+        "length": 10,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://monday.com"
+      },
+      {
+        "start": 665,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dcRkc4JX"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1788792672246,
+      "date": "2026-09-07T14:51:12.246Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQH3mWXI2aQOTQ/feedshare-image-high-res/B4DaB8WgxQKwAY-/0/1788792671569?e=1799280000&v=beta&t=qwXgGeXskGJP1bNA1aiF2-9jtewdIcVdQHfjFBk4MWQ",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_klaviyo-lifted-its-non-us-revenue-share-from-activity-7502740260372750336-1Ilc?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7502740260372750336",
+    "shareUrn": "urn:li:share:7502740259173072897",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7502740259173072897",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7502740260372750336",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7474829258130046976",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-cybersecurity-saassecurity-activity-7474829258130046976-pbVq",
+    "content": "One in five organizations breached last year was compromised through shadow AI. The average extra cost? $670K per incident, per IBM.\nThe real story isn't a new exploit. It's the slow accumulation of unsanctioned AI tools, OAuth grants, and embedded copilots that nobody owns and nobody can see. Even well-resourced security teams are losing the inventory battle in 2026.\nWe broke down the numbers, the Snowflake lessons, and what operators are actually doing about it.\nRead the full article here: https://lnkd.in/dScGcAj6\n#SaaS #Cybersecurity #SaaSSecurity #SaaSMag",
+    "contentAttributes": [
+      {
+        "start": 497,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dScGcAj6"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1782138170750,
+      "date": "2026-06-22T14:22:50.750Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGQ-xSAwU_Drg/feedshare-image-high-res/B4DZ7vtmecI4AU-/0/1782138170028?e=1799280000&v=beta&t=zPnT8GclaPssmoWxy3-qpd-v0mSueLFovfplqGdPlgM",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-cybersecurity-saassecurity-activity-7474829258130046976-pbVq?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7474829258130046976",
+    "shareUrn": "urn:li:share:7474829257190346754",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7474829257190346754",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7474829258130046976",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7497963694048550912",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_557-million-that-is-what-the-average-organization-activity-7497963694048550912-BtFN",
+    "content": "$55.7 million. That is what the average organization now spends on SaaS every year, up 8% in twelve months, even though the number of apps in the average stack barely moved.\n\nThe gap between those two numbers just became a software category. Zylo, BetterCloud, Vendr, and Tropic exist to close it, and in June a $44 billion valuation for Ramp and a Vertice-Vendr merger built on 250,000 negotiated contracts both point the same direction.\n\n79% of IT leaders got hit with a renewal price increase this year. 61% had to cut a project because of unplanned SaaS costs. The companies solving that are becoming one of the more interesting corners of enterprise software.\n\nI broke down the numbers, the platforms, and what it means for SaaS vendors trying to sell into a much sharper buyer.\n\nRead the full article here: https://lnkd.in/di-EqJG8",
+    "contentAttributes": [
+      {
+        "start": 813,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/di-EqJG8"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1787653850090,
+      "date": "2026-08-25T10:30:50.090Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQH9eZuZ_yvmew/feedshare-shrink_1280/B4DaA4eP3EJoAM-/0/1787653848830?e=1799280000&v=beta&t=eQJsGS_s7GsZtihgNEN2DublLRmN1WK0G7KbZmJY3Mo",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_557-million-that-is-what-the-average-organization-activity-7497963694048550912-BtFN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7497963694048550912",
+    "shareUrn": "urn:li:share:7497963693075349505",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7497963693075349505",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7497963694048550912",
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451948400700424192",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_hybrid-pricing-in-saas-2026-seats-usage-activity-7451948400700424192-iYxn",
+    "content": "Among the top 500 SaaS companies, there were 1,800+ pricing changes in 2025 alone. That is 3.6 per company. The per-seat model is not dying, but it is no longer enough.\n\nHybrid pricing, blending subscriptions with usage or credit layers, is now driving 38% higher net revenue retention than pure subscription models. Companies like Datadog, Snowflake, and HubSpot are already running some version of it.\n\nBut 78% of IT leaders report surprise charges on consumption-based SaaS bills. The model works only when the value metric is obvious to the buyer.\n\nRead the full article here: https://lnkd.in/e93W-7nV\n\n#SaaS #SaaSPricing #UsageBasedPricing",
+    "contentAttributes": [
+      {
+        "start": 581,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e93W-7nV"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1776682949233,
+      "date": "2026-04-20T11:02:29.233Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Hybrid Pricing in SaaS 2026: Seats, Usage - Outcomes",
+      "subtitle": "saasmag.com",
+      "link": "https://www.saasmag.com/hybrid-pricing-saas-growth-2026/",
+      "linkLabel": "Open article: Hybrid Pricing in SaaS 2026: Seats, Usage - Outcomes by saasmag.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQFXmL8vnDILHw/articleshare-shrink_1280_800/B4EZ2qih5XG0AQ-/0/1776682672499?e=1798095600&v=beta&t=0pHAtstd3UbbJPmjI3sFs8SM4xx2lqe6_frbF01795M",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_hybrid-pricing-in-saas-2026-seats-usage-activity-7451948400700424192-iYxn?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451948400700424192",
+    "shareUrn": "urn:li:share:7451948400025133056",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7451948400025133056",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451948400700424192",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458508290877054976",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-devtools-api-activity-7458508290877054976-QFQC",
+    "content": "Developer-first SaaS is no longer a niche. It’s becoming the growth engine behind the next generation of software companies.\nFrom API-first infrastructure to AI-native developer workflows, the companies building for developers are outpacing the market.\nOur latest breakdown explores why. 👇\nRead the full article: https://lnkd.in/g--WDfuJ\n\n#SaaS ##DevTools #API #AI #Startups #B2B #SoftwareDevelopment",
+    "contentAttributes": [
+      {
+        "start": 313,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g--WDfuJ"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1778246948928,
+      "date": "2026-05-08T13:29:08.928Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHtaRWTFMWcfQ/feedshare-image-high-res/B56Z4Hxw_dIoAU-/0/1778246947514?e=1799280000&v=beta&t=LmQG_1gET9cq5krsIEoVZ7Tm5I1DDMk3zw_HaT5AWg8",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-devtools-api-activity-7458508290877054976-QFQC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458508290877054976",
+    "shareUrn": "urn:li:share:7458508289971105792",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7458508289971105792",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458508290877054976",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7503773625011986434",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_96-involvement-508-resolution-both-activity-7503773625011986434-U9qQ",
+    "content": "96% involvement. 50.8% resolution.\n\nBoth numbers describe the same AI support deployment at Anthropic, and Intercom publishes both on the same page.\n\nThat gap is where support economics actually sit. Intercom's platform-wide average is 76% across more than 12,000 customers. Two of its named software customers, Anthropic and Synthesia, report 50.8% and 55%.\n\nGartner found in February 2026 that only 20% of customer service leaders have actually reduced agent staffing because of AI, and predicts half the companies that attributed cuts to AI will rehire by 2027.\n\nWe traced where the cost really sits, why blended cost per contact rises when a rollout is working, and the four numbers to track instead of deflection rate.\n\nRead the full article here: https://lnkd.in/diermgNf",
+    "contentAttributes": [
+      {
+        "start": 753,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/diermgNf"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1789039045575,
+      "date": "2026-09-10T11:17:25.575Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHYjs6Hy8rpNg/feedshare-image-high-res/B4DaCLCWT2KAAY-/0/1789039044213?e=1799280000&v=beta&t=BPN1OHziVkVwEh08Hxiq4ycYt6Oqq-PTriYeq0DfYPQ",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_96-involvement-508-resolution-both-activity-7503773625011986434-U9qQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7503773625011986434",
+    "shareUrn": "urn:li:share:7503773623850139648",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7503773623850139648",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7503773625011986434",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455908718174433280",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasfounders-activity-7455908718174433280-WqFY",
+    "content": "Most SaaS companies never get past $10M ARR. Nick Franklin has watched thousands of them hit that wall.\nThe ChartMogul founder calls it the \"SaaS ceiling,\" and he says there are only three ways through: improve retention, increase what customers pay, or add more new customers every month. Most teams never crack all three.\nThe counterintuitive part? ChartMogul actually lowered its prices to strengthen retention. Nick explains why that works, which handful of metrics actually matter, and why AI is about to replace your dashboards with conversations.\nRead the full article here: https://lnkd.in/dDm6hkvw\n\n#SaaS #SaaSMetrics #SaaSFounders",
+    "contentAttributes": [
+      {
+        "start": 582,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dDm6hkvw"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1777627162498,
+      "date": "2026-05-01T09:19:22.498Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHKDfxeITE5pA/feedshare-image-high-res/B4DZ3i1eBfJ8AU-/0/1777627161388?e=1799280000&v=beta&t=LZ10Se0yWW8o1bTvphalw8Xttch6IUkfyh8jnmCme5g",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-saasfounders-activity-7455908718174433280-WqFY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455908718174433280",
+    "shareUrn": "urn:li:share:7455908716954124288",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455908716954124288",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455908718174433280",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7462139399506436098",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ruleof40-activity-7462139399506436098-aEYr",
+    "content": "Public SaaS median Rule of 40 score in Q4 2025: 28. Only 17 of 60 names cleared the original 40 threshold. Private SaaS median: 12.\nRead those numbers fast and SaaS is in trouble. Read them slowly and the opposite is true. The Rule of 40 has not failed. It has split into three different rules, each tuned to a different question.\nClassic Rule of 40 (growth + EBITDA margin) is still the lingua franca. FCF Rule of 40 is the version that maps to public-company valuation in 2026, and companies clearing it trade at a 74% premium. Bessemer's Rule of X weights growth at 2x to 3x margin, which is why CrowdStrike scores 52 on the old rule and 82 on the new one.\nThe companies winning valuations in 2026 are not chasing one number. They are scoring on a richer scoreboard.\nRead the full breakdown here: https://lnkd.in/dCmgeNTg\n\n#SaaS #SaaSMetrics #RuleOf40",
+    "contentAttributes": [
+      {
+        "start": 800,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dCmgeNTg"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1779112672688,
+      "date": "2026-05-18T13:57:52.688Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFySdpJo8bHpg/feedshare-image-high-res/B4DZ47YPgnKAAU-/0/1779112671918?e=1799280000&v=beta&t=yIL1iV_DVXTv_qVuU91ClVSisQi2ZuUdXTsTZ8PXgSg",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ruleof40-activity-7462139399506436098-aEYr?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7462139399506436098",
+    "shareUrn": "urn:li:share:7462139398474821634",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462139398474821634",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7462139399506436098",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7469652468440756224",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-startupvaluation-saasfounders-activity-7469652468440756224-gmaJ",
+    "content": "Most founders only think about valuation when they are raising.\nThat is the highest-leverage mistake Tomas Milar sees at Eqvista. And the one that quietly hurts founders later, in dilution decisions, option grants, audits, and employee liquidity.\nIn this SaaS Mag interview, the Eqvista founder shares his playbook on building valuation discipline early, why controlled tender offers are arriving earlier than ever, and the trend most SaaS founders are not watching closely enough heading into 2027.\nRead the full article here: https://lnkd.in/dxzD6vEF\n\n#SaaS #StartupValuation #SaaSFounders #SaaSMag",
+    "contentAttributes": [
+      {
+        "start": 528,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dxzD6vEF"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1780903927908,
+      "date": "2026-06-08T07:32:07.908Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHnKtMATWDFNg/feedshare-image-high-res/B4DZ6mJVojIEAU-/0/1780903927114?e=1799280000&v=beta&t=t1ykom2lojx-MquXrUqpRPVlQKKxX8N5m2-mccUkAmg",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-startupvaluation-saasfounders-activity-7469652468440756224-gmaJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7469652468440756224",
+    "shareUrn": "urn:li:share:7469652467337711616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469652467337711616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7469652468440756224",
+      "likes": 10,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7468661758375878657",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_ecommercem-shopifyoperators-activity-7468661758375878657-UnEe",
+    "content": "70% of revenue from a single product, supplier, or Meta campaign. Ecorn founder Daniil Andreev says this hidden concentration is the most overlooked red flag in Shopify acquisitions, and far more common than buyers realize. The gap between a flat outcome and a 2-3x return often comes down to one thing: a clean baseline dashboard before day one. Most deals don't fail from bad decisions, they fail from slow ones made with incomplete data.\nRead the full interview: https://lnkd.in/dFPwrP-c #EcommerceM&A #ShopifyOperators",
+    "contentAttributes": [
+      {
+        "start": 466,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dFPwrP-c"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1780667724222,
+      "date": "2026-06-05T13:55:24.222Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGpo36KvBUIxg/feedshare-image-high-res/B4DZ6YESmBIYAU-/0/1780667722825?e=1799280000&v=beta&t=DhMxyVICblYIXD81RPKVTdu7RmPe9nSDQGHQ572Lqy4",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_ecommercem-shopifyoperators-activity-7468661758375878657-UnEe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7468661758375878657",
+    "shareUrn": "urn:li:share:7468661757226541056",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468661757226541056",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7468661758375878657",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459510022046142464",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-b2bsaas-saasgrowth-activity-7459510022046142464-b6Ly",
+    "content": "SaaS app counts are declining for the first time. SaaS spend is up 8%.\n\n68% of CIOs now rank vendor consolidation a top-three priority. The mid-market has dropped to 101 tools on average, and AI is accelerating the trend: platforms with broad data access build better AI features than any point solution can.\n\nBut best-of-breed is not dead everywhere. The difference comes down to whether your product is a system of creation or a system of record. One category is consolidation-proof. The other is in the crosshairs.\n\nRead the full article here: https://lnkd.in/geyKmr4k\n\n#SaaS #B2BSaaS #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 547,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/geyKmr4k"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1778485780250,
+      "date": "2026-05-11T07:49:40.250Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQH8hWiQHWckLA/feedshare-image-high-res/B56Z4WA1eiGoAU-/0/1778485779001?e=1799280000&v=beta&t=Bcc6_5XAeaRxP9YMvcMEZZf7n01X4VzCk4tIiwTr6mQ",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-b2bsaas-saasgrowth-activity-7459510022046142464-b6Ly?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459510022046142464",
+    "shareUrn": "urn:li:share:7459510021123514368",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7459510021123514368",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459510022046142464",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7468588538251563009",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-cybersecurity-saasmanda-activity-7468588538251563009-PQNg",
+    "content": "35.5x revenue. That's the median multiple cybersecurity SaaS commands in M&A right now, while the broader SaaS market sits at 5.5x. Public cyber names trade at 7.8x, private cloud-security averages 21.7x, and 2025 saw $96B in cyber deals (up 270% YoY). Google's $32B Wiz close and Palo Alto's $25B CyberArk takeout aren't outliers, they're the new baseline. The platformization thesis, regulatory tailwinds (SEC, NIS2), and the AI security gap explain why this premium is sticky.\nRead the full article: https://lnkd.in/dBBziWRa \n\n#SaaS #Cybersecurity #SaaSMandA #SaaSMag",
+    "contentAttributes": [
+      {
+        "start": 503,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dBBziWRa"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1780650267184,
+      "date": "2026-06-05T09:04:27.184Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFgiJOsBHoy_A/feedshare-image-high-res/B4DZ6XBskfKEAc-/0/1780650265514?e=1799280000&v=beta&t=7eolB86fhLn5hrBkMA50WiICAUvcIyGZpW3hyL1DBhY",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-cybersecurity-saasmanda-activity-7468588538251563009-PQNg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7468588538251563009",
+    "shareUrn": "urn:li:share:7468588537236467712",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7468588537236467712",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7468588538251563009",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458516427348680704",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-b2b-customerretention-activity-7458516427348680704-luvM",
+    "content": "Customer acquisition gets attention.\nRetention builds durable companies.\nIn our latest interview, Ishan Manchanda shares insights on LTV, retention strategy, and what actually drives sustainable B2B growth in today’s SaaS market.\nA valuable read for founders, operators, and growth leaders. 👇\nRead the full interview on SaaS Mag: https://lnkd.in/gQYrvJhb\n\n#SaaS #B2B #CustomerRetention #GrowthMarketing #LTV #Startups #SaaSGrowth",
+    "contentAttributes": [
+      {
+        "start": 330,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gQYrvJhb"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1778248888814,
+      "date": "2026-05-08T14:01:28.814Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGTIknBOTN0IQ/feedshare-image-high-res/B56Z4H5KmzIQAU-/0/1778248887545?e=1799280000&v=beta&t=zxfxw5e9JBO_4EnRQx8ZL_nLMmbB5NtRwvHxb9iYT9c",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-b2b-customerretention-activity-7458516427348680704-luvM?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458516427348680704",
+    "shareUrn": "urn:li:share:7458516426371518464",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7458516426371518464",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458516427348680704",
+      "likes": 15,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495847544758063105",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_gong-just-crossed-500m-arr-growing-55-yoy-activity-7495847544758063105-GiOS",
+    "content": "Gong just crossed $500M ARR growing 55% YoY. Clari merged with Salesloft to form a $450M ARR combined entity. The revenue intelligence market hit $2.5 billion in 2026, and over 45% of mid-to-large enterprises now use these tools for pipeline management.\n\nBut here is the part vendors skip: AI forecasting accuracy runs 85-95% with clean data and collapses to 50-60% with messy CRM records. Only 7% of sales teams hit 90%+ forecast accuracy. The tool matters less than the process behind it.\n\nWe broke down the real ROI data, the consolidation reshaping the vendor landscape, and what SaaS operators below $10M ARR should actually do.\n\nRead the full article here: https://lnkd.in/d-sUXUke",
+    "contentAttributes": [
+      {
+        "start": 663,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d-sUXUke"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1787149320783,
+      "date": "2026-08-19T14:22:00.783Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQExekUv0ythCg/feedshare-shrink_1280/B4DaAaZnnEKAAM-/0/1787149318940?e=1799280000&v=beta&t=aWH72nADhQaSBi64PcwwNTpzMgtUp13tggHHbXl9boI",
+        "width": 1001,
+        "height": 501
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_gong-just-crossed-500m-arr-growing-55-yoy-activity-7495847544758063105-GiOS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495847544758063105",
+    "shareUrn": "urn:li:share:7495847541872324608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7495847541872324608",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7495847544758063105",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7470373020352737280",
+    "linkedinUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ecommerce-activity-7470373020352737280-iOiB",
+    "content": "The doom take on agentic commerce is wrong.\nThe story goes that AI agents will collapse the ecommerce stack into a single chat surface and gut the platforms underneath. Then Shopify grew 34% in Q1 2026 with 15% free cash flow margins. Stripe shipped its Agentic Commerce Suite with URBN, Etsy and Coach on day one. BigCommerce repositioned around agent-readable APIs.\nAgents need a source of truth for inventory, pricing and identity. That source of truth is the platform. The risk is being slow to expose agent-ready APIs, not being disintermediated.\nHere is the full SaaS playbook, with the readiness scorecard.\nRead the full article here: https://lnkd.in/dt6izhb8\n#SaaS #SaaSMetrics #ECommerce #SaaSMag",
+    "contentAttributes": [
+      {
+        "start": 642,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dt6izhb8"
+      }
+    ],
+    "author": {
+      "id": "35599608",
+      "universalName": "saasmag",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SaaS Mag",
+      "linkedinUrl": "https://www.linkedin.com/company/saasmag/posts",
+      "info": "2,259 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQEDT1JsUWIsRg/company-logo_400_400/company-logo_400_400/0/1630571897729?e=1799280000&v=beta&t=K4S_OSw4z52RMzpp9k9aqkY_YyhOohMq7r5EqQcpxFY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "35599608",
+      "companyId": "35599608"
+    },
+    "postedAt": {
+      "timestamp": 1781075720871,
+      "date": "2026-06-10T07:15:20.871Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGT2NqFCBcAnw/feedshare-image-high-res/B4DZ6wYrCJGwAY-/0/1781075719038?e=1799280000&v=beta&t=Rm5msrGf_cUaIOvvJE3jGnLOZgOpOyTOUFl2M7vYdLk",
+        "width": 2048,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/saasmag_saas-saasmetrics-ecommerce-activity-7470373020352737280-iOiB?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7470373020352737280",
+    "shareUrn": "urn:li:share:7470373018364694528",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470373018364694528",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7470373020352737280",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/saasmag",
+      "sessionId": "d12e6832-2257-4a52-bd47-c58ac4ff7d3a"
+    }
+  }
+]

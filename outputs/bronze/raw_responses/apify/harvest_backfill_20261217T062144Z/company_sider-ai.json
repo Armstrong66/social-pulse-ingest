@@ -1,0 +1,999 @@
+[
+  {
+    "type": "post",
+    "id": "7506665440035909632",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_sideromni-ai-macos-activity-7506665440035909632-fr-D",
+    "content": "Meet Sider Omni — an AI sidebar that lives next to every app on your Mac. ▶️\n\nMost AI tools ask you to leave what you're doing. Omni doesn't. It snaps to the window you're working in and follows it, so the help arrives where the work already is.\n\nOne window, one agent. Each app gets its own agent with its own context, and they can work across windows when a task spans more than one.\n\nBuilt the way we'd want it ourselves: \n▪️ Multiple models, including GPT-6 Astra \n▪️ Bring your existing ChatGPT or Codex credits \n▪️ Runs locally, with permissions you can revoke at any time\n\nMac first, today. The video shows a full pass in under a minute — watch it with sound on.\n\nWe're live on Product Hunt today, and your feedback there shapes what we ship next. Link in the first comment.\n\n#SiderOmni #AI #macOS #ProductHunt #AIAgents #chatgpt #astra #AIAgent #openaidevs #codex",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1789728508004,
+      "date": "2026-09-18T10:48:28.004Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://dms.licdn.com/playlist/vid/v2/D5605AQF3W_1FfnWigA/thumbnail-shrink_720_1280/B56aC0IX9uJoAg-/0/1789728492668?e=1798095600&v=beta&t=2LmJhipeFcCxKWSlWfvm3Hqu5Cq5Zmo197AyY-2yhwk",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQF3W_1FfnWigA/CeJxzMjVLdDbwjLAs9cp3CdXVcULmB6Lx89H4kWj8dFS-a6AuAAFBGuA?e=1798095600&v=beta&t=bHbaAbzU_y-QJcjuzuUnSi4gXxKtaVgCv22fVHagguw"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_sideromni-ai-macos-activity-7506665440035909632-fr-D?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7506665440035909632",
+    "shareUrn": "urn:li:ugcPost:7506664908558716929",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506664908558716929",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7506664908558716929",
+      "likes": 3,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500591189507756032",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_agenticbrowser-aiagent-chrome-activity-7500591189507756032-9vfE",
+    "content": "Sider Code is now live.\n\nDescribe how you want the websites you use every day to work. Sider Code writes a script, applies it directly to the page, and keeps the change in place every time you return.\n\nChange how a page looks or works. Remove what you don’t want. Add AI features it never had. Every change remains under your control.\n\nNow available in Sider Code: OpenAI’s GPT-5.6 Sol.\n\nFree access for the next three days.\n\nExplore the carousel, then make the web work your way:\n\nhttps://lnkd.in/gX5Gm8QB\n\n#agenticbrowser #AIAgent #chrome #chatgpt #GPT5.6Sol #openai #sidercode #sider #chromeextension #AIBrowser",
+    "contentAttributes": [
+      {
+        "start": 482,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gX5Gm8QB"
+      }
+    ],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1788280293824,
+      "date": "2026-09-01T16:31:33.824Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHEsRlecEEZ9A/feedshare-shrink_1280/B56aBdz74pH0AM-/0/1788280291190?e=1799280000&v=beta&t=K0QzI1FVXrkwb84YUSE_cigYTHp5gfKq-YQ2qGsk1Ek",
+        "width": 1069,
+        "height": 640
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQE8klTTQD9www/feedshare-shrink_1280/B56aBdz791KAAQ-/0/1788280291424?e=1799280000&v=beta&t=I5iJA4iH4gTsnk4-brbtj5MBBfLyWCzG-OQV1zGls54",
+        "width": 1069,
+        "height": 640
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFfUDIHOuYVGQ/feedshare-image-high-res/B56aBdz8FgJYAU-/0/1788280291918?e=1799280000&v=beta&t=r0hZa53XvAscB6IAqBxd6jR5Yoc8Nm83z3zkYpV0Nrg",
+        "width": 1069,
+        "height": 640
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGcsc6rUtRv8Q/feedshare-image-high-res/B56aBdz8RLGsAY-/0/1788280292653?e=1799280000&v=beta&t=1XJ7dWwBgqTWCW99zNMXZPAJ6EVj_MJKHoqkIQwsFeI",
+        "width": 1069,
+        "height": 640
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_agenticbrowser-aiagent-chrome-activity-7500591189507756032-9vfE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500591189507756032",
+    "shareUrn": "urn:li:ugcPost:7500591188681310209",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500591188681310209",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7500591188681310209",
+      "likes": 4,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7433401430595551232",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_ai-artificialintelligence-generativeai-activity-7433401430595551232-K57Z",
+    "content": "📢The 7th edition of AI Roundup is here: \nFebruary was all about serious AI upgrades. The signal is clear: the AI race now is about reasoning power, deployment efficiency, and enterprise execution.\n\nFollow AI Roundup for the monthly update in AI. \n#AI #ArtificialIntelligence #GenerativeAI #AgenticAI #EnterpriseAI",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1772261006974,
+      "date": "2026-02-28T06:43:26.974Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI Roundup in February 2026: The Reasoning Race Intensifies",
+      "subtitle": "Sider AI",
+      "link": "https://www.linkedin.com/pulse/ai-roundup-february-2026-reasoning-race-intensifies-sider-ai-jmtqc?trackingId=VHnLAlhJskuMUMHVrbXUHg%3D%3D",
+      "linkLabel": "Open article: AI Roundup in February 2026: The Reasoning Race Intensifies by Sider AI • 2 min read",
+      "description": "Top 5 Highlights1. Google rolls out Gemini 3.1 Pro — a major reasoning and agentic upgradeGoogle released Gemini 3.1 Pro, an enhanced version of its f",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGhSsSQMe5b0A/article-cover_image-shrink_720_1280/B56Zyi.QinGoAM-/0/1772260757785?e=1799280000&v=beta&t=ghxHJRcltEAJmRKjv_I0NFssuOIH5nw7koP6W86ClTc",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/ai-roundup-7366306684799008768",
+    "newsletterTitle": "AI Roundup",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_ai-artificialintelligence-generativeai-activity-7433401430595551232-K57Z?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7433401430595551232",
+    "shareUrn": "urn:li:ugcPost:7433401430184538112",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7433401430184538112",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7433401430184538112",
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7411398203838898176",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_ainews-airoundup-artificialintelligence-activity-7411398203838898176-b9z3",
+    "content": "AI is moving fast, and this edition captures the shift from talking models to acting systems.\nIf you want clarity beyond the headlines, this one’s for you.\n👇 Read the 5th edition of AI Roundup\n\n#AINews #AIRoundup #ArtificialIntelligence #GenerativeAI #AgenticAI #TechTrends #SiderAI",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1767015028915,
+      "date": "2025-12-29T13:30:28.915Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI Roundup in December 2025: AI Beyond Chat",
+      "subtitle": "Sider AI",
+      "link": "https://www.linkedin.com/pulse/ai-roundup-december-2025-beyond-chat-sider-ai-pq53c?trackingId=aUiaRhcOYX80MuWy29V1JA%3D%3D",
+      "linkLabel": "Open article: AI Roundup in December 2025: AI Beyond Chat by Sider AI • 2 min read",
+      "description": "Top 5 Highlights1. GPT-5.2 and GPT-5.2 Pro ReleasedOpenAI introduced GPT-5.2, alongside a Pro variant optimized for deeper reasoning, longer context h",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGqF9lE6kdZoQ/article-cover_image-shrink_720_1280/B56ZtYm4WlLAAM-/0/1766718151538?e=1799280000&v=beta&t=mo1AD5f0G6qLiAYaXElQmCNwasHjhMC6LJ_zV05F7yE",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/ai-roundup-7366306684799008768",
+    "newsletterTitle": "AI Roundup",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_ainews-airoundup-artificialintelligence-activity-7411398203838898176-b9z3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7411398203838898176",
+    "shareUrn": "urn:li:ugcPost:7410154956378533888",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7410154956378533888",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7410154956378533888",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7412281408293109760",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_a-new-year-begins-but-our-focus-stays-the-activity-7412281408293109760-Gg2Z",
+    "content": "A new year begins, but our focus stays the same. 🥳🎉\n\nIn the year ahead, Sider will continue to put users first by refining every detail, improving every interaction, and honing our products toward true excellence.\n\nThank you for being part of our journey and wish you a happy, healthy, and fulfilling New Year. ❤️",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1767225601266,
+      "date": "2026-01-01T00:00:01.266Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQH-uuporBdQOw/feedshare-image-high-res/B56ZtZdsLbLAAo-/0/1766732520895?e=1799280000&v=beta&t=-93WXPw2cua1PjqkhBBPY1ADpKjai8bkTTyUsrrnkkk",
+        "width": 2048,
+        "height": 1117
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_a-new-year-begins-but-our-focus-stays-the-activity-7412281408293109760-Gg2Z?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7412281408293109760",
+    "shareUrn": "urn:li:share:7410213284169080832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7410213284169080832",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7412281408293109760",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7425432125862191104",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_sider-claude-ai-activity-7425432125862191104-WzJy",
+    "content": "📢 Claude Opus 4.6 is now live on Sider. \n\nWe’ve integrated Anthropic’s latest flagship model to bring three major upgrades to your workflow:\n\n-Adaptive Thinking: The model scales its reasoning depth based on task complexity.\n-1M Context + Compaction: Massive document handling with higher recall accuracy.\n-Agentic Coding: Optimized for long-horizon engineering and multi-step debugging.\n\nSwitch to Opus 4.6 in your sidebar and experience the next level of intelligence.\n#Sider #Claude #AI #Productivity #Anthropic #LLM",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1770360976663,
+      "date": "2026-02-06T06:56:16.663Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEyiyE4q3AYwg/feedshare-image-high-res/B56ZwxvK18HAAY-/0/1770360974911?e=1799280000&v=beta&t=ltwiNFZ_u4hZAX2tLI-dWRyn3DdfTh7eRaus8CQD8Sc",
+        "width": 810,
+        "height": 1438
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_sider-claude-ai-activity-7425432125862191104-WzJy?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7425432125862191104",
+    "shareUrn": "urn:li:share:7425432124641525760",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7425432124641525760",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7425432125862191104",
+      "likes": 6,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7422254750240276480",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_ainews-airoundup-artificialintelligence-activity-7422254750240276480-yYOs",
+    "content": "The first month of 2026 witnessed significant improvement in AI. Check out the details below👇 \n\n#AINews #AIRoundup #ArtificialIntelligence #GenerativeAI #AgenticAI #TechTrends",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1769603431282,
+      "date": "2026-01-28T12:30:31.282Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI Roundup in January 2026: Code Goes Autonomous, AI Goes Deep",
+      "subtitle": "Sider AI",
+      "link": "https://www.linkedin.com/pulse/ai-roundup-january-2026-code-goes-autonomous-deep-sider-ai-fgqfc?trackingId=332SrgnnDqm4Z7mHxSvBGA%3D%3D",
+      "linkLabel": "Open article: AI Roundup in January 2026: Code Goes Autonomous, AI Goes Deep by Sider AI • 3 min read",
+      "description": "Top 5 Highlights1. Claude Code Emerges as a Developer Favorite in Autonomous ProgrammingAnthropic’s Claude Code is quickly gaining traction among deve",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGmuSgZyCio8g/article-cover_image-shrink_720_1280/B56Zv.kFmXIsAI-/0/1769502435944?e=1799280000&v=beta&t=xeQyiyGiunkrmZmplaB0XVFKKrkhJ5teOnsnlI_WLv8",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/ai-roundup-7366306684799008768",
+    "newsletterTitle": "AI Roundup",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_ainews-airoundup-artificialintelligence-activity-7422254750240276480-yYOs?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7422254750240276480",
+    "shareUrn": "urn:li:ugcPost:7421835191553486848",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7421835191553486848",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7421835191553486848",
+      "likes": 4,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7443177925878636544",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_the-8th-edition-of-ai-roundup-is-here-march-activity-7443177925878636544-TDVx",
+    "content": "The 8th edition of AI Roundup is here:\n\nMarch was the month AI moved from conversation to action. Agentic AI went mainstream, NVIDIA projected a $1T chip market, and breakthroughs in model compression are making frontier AI accessible to everyone.",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1774591905088,
+      "date": "2026-03-27T06:11:45.088Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI Roundup in March 2026: The Age of Agents Arrives",
+      "subtitle": "Sider AI",
+      "link": "https://www.linkedin.com/pulse/ai-roundup-march-2026-age-agents-arrives-sider-ai-hm9ac?trackingId=dHaABH095vhhULH3nb4Sxw%3D%3D",
+      "linkLabel": "Open article: AI Roundup in March 2026: The Age of Agents Arrives by Sider AI • 4 min read",
+      "description": "Top 5 Highlights1. OpenAI Releases GPT-5.4 — A New Reasoning and Coding BenchmarkOpenAI released GPT-5.4 and GPT-5.4 Pro across ChatGPT, the API, and ",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGT_cam1yuLdg/article-cover_image-shrink_720_1280/B56Z0tX9lOH0AM-/0/1774582767716?e=1799280000&v=beta&t=Ld-e58mpfXLtrWAJKTLcMtyjbNNfuZYrVjNgAcykbHc",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/ai-roundup-7366306684799008768",
+    "newsletterTitle": "AI Roundup",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_the-8th-edition-of-ai-roundup-is-here-march-activity-7443177925878636544-TDVx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7443177925878636544",
+    "shareUrn": "urn:li:ugcPost:7443177925178187776",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7443177925178187776",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7443177925178187776",
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500587544741310464",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_for-decades-using-a-website-meant-accepting-activity-7500587544741310464--5ZH",
+    "content": "Sider Code is here. 🚀\nFor too long, using the web meant accepting websites exactly as they are. Starting today, that changes—describe what you want, and the sites you use every day become truly yours.\nNo code. Full control. Your features, wherever you browse.\nWhat would you change about the web first?\nYour words. Your web.\n\n#chatgpt #AgenticBrowser #AIAgent #NoCode #AIBrowser #Sider #SiderCode",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1788279424844,
+      "date": "2026-09-01T16:17:04.844Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7500584377265958913",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_for-decades-using-a-website-meant-accepting-activity-7500587544741310464--5ZH?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500587544741310464",
+    "shareUrn": "urn:li:ugcPost:7500587544108195841",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500587544108195841",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7500584377265958913",
+      "linkedinUrl": "https://www.linkedin.com/posts/joelliu_for-decades-using-a-website-meant-accepting-activity-7500584377265958913-8RBM",
+      "content": "For decades, using a website meant accepting it as it was.\n\nToday, we’re launching Sider Code to change that.\n\nThis isn’t about building a new website from scratch. Sider Code reshapes the websites you already use every day.\n\nBuilt into the Sider browser extension, Sider Code lets you customize those sites with a simple instruction.\n\nDescribe what should change. Sider Code understands the page, writes and applies the script directly to it, and keeps the feature in place every time you return.\n\nTurn a scattered X thread into a clean article. Remove distractions from the pages you use. Add AI features a website never had. Give Google Docs a dark mode.\n\nEach instruction becomes a feature made for you.\n\nNo code. Every change is a script you control, ready to switch off or back on at any time.\n\nNow available in Sider Code: OpenAI’s GPT-5.6 Sol.\n\nFree access for the next three days.\n\nSee Sider Code in action in the video below.\n\nTry Sider Code: https://lnkd.in/gjzvUQKP\n\nWhat would you change about the web first?\n\nYour words. Your web.\n\nSider AI OpenAIDevs",
+      "contentAttributes": [
+        {
+          "start": 953,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gjzvUQKP"
+        },
+        {
+          "start": 1046,
+          "length": 8,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/104140109/",
+          "textLink": null,
+          "company": {
+            "id": "104140109",
+            "name": "Sider AI",
+            "linkedinUrl": "https://www.linkedin.com/company/104140109/"
+          }
+        },
+        {
+          "start": 1055,
+          "length": 10,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/101189963/",
+          "textLink": null,
+          "company": {
+            "id": "101189963",
+            "name": "OpenAIDevs",
+            "linkedinUrl": "https://www.linkedin.com/company/101189963/"
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAILdJcB_ve2NDbHsXvLg9MvMOGlxy0yA4Q",
+        "universalName": null,
+        "publicIdentifier": "joelliu",
+        "type": "profile",
+        "name": "Joel Liu",
+        "linkedinUrl": "https://www.linkedin.com/in/joelliu?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAILdJcB_ve2NDbHsXvLg9MvMOGlxy0yA4Q",
+        "info": "CEO of Sider.ai",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": null,
+        "urn": "34305175",
+        "profileId": "ACoAAAILdJcB_ve2NDbHsXvLg9MvMOGlxy0yA4Q"
+      },
+      "postedAt": {
+        "timestamp": 1788278669659,
+        "date": "2026-09-01T16:04:29.659Z",
+        "postedAgoShort": "3mo",
+        "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "postVideo": {
+        "thumbnailUrl": "https://dms.licdn.com/playlist/vid/v2/D5605AQGmkw0OuPNdiw/thumbnail-shrink_720_1280/B56aBdKppbIAAk-/0/1788269471331?e=1798095600&v=beta&t=y1_hN28-UBvyJKebyjHSrnHIQQBlY3WWH0FMPrbAj80",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQGmkw0OuPNdiw/CeJxzMjVLdErxLihI8nR0KdbVcULmh8L45iYu-R6-jp5o8pFI8sUeoY6OaPLJaPxsXQATlSBk?e=1798095600&v=beta&t=T1dxOajfrcbbv2EzXnk6IIEeN5H2Mol-CPU4pueK-lk"
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/joelliu_for-decades-using-a-website-meant-accepting-activity-7500584377265958913-8RBM?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7500584377265958913",
+      "shareUrn": "urn:li:ugcPost:7500545708425568256",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500545708425568256",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7500545708425568256",
+        "likes": 56,
+        "comments": 2,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 49
+          },
+          {
+            "type": "INTEREST",
+            "count": 3
+          },
+          {
+            "type": "EMPATHY",
+            "count": 2
+          },
+          {
+            "type": "PRAISE",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7500587544108195841",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7435581865450934272",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_gpt54-chatgpt-openai-activity-7435581865450934272-9Bae",
+    "content": "📢 GPT-5.4 is available now on Sider! Experience the next generation of AI-assisted professional work today.\n\n-Superior Knowledge Work. It delivers noticeably stronger results on spreadsheets, presentations, and documents, with 33% fewer factual errors compared to its predecessor.\n\n-Native Computer Use. For the first time in a general-purpose model, GPT-5.4 brings native, state-of-the-art computer-use capabilities, achieving a 75% success rate on OSWorld-Verified, surpassing human performance.\n\n-Greater Efficiency. GPT-5.4 is OpenAI's most token-efficient reasoning model to date, requiring significantly fewer tokens to solve complex problems, which translates to faster responses and reduced costs.\n\n-Enhanced Web Research & Tool Use. With a 82.7% score on BrowseComp and improved agentic tool calling, the model navigates multi-step workflows and hard-to-find information with greater accuracy and persistence.\n\n-1M Token Context Window. Enabling agents to plan, execute, and verify tasks across long-horizon workflows with unprecedented depth.\n\n👉 Try it now at Sider AI.\n\n#GPT54 #ChatGPT #OpenAI #productnews #productupdate",
+    "contentAttributes": [],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1772780863154,
+      "date": "2026-03-06T07:07:43.154Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG3xl9vA_T5hg/feedshare-shrink_800/B56ZzB.TcBHQAg-/0/1772780861608?e=1799280000&v=beta&t=iuPbZ0ppJEEHT3ubL9E3WJeAWE2xVcP6W400uLCVJhc",
+        "width": 728,
+        "height": 1644
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_gpt54-chatgpt-openai-activity-7435581865450934272-9Bae?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7435581865450934272",
+    "shareUrn": "urn:li:share:7435581864507121665",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7435581864507121665",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7435581865450934272",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7422887780600631296",
+    "linkedinUrl": "https://www.linkedin.com/posts/sider-ai_exciting-news-siders-knowledge-graph-activity-7422887780600631296-twRV",
+    "content": "🤩 Exciting news: Sider’s Knowledge Graph for ChatGPT is Officially Live!\n\nThe Ace Knowledge Graph is an app that lets you turn complex files or topics into interactive networks inside ChatGPT. Instead of just reading text, you can click on nodes to see definitions or click the connecting lines to understand how concepts relate.\n\nHow to use it:\n1. Connect: Add Ace Knowledge Graph to your ChatGPT.\n2. Start Chat: Type “@Ace Knowledge Graph” with your prompt.\n\nSample prompt:\n\"@Ace Knowledge Graph Make a knowledge graph showing how cybersecurity threats and defenses relate.\"\n\nTry it now on ChatGPT!\nhttps://lnkd.in/gBwfSQY8",
+    "contentAttributes": [
+      {
+        "start": 601,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gBwfSQY8"
+      }
+    ],
+    "author": {
+      "id": "104140109",
+      "universalName": "sider-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Sider AI",
+      "linkedinUrl": "https://www.linkedin.com/company/sider-ai/posts",
+      "info": "1,627 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEcJO0ftq8b3A/company-logo_400_400/B56ZWJ6dBoGUAY-/0/1741775558796/sider_ai_logo?e=1799280000&v=beta&t=1XEuals9AohszuIm3kO5I6YuZ4r3jdu2t792nju0eqg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104140109",
+      "companyId": "104140109"
+    },
+    "postedAt": {
+      "timestamp": 1769754357481,
+      "date": "2026-01-30T06:25:57.481Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEaQEQQQfKHAw/feedshare-image-high-res/B56ZwNlGNyIwAY-/0/1769754356035?e=1799280000&v=beta&t=2ZzziDBB7ipuAUcg2gX1YSwnibUiyepea9F-QUf2BE4",
+        "width": 2048,
+        "height": 1364
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sider-ai_exciting-news-siders-knowledge-graph-activity-7422887780600631296-twRV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7422887780600631296",
+    "shareUrn": "urn:li:share:7422887779577065472",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7422887779577065472",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7422887780600631296",
+      "likes": 10,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/sider-ai",
+      "sessionId": "b664e195-a4ab-4d42-a827-2c151dcb1a5d"
+    }
+  }
+]

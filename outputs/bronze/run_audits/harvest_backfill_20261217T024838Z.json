@@ -1,0 +1,342 @@
+{
+  "run_id": "harvest_backfill_20261217T024838Z",
+  "stage": "harvest:datamagnet:backfill",
+  "started_at": "2026-12-17T02:48:38.719974+00:00",
+  "finished_at": "2026-12-17T02:55:12.673256+00:00",
+  "duration_seconds": 393.95,
+  "fetched": 1813,
+  "inserted": 1812,
+  "updated": 1,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 1,
+    "no_configured_adapter": 1
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "company:cleargtm": {
+      "source": "serpapi_xray",
+      "fetched": 7,
+      "inserted": 7,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:z2o-studio-fund": {
+      "source": "serpapi_xray",
+      "fetched": 15,
+      "inserted": 15,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:devzona": {
+      "source": "serpapi_xray",
+      "fetched": 11,
+      "inserted": 11,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:ai-agents-llc": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:lyzr-platform": {
+      "source": "serpapi_xray",
+      "fetched": 241,
+      "inserted": 241,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-institute": {
+      "source": "serpapi_xray",
+      "fetched": 8,
+      "inserted": 8,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-with-varun": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:ai-b2b-saas": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-solution": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agenticaiuw": {
+      "source": "serpapi_xray",
+      "fetched": 5,
+      "inserted": 5,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:nicecognigy": {
+      "source": "serpapi_xray",
+      "fetched": 94,
+      "inserted": 94,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aigentora": {
+      "source": "serpapi_xray",
+      "fetched": 40,
+      "inserted": 40,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:marketing-automation-canada": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:genai-works": {
+      "source": "serpapi_xray",
+      "fetched": 250,
+      "inserted": 249,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:benhauer": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:marketing-automation-ink-llc": {
+      "source": "serpapi_xray",
+      "fetched": 22,
+      "inserted": 22,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-belgium": {
+      "source": "serpapi_xray",
+      "fetched": 22,
+      "inserted": 22,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:uniqua-revenue-intelligence": {
+      "source": "serpapi_xray",
+      "fetched": 54,
+      "inserted": 54,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:cloudanalysts": {
+      "source": "serpapi_xray",
+      "fetched": 8,
+      "inserted": 8,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:salesmarketingautomation": {
+      "source": "serpapi_xray",
+      "fetched": 61,
+      "inserted": 61,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:genaisolutions": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:directorate-of-revenue-intelligence---india": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:the-generative-ai-assistants": {
+      "source": "serpapi_xray",
+      "fetched": 3,
+      "inserted": 3,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:braingenai": {
+      "source": "serpapi_xray",
+      "fetched": 17,
+      "inserted": 17,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aitrillion": {
+      "source": "serpapi_xray",
+      "fetched": 250,
+      "inserted": 250,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:salesnexus": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-publication": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gas-converged-data": {
+      "source": "serpapi_xray",
+      "fetched": 85,
+      "inserted": 85,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:enalito": {
+      "source": "serpapi_xray",
+      "fetched": 2,
+      "inserted": 2,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:zoonova": {
+      "source": "serpapi_xray",
+      "fetched": 13,
+      "inserted": 13,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-technologies": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:rockitai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:loyola-university-new-orleans-generative-ai-for-value-program": {
+      "source": "serpapi_xray",
+      "fetched": 31,
+      "inserted": 31,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:cmu-agai": {
+      "source": "serpapi_xray",
+      "fetched": 13,
+      "inserted": 13,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-chatgpt-ai": {
+      "source": "serpapi_xray",
+      "fetched": 5,
+      "inserted": 5,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-for-the-creative-industries": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:iki9-ai-marketing-automation": {
+      "source": "serpapi_xray",
+      "fetched": 16,
+      "inserted": 16,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:tacticalma": {
+      "source": "serpapi_xray",
+      "fetched": 9,
+      "inserted": 9,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:boston-generative-ai-meetup": {
+      "source": "serpapi_xray",
+      "fetched": 61,
+      "inserted": 61,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-an-executive-guide": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aura-genai": {
+      "source": "serpapi_xray",
+      "fetched": 7,
+      "inserted": 7,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:mate-marketing-automation-technology-experts": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gpt-4-generative-ai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gaper": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:tryconversion": {
+      "source": "serpapi_xray",
+      "fetched": 13,
+      "inserted": 13,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "type": "post",
+    "id": "7538836226238279681",
+    "linkedinUrl": "https://www.linkedin.com/posts/ashish-namdeo-eddytools_softwaredevelopment-productdevelopment-mvp-activity-7538836226238279681-Zha7",
+    "content": "\"The app is built. We're done, right?\"  Not quite.\n Launch day is where a second budget starts.  \n\nClients usually plan for building the software.\n Fewer plan for running it.  \nWhat comes after launch:  \n\n1. Hosting and services Servers, storage, email and SMS, maps, AI usage. These grow as your users grow.  \n\n2. Fixes Real users find problems that testing didn't.  \n\n3. Updates Phones, browsers and the tools your app connects to keep changing. Your app has to keep up.  \n\n4. Security Updates, backups and checking who still has access.  \n\n5. Small improvements The first month of real use always shows what's missing.  \n\n6. Support Someone has to answer when a user gets stuck.  \n\nThree questions to ask before you sign: \n\n→ Who maintains the software after launch, and how? \n→ What will hosting cost at 100 users, and at 10,000? \n→ Who owns the code and the accounts: cloud, domain, app store?  \n\nNone of this is a reason not to build. It's a reason to plan year two before year one starts.  Building software is a project. \n\nRunning it is a commitment.  \nWhen you planned your last software project, did the budget include year two?  \n\n#SoftwareDevelopment #ProductDevelopment #MVP #SaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAADKYcbsB9tsuBzQsgx7riFNGaq3THRtVAig",
+      "universalName": null,
+      "publicIdentifier": "ashish-namdeo-eddytools",
+      "type": "profile",
+      "name": "Ashish Kumar Namdeo",
+      "linkedinUrl": "https://www.linkedin.com/in/ashish-namdeo-eddytools?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADKYcbsB9tsuBzQsgx7riFNGaq3THRtVAig",
+      "info": "Build Scalable Industry 4.0 SaaS Products with the Right Architecture & GTM Strategy.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D35AQFKftzl9hujuQ/profile-framedphoto-shrink_800_800/B4DaJV5A8EGcAk-/0/1796737339680?e=1798056000&v=beta&t=QQ35Hp6i5KJuDfJMtNLuJSnNhn0LWyuICQxzRX-XdqM",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "848851387",
+      "profileId": "ACoAADKYcbsB9tsuBzQsgx7riFNGaq3THRtVAig"
+    },
+    "postedAt": {
+      "timestamp": 1797398621139,
+      "date": "2026-12-16T05:23:41.139Z",
+      "postedAgoShort": "14h",
+      "postedAgoText": "14 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ashish-namdeo-eddytools_softwaredevelopment-productdevelopment-mvp-activity-7538836226238279681-Zha7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538836226238279681",
+    "shareUrn": "urn:li:share:7538836223461572608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538836223461572608",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538836226238279681",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/ashish-namdeo-eddytools_softwaredevelopment-productdevelopment-activity-7538836226238279681-ec59",
+      "sessionId": "68b0db07-833f-4c45-8289-69811545948a"
+    }
+  }
+]

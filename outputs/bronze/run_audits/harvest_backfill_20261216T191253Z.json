@@ -1,0 +1,535 @@
+{
+  "run_id": "harvest_backfill_20261216T191253Z",
+  "stage": "harvest:apify:backfill",
+  "started_at": "2026-12-16T19:12:53.726373+00:00",
+  "finished_at": "2026-12-16T19:19:49.364886+00:00",
+  "duration_seconds": 415.64,
+  "fetched": 1450,
+  "inserted": 1427,
+  "updated": 23,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 39,
+  "anomalies": [
+    {
+      "kind": "timestamp_drift",
+      "id": "7537592237619163138",
+      "detail": "Snowflake (2026-12-12T19:00:31.140000+00:00) vs API (2026-12-13T23:13:29.065000+00:00) drift=28.22h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7537586662806224896",
+      "detail": "Snowflake (2026-12-12T18:38:22.001000+00:00) vs API (2026-12-13T23:13:08.706000+00:00) drift=28.58h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7525214377961230336",
+      "detail": "Snowflake (2026-11-08T15:15:19.428000+00:00) vs API (2026-11-09T19:53:55.913000+00:00) drift=28.64h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7538605084327235587",
+      "detail": "Snowflake (2026-12-15T14:05:12.613000+00:00) vs API (2026-12-16T16:19:10.175000+00:00) drift=26.23h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7529234580894162944",
+      "detail": "Snowflake (2026-11-19T17:30:10.499000+00:00) vs API (2026-11-20T20:42:10.528000+00:00) drift=27.2h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7533575792413437952",
+      "detail": "Snowflake (2026-12-01T17:00:35.981000+00:00) vs API (2026-12-14T19:06:09.754000+00:00) drift=314.09h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7536113248274878464",
+      "detail": "Snowflake (2026-12-08T17:03:32.602000+00:00) vs API (2026-12-09T20:03:43.367000+00:00) drift=27.0h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7533560661365182464",
+      "detail": "Snowflake (2026-12-01T16:00:28.458000+00:00) vs API (2026-12-11T16:04:21.893000+00:00) drift=240.06h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7523416626260549632",
+      "detail": "Snowflake (2026-11-03T16:11:42.022000+00:00) vs API (2026-11-13T20:28:46.955000+00:00) drift=244.28h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7516831907674906624",
+      "detail": "Snowflake (2026-10-16T12:06:22.773000+00:00) vs API (2026-10-21T16:19:26.535000+00:00) drift=124.22h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7526153282189213697",
+      "detail": "Snowflake (2026-11-11T05:26:11.640000+00:00) vs API (2026-11-13T02:01:37.440000+00:00) drift=44.59h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7519566159311048704",
+      "detail": "Snowflake (2026-10-24T01:11:19.163000+00:00) vs API (2026-10-27T19:38:08.886000+00:00) drift=90.45h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7531414474235260928",
+      "detail": "Snowflake (2026-11-25T17:52:17.572000+00:00) vs API (2026-11-27T03:12:09.746000+00:00) drift=33.33h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7536491693613731840",
+      "detail": "Snowflake (2026-12-09T18:07:21.002000+00:00) vs API (2026-12-14T19:29:37.346000+00:00) drift=121.37h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7460302995528949760",
+      "detail": "Snowflake (2026-05-13T12:20:39.861000+00:00) vs API (2026-05-18T14:35:07.346000+00:00) drift=122.24h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7452837541138972672",
+      "detail": "Snowflake (2026-04-22T21:55:36.833000+00:00) vs API (2026-04-27T16:35:36.719000+00:00) drift=114.67h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7508788331082645504",
+      "detail": "Snowflake (2026-09-24T07:24:04.671000+00:00) vs API (2026-09-28T12:27:09.218000+00:00) drift=101.05h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7437557431980732416",
+      "detail": "Snowflake (2026-03-11T17:57:54.919000+00:00) vs API (2026-04-16T11:53:29.612000+00:00) drift=857.93h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7445502187302154240",
+      "detail": "Snowflake (2026-04-02T16:07:32.194000+00:00) vs API (2026-04-03T21:09:03.073000+00:00) drift=29.03h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7537213192930799616",
+      "detail": "Snowflake (2026-12-11T17:54:19.844000+00:00) vs API (2026-12-14T23:06:03.844000+00:00) drift=77.2h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7529682117908250624",
+      "detail": "Snowflake (2026-11-20T23:08:31.638000+00:00) vs API (2026-12-11T17:23:58.743000+00:00) drift=498.26h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7536705461102723072",
+      "detail": "Snowflake (2026-12-10T08:16:47.143000+00:00) vs API (2026-12-11T17:12:20.292000+00:00) drift=32.93h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7460363997037391872",
+      "detail": "Snowflake (2026-05-13T16:23:03.754000+00:00) vs API (2026-05-15T00:03:02.367000+00:00) drift=31.67h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7502108186460553216",
+      "detail": "Snowflake (2026-09-05T20:59:34.082000+00:00) vs API (2026-09-10T14:41:50.521000+00:00) drift=113.7h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7502108186460553216",
+      "detail": "Snowflake (2026-09-05T20:59:34.082000+00:00) vs API (2026-09-08T19:22:56.701000+00:00) drift=70.39h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7491221745182425088",
+      "detail": "Snowflake (2026-08-06T20:00:44.221000+00:00) vs API (2026-08-27T17:59:04.915000+00:00) drift=501.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7502796845371273216",
+      "detail": "Snowflake (2026-09-07T18:36:03.161000+00:00) vs API (2026-09-12T09:45:22.467000+00:00) drift=111.16h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7527531360505278464",
+      "detail": "Snowflake (2026-11-15T00:42:11.114000+00:00) vs API (2026-11-16T19:30:58.598000+00:00) drift=42.81h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7525996066253680641",
+      "detail": "Snowflake (2026-11-10T19:01:28.440000+00:00) vs API (2026-11-12T15:07:31.914000+00:00) drift=44.1h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7523057100193935360",
+      "detail": "Snowflake (2026-11-02T16:23:04.328000+00:00) vs API (2026-11-12T15:09:46.952000+00:00) drift=238.78h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7528534462863818752",
+      "detail": "Snowflake (2026-11-17T19:08:09.353000+00:00) vs API (2026-11-18T19:12:54.795000+00:00) drift=24.08h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7525424584355995648",
+      "detail": "Snowflake (2026-11-09T05:10:36.538000+00:00) vs API (2026-11-14T16:35:51.892000+00:00) drift=131.42h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7483894540169334784",
+      "detail": "Snowflake (2026-07-17T14:45:02.413000+00:00) vs API (2026-07-25T16:47:16.982000+00:00) drift=194.04h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7424783986301943808",
+      "detail": "Snowflake (2026-02-04T12:00:48.150000+00:00) vs API (2026-02-05T15:22:09.419000+00:00) drift=27.36h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7471143405738209280",
+      "detail": "Snowflake (2026-06-12T10:16:35.060000+00:00) vs API (2026-07-30T20:46:31.220000+00:00) drift=1162.5h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7521900149556752384",
+      "detail": "Snowflake (2026-10-30T11:45:45.801000+00:00) vs API (2026-11-02T02:11:50.572000+00:00) drift=62.43h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7523969346084368384",
+      "detail": "Snowflake (2026-11-05T04:48:00.697000+00:00) vs API (2026-11-06T10:42:53.488000+00:00) drift=29.91h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7522247595315068929",
+      "detail": "Snowflake (2026-10-31T10:46:23.325000+00:00) vs API (2026-11-01T16:26:37.893000+00:00) drift=29.67h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7503736392238305280",
+      "detail": "Snowflake (2026-09-10T08:49:28.590000+00:00) vs API (2026-09-15T14:56:58.963000+00:00) drift=126.13h"
+    }
+  ],
+  "per_seed": {
+    "company:hubspot": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:6sense": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:langchain": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 46,
+      "updated": 4,
+      "errors": 0
+    },
+    "company:anthropicresearch": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:google": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:openai": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:microsoft": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:nvidia": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:salesforce": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:mckinsey": {
+      "source": "curated_company",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:forbes-magazine": {
+      "source": "curated_media",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:world-economic-forum": {
+      "source": "curated_media",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agenticc-ai": {
+      "source": "serpapi_xray",
+      "fetched": 10,
+      "inserted": 10,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:architects-of-the-automated-future": {
+      "source": "serpapi_xray",
+      "fetched": 5,
+      "inserted": 5,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gotoagenticai": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aiagents-community": {
+      "source": "serpapi_xray",
+      "fetched": 1,
+      "inserted": 1,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentyug-the-era-of-ai-agents": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aiagents": {
+      "source": "serpapi_xray",
+      "fetched": 16,
+      "inserted": 16,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-official": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:skan-ai": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:ema-unlimited": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:outreach-saas": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:analytics2go": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aagentic-ai-labs": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-services": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-execution-podcast": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:stealth-agentic-ai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:5warm": {
+      "source": "serpapi_xray",
+      "fetched": 4,
+      "inserted": 4,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-amro": {
+      "source": "serpapi_xray",
+      "fetched": 2,
+      "inserted": 2,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aiagentsagency": {
+      "source": "serpapi_xray",
+      "fetched": 2,
+      "inserted": 2,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-foundation": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 48,
+      "updated": 2,
+      "errors": 0
+    },
+    "company:agentic-ai-uiuc": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 46,
+      "updated": 4,
+      "errors": 0
+    },
+    "company:mahesh-ai-pm-community": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:ultimate.ai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:b2b-saas": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:b2b-saas-reviews": {
+      "source": "serpapi_xray",
+      "fetched": 12,
+      "inserted": 12,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gozupees": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:aiagentssimplfied": {
+      "source": "serpapi_xray",
+      "fetched": 31,
+      "inserted": 31,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agenticaicommunity": {
+      "source": "serpapi_xray",
+      "fetched": 2,
+      "inserted": 2,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:tinylogic": {
+      "source": "serpapi_xray",
+      "fetched": 18,
+      "inserted": 17,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:agentic-ai-for-good": {
+      "source": "serpapi_xray",
+      "fetched": 46,
+      "inserted": 46,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:building-ai-agents-agency": {
+      "source": "serpapi_xray",
+      "fetched": 1,
+      "inserted": 1,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:gleematic": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:icypluto-ai": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:aaiss-global": {
+      "source": "serpapi_xray",
+      "fetched": 50,
+      "inserted": 45,
+      "updated": 5,
+      "errors": 0
+    },
+    "company:agentic-ai-consulting-sydney": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    }
+  }
+}

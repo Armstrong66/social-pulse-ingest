@@ -1,0 +1,2558 @@
+[
+  {
+    "type": "post",
+    "id": "7530562725593124864",
+    "linkedinUrl": "https://www.linkedin.com/posts/david-eyotia-61873b295_aiagents-smallbusiness-ukbusiness-activity-7530544684797063168-jCLw",
+    "content": "Wells Fargo has written this into its banking terms, in capitals: \"Your use of any AI Agent is AT YOUR OWN RISK.\"\n\nIt takes effect Tuesday. JPMorgan has gone further and banned agents that log in with your password. Citi and PNC have added warnings of their own.\n\nMost people will read that as banks being awkward. I think it's the most useful thing to happen to small business AI this year.\n\nBecause it names the thing almost nobody says out loud: the danger was never the model. It was handing it your keys.\n\nThe businesses getting real value from agents aren't giving them their logins. They give the agent its own email address, its own card with a hard limit, and one narrow job. A bad day then costs you a refund, not your account.\n\nTwo years of hype and the lesson turns out to be admin: separate identity, small permissions, a person at the till.\n\nWhat would you let an agent do tomorrow if it couldn't touch your main accounts?\n\n#AIAgents #SmallBusiness #UKBusiness",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAEd6ZLQBEShjAHYTgkqHupWeyLtPAA555I4",
+      "universalName": null,
+      "publicIdentifier": "david-eyotia-61873b295",
+      "type": "profile",
+      "name": "David Eyotia",
+      "linkedinUrl": "https://www.linkedin.com/in/david-eyotia-61873b295?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAEd6ZLQBEShjAHYTgkqHupWeyLtPAA555I4",
+      "info": "I build AI systems that answer your customers when you can’t | Human approves everything before it sends | Practical AI for UK small businesses | Founder, The AI Pound",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E35AQHbubuWIAJTmw/profile-framedphoto-shrink_800_800/B4EaEZevfLIUAY-/0/1791428852153?e=1798056000&v=beta&t=kajv8BAqJb90F21Gud_pBqHudEwB42YDrtYWG3_QCqo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "1199203508",
+      "profileId": "ACoAAEd6ZLQBEShjAHYTgkqHupWeyLtPAA555I4"
+    },
+    "postedAt": {
+      "timestamp": 1795426064871,
+      "date": "2026-11-23T09:27:44.871Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/david-eyotia-61873b295_aiagents-smallbusiness-ukbusiness-activity-7530544684797063168-jCLw?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/posts/david-eyotia-61873b295_aiagents-smallbusiness-ukbusiness-activity-7530562725593124864-EgPZ?openCollaboratorList=false",
+      "imageLink": "https://www.linkedin.com/company/aiagentssimplfied/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A106633758",
+      "text": "AI Agents Simplified collaborated on this"
+    },
+    "entityId": "7530562725593124864",
+    "shareUrn": "urn:li:share:7530544684067217408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7530544684067217408",
+    "isCollaborative": true,
+    "collaborators": [
+      {
+        "id": "106633758",
+        "urn": "106633758",
+        "type": "company",
+        "name": "AI Agents Simplified",
+        "publicIdentifier": null,
+        "universalName": "aiagentssimplfied",
+        "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+        "info": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+          "width": 400,
+          "height": 400
+        }
+      }
+    ],
+    "engagement": {
+      "id": "7530544684797063168",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7483120674794819584",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_vibe-coding-is-officially-dead-welcome-activity-7483120674794819584-oYue",
+    "content": "\"Vibe coding\" is officially dead. Welcome to Agentic Engineering. 🛠️\n\nMost first-generation AI agents fail in production because we treated them like a prompt-engineering problem. We wrote massive system prompts, attached dozens of tools, and crossed our fingers.\n\nThe result? Context rot, token deficits, and endless loops.\n\nIn our latest issue of AI Agents Simplified, we break down how the industry is shifting from prompts to systems:\n\nAgent = Model + Harness: Code is now disposable. Gherkin/BDD specs are the new durable source of truth.\n\nThe Cure for \"Context Rot\": Modular \"Agent Skills\" using progressive disclosure to keep system prompts tiny.\n\nThe Universal \"USB-C\" for AI: Standardizing open protocols (like MCP and Agent-to-Agent) to kill custom integration debt.\n\nTrajectory-Aware Evaluation: Why traditional testing fails, and how to evaluate the path the agent took, not just the final output.\n\nStop prompting. Start architecting.\n\n👇 Link to the full deep dive is in the first comment!",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1784114998530,
+      "date": "2026-07-15T11:29:58.530Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEOPRsV1qkIPA/feedshare-shrink_1280/B56Z9limESHcAQ-/0/1784114995751?e=1799280000&v=beta&t=W2Iu4FdNAejwWKRv-9Qw5sIqR8JfGUPbGS7YS_za2CY",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_vibe-coding-is-officially-dead-welcome-activity-7483120674794819584-oYue?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7483120674794819584",
+    "shareUrn": "urn:li:share:7483120673028997121",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7483120673028997121",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7483120674794819584",
+      "likes": 7,
+      "comments": 3,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486141510355283970",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_a-framework-without-a-real-example-is-just-activity-7486141510355283970-ojzC",
+    "content": "A framework without a real example is just a nice diagram. \n\nLast week, we covered the theory behind Loop Engineering. The main feedback? You wanted to see it in actionو so Part 2 of AI Agents Simplified is out today with a practical walkthrough.\n\nWhile you're building and sharing, keep these takeaways in mind:\n\n    ✅Theory needs execution. We break down a complete, real-world loop engineering example so you can move past basic prompting.\n\n    ✅Distribution is key. Just being active on one media (like Substack) isn't going to work anymore. You have to be active on X or LinkedIn so people can actually find you.\n\n    ✅Embrace the hype. Don't be afraid to ride on the trends. It's one of the best ways to get your technical work in front of a larger audience.\n\nWant to see exactly how a real AI loop is built?\n\nRead the full breakdown in issue #60 of AI Agents Simplified here:\n👉 https://lnkd.in/eubauB-8",
+    "contentAttributes": [
+      {
+        "start": 885,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eubauB-8"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1784835221852,
+      "date": "2026-07-23T19:33:41.852Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEnDfP5LiYKFQ/feedshare-shrink_800/B4EZ.QeCA0IcAg-/0/1784835219800?e=1799280000&v=beta&t=DDKuQrEVZkQzM4toF-ac_ZCDe34YWEptM5SyWyPBY6M",
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_a-framework-without-a-real-example-is-just-activity-7486141510355283970-ojzC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7486141510355283970",
+    "shareUrn": "urn:li:share:7486141509398990849",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7486141509398990849",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7486141510355283970",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7505996446605910018",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-solve-large-scale-problems-activity-7505996446605910018-nruX",
+    "content": "Tomorrow is the day! 🚀\nAre you ready to move past basic AI agent demos and tackle the real complexities of scaling?\n\nJoin us tomorrow for an exclusive live talk on AI Agents Simplified featuring Imran Ahmad, where we’ll dive deep into what it actually takes to build, coordinate, and debug agent systems at a massive scale.\n\nWhat’s on the agenda:\n - Redefining \"large-scale\" for agent architectures\n - The truth about full autonomy in production\n - Real-world implementation stories and where things break\n - Actionable next steps for your own workflows\n\n🗓 Date: Tomorrow, September 17th\n⏱ Duration: 60 minutes\n\nSeats are filling up fast. Make sure you don't miss out on this deep dive!\n\n👉 Reserve your spot now: https://lnkd.in/e829Zieg\n\n#AIAgents #ArtificialIntelligence #AIEngineering #TechCommunity #AIAgentsSimplified #MachineLearning",
+    "contentAttributes": [
+      {
+        "start": 713,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e829Zieg"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1789569007541,
+      "date": "2026-09-16T14:30:07.541Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How AI Agents Solve Large-Scale Problems?",
+      "subtitle": "eventbrite.com",
+      "link": "https://www.eventbrite.com/e/how-ai-agents-solve-large-scale-problems-tickets-1999698211180",
+      "linkLabel": "Open article: How AI Agents Solve Large-Scale Problems? by eventbrite.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQHjVTSYKAxpwA/articleshare-shrink_1280_800/B56aIfWw1HIoAY-/0/1795822393127?e=1798056000&v=beta&t=M_be_j8axj1c2PBZemwqskat6dkBO0YjODiibJSSeHI",
+        "width": 940,
+        "height": 529
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-solve-large-scale-problems-activity-7505996446605910018-nruX?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7505996446605910018",
+    "shareUrn": "urn:li:share:7505524515792257025",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7505524515792257025",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7505996446605910018",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7483932673099476992",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_your-ai-agent-has-more-access-than-you-think-activity-7483932673099476992-rZAo",
+    "content": "Most engineering teams aggressively lock down their codebases. Yet, almost nobody is locking down their AI agent's tools.\n\nIf your agents are operating autonomously, tool-level permissions are your new security perimeter.\n\nIn Issue #58 of AI Agents Simplified, we break down why your agents likely have far more access than you realize and the architectural steps you need to take to secure your multi-agent workflows.\n\nRead the full breakdown here:\n🔗 https://lnkd.in/eEt4imPt\n\n✅ P.S. If you're actively building these systems and want a deeper dive into the underlying mechanics, I highly recommend picking up “Agentic AI with Microsoft Foundry” 👉🏻 https://packt.link/tZyWj\n\nIt’s a fantastic reference for structuring these architectures correctly from the ground up.\n\n#AIAgents #CyberSecurity #ArtificialIntelligence #AIAgentsSimplified #TechNewsletter",
+    "contentAttributes": [
+      {
+        "start": 452,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eEt4imPt"
+      },
+      {
+        "start": 650,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://packt.link/tZyWj"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1784308594012,
+      "date": "2026-07-17T17:16:34.012Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Your AI Agent Has More Access Than You Think",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://open.substack.com/pub/aiagentssimplified/p/your-ai-agent-has-more-access-than?r=5bzf9k&utm_campaign=post-expanded-share&utm_medium=web",
+      "linkLabel": "Open article: Your AI Agent Has More Access Than You Think by open.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQHINKag92M4cg/articleshare-shrink_1280_800/B4EZ9xEeCnKIAg-/0/1784308425496?e=1798056000&v=beta&t=twYNRO7xT9rk_ZXTDAHOB3KNn_Wv1Mt4pTzDtPdqhbE",
+        "width": 1200,
+        "height": 600
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_your-ai-agent-has-more-access-than-you-think-activity-7483932673099476992-rZAo?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7483932673099476992",
+    "shareUrn": "urn:li:share:7483932671971098624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7483932671971098624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7483932673099476992",
+      "likes": 7,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7467948783889235968",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_we-just-published-the-latest-ai-agents-simplified-activity-7467948783889235968-uUt5",
+    "content": "We just published the latest AI Agents Simplified.\n\nWe are breaking down why LLMs make great editors but terrible authors, plus a look at the shift in AI infrastructure: from consolidated audio stacks to the end of flat-rate developer billing.\n\nwe'd love to hear your take: Is the \"human element\" still your biggest competitive advantage as a builder, or is that changing?\n\n👇 Link in the first comment.",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1780497737858,
+      "date": "2026-06-03T14:42:17.858Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGvIF4Ey6LyFA/feedshare-image-high-res/B4EZ6N72DkIUAY-/0/1780497736256?e=1799280000&v=beta&t=WhrxdmmAuJnFZsBkrtgUYnLyY0rOueCiaaCVP-2iMF4",
+        "width": 1456,
+        "height": 813
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_we-just-published-the-latest-ai-agents-simplified-activity-7467948783889235968-uUt5?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7467948783889235968",
+    "shareUrn": "urn:li:share:7467948782761050112",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7467948782761050112",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7467948783889235968",
+      "likes": 9,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7471234800788566016",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-didnt-kill-technical-writing-it-just-activity-7471234800788566016-eGF9",
+    "content": "AI didn't kill technical writing, it just exposed who isn't thinking.\n\nLLMs can polish our sentences, but they can’t replace our unique experience or original ideas. When we outsource our outlines to AI, we’re building noise, not a reputation.\n\nWe’re sharing a 7-step framework for using AI as a tool without hollowing out our impact in this week’s issue of AI Agents Simplified.\n\nHow are you balancing the speed of AI with the need for authentic, human-led technical writing? Are you still outlining everything from scratch, or has AI changed your process?\n\nCheck the first comment for the link to the full guide! 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1781281185338,
+      "date": "2026-06-12T16:19:45.338Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-didnt-kill-technical-writing-it-just-activity-7471234800788566016-eGF9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7471234800788566016",
+    "shareUrn": "urn:li:share:7471234800272666624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7471234800272666624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7471234800788566016",
+      "likes": 5,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488187656552468480",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-systems-are-not-only-defined-by-how-often-activity-7488187656552468480-4N0e",
+    "content": "AI systems are not only defined by how often they are right. They are defined by how they handle being wrong.\n \nIn our latest AI Agents Simplified issue, Arian explores insights from the paper “Comparative Evaluation of Feature Selection Techniques for Six-Month Mortality Prediction in Heart Failure Patients” by Parsa Haghighatgoo and Somayeh Afrasiabi.\n \nThe article looks at how a healthcare AI system was designed to predict patient risk, but reveals a much broader lesson for AI builders: the future of reliable AI agents depends on understanding the consequences of failure, not just improving accuracy.\n \nRead the full issue in the comments 👇👇👇",
+    "contentAttributes": [
+      {
+        "start": 314,
+        "length": 18,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADsCpUgBIeyTbt6B5Xo3yiKEnHNnNawdpGs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADsCpUgBIeyTbt6B5Xo3yiKEnHNnNawdpGs",
+          "firstName": "Parsa",
+          "lastName": "Haghighatgoo",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADsCpUgBIeyTbt6B5Xo3yiKEnHNnNawdpGs",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1785323061121,
+      "date": "2026-07-29T11:04:21.121Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFNEN8X3sBlrg/feedshare-image-high-res/B56Z.ti_f7GgAU-/0/1785323059532?e=1799280000&v=beta&t=axY75_H_nEA9VChAxkkRcKLV8FgAcvrgyWrst27AQiI",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-systems-are-not-only-defined-by-how-often-activity-7488187656552468480-4N0e?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488187656552468480",
+    "shareUrn": "urn:li:share:7488187655663521793",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488187655663521793",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7488187656552468480",
+      "likes": 3,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495913663933882369",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_artificialintelligence-aiagents-webarchitecture-activity-7495913663933882369-gaEL",
+    "content": "🚨 AI traffic now converts 54% better than traditional traffic.\n\nBut there’s a catch: most websites are completely invisible to it.\n\nWe optimize for human eyes ➡️ flashy UI, complex animations, and emotional copy. But AI agents are increasingly browsing the web for our users.\n\nAdobe just put a number on this shift, and the takeaway is clear: \"AI visibility\" is a data retrieval problem, not a marketing one.\n\nTraditional SEO won't fix:\n❌ AI agents getting stuck in JS rendering loops.\n❌ Core value props trapped inside unreadable images.\n❌ Messy DOMs that mix up product data with sidebar noise.\n\nTo capture the highest-converting traffic on the web, you need clean architecture and structured data. You have to sell to the parser first, and the human second.\n\nWe broke down the Adobe study and how to optimize your site for the AI middleman in the latest issue of AI Agents Simplified.\n\nRead the full breakdown here: https://lnkd.in/euytR_bn\n\n#ArtificialIntelligence #AIAgents #WebArchitecture #LLMs",
+    "contentAttributes": [
+      {
+        "start": 919,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/euytR_bn"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1787165084823,
+      "date": "2026-08-19T18:44:44.823Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFUgPf5tgltaQ/feedshare-shrink_800/B4EaAbVwbFIgAc-/0/1787165083575?e=1799280000&v=beta&t=fYkJdPzhBWcXM11EIiSPDWUt_xYq6quFh52jXfcG8F0",
+        "width": 719,
+        "height": 741
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_artificialintelligence-aiagents-webarchitecture-activity-7495913663933882369-gaEL?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495913663933882369",
+    "shareUrn": "urn:li:share:7495913662143201281",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7495913662143201281",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7495913663933882369",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7494051508477681665",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_we-started-with-a-simple-question-can-we-activity-7494051508477681665-DJyZ",
+    "content": "We started with a simple question:\n\nCan we build our own outreach system instead of relying on another expensive tool?\n\nWhat began as a 7-node automation gradually turned into a 14-node AI outreach agent that can check replies, manage follow-ups, keep conversations in the same thread, personalize messages with AI, and remember campaign state.\n\nThe interesting part wasn’t just adding AI. It was everything around it: state, rules, timing, reply detection, and deciding when the system should or shouldn’t act.\n\nIn our latest AI Agents Simplified issue, we break down how the workflow evolved and what building it taught us about practical AI agents.\n\nFull issue in the comments 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1786721112365,
+      "date": "2026-08-14T15:25:12.365Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGBt4wIdFpC9Q/feedshare-shrink_1280/B4DaAA4ImaJkAQ-/0/1786721110860?e=1799280000&v=beta&t=giYgCUVGJVrdORDyOL_UFbdMz5HTgp4CNl5MzixNha8",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_we-started-with-a-simple-question-can-we-activity-7494051508477681665-DJyZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7494051508477681665",
+    "shareUrn": "urn:li:share:7494051506111963136",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7494051506111963136",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7494051508477681665",
+      "likes": 2,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7475534610983026688",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_why-are-90-of-ai-agents-failing-the-moment-activity-7475534610983026688-r2V0",
+    "content": "Why are 90% of AI agents failing the moment they hit production?\n\nThe answer is simple: you are forcing a single agent to do everything at once (intent, planning, tool execution, and self-correction) which completely overloads its cognitive capacity.\n\nIn this deep dive, we unpack the common architectural mistakes on first builds, why \"bigger prompts\" destroy accuracy, and the exact blueprint for shifting to distributed, multi-agent orchestration to stop endless loops forever.\n\n👇 The link to the full issue is in the first comment! Let us know your thoughts below.",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1782306339975,
+      "date": "2026-06-24T13:05:39.975Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQE6HZ_nA6JS0g/feedshare-shrink_1280/B4EZ75vHi9KAAQ-/0/1782306339252?e=1799280000&v=beta&t=FwsJi7xkdYCjmTj970CF2tUXOA_F5Mf9zNOR6Gv5egg",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_why-are-90-of-ai-agents-failing-the-moment-activity-7475534610983026688-r2V0?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7475534610983026688",
+    "shareUrn": "urn:li:share:7475534610135896064",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7475534610135896064",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7475534610983026688",
+      "likes": 8,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7511793508471459841",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_look-at-the-architecture-diagram-of-almost-activity-7511793508471459841-7LQp",
+    "content": "Look at the architecture diagram of almost any AI platform and you'll find an arrow leaving your cloud. That arrow is your data.\n\nOnce you notice that one, you start finding other gaps between prototype and production. While researching this, we spent time digging into Union.ai, a platform designed around exactly these gaps. \n\nHere are the four that matter most, and how it handles each.\n\n1️⃣ Keep your data where it lives\n\n      - Union's Sovereign AI schedules the work. Your cloud does it.\n      - Inputs, outputs, logs, and code stay in your account.\n      - The isolation can be checked, not just promised.\n\n2️⃣ Know where every model came from\n\n      - Union's AI Factory versions every dataset, checkpoint, and eval.\n      - Any model traces back to the run that made it.\n      - Checkpoints only ship if they pass your evals.\n\n3️⃣ Recover instead of restarting\n\n      - Every completed step is saved, LLM responses included.\n      - Crashed agents resume without re-paying for tokens.\n      - Out-of-memory steps retry on a bigger machine.\n\n4️⃣ Share GPUs without fighting over them\n\n      - Priority queues and team caps keep production first.\n      - Each API key gets its own spending limit.\n\nWe break all four down in our new deep dive, including when a setup like this is more than you need.\n\nWhich of these is the biggest gap on your team right now?\n\nLink to the full post is in the comments.",
+    "contentAttributes": [
+      {
+        "start": 270,
+        "length": 8,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://Union.ai"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1790951134794,
+      "date": "2026-10-02T14:25:34.794Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFbrBVebZQCRQ/feedshare-image-high-res/B4EaD9AZB6G0AU-/0/1790951133550?e=1799280000&v=beta&t=wZPyIk7cTEZAO5PSFnNBGKZz-nGizJOF03wKfHCFo20",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_look-at-the-architecture-diagram-of-almost-activity-7511793508471459841-7LQp?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7511793508471459841",
+    "shareUrn": "urn:li:share:7511793507183906816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7511793507183906816",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7511793508471459841",
+      "likes": 14,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7505634178902847488",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-solve-large-scale-problems-activity-7505634178902847488-qEE7",
+    "content": "How do we move from simple AI agent demos to solving massive, real-world problems at scale? 🌐🤖\nAs agentic workflows evolve, engineering teams are facing new architectural challenges, coordination hurdles, and debugging complexities that rarely show up in standard tutorials.\nJoin us on AI Agents Simplified for an exclusive live talk featuring special guest Imran Ahmad to explore the realities of scaling AI agents.\n\nWhat we'll cover:\n - Setting the baseline: What \"large-scale\" truly means for agent systems\n - Architectural readiness and hidden coordination failures\n - Debunking the myth of full autonomy in production\n - Breaking down a real-world agent system (and where it struggled)\n - Practical next steps for teams looking to scale\n\n🗓 Date: September 17th\n⏱ Duration: 60 minutes\n\nWhether you're an engineer, founder, or tech leader building with AI agents, this session will give you the practical insights you need.\n👉 Save your spot: https://lnkd.in/e829Zieg\n\n#AIAgents #ArtificialIntelligence #AIEngineering #TechCommunity #AIAgentsSimplified #MachineLearning",
+    "contentAttributes": [
+      {
+        "start": 945,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e829Zieg"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1789482636190,
+      "date": "2026-09-15T14:30:36.190Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How AI Agents Solve Large-Scale Problems?",
+      "subtitle": "eventbrite.com",
+      "link": "https://www.eventbrite.com/e/how-ai-agents-solve-large-scale-problems-tickets-1999698211180",
+      "linkLabel": "Open article: How AI Agents Solve Large-Scale Problems? by eventbrite.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQHjVTSYKAxpwA/articleshare-shrink_1280_800/B56aIfWw1HIoAY-/0/1795822393127?e=1798056000&v=beta&t=M_be_j8axj1c2PBZemwqskat6dkBO0YjODiibJSSeHI",
+        "width": 940,
+        "height": 529
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-solve-large-scale-problems-activity-7505634178902847488-qEE7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7505634178902847488",
+    "shareUrn": "urn:li:share:7505521932688310272",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7505521932688310272",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7505634178902847488",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7516815275674222593",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-can-write-python-code-in-seconds-so-activity-7516815275674222593-omDE",
+    "content": "AI can write Python code in seconds. So, why should you still learn to code?\n\nWith ChatGPT, Claude and AI coding agents, it's easier than ever to turn an idea into working code.\n\nBut if you're just getting started, things can actually feel more confusing.\n\n→ Should you still learn Python from scratch?\n→ Do programming fundamentals matter when AI can generate the code?\n→ Should you start with tutorials, books, or just jump into building projects?\n→ And how do you know if you're actually learning or just relying on AI?\n\nThe question isn't just whether you should learn to code anymore. It's HOW you should learn.\n\nThat's what we explored in our latest AI Agents Simplified blog post.\n\nOne thing I keep coming back to is that learning doesn't have to mean spending months memorizing syntax or jumping between dozens of tutorials.\n\nA better approach is to:\n\n✓ Build a solid understanding of the fundamentals.\n✓ Learn through examples and visuals, not just abstract explanations.\n✓ Practice what you learn through small, meaningful projects.\n✓ Use AI to support your learning rather than replace the thinking.\n\nAnd having a good learning resource makes a difference.\n\n📘 One example we explore in the article is Python Illustrated by Maaike van Putten and Imke van Putten. I particularly like its visual, practical approach to explaining Python concepts, making it easier to connect what you're reading to what the code actually does. \n\nGet a copy➡️ https://packt.link/zhg1y\n\nIt's a good reminder that learning programming doesn't have to be unnecessarily complicated, whether you're a complete beginner or already know a bit of Python.\n\nAI has changed how we write code. But understanding what we're building, why it works, and how to improve it still matters.\n\nIf you've been wanting to learn Python but feel overwhelmed by where to begin, we put together a practical starting point for you.\n\n👇 Check out the full post to find out what skills to focus on, how to approach learning Python in the AI era and where to start.\n\nhttps://lnkd.in/eB8frjNh",
+    "contentAttributes": [
+      {
+        "start": 1450,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://packt.link/zhg1y"
+      },
+      {
+        "start": 2025,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eB8frjNh"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1792148417395,
+      "date": "2026-10-16T11:00:17.395Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFtJrEJJQQ-8Q/feedshare-image-high-res/B4EaFEXqL6JkAY-/0/1792148415466?e=1799280000&v=beta&t=2JnUdZ6O4jfGy6jS7u94mvAeAY8g5SbBbB4-4Gn51KI",
+        "width": 1080,
+        "height": 968
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-can-write-python-code-in-seconds-so-activity-7516815275674222593-omDE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7516815275674222593",
+    "shareUrn": "urn:li:share:7516815272582729728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7516815272582729728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7516815275674222593",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7484157452096200704",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-agents-aiagents-activity-7484157452096200704-Mjjt",
+    "content": "⚠️‼️Stop just prompting your AI agents. Start designing their jobs.\n\nThere is a massive difference between sending a prompt to an LLM and engineering a system where an agent can execute complex, multi-step tasks autonomously. That difference is Loop Engineering.\n\nIn Issue #59 of AI Agents Simplified, we are breaking down why the future of agentic AI isn't just about better prompts, it’s about workflow architecture and moving from simple inputs to actual job design.\n\nRead Part 1 of our deep dive here:\n🔗 https://lnkd.in/eHFan9a3\n\n#AI #Agents #AIAgents #LoopEngineering #loopengineering",
+    "contentAttributes": [
+      {
+        "start": 508,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eHFan9a3"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1784362185501,
+      "date": "2026-07-18T08:09:45.501Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHYvZ96cF8TiA/feedshare-shrink_800/B4EZ90RizGHkAc-/0/1784362184125?e=1799280000&v=beta&t=iFfd76e928i6NHjIZTrl5Tg1BE9xzRU8hO8cerTArI0",
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-agents-aiagents-activity-7484157452096200704-Mjjt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7484157452096200704",
+    "shareUrn": "urn:li:share:7484157451152371712",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7484157451152371712",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7484157452096200704",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7473769428137066496",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_an-llm-can-plan-classify-and-summarize-activity-7473769428137066496-u0ES",
+    "content": "An LLM can plan, classify, and summarize. But it has no built-in reality engine. It knows absolutely nothing about your live database, workspace permissions, or concurrency locks.\n\nThe moment you let an agent directly change business state, without a backend architecture to absorb the complexity, you are building an expensive security risk.\n\nIn this deep dive, we break down the exact 8-layer validation pipeline, repair loops, and context discipline required to turn fragile prototypes into dependable production systems.\n\nThe rule is simple: The model proposes, the backend decides.\nThe link to the full piece is in the first comment below! 👇\n\n\nWhere are you spending the most effort right now?\n \nEngineering the perfect prompt logic, or building the strict backend infrastructure to actually trust your agent? Let's discuss in the replies.",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1781885487589,
+      "date": "2026-06-19T16:11:27.589Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEeJM8w17ydNQ/feedshare-shrink_1280/B4EZ7gpsMpIAAM-/0/1781885486167?e=1799280000&v=beta&t=TAn8y4fH6jQA0IKW8L4UEODexdDC0lq2X805369zUDM",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_an-llm-can-plan-classify-and-summarize-activity-7473769428137066496-u0ES?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7473769428137066496",
+    "shareUrn": "urn:li:share:7473769427277262848",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7473769427277262848",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7473769428137066496",
+      "likes": 3,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7500261975566815233",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_artificialintelligence-aiagents-techtrends-activity-7500261975566815233-Kzgf",
+    "content": "Right now, everyone claims they are building an \"AI Agent.\" 🤖\n\nBut if you look under the hood, the reality is wildly inconsistent. One company's \"agent\" is just a basic chatbot, while another's is a complex system of five AI processes negotiating a supply chain gap.\n\nTo cut through the marketing buzz, here is a breakdown of the 7 Stages of AI Maturity:\n\n🔹 Stages 0–3: The Foundation\nAcquiring clean data, mastering prompt engineering, and setting up basic RAG. Skip this, and your agents will fail.\n\n🔹 Stage 4: The Trust Layer\nThe invisible scaffolding of grounding and continuous evaluation that checks for accuracy and prevents hallucinations.\n\n🔹 Stage 5: Single-Agent Systems\nMoving beyond a clever script to real infrastructure—monitoring, logging decisions, and lifecycle management.\n\n🔹 Stages 6–7: Multi-Agent Autonomy\nThe pinnacle. Specialized agents seamlessly collaborating, critiquing each other's work, and executing complex workflows.\n\nStop nodding along to AI buzzwords and figure out where your system actually stands.\n\n📖 Read the full breakdown here:\nhttps://lnkd.in/eYQfTNCu\n\n#ArtificialIntelligence #AIAgents #TechTrends #MachineLearning #Innovation #DataScience",
+    "contentAttributes": [
+      {
+        "start": 1068,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eYQfTNCu"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1788201803104,
+      "date": "2026-08-31T18:43:23.104Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFwWEWnNJV2pw/feedshare-shrink_800/B4EaBZIhD7H8Ac-/0/1788201800173?e=1799280000&v=beta&t=RVfeCBMYkqwTTQFdrfd09D1d8m7IrYGJeizESTBHq3s",
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_artificialintelligence-aiagents-techtrends-activity-7500261975566815233-Kzgf?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7500261975566815233",
+    "shareUrn": "urn:li:share:7500261972215554049",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7500261972215554049",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7500261975566815233",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7470482472468779008",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_our-team-just-published-the-latest-issue-activity-7470482472468779008-vJq0",
+    "content": "Our team just published the latest issue of AI Agents Simplified. 🤖\n\nWe dropped a complete guide to navigating a hands-on AI engineering roadmap, paired with a breakdown of why mastering Git tree architecture is your ultimate defense against AI-generated code chaos.\n\n👇 For the builders: When an LLM handles 90% of your raw syntax, does a clear mental model of your Git tree become more important to you, or less? Let's discuss.\n\n(Link to the latest issue is in the first comment)",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1781101816289,
+      "date": "2026-06-10T14:30:16.289Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHTlxWhdMJhMg/feedshare-image-high-res/B4EZ6xOs.uKMAY-/0/1781089882308?e=1799280000&v=beta&t=8xHd8HjNCAfVhYt7B8E8aUKmjCX6rkxLmrvYHHu_WjM",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_our-team-just-published-the-latest-issue-activity-7470482472468779008-vJq0?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7470482472468779008",
+    "shareUrn": "urn:li:share:7470432420480299008",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7470432420480299008",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7470482472468779008",
+      "likes": 5,
+      "comments": 2,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7493705437746352128",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_what-happens-when-you-move-beyond-beginner-activity-7493705437746352128-k6x_",
+    "content": "What happens when you move beyond beginner ML projects and work on a problem that actually looks like the real world?\n\nIn our latest AI Agents Simplified issue, we break down the $35K Rossmann Store Sales Kaggle competition and build a real sales forecasting pipeline from the ground up.\n\nPart 1 covers the metric, data exploration, feature decisions, and three hidden traps that can quietly ruin your model, especially data leakage and incorrect time-series validation.\nIf you’ve finished Titanic and House Prices and want a more realistic ML challenge, this is a good next step.\n\nFull issue in the comments 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1786638602673,
+      "date": "2026-08-13T16:30:02.673Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEtIs-UTgZtZA/feedshare-shrink_1280/B4EZ_6ONBwJ4AU-/0/1786609455516?e=1799280000&v=beta&t=lKSojMWYgAOBHHlTVAiRUbJQme1_4zQKcE5Sgh38Oo0",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_what-happens-when-you-move-beyond-beginner-activity-7493705437746352128-k6x_?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7493705437746352128",
+    "shareUrn": "urn:li:share:7493583193099440130",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7493583193099440130",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7493705437746352128",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7476282139697856512",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_are-you-parsing-raw-user-feedback-to-catch-activity-7476282139697856512-CMxg",
+    "content": "Are you parsing raw user feedback to catch early churn signals, or are you only finding out when it’s too late?\n\nIn this week's new deep dive at AI Agents Simplified, we unpack an advanced deep learning architecture based on the brilliant 2026 study by Fakhroddin Noorbehbahani and pedram kazemi esfe  titled \"Behavioral Loyalty Prediction from Customer Reviews in E-Commerce.\n\nAre you actively parsing natural language feedback to predict user loyalty, or are you still flying blind on quantitative KPIs?\n\n👇 Read the full architectural breakdown here. The link to the full article is in the first comment! Let us know your thoughts below.",
+    "contentAttributes": [
+      {
+        "start": 253,
+        "length": 24,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABhvWxcB2NBgLkMhMNCh5-RHQ2UFiwEUAf4",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABhvWxcB2NBgLkMhMNCh5-RHQ2UFiwEUAf4",
+          "firstName": "Fakhroddin",
+          "lastName": "Noorbehbahani",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABhvWxcB2NBgLkMhMNCh5-RHQ2UFiwEUAf4",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 282,
+        "length": 18,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADo2SccBDMP378HngMHaEJCc1bES9xlSwoE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADo2SccBDMP378HngMHaEJCc1bES9xlSwoE",
+          "firstName": "pedram",
+          "lastName": "kazemi esfe",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADo2SccBDMP378HngMHaEJCc1bES9xlSwoE",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1782484564709,
+      "date": "2026-06-26T14:36:04.709Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGff9MnsjbesA/feedshare-shrink_1280/B4DZ8EW_IUGkAM-/0/1782484563044?e=1799280000&v=beta&t=cxry-d_ONZzLkVkPcdpUC_i1FNyaunQbk6GGkFv0m0Y",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_are-you-parsing-raw-user-feedback-to-catch-activity-7476282139697856512-CMxg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7476282139697856512",
+    "shareUrn": "urn:li:share:7476282138355470337",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7476282138355470337",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7476282139697856512",
+      "likes": 13,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491432217584254976",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_openclaw-aiagent-ai-activity-7491432217584254976-doJi",
+    "content": "Here is a punchier, highly readable version with shorter sentences:\n\nAgents work perfectly in testing. Production is a completely different story.\n\nIn the latest issue of AI Agents Simplified, I break down 7 Failures Nobody Warns You About Shipping An AI Agent.\n\nHere are 3 common traps:\n\n🔴 Context Bloat: Overstuffing prompts until the agent forgets its main goal.\n🔴 Infinite Loops: The agent hits an error, repeats the same broken action 50 times, and drains your budget.\n🔴 Brittle Tools: An API throws a 500 error, the agent panics, and hallucinates a fake answer.\n\nYou can’t fix these problems with just a better prompt. You need robust architecture, circuit breakers, and dynamic memory.\n\n📖 Read the full breakdown of all 7 failures here: https://lnkd.in/ddF7m79f\n\n🛠️ Want the exact blueprints for building resilient systems? Get your copy of OpenClaw in Production here: https://packt.link/ynEQl\n\n#openClaw #AIAgent #AI #GenAI",
+    "contentAttributes": [
+      {
+        "start": 744,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ddF7m79f"
+      },
+      {
+        "start": 877,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://packt.link/ynEQl"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1786096624752,
+      "date": "2026-08-07T09:57:04.752Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQG65eRsGMSyTQ/feedshare-shrink_1280/B4DZ_bp55yI8AM-/0/1786096623464?e=1799280000&v=beta&t=SnYwFOI8NhA8z4ltYCZH9OC6vMaH4EQvrdlNE_R7RMI",
+        "width": 1200,
+        "height": 1200
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_openclaw-aiagent-ai-activity-7491432217584254976-doJi?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7491432217584254976",
+    "shareUrn": "urn:li:share:7491432216632426497",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7491432216632426497",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7491432217584254976",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452778928659812353",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-welcome-sepide-tajik-to-activity-7452778928659812353-Tf_x",
+    "content": "We’re excited to welcome Sepide Tajik to the AI Agents Simplified team as our new AI Automation Engineer! 🚀\n\nAt AI Agents Simplified, our mission is clear: to make AI agents and their real-world applications accessible to everyone.\n\nWith this vision in mind, we’re thrilled to have her join us and strengthen our technical capabilities.\n\nIn this role, Sepide will be:\n- Sharing insights, knowledge, and best practices on building effective AI agents\n- Developing tailored AI automation solutions for our clients\n- Providing strategic consulting to help businesses integrate AI agents for meaningful impact\n\nWe’re excited for the innovation and expertise she brings to the team and look forward to the value this partnership will create for our community and clients. ✨\n\nWelcome aboard, Sepide!",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1776880962529,
+      "date": "2026-04-22T18:02:42.529Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQE9iVmcUtDCDw/feedshare-image-high-res/B4DZ22W8R9HoAc-/0/1776880960941?e=1799280000&v=beta&t=H7RiT7fVz5QstzpsgVl_APD3HOBGDis4dEr3TSHTboY",
+        "width": 1280,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-welcome-sepide-tajik-to-activity-7452778928659812353-Tf_x?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452778928659812353",
+    "shareUrn": "urn:li:share:7452778927242137600",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452778927242137600",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452778928659812353",
+      "likes": 7,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455335129087930368",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_the-2026-path-to-learning-ai-agents-activity-7455335129087930368-Fbwa",
+    "content": "The Path to Learning AI Agents in 2026 is here.\n\nFrom LLM fundamentals to real‑world agent workflows. Our latest newsletter breaks down the tools, courses, and skills you actually need to master the future of autonomous systems. \n\n👉 Check it out:\n https://lnkd.in/drPYUd8t",
+    "contentAttributes": [
+      {
+        "start": 248,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/drPYUd8t"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1777490408203,
+      "date": "2026-04-29T19:20:08.203Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The 2026 Path to Learning AI Agents",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://aiagentssimplified.substack.com/p/the-2026-path-to-learning-ai-agents?r=455g9a",
+      "linkLabel": "Open article: The 2026 Path to Learning AI Agents by aiagentssimplified.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHgLgtKyLrbHQ/articleshare-shrink_1280_800/B4DZ3arc3eHwAY-/0/1777490317054?e=1798056000&v=beta&t=2i9MgEuLPypPAcHguhqFYNrRor6uFqjGTIKONGp3-no",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_the-2026-path-to-learning-ai-agents-activity-7455335129087930368-Fbwa?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455335129087930368",
+    "shareUrn": "urn:li:share:7455335128332984320",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455335128332984320",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455335129087930368",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7461385022386679808",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_stop-building-blind-how-i-validate-product-activity-7461385022386679808-jwIE",
+    "content": "Most product failures don’t happen because teams can’t build, they happen because the wrong thing gets built.\n\nIn our new newsletter, we break down how we validate product ideas using AI agents, from market research to customer insights.\n\nThis is the first post in a series. Over the next weeks, we’ll show how to build each agent yourself.\n\nhttps://lnkd.in/dVvmkSt2",
+    "contentAttributes": [
+      {
+        "start": 342,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dVvmkSt2"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1778932815167,
+      "date": "2026-05-16T12:00:15.167Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Stop Building Blind: How I Validate Product Ideas with AI Agents",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://aiagentssimplified.substack.com/p/stop-building-blind-how-i-validate?r=5bzf9k",
+      "linkLabel": "Open article: Stop Building Blind: How I Validate Product Ideas with AI Agents by aiagentssimplified.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHQLNWTvHtqdw/articleshare-shrink_1280_800/B4DZ4vkRxCG4AQ-/0/1778914500175?e=1798056000&v=beta&t=ac4igN-4D_raQm2e3HCujWq5m7h8EPVfkJiGuXaCHNc",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_stop-building-blind-how-i-validate-product-activity-7461385022386679808-jwIE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7461385022386679808",
+    "shareUrn": "urn:li:share:7461308315470532608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7461308315470532608",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7461385022386679808",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452749804692127744",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-welcome-our-new-head-of-activity-7452749804692127744-Cujr",
+    "content": "We’re excited to welcome our new Head of Partnerships to AI Agents Simplified.\n\nIn this role, Zohre Shirazi will lead sponsorships, strategic collaborations, and partnership initiatives as we continue building a newsletter that makes the world of AI agents clear, practical, and accessible.\n\nIf your organization is interested in sponsorship opportunities or exploring strategic partnerships with AI Agents Simplified, feel free to reach out via LinkedIn DM. We look forward to creating meaningful value together.",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1776874018834,
+      "date": "2026-04-22T16:06:58.834Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQH7BI1BjQMOrA/feedshare-shrink_1280/B4DZ218c78JAAQ-/0/1776874016970?e=1799280000&v=beta&t=xsDDMQxx9NJbyDH5L-FMpWA4f-F618OHwc9wQxNAcvA",
+        "width": 1280,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-welcome-our-new-head-of-activity-7452749804692127744-Cujr?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452749804692127744",
+    "shareUrn": "urn:li:share:7452749803429457920",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452749803429457920",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452749804692127744",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7465771471475208192",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_i-built-an-ai-system-that-thinks-through-activity-7465771471475208192-hFMZ",
+    "content": "We just dropped our latest issue:\n“How I Built an AI System That Thinks Through Startup Ideas With Me.”\n\nIt’s about turning startup validation into a fully automated AI workflow using multi-agent systems, competitor research, and strategic analysis.\n\nCurious what you think:\nIf you could automate one painful part of building startups, what would it be? 👇\n\nhttps://lnkd.in/d-xRBeG6",
+    "contentAttributes": [
+      {
+        "start": 357,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d-xRBeG6"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1779978626126,
+      "date": "2026-05-28T14:30:26.126Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "I Built an AI System That Thinks Through Startup Ideas With Me (In just a day)",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://open.substack.com/pub/aiagentssimplified/p/i-built-an-ai-system-that-thinks?r=5bzf9k&utm_campaign=post-expanded-share&utm_medium=web",
+      "linkLabel": "Open article: I Built an AI System That Thinks Through Startup Ideas With Me (In just a day) by open.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEGHFnUq5zBMA/articleshare-shrink_1280_800/B4DZ5uCvNZJcAg-/0/1779962672349?e=1798056000&v=beta&t=GB_9d-40oZZ2akpoh8h4QFvCK-KXC0Ulbw5GBi44nlw",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_i-built-an-ai-system-that-thinks-through-activity-7465771471475208192-hFMZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7465771471475208192",
+    "shareUrn": "urn:li:share:7465704888904114176",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7465704888904114176",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7465771471475208192",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7456376060637593600",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_from-vibe-coding-to-agentic-engineering-activity-7456376060637593600-w9Wn",
+    "content": "Check out the latest issue of AI Agents Simplified! In this edition, we explore Andrej Karpathy’s vision for the future of software, transitioning from manual coding to agentic engineering. Discover how AI is reshaping the development landscape, enabling developers to focus on oversight and strategic thinking rather than line-by-line coding.\nDon’t miss insights on the rise of Software 3.0 and what it means for the future of programming! 👇\n\nhttps://lnkd.in/deCYStkD",
+    "contentAttributes": [
+      {
+        "start": 444,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/deCYStkD"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1777738585624,
+      "date": "2026-05-02T16:16:25.624Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "From Vibe Coding to Agentic Engineering: Andrej Karpathy’s Vision for the Future of Software",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://open.substack.com/pub/aiagentssimplified/p/from-vibe-coding-to-agentic-engineering?r=5bzf9k&utm_campaign=post-expanded-share&utm_medium=web",
+      "linkLabel": "Open article: From Vibe Coding to Agentic Engineering: Andrej Karpathy’s Vision for the Future of Software by open.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHQVddQO6F3wA/articleshare-shrink_1280_800/B4DZ3peclIHgAQ-/0/1777738566255?e=1798056000&v=beta&t=2KyschqXijgee7lYObk0fEq77Dnln0QGa7bF-bd9LtU",
+        "width": 1200,
+        "height": 628
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_from-vibe-coding-to-agentic-engineering-activity-7456376060637593600-w9Wn?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7456376060637593600",
+    "shareUrn": "urn:li:share:7456376059911913472",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7456376059911913472",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7456376060637593600",
+      "likes": 5,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452737128720982016",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-announce-that-arian-jafari-activity-7452737128720982016-r3NH",
+    "content": "We’re excited to announce that Arian Jafari is stepping forward to share more of what we’re building, learning, and exploring at AI Agents Simplified.\n\nArian plays a key role in our team, helping design workflows, coordinate content systems, support product research, and analyze competitors. His work sits at the intersection of AI, product thinking, and operational systems, giving him a unique perspective on how AI products are built and scaled.\n\nAI agents are transforming how software works, and Arian will be helping us break down this space into clear, practical insights.\n\nIn the coming weeks, he’ll be sharing content on:\n- Real use cases of AI agents\n- Product strategy for AI-powered tools\n- User research and product thinking\n- Emerging AI product business models\n- Workflows, tools, and systems for building with AI\n\nWe’re looking forward to bringing more transparency, clarity, and practical knowledge to the AI agent space, and Arian will be leading that effort through our content.\n\nStay tuned, and follow along as we continue simplifying AI agents for everyone.",
+    "contentAttributes": [
+      {
+        "start": 31,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAECq-MAB7jBodyXrMKaAWN53deyKFSxLHIk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAECq-MAB7jBodyXrMKaAWN53deyKFSxLHIk",
+          "firstName": "Arian",
+          "lastName": "Jafari",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAECq-MAB7jBodyXrMKaAWN53deyKFSxLHIk",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1776870996647,
+      "date": "2026-04-22T15:16:36.647Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFfw3TuPBLvAg/feedshare-image-high-res/B4DZ21w7XLIEAU-/0/1776870995647?e=1799280000&v=beta&t=Jrc0WO11MBkOdibQyiZug16zz_qbYrHjFNvEikDZay0",
+        "width": 1280,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_were-excited-to-announce-that-arian-jafari-activity-7452737128720982016-r3NH?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452737128720982016",
+    "shareUrn": "urn:li:share:7452737127311818752",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452737127311818752",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452737128720982016",
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453864760225226752",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_weve-just-published-our-2026s-q1-ai-activity-7453864760225226752-3cwS",
+    "content": "🍾 We’ve just published our 2026's Q1 AI Roundup.\n\nA compact overview of 18 major developments across multimodal models, agent systems, safety research, scientific AI, and new industry directions.\n\nIf you want a clear snapshot of where AI is heading this year, this is it.\n\nLink in the first comment ⬇️",
+    "contentAttributes": [],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1777139844948,
+      "date": "2026-04-25T17:57:24.948Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHmLmXeHcog_Q/feedshare-image-high-res/B4DZ3FygIiJwAU-/0/1777139843978?e=1799280000&v=beta&t=8_L-KAP01pvMmbhteb3pGqrVlae3cfY9-eZxjpyZxuA",
+        "width": 768,
+        "height": 1376
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_weve-just-published-our-2026s-q1-ai-activity-7453864760225226752-3cwS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453864760225226752",
+    "shareUrn": "urn:li:share:7453864759143194624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7453864759143194624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7453864760225226752",
+      "likes": 3,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453084622260879360",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-agent-teams-activity-7453084622260879360-ITEU",
+    "content": "In issue #36 of AI Agents Simplified we talk about the architecture of AI agent teams, emphasizing that achieving complex outcomes, such as building a Content Delivery Network like CDN-Folk, necessitates a collaborative approach rather than relying on a single Large Language Model.\nIt explores how AI agent teams mirror human teams, comprising specialized roles - or subagents - including Doers, Planners, Tool Operators, Learners, Feedback/Critics, Supervisors, and Presenters, all working synergistically to amplify problem-solving capabilities.\nIt also highlights how this team-centric design transforms the output of a single engineer into the collective achievement of a highly capable unit, addressing intellectual bottlenecks in areas like architecture, planning, and validation.\n\nhttps://lnkd.in/dZkD_x7Z",
+    "contentAttributes": [
+      {
+        "start": 789,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dZkD_x7Z"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1776953845563,
+      "date": "2026-04-23T14:17:25.563Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI Agent Teams 🤝",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://open.substack.com/pub/aiagentssimplified/p/ai-agent-teams?utm_campaign=post-expanded-share&utm_medium=web",
+      "linkLabel": "Open article: AI Agent Teams 🤝 by open.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEDeIafhe5GGg/articleshare-shrink_1280_800/B4DZ26s8i1GcAU-/0/1776953839023?e=1798056000&v=beta&t=o9Xq_XQFojzfkN3R0IdKBNRPEbd0jp-e5SkTHqgRAf4",
+        "width": 1200,
+        "height": 628
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_ai-agent-teams-activity-7453084622260879360-ITEU?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453084622260879360",
+    "shareUrn": "urn:li:share:7453084620352348161",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7453084620352348161",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7453084622260879360",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451663469554270208",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-helped-me-build-a-cdn-in-35-activity-7451663469554270208-NJwD",
+    "content": "Built a CDN in 3.5 days with AI agents\nAnd it wasn’t just fast;\nIt was cleaner, smarter, and more flexible than I expected.\nSometimes the biggest win isn’t writing code faster. It’s thinking better, together.\nRead the whole article here:\nhttps://lnkd.in/dZhXMydA",
+    "contentAttributes": [
+      {
+        "start": 238,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dZhXMydA"
+      }
+    ],
+    "author": {
+      "id": "106633758",
+      "universalName": "aiagentssimplfied",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Simplified",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentssimplfied/posts",
+      "info": "270 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFqB0D3qFos5Q/company-logo_400_400/B4EZZnqpN0HYAY-/0/1745495955252/aiagentssimplfied_logo?e=1799280000&v=beta&t=UiB3jbp-EKF2ra9xWPyLSVVN0Is0g4txgA5nNlqRJRA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106633758",
+      "companyId": "106633758"
+    },
+    "postedAt": {
+      "timestamp": 1776615016354,
+      "date": "2026-04-19T16:10:16.354Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How AI Agents Helped Me Build a CDN in 3.5 Days",
+      "subtitle": "aiagentssimplified.substack.com",
+      "link": "https://open.substack.com/pub/aiagentssimplified/p/how-ai-agents-helped-me-build-a-cdn?utm_campaign=post-expanded-share&utm_medium=web",
+      "linkLabel": "Open article: How AI Agents Helped Me Build a CDN in 3.5 Days by open.substack.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHLRdgE_zamMg/articleshare-shrink_1280_800/B4DZ2fOLFEJQAQ-/0/1776492786941?e=1798056000&v=beta&t=lnMo62zuLsC1SLkX2DzSjTOmEuCiECJGwp1IhZRxCqM",
+        "width": 1200,
+        "height": 600
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentssimplfied_how-ai-agents-helped-me-build-a-cdn-in-35-activity-7451663469554270208-NJwD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451663469554270208",
+    "shareUrn": "urn:li:share:7451663468887240704",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7451663468887240704",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451663469554270208",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        },
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentssimplfied",
+      "sessionId": "ea9ffe89-a438-4619-a32d-eb4da8d53527"
+    }
+  }
+]

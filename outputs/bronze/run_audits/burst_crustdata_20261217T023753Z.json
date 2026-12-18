@@ -1,0 +1,379 @@
+{
+  "run_id": "burst_crustdata_20261217T023753Z",
+  "stage": "burst:crustdata",
+  "started_at": "2026-12-17T02:37:53.463244+00:00",
+  "finished_at": "2026-12-17T02:38:04.859422+00:00",
+  "duration_seconds": 11.39,
+  "fetched": 200,
+  "inserted": 71,
+  "updated": 129,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 1
+  },
+  "anomaly_count": 72,
+  "anomalies": [
+    {
+      "kind": "timestamp_drift",
+      "id": "7498387251198984192",
+      "detail": "Snowflake (2026-08-26T14:33:53.984000+00:00) vs API (2026-08-31T22:23:09+00:00) drift=127.82h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7490172268828971010",
+      "detail": "Snowflake (2026-08-03T22:30:29.560000+00:00) vs API (2026-08-09T00:37:38+00:00) drift=122.12h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477986330564816896",
+      "detail": "Snowflake (2026-07-01T07:27:55.474000+00:00) vs API (2026-08-01T18:01:29+00:00) drift=754.56h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477997505335652352",
+      "detail": "Snowflake (2026-07-01T08:12:19.747000+00:00) vs API (2026-07-20T14:36:23+00:00) drift=462.4h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477986330564816896",
+      "detail": "Snowflake (2026-07-01T07:27:55.474000+00:00) vs API (2026-07-20T14:36:23+00:00) drift=463.14h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7482815642845409281",
+      "detail": "Snowflake (2026-07-14T15:17:53.246000+00:00) vs API (2026-07-16T17:35:20+00:00) drift=50.29h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7462847805825499136",
+      "detail": "Snowflake (2026-05-20T12:52:49.916000+00:00) vs API (2026-06-06T07:51:05+00:00) drift=402.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7462874276568731649",
+      "detail": "Snowflake (2026-05-20T14:38:01.033000+00:00) vs API (2026-06-05T06:46:47+00:00) drift=376.15h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7452801638337228800",
+      "detail": "Snowflake (2026-04-22T19:32:56.938000+00:00) vs API (2026-05-19T00:55:23+00:00) drift=629.37h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7450685912658882561",
+      "detail": "Snowflake (2026-04-16T23:25:48.628000+00:00) vs API (2026-05-16T08:34:41+00:00) drift=705.15h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7454741199787118592",
+      "detail": "Snowflake (2026-04-28T04:00:04.423000+00:00) vs API (2026-05-14T12:56:06+00:00) drift=392.93h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7448037066459901952",
+      "detail": "Snowflake (2026-04-09T16:00:14.481000+00:00) vs API (2026-04-30T13:23:36+00:00) drift=501.39h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7444612930978918402",
+      "detail": "Snowflake (2026-03-31T05:13:56.965000+00:00) vs API (2026-04-20T20:28:16+00:00) drift=495.24h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7438939570353893376",
+      "detail": "Snowflake (2026-03-15T13:30:02.386000+00:00) vs API (2026-04-10T21:04:52+00:00) drift=631.58h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7437920374840942592",
+      "detail": "Snowflake (2026-03-12T18:00:07.240000+00:00) vs API (2026-04-05T00:57:13+00:00) drift=558.95h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7442200022227709952",
+      "detail": "Snowflake (2026-03-24T13:25:54.689000+00:00) vs API (2026-04-03T10:35:19+00:00) drift=237.16h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7434907234406514688",
+      "detail": "Snowflake (2026-03-04T10:26:58.579000+00:00) vs API (2026-04-02T20:55:19+00:00) drift=706.47h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7434907234406514688",
+      "detail": "Snowflake (2026-03-04T10:26:58.579000+00:00) vs API (2026-04-02T20:55:19+00:00) drift=706.47h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7432363783379058688",
+      "detail": "Snowflake (2026-02-25T10:00:12.599000+00:00) vs API (2026-03-24T08:35:34+00:00) drift=646.59h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7432221175742853120",
+      "detail": "Snowflake (2026-02-25T00:33:32.289000+00:00) vs API (2026-03-13T14:51:40+00:00) drift=398.3h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7422651337760301056",
+      "detail": "Snowflake (2026-01-29T14:46:25.115000+00:00) vs API (2026-02-08T03:24:03+00:00) drift=228.63h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7419451960329891841",
+      "detail": "Snowflake (2026-01-20T18:53:14.094000+00:00) vs API (2026-02-06T13:51:43+00:00) drift=402.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7412448197186592768",
+      "detail": "Snowflake (2026-01-01T11:02:46.837000+00:00) vs API (2026-01-07T15:51:34+00:00) drift=148.81h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7396177381121662976",
+      "detail": "Snowflake (2025-11-17T13:28:21.990000+00:00) vs API (2025-12-05T05:49:33+00:00) drift=424.35h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7392847168849629184",
+      "detail": "Snowflake (2025-11-08T08:55:17.512000+00:00) vs API (2025-12-04T15:49:57+00:00) drift=630.91h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7393576915829313536",
+      "detail": "Snowflake (2025-11-10T09:15:02.750000+00:00) vs API (2025-11-21T08:05:46+00:00) drift=262.85h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7387125734072500224",
+      "detail": "Snowflake (2025-10-23T14:00:21.162000+00:00) vs API (2025-11-16T16:25:24+00:00) drift=578.42h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7389558255825440768",
+      "detail": "Snowflake (2025-10-30T07:06:19.542000+00:00) vs API (2025-11-13T19:02:35+00:00) drift=347.94h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7389558255825440768",
+      "detail": "Snowflake (2025-10-30T07:06:19.542000+00:00) vs API (2025-11-12T01:13:46+00:00) drift=306.12h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379900552035442688",
+      "detail": "Snowflake (2025-10-03T15:30:03.527000+00:00) vs API (2025-11-04T21:38:05+00:00) drift=774.13h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379200899837001728",
+      "detail": "Snowflake (2025-10-01T17:09:53.444000+00:00) vs API (2025-11-04T12:13:06+00:00) drift=811.05h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7382354868172247042",
+      "detail": "Snowflake (2025-10-10T10:02:38.093000+00:00) vs API (2025-11-03T22:03:39+00:00) drift=588.02h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379200735848226818",
+      "detail": "Snowflake (2025-10-01T17:09:14.346000+00:00) vs API (2025-10-30T18:43:46+00:00) drift=697.58h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7377851000835067904",
+      "detail": "Snowflake (2025-09-27T23:45:52.442000+00:00) vs API (2025-10-23T15:42:07+00:00) drift=615.94h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7382354868172247042",
+      "detail": "Snowflake (2025-10-10T10:02:38.093000+00:00) vs API (2025-10-17T17:57:38+00:00) drift=175.92h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7377851000835067904",
+      "detail": "Snowflake (2025-09-27T23:45:52.442000+00:00) vs API (2025-10-15T19:54:54+00:00) drift=428.15h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7498387251198984192",
+      "detail": "Snowflake (2026-08-26T14:33:53.984000+00:00) vs API (2026-08-31T22:23:09+00:00) drift=127.82h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7490172268828971010",
+      "detail": "Snowflake (2026-08-03T22:30:29.560000+00:00) vs API (2026-08-09T00:37:38+00:00) drift=122.12h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477986330564816896",
+      "detail": "Snowflake (2026-07-01T07:27:55.474000+00:00) vs API (2026-08-01T18:01:29+00:00) drift=754.56h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477997505335652352",
+      "detail": "Snowflake (2026-07-01T08:12:19.747000+00:00) vs API (2026-07-20T14:36:23+00:00) drift=462.4h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477986330564816896",
+      "detail": "Snowflake (2026-07-01T07:27:55.474000+00:00) vs API (2026-07-20T14:36:23+00:00) drift=463.14h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7482815642845409281",
+      "detail": "Snowflake (2026-07-14T15:17:53.246000+00:00) vs API (2026-07-16T17:35:20+00:00) drift=50.29h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7462847805825499136",
+      "detail": "Snowflake (2026-05-20T12:52:49.916000+00:00) vs API (2026-06-06T07:51:05+00:00) drift=402.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7462874276568731649",
+      "detail": "Snowflake (2026-05-20T14:38:01.033000+00:00) vs API (2026-06-05T06:46:47+00:00) drift=376.15h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7452801638337228800",
+      "detail": "Snowflake (2026-04-22T19:32:56.938000+00:00) vs API (2026-05-19T00:55:23+00:00) drift=629.37h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7450685912658882561",
+      "detail": "Snowflake (2026-04-16T23:25:48.628000+00:00) vs API (2026-05-16T08:34:41+00:00) drift=705.15h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7454741199787118592",
+      "detail": "Snowflake (2026-04-28T04:00:04.423000+00:00) vs API (2026-05-14T12:56:06+00:00) drift=392.93h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7448037066459901952",
+      "detail": "Snowflake (2026-04-09T16:00:14.481000+00:00) vs API (2026-04-30T13:23:36+00:00) drift=501.39h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7444612930978918402",
+      "detail": "Snowflake (2026-03-31T05:13:56.965000+00:00) vs API (2026-04-20T20:28:16+00:00) drift=495.24h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7438939570353893376",
+      "detail": "Snowflake (2026-03-15T13:30:02.386000+00:00) vs API (2026-04-10T21:04:52+00:00) drift=631.58h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7437920374840942592",
+      "detail": "Snowflake (2026-03-12T18:00:07.240000+00:00) vs API (2026-04-05T00:57:13+00:00) drift=558.95h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7442200022227709952",
+      "detail": "Snowflake (2026-03-24T13:25:54.689000+00:00) vs API (2026-04-03T10:35:19+00:00) drift=237.16h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7434907234406514688",
+      "detail": "Snowflake (2026-03-04T10:26:58.579000+00:00) vs API (2026-04-02T20:55:19+00:00) drift=706.47h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7434907234406514688",
+      "detail": "Snowflake (2026-03-04T10:26:58.579000+00:00) vs API (2026-04-02T20:55:19+00:00) drift=706.47h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7432363783379058688",
+      "detail": "Snowflake (2026-02-25T10:00:12.599000+00:00) vs API (2026-03-24T08:35:34+00:00) drift=646.59h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7432221175742853120",
+      "detail": "Snowflake (2026-02-25T00:33:32.289000+00:00) vs API (2026-03-13T14:51:40+00:00) drift=398.3h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7422651337760301056",
+      "detail": "Snowflake (2026-01-29T14:46:25.115000+00:00) vs API (2026-02-08T03:24:03+00:00) drift=228.63h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7419451960329891841",
+      "detail": "Snowflake (2026-01-20T18:53:14.094000+00:00) vs API (2026-02-06T13:51:43+00:00) drift=402.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7412448197186592768",
+      "detail": "Snowflake (2026-01-01T11:02:46.837000+00:00) vs API (2026-01-07T15:51:34+00:00) drift=148.81h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7396177381121662976",
+      "detail": "Snowflake (2025-11-17T13:28:21.990000+00:00) vs API (2025-12-05T05:49:33+00:00) drift=424.35h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7392847168849629184",
+      "detail": "Snowflake (2025-11-08T08:55:17.512000+00:00) vs API (2025-12-04T15:49:57+00:00) drift=630.91h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7393576915829313536",
+      "detail": "Snowflake (2025-11-10T09:15:02.750000+00:00) vs API (2025-11-21T08:05:46+00:00) drift=262.85h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7387125734072500224",
+      "detail": "Snowflake (2025-10-23T14:00:21.162000+00:00) vs API (2025-11-16T16:25:24+00:00) drift=578.42h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7389558255825440768",
+      "detail": "Snowflake (2025-10-30T07:06:19.542000+00:00) vs API (2025-11-13T19:02:35+00:00) drift=347.94h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7389558255825440768",
+      "detail": "Snowflake (2025-10-30T07:06:19.542000+00:00) vs API (2025-11-12T01:13:46+00:00) drift=306.12h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379900552035442688",
+      "detail": "Snowflake (2025-10-03T15:30:03.527000+00:00) vs API (2025-11-04T21:38:05+00:00) drift=774.13h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379200899837001728",
+      "detail": "Snowflake (2025-10-01T17:09:53.444000+00:00) vs API (2025-11-04T12:13:06+00:00) drift=811.05h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7382354868172247042",
+      "detail": "Snowflake (2025-10-10T10:02:38.093000+00:00) vs API (2025-11-03T22:03:39+00:00) drift=588.02h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7379200735848226818",
+      "detail": "Snowflake (2025-10-01T17:09:14.346000+00:00) vs API (2025-10-30T18:43:46+00:00) drift=697.58h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7377851000835067904",
+      "detail": "Snowflake (2025-09-27T23:45:52.442000+00:00) vs API (2025-10-23T15:42:07+00:00) drift=615.94h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7382354868172247042",
+      "detail": "Snowflake (2025-10-10T10:02:38.093000+00:00) vs API (2025-10-17T17:57:38+00:00) drift=175.92h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7377851000835067904",
+      "detail": "Snowflake (2025-09-27T23:45:52.442000+00:00) vs API (2025-10-15T19:54:54+00:00) drift=428.15h"
+    }
+  ],
+  "per_seed": {}
+}

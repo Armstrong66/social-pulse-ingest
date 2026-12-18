@@ -1,0 +1,3712 @@
+[
+  {
+    "type": "post",
+    "id": "7533296044902789120",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_xero-aiinaccounting-agenticai-activity-7533296044902789120-hBAS",
+    "content": "Flynn is now listed in the Xero App Store for New Zealand and Australia.\n\nThat makes it easier for accounting and bookkeeping practices in both countries to find Flynn, and to connect it to the Xero organisations they already use. An authorised person in the firm connects the selected organisations through Xero's usual authorisation flow.\n\nFlynn does the preparation on top of Xero. It prepares GST and BAS workpapers, and supports day-to-day bookkeeping such as coding suggestions, bill capture and client approvals. Your team reviews every result. Accountants remain responsible for filing with Inland Revenue or the ATO — Flynn does not file returns.\n\nYou can find the New Zealand and Australian listings here:\nhttps://lnkd.in/eThg_SQ3\nhttps://lnkd.in/eg3SDCte\n\nIf you run a practice and would like to see whether this would help your team, please get in touch.\n\n#Xero #AIinAccounting #AgenticAI #NewZealand #Australia #Accounting #AI",
+    "contentAttributes": [
+      {
+        "start": 716,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eThg_SQ3"
+      },
+      {
+        "start": 741,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eg3SDCte"
+      }
+    ],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1796077738977,
+      "date": "2026-11-30T22:28:58.977Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_xero-aiinaccounting-agenticai-activity-7533296044902789120-hBAS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7533296044902789120",
+    "shareUrn": "urn:li:share:7533296044160352256",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533296044160352256",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7533296044902789120",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7524590170491252737",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_exposing-your-accounting-workflows-to-large-activity-7524590170491252737-GEpA",
+    "content": "Exposing your accounting workflows to large language models like Claude without a harness could potentially lead to a lot more rework than you were hoping to save by automating that workflow.\n\nIn just 12 months , Flynn, our AI accountant, now has 350 accountants with Flynn accounts, is connected to 5,000 businesses across New Zealand and Australia, and is working across 55 million transactions, at that scale, reliability really matters.\n\nNow that we’ve built the reliable, stable, deterministic infrastructure surrounding Flynn, we’re building the AI layer on top called “Ask Flynn.”\nThat deterministic infrastructure is the harness our engineers have built and continue to update every day to improve reliability and accuracy.\n\nA key part of that is having accountants in the workflow loop, the accountant provides the professional judgement to evaluate the work, and their corrections and feedback help us continually improve Flynn’s accuracy and reliability.\n\nAsk Flynn is the probabilistic AI layer that will operate within that harness and increase Flynn’s agentic capability to do end- to- end work on your behalf.\n\nI think this is the correct way to use AI, especially when you want it to be production level and reliable. Just using a probabilistic model like a large language model can lead to accuracy issues and, of course, confident answers that are actually wrong = Work-as-a-Service WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1794002096770,
+      "date": "2026-11-06T21:54:56.770Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_exposing-your-accounting-workflows-to-large-activity-7524590170491252737-GEpA?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7524590170491252737",
+    "shareUrn": "urn:li:share:7524590169379815426",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7524590169379815426",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7524590170491252737",
+      "likes": 4,
+      "comments": 2,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7423188217316675584",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_creating-a-new-category-around-digital-workers-activity-7423188217316675584-yZXK",
+    "content": "Creating a new category around Digital Workers and Work-as-a-Service with AI technology is not straightforward. That’s why feedback like this from early clients is so valuable. These are the firms that recognised the opportunity early and are already using AI digital workers to reshape how work gets done inside their business.\n\n“Baileys Insurance engaged AgenticAI to help us implement agentic AI digital workers that fit into our business and support our team’s day-to-day work. \n\nAgenticAI has been very speedy in responding to all queries, and things are sorted straight away.  \n\nThey’ve shown great attention to detail, really listened to our needs, and are tailoring our AI Digital Workers to fit our needs. \n\nThey involved all staff in a great first-up fact-finding meeting, which was very important to get buy-in from their staff. \n\nCommunication has been great, with regular catch-ups and updates. We are very happy with what has been built for us.\n\nBased on their expertise, execution quality, and professionalism, we highly recommend AgenticAI.\n\nPete McEvoy, Managing Director, Baileys Insurance ”",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1769825987176,
+      "date": "2026-01-31T02:19:47.176Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_creating-a-new-category-around-digital-workers-activity-7423188217316675584-yZXK?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7423188217316675584",
+    "shareUrn": "urn:li:share:7423188216662630400",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7423188216662630400",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7423188217316675584",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7493112536616329216",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_we-are-offering-a-paid-internship-at-agenticai-activity-7493112536616329216-CqWV",
+    "content": "We are offering a paid internship at AgenticAI.\n\nJob Title: AI Engineer Intern (3-Month Internship)\nLocation: Auckland, New Zealand (Hybrid or On-site)\nDuration: 3 Months (Full-time)\nEligibility: Must be currently enrolled in a Master's or PhD program, or have graduated within the last 6 months\n\nhttps://lnkd.in/e_PYxDtn",
+    "contentAttributes": [
+      {
+        "start": 297,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e_PYxDtn"
+      }
+    ],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1786497244028,
+      "date": "2026-08-12T01:14:04.028Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "job": {
+      "title": "AI Engineer Intern (3-Month Internship)  ",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4453004529/?refId=YjjLWUlxgO%2FDpcO%2FuRL%2BmA%3D%3D&trackingId=YjjLWUlxgO%2FDpcO%2FuRL%2BmA%3D%3D",
+      "location": "Auckland, Auckland, New Zealand (On-site)",
+      "subtitle": "Job by AgenticAI",
+      "logoUrl": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+      "buttonText": "View job",
+      "buttonTip": "View job"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_we-are-offering-a-paid-internship-at-agenticai-activity-7493112536616329216-CqWV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7493112536616329216",
+    "shareUrn": "urn:li:share:7493112535978553344",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7493112535978553344",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7493112536616329216",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7523499018187018241",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_in-the-last-three-weeks-flynn-our-ai-accountant-activity-7523499018187018241-PTw7",
+    "content": "In the last three weeks, Flynn, our AI Accountant completed over 1,500 GST work papers. \n\nThat's more than 1,100 hours of work at the usual 45 minutes - 1 hr per GST return.\n\nThe accountants set up and scheduled those jobs, and Flynn ran each one end to end flagging the accountant when needed and producing work papers ready to lodge with the IRD once the accountant had reviewed them.\n\nWith Flynn doing the heavy lifting and the accountant reviewing, a return now takes 5 to 10 minutes instead of 45. That's roughly 900 to 1,000 hours saved in three weeks.\n\nTo our knowledge, this is the first time an AI accountant has done this work end to end, at this scale, for real clients. It's significant validation that Flynn can do real work for accountants.\n\nAnd it's still early, the accountants are only just learning how to work with Flynn, our AI accountant.\n\nThis is the shift from software you work in to work as a service, where the software actually does the work for you = Work-as-a-Service WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1793741945788,
+      "date": "2026-11-03T21:39:05.788Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_in-the-last-three-weeks-flynn-our-ai-accountant-activity-7523499018187018241-PTw7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7523499018187018241",
+    "shareUrn": "urn:li:share:7523499017549271041",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7523499017549271041",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7523499018187018241",
+      "likes": 2,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7471372169588023296",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_following-the-recent-achievement-of-our-aws-ugcPost-7470631341965901824-rvb5",
+    "content": "Following the recent achievement of our AWS AI Infrastructure Competency, AgenticAI has been invited by AWS to present at its Sydney partner event as a standout partner.\n\nWe will be sharing the story behind Flynn, our AI Accountant, and how we are helping accounting firms across Australia and New Zealand automate compliance work that is traditionally sent offshore.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1781313936612,
+      "date": "2026-06-13T01:25:36.612Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFvdc9og2cD6Q/feedshare-image-high-res/B4EZ60DnH8HsAU-/0/1781137307185?e=1799280000&v=beta&t=ySrL_Ca3QusEQZnl71gXFJnSIv0ARNKr9sLzHru2IKg",
+        "width": 2048,
+        "height": 1018
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF_4MaBwKXQhA/feedshare-image-high-res/B4EZ60DnN2KsAU-/0/1781137307845?e=1799280000&v=beta&t=wpLxsH-ZS3pdkdFlxm_DZC2-Jdr-m354DrlKRDOBmFU",
+        "width": 2048,
+        "height": 1034
+      }
+    ],
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1781313936612,
+      "date": "2026-06-13T01:25:36.612Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_following-the-recent-achievement-of-our-aws-ugcPost-7470631341965901824-rvb5?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7471372169588023296?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7471372169588023296%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=2pQi%2BxcfRuUfqdpqVoQB%2Fw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7471372169588023296",
+    "shareUrn": "urn:li:ugcPost:7470631341965901824",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470631341965901824",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7470631341965901824",
+      "likes": 14,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7438353014316441600",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_when-were-building-flynnour-ai-accountant-activity-7438353014316441600-OyCa",
+    "content": "When we’re building Flynn,our AI Accountant, we’re very deliberate about how AI is applied in accounting and bookkeeping.\n\nAccounting isn’t just rules and calculations.\n\nIt relies heavily on professional judgement, interpreting transactions, applying standards, and deciding how something should be treated based on context.\n\nThat’s why Flynn is built using both deterministic and probabilistic systems.\n\nThe deterministic layer provides the accounting infrastructure:\nRules, validations, reconciliations, workflow controls, and calculations that must behave the same way every time.\n\nOn top of that sits the intelligence layer:\nLarge language models generate outputs from probability distributions, which is what allows them to reason, interpret ambiguity, recognise patterns, and work across messy real-world data.\n\nBut in accounting and bookkeeping, that reasoning must sit inside secure guardrails.\n\nFlynn uses intelligence to prepare work, coding transactions, flagging anomalies, drafting reconciliations, explaining variances, and proposing treatments ,all grounded in the historical context of the business.\n\nThe final judgement always remains with a human accountant, that’s not a limitation, it’s the design.Professional judgement is non-delegable in accounting and it’s also how Flynn learns the context and nuance of your business.\n\nHuman review, correction, and approval are part of the feedback loop that continuously improves the system, while preserving accountability, auditability, and trust.\n\nThis is how we move from Software- as- a-service to Work- as-a-service,\nnot by removing accountants from the process, but by elevating their judgement and embedding it directly into how the work gets done.\n\nWe are leading and building this new category of Work-as-a-Service for Accountants and Bookkeepers across ANZ with the aim of replacing the outsourcing offshore model and providing a more consistent cheaper alternative.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1773441556529,
+      "date": "2026-03-13T22:39:16.529Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_when-were-building-flynnour-ai-accountant-activity-7438353014316441600-OyCa?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7438353014316441600",
+    "shareUrn": "urn:li:share:7438353011615272960",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7438353011615272960",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7438353014316441600",
+      "likes": 6,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7503684003024097281",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_one-of-the-great-features-of-flynn-our-ai-activity-7503684003024097281-AeIY",
+    "content": "One of the great features of Flynn, our AI Accountant is that you can schedule work for Flynn to do. Select a batch of clients -10, 15, 50 - set the schedule, tell Flynn what task you want to run for that client e.g invoice basis GST return and leave it. \n\nFlynn runs bank reconciliation, code check, manual journals, fixed assets and GST variance end to end and completes the workpaper.\n\nAs the human Accountant you get pulled in for one reason - a step needs your judgment. \nA review sign-off, or an edge case that needs an accountant's call.\n\nFlynn prepares the work you review it = Work-as-a-Service",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1789017678028,
+      "date": "2026-09-10T05:21:18.028Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFm3eMinAliYQ/feedshare-image-high-res/B4EaCJw1YdIwAU-/0/1789017676567?e=1799280000&v=beta&t=P8GUr69H6OMn6IcOMpTIqxE4NRypVNGnhOP_Z4ecxmo",
+        "width": 2048,
+        "height": 1413
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_one-of-the-great-features-of-flynn-our-ai-activity-7503684003024097281-AeIY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7503684003024097281",
+    "shareUrn": "urn:li:share:7503684001715449858",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7503684001715449858",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7503684003024097281",
+      "likes": 7,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7512247498997100545",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_flynn-our-ai-accountant-is-now-working-activity-7512247498997100545--EjQ",
+    "content": "Flynn, our AI accountant, is now working across more than 45 million transactions.\n• Checking transaction coding and identifying reconciliation issues.\n• Coding transactions based on historical patterns.\n• Surfacing suggestions for accountants when coding doesn’t match how similar transactions were previously treated.\n• Scanning bank statements to identify recurring patterns and suggest bank rules.\nThis is where accountants are telling us AI becomes valuable, taking on the detailed, time-consuming work that accounting teams and offshore providers deal with every day.\nWe’re building Flynn to give accounting firms more capacity, with accountants providing oversight, reviewing exceptions and applying their judgement.\nWe have built Flynn with the Accountant in the Loop\nFlynn’s primary purpose is to give firms an alternative to relying on outsourced and offshore teams for compliance work. It also helps address the capacity gap facing the industry, with too few qualified accountants coming through to meet demand.\nWe’re also developing Flynn to take on the preparation of year-end financial statements, a major part of the compliance workload that firms currently outsource.\nThis is what we mean by WaaS - work as a service : Flynn carrying out accounting tasks and producing work for the team to review.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1791059374570,
+      "date": "2026-10-03T20:29:34.570Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_flynn-our-ai-accountant-is-now-working-activity-7512247498997100545--EjQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7512247498997100545",
+    "shareUrn": "urn:li:share:7512247496086175744",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7512247496086175744",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7512247498997100545",
+      "likes": 6,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7531444671408111617",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ai-agenticai-aiinaccounting-activity-7531444671408111617-dHrh",
+    "content": "Many practices run their jobs in FYI and do the client work in Xero. Flynn’s FYI integration is now in pilot with practices.\n\nIn the pilot, Flynn reads GST jobs, client and staff records from FYI, and links each client to the right Xero organisation. The prep starts from the job the firm already has, assigned to the people who already own it, rather than from a separate list someone has to keep in sync.\n\nThe integration is read-only. Flynn does not write anything back to FYI. Your team keeps managing jobs in FYI as it does today, and your accountants still review and approve the work Flynn prepares in Xero.\n\nWe’re learning from the pilot before making it more widely available. If your practice uses FYI and Xero and you would like to hear more, get in touch.\n\n#AI #AgenticAI #AIinAccounting #Accounting #Xero #FYI #PracticeManagement #GST",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1795636337139,
+      "date": "2026-11-25T19:52:17.139Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEURhNfk_ZuIQ/feedshare-shrink_1280/B4EaIURBQgGsAI-/0/1795636335929?e=1799280000&v=beta&t=em-vyG_QhCfNo90Koq0RoM6HPl669p-lFzeWzTfVR9E",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ai-agenticai-aiinaccounting-activity-7531444671408111617-dHrh?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7531444671408111617",
+    "shareUrn": "urn:li:share:7531444668534792194",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7531444668534792194",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7531444671408111617",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7441675865882681344",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-i-have-been-thinking-about-activity-7440925482625445888-R4PE",
+    "content": "Here's something I have been thinking about as we build, create and lead a new category of Work-as-a-Service for Accountants and Bookkeepers across Australia and New Zealand.\n\nMost of economics exists because intelligence and labour are scarce. Wages, work, pricing, organisational structure, they're all responses to human limitation.\n\nWhen intelligence becomes cheap, tireless, and scalable, labour stops being the constraint. And once that happens, work stops being the thing society organises itself around.\n\nMarkets start to behave differently because they were built to price human time, not infinite capability. Wages start to feel misaligned, not because effort disappears, but because it's no longer what limits us.\n\nThis is the lens through which we've built Flynn, our flagship digital worker and AI Accountant.\n\nFlynn is AI-native labour, not software that tries to makes the tedious and time consuming accounting and bookkeeping work more efficient, but labour that actually does the work.\n\nFlynn is leading a new category in Work-as-a-Service for accountants and bookkeepers across Australia and New Zealand.\n\nWhen you hire Flynn, you're not paying for time,you're paying for outcomes.\n\nWe track converted labour hours so you can see the work being done, but the real shift is this - human time is no longer the bottleneck.\n\nSome client feedback:\n\n\"Conservatively, we are saving 50–70% of our time, getting our clients GST returns done in under five minutes now that we are using Flynn. This is the kind of capability I’ve been asking software providers for years for, and they just haven’t delivered\" -  Gareth , Managing Director\n\nWhat Gareth is describing wasn't a software gap,it was a timing gap. Work-as-a-Service only became possible when AI became capable enough to actually do the work, and that moment is recent, even six months ago, Flynn couldn't exist.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1774233786078,
+      "date": "2026-03-23T02:43:06.078Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1774233786078,
+      "date": "2026-03-23T02:43:06.078Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-i-have-been-thinking-about-activity-7440925482625445888-R4PE?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7441675865882681344?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7441675865882681344%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=g1lbdi5tjsXCXUGQiQWEww%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7441675865882681344",
+    "shareUrn": "urn:li:share:7440925481987866624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7440925481987866624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7440925482625445888",
+      "likes": 9,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7439413134227992576",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_a-partner-pulled-me-aside-after-a-demo-last-activity-7439413134227992576-hxMx",
+    "content": "A partner pulled me aside after a demo last week.\n\n\"Look,\" she said, \"I get what Flynn your AI accountant does, but what do I tell my team? Half of them are going to think this is the beginning of the end.\"\n\nIt's the question underneath every conversation I have with accounting firms.\nWill AI replace accountants?\nHere's what I'm seeing after speaking with hundreds of firms across Australia and New Zealand.\n\nFor the past decade, firms have scaled compliance work by building large production teams, often offshore, to handle the mechanical layer:\nTransaction coding. Reconciliations. GST/BAS prep. Workpapers etc. It's also work that people dont want to do.\n\nIt works, but it also means senior accountants and partners spend a significant chunk of their time managing production and rework. \n\nAI is now automating much of that layer and can do the work at a much lower cost.\n\nAnd when that happens, the value in the system moves to the experienced accountant.\n\n AI can prepare the work , but the judgment behind it still sits with the human. Interpreting legislation,understanding context,advising the client and standing behind the numbers.\n\nThat won't always be true, AI is getting better at reasoning fast,but for now, the human in the loop isn't a workaround, they're the most important part of the system.\n\nThere's another dynamic at play, Australia and New Zealand are projected to be short around 25,000 accountants within the next five years.\n\nWhen a skill becomes scarce, it becomes more valuable, especially when the systems around it are becoming automated.\n\nSo the future of accounting isn't fewer accountants, it's more leverage per accountant.\n\nAI replaces the production layer,the accountant's judgment ,for now, and for the foreseeable future, becomes the most valuable thing in the room.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1773694308812,
+      "date": "2026-03-16T20:51:48.812Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_a-partner-pulled-me-aside-after-a-demo-last-activity-7439413134227992576-hxMx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7439413134227992576",
+    "shareUrn": "urn:li:share:7439413132894175232",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7439413132894175232",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7439413134227992576",
+      "likes": 7,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7427107345874210816",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_285-billion-disappeared-in-48-hoursnot-activity-7427107345874210816-Bxn3",
+    "content": "$285 billion disappeared in 48 hours,not because of a product, because of a pricing model.\n\nAnthropic released an open-source legal plugin for Claude. ~200 lines of structured markdown that triages NDAs, flags non-standard clauses, and generates compliance summaries. Work that used to require a paralegal and a Westlaw subscription.\n\nWithin days: Thomson Reuters ↓16%. RELX ↓14%. LegalZoom ↓20%. The broader SaaS selloff hit nearly $1 trillion over the week.\n\nBut the plugin didn't cause the crash,it revealed what was already broken.\n\nThe per-seat SaaS model works when humans are the bottleneck, it breaks when AI agents do the work without logging in and provide Work-as-a-Service.\n\nOne AI agent = ten paralegal logins eliminated,Thomson Reuters doesn't lose the value of their data,  they lose nine seats of revenue.\n\nMeanwhile, the signal most people missed: KPMG pressured their auditor Grant Thornton to cut fees 14%. Not by automating the audit ,by pointing at AI and saying: \"We both know the economics changed. Your old prices aren't justified.\"\n\nThat playbook is coming for every knowledge-work fee negotiation.\n\nSo what survives is proprietary data and accountability.\n\nWhat's dead is the pricing model sitting on top.\n\nThis is exactly why we're building around outcomes-based pricing.\n\nPer-seat charges for access, outcomes-based charges for value delivered, with accountability for the work itself.\n\nWe don't get paid because someone logged in, we get paid because the work got done, and we stand behind it.\n\nWork-as-a-service isn't a SaaS rebrand, it's the model that makes sense when AI agents do the work.\n\nThe 5-year transition just got compressed into a single week.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1770760380238,
+      "date": "2026-02-10T21:53:00.238Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH43qEp4WCWsQ/feedshare-image-high-res/B4EZxJixbUHgAU-/0/1770760378811?e=1799280000&v=beta&t=5helpgpFYC5UY8i3-ZalmorRUcpgif7ik6KjDXn4JVs",
+        "width": 1732,
+        "height": 932
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_285-billion-disappeared-in-48-hoursnot-activity-7427107345874210816-Bxn3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7427107345874210816",
+    "shareUrn": "urn:li:share:7427107344678817792",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7427107344678817792",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7427107345874210816",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7418015743813914624",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418015743813914624-U5sz",
+    "content": "Every week, we train Flynn, our AI Accountant, on a new accounting and bookkeeping skill.\n\nRecently, we’ve opened access to Flynn for Australian accountants and bookkeepers.\nAs a result, we’ve onboarded several new accounting businesses and we’ve begun training Flynn directly on the BAS (Business Activity Statement) preparation and reconciliation processes.\n\nThere’s an overlap with New Zealand monthly , period and annual GST reconciliation and processing , but BAS introduces a set of distinct extensions such as PAYG withholding, PAYG instalments, and fuel tax credits, each with its own defined preparation, calculation, and reconciliation workflow.\n\nThis isn’t a feature or a demo trick, we are training Flynn to do actual work.\n\nIt’s real accounting skills that firms have historically outsourced because the industry has been backed into a corner.\n\nA shortage of qualified accountants.\nThe cost of having local teams do high-volume compliance work.\nTeams stretched thin trying to protect time for advisory and client relationships.\nClient expectations for faster turnaround.\n\nSo we decided to solve the problem at the source. Flynn, our AI Accountant, was built to support Australian and New Zealand Accountants and Bookkeepers by doing the work that is traditionally outsourced offshore at a fraction of the cost.\n\nWe’re training Flynn on the exact workflows that get sent overseas:\n\nBAS preparation and GST reconciliations\nTransaction coding\nBookkeeping tasks likes Accountant Payable.\nReview preparation\nWorkpaper population\nPeriod and annual compliance tasks\n\nWe’re doing this using the same training materials firms use to train their offshore teams but applying them to Flynn that operates consistently 24/7, within your control and as your own AI asset.\n\nEvery new capability moves the industry closer to something better,\nkeeping the value inside the firm, while AI handles the operational load that’s been pushed offshore for years.\n\nFlynn is showing that the future of accounting isn’t outsourced.\n\nIt’s built, trained, and working right here at home = Work as a Service hashtag\n#WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1768592773393,
+      "date": "2026-01-16T19:46:13.393Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHhLveEGPNBTg/feedshare-image-high-res/B4EZvIWAkbGoAU-/0/1768592772164?e=1799280000&v=beta&t=Vr3Mxvqs8HEdWFJOFBx7kNZmcj-sMFWpjlBQizBGwd0",
+        "width": 1972,
+        "height": 1020
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418015743813914624-U5sz?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7418015743813914624",
+    "shareUrn": "urn:li:share:7418015742706589697",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7418015742706589697",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7418015743813914624",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7445578775553134592",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_we-keep-seeing-this-idea-that-companies-can-activity-7445578775553134592-82lP",
+    "content": "We keep seeing this idea that companies can just \"use AI\" to strip out cost, replace some people, add a bit of automation, maybe a chatbot on top,and suddenly the business runs leaner.\n\nWe don't think it works like that.\n\nMost companies aren't just collections of people. They're systems that were built because of those people, layers of process, approvals, handoffs, software that mirrors all of it. Remove people without changing the system and you don't get something cleaner, you just expose how tightly everything was stitched together.\n\nThat's why most \"AI transformations\" feel underwhelming. They're not really transformations, they're more like overlays. AI sitting on top of a system that was never designed for it.\n\nI guess the question isn't \"how do we optimise what we already have?\" It's: if we were starting from scratch today, knowing what AI can do, how would we build this? You don't start with teams and processes and try to automate them. You start with outcomes, then design around what humans are actually needed for and what they're not.\n\nMost existing software was built to organise people. AI-native software is built to replace work and that's a fundamentally different thing.\n\nIncumbents can't easily make that shift, they're retrofitting over legacy systems, legacy customers, legacy thinking. \n\nA small team starting fresh from first principles thinking can ignore all of it.\n \nYou're not asking \"how do we improve this process?\",you're asking \"should this process even exist?\" - and we get this question a lot from our engineers when they become familiar with our clients workflows.\n\nThis is how we are building Flynn, our AI Accountant = Work-as-a-Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1775164312256,
+      "date": "2026-04-02T21:11:52.256Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_we-keep-seeing-this-idea-that-companies-can-activity-7445578775553134592-82lP?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7445578775553134592",
+    "shareUrn": "urn:li:share:7445578772830998528",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7445578772830998528",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7445578775553134592",
+      "likes": 8,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7449601953870884864",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_weve-gone-from-zero-to-30-accounting-firms-activity-7449601953870884864-Fhuv",
+    "content": "We’ve gone from zero to ~30 accounting firms piloting Flynn, our AI Accountant, - representing 20,000 + businesses - in a pretty short space of time \n\nIt really doesn't feel like these firms are chasing AI for the sake of it,\nit feels much more like they’re trying to solve a very real constraint:\nThere simply aren’t enough accountants onshore to get the compliance work done, its expensive if they do and the compliance workloads are increasing.\n\nFor years, that gap has been filled by offshore teams.\n\nNow we’re starting to see that same work being picked up by Flynn instead.\n\nWe're building a few different digital workers for the Legal and Insurance industries but Flynn (our AI accountant) is clearly where the pull is strongest.\n\nWe built Flynn listening closely to the accounting industry and what they needed and continue to work with our clients in such partnerships\n\nStill early, but the speed of this shift has been surprising = Work-as-a-Service",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1776123512714,
+      "date": "2026-04-13T23:38:32.714Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_weve-gone-from-zero-to-30-accounting-firms-activity-7449601953870884864-Fhuv?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7449601953870884864",
+    "shareUrn": "urn:li:share:7449601953245933568",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7449601953245933568",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7449601953870884864",
+      "likes": 12,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7485816771116097537",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_flynn-our-ai-accountant-is-now-connected-activity-7485816771116097537-aEyw",
+    "content": "Flynn, our AI Accountant, is now connected to the Xero ledgers of 451 businesses.\n\nEach of these businesses is a client of an accounting firm using Flynn. \n\nBy securely connecting to their Xero ledger, Flynn prepares GST work, follows the firm's workflows and rules, and returns everything for accountant review and approval.\nEvery new connection represents another business where repetitive compliance work is being automated while accountants stay firmly in control.\n\nThe accounting firms already using Flynn collectively support many thousands of businesses. \n\nToday, Flynn is connected to 451 of them. Tomorrow, that number will continue to grow as our customers connect more of their clients.\n\nIt's exciting to see the foundations we've built beginning to scale.\n\nA huge thank you to the accounting firms who have trusted us to be part of their workflow. We're looking forward to the next milestone = Work-as-a-Service",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1784757797984,
+      "date": "2026-07-22T22:03:17.984Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_flynn-our-ai-accountant-is-now-connected-activity-7485816771116097537-aEyw?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7485816771116097537",
+    "shareUrn": "urn:li:share:7485816768347955200",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7485816768347955200",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7485816771116097537",
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7409699472273915904",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7409699472273915904-2yPS",
+    "content": "We’re in the middle of a really important shift right now,  moving from LLMs as content generators to LLMs as actual software components.\n\nThe teams that are doing this well aren’t chasing better prompts.\n\nThey’re treating LLMs less like content generators and more like software components,not magic.\n\nInstead of asking the model to do more, they’re building constraints around it. \n\nLayouts, validation rules, retries, fallbacks, graceful degradation - all baked directly into the workflow.\n\nWhen you do that, you don’t end up with a smarter chatbot, you end up with working software in production.\n\nThe same thinking applies to agentic systems.\n\nOne of the big lessons of 2025 is that LLMs aren’t good at everything, and they shouldn’t be asked to be. \n\nThey’re most valuable in narrowly scoped, high-leverage roles inside deterministic workflows with explicit checks and well-defined tool calls.\n\nBy deterministic, I mean the parts of the system where the outcome should always be predictable. Same input, same result, no creativity, no interpretation.\n \nThat’s where code shines and Agentic AI fits around that, not on top of it.\n\nThe agent decides what needs to happen and in what order. The deterministic workflow controls how it happens and whether it’s allowed to proceed.\n\nFor example, take a monthly GST reconciliation done by our AI Accountant- Flynn.\nFlynn can can interpret the context, decide which data matters, and determine whether something looks complete or needs review e.g coding and GST  treatments.\n\nBut once that decision is made, everything else is boring, in the best possible way. \nFixed rules, validations, threshold checks, structured outputs and an audit trail.\n\nIf something fails, the system doesn’t ask the model to “try harder.”\n\nIt retries, rolls back, or escalates - through code.\n\nLet code do what code is good at: counting, routing, validating, retrying, diffing.\n\nLet the AI model (Flynn) focus on what it’s actually good at , generating intelligent abstractions , providing memory and pointing out what requires attention.\n\nThat isn’t anti-agentic, rather it's it’s pro-reliability and its how AI systems actually scale = Work as a Service #WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1766610019749,
+      "date": "2025-12-24T21:00:19.749Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7409699472273915904-2yPS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7409699472273915904",
+    "shareUrn": "urn:li:share:7409699470659002368",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7409699470659002368",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7409699472273915904",
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495993271349989376",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_our-ai-accountant-flynn-has-always-been-activity-7495993271349989376-VzKy",
+    "content": "Our AI Accountant, Flynn, has always been built around human + AI augmentation.\n\nAI can take on a huge amount of the compliance workload traditionally outsourced offshore, but the accountant’s experience, context and professional judgement remain critical.\n\nThat’s why we’ve built \"Ask Flynn\".\n\nAccountants can now simply chat with Flynn about the work it’s doing. Ask what it’s done, why it made a decision, query an exception, provide guidance, or ask for help across the accounting skills Flynn has been trained to perform.\n\nIt makes human-in-the-loop AI much more natural - you also can't talk to traditional Accounting Software\n\nFlynn does the heavy lifting and the accountant brings the experience and judgement, together, they get to the right answer.\n\nWe are in the beginning stages of building this feature and it will become a very powerful tool for our clients as Flynn gets more and more context of how you work and want to work in your Accounting business.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1787184064710,
+      "date": "2026-08-20T00:01:04.710Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHHUwy1Sknu7w/feedshare-image-high-res/B4EaAceKGcH0AY-/0/1787184063238?e=1799280000&v=beta&t=c_epPv1gfeXKwFEAg25T6a6eGCW_hG__FrzEg4VL5Bg",
+        "width": 2048,
+        "height": 1045
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_our-ai-accountant-flynn-has-always-been-activity-7495993271349989376-VzKy?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495993271349989376",
+    "shareUrn": "urn:li:share:7495993270301515776",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7495993270301515776",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7495993271349989376",
+      "likes": 6,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7442336714607628289",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_theres-a-common-question-we-get-from-accounting-activity-7442336714607628289-Qnli",
+    "content": "There's a common question we get  from accounting firms across ANZ:\n\n\"Accounting software providers are adding AI features, why do we need your AI Accountant Flynn?\"\n\nSoftware gives you a spanner, Flynn sends you the mechanic.\n\nAccounting software , even with AI features bolted on, is still handing your team tools to work faster. Someone at your firm is still doing the coding corrections, the GST/BAS treatments, the exception handling, the ledger prep, populating the workpapers, chasing clients for information.\n\nThe software got smarter, the workload didn't disappear.\n\nThat work is exactly what accounting firms have been sending offshore for years, because it's time-consuming, repetitive, and too expensive to keep onshore at scale.\n\nFlynn is built to do those tasks end to end with an accountant-in-the-loop to review and apply judgement,this is the real leverage of Agentic AI technology.\n\nThat's the difference between Software-as-a-Service and Work-as-a-Service.\nSaaS: faster tools. WaaS: actual work performed.\n\nAnd because we provide Work-as-a-Service we also only charge for outcomes produced , no outcome = no pay.\n\n\"Conservatively, we are saving 50–70% of our time, getting GST returns done in under five minutes using Flynn. This is the kind of capability I’ve been asking software providers for years for, and they just haven’t delivered -  Gareth , Managing Director.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1774391344692,
+      "date": "2026-03-24T22:29:04.692Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_theres-a-common-question-we-get-from-accounting-activity-7442336714607628289-Qnli?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7442336714607628289",
+    "shareUrn": "urn:li:share:7442336713655377920",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7442336713655377920",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7442336714607628289",
+      "likes": 6,
+      "comments": 1,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450280386657611779",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_theres-a-question-thats-going-to-separate-activity-7450280386657611779-4MU1",
+    "content": "There's a question that's going to separate real AI-native companies from the pretenders over the next few years.\n\nIt's not about the product, it's not about the roadmap, it's about the pricing.\n\nThe cost of AI delivering real knowledge work is falling, if your unit economics genuinely reflect that, your pricing can do things a traditional SaaS or service business simply can't : outcomes-based, tied to value delivered, margins that actually improve as inference costs drop.\n\nBut if there's an army of people behind the curtain doing the work? Your cost floor doesn't move , you can't price like intelligence is cheap, because for you, it isn't.\n\nBuilder.ai is the clearest example of where this ends up. Valued at $1.5 billion, backed by Microsoft, marketed as an AI-native app builder. When the curtain was pulled back, the AI doing the work turned out to be largely humans. The business model was never going to scale. It collapsed in 2025.\n\nBuilder.ai is an extreme case, but the dynamic it exposes is everywhere, just less obvious. Plenty of companies are marketing AI-native while their P&L still looks like a staffing firm.\n\nThe pitch deck says AI native,the org chart says otherwise.\n\nThe companies worth watching are the ones where falling AI costs show up directly in how they charge, not just how they market. \n\nWhere outcomes replace feature tiers, where the answer to \"what does it cost you to deliver this?\" looks nothing like any human-backed competitor.\n\nThat's the real tell , it's the pricing",
+    "contentAttributes": [
+      {
+        "start": 650,
+        "length": 10,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://Builder.ai"
+      },
+      {
+        "start": 948,
+        "length": 10,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://Builder.ai"
+      }
+    ],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1776285263695,
+      "date": "2026-04-15T20:34:23.695Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_theres-a-question-thats-going-to-separate-activity-7450280386657611779-4MU1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450280386657611779",
+    "shareUrn": "urn:li:share:7450280383809646594",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7450280383809646594",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450280386657611779",
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7527873778815598592",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-aiinaccounting-activity-7527873778815598592-G0OJ",
+    "content": "AI adoption needs more than a software handover. Our co-founder and CTO, Bin Wang, explains our proposal to partner with accounting firms from day one, with Flynn as part of that partnership.\n\n#AgenticAI #AIinAccounting #NewZealand #Australia",
+    "contentAttributes": [
+      {
+        "start": 73,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+          "firstName": "Bin",
+          "lastName": "Wang",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1794784970001,
+      "date": "2026-11-15T23:22:50.001Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7527816640558845952",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-aiinaccounting-activity-7527873778815598592-G0OJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7527873778815598592",
+    "shareUrn": "urn:li:share:7527873777968529408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7527873777968529408",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7527816640558845952",
+      "linkedinUrl": "https://www.linkedin.com/posts/binstevenwang_ai-ainative-aiinaccounting-activity-7527816640558845952-TVPn",
+      "content": "AI adoption in an accounting firm is not a software handover.\n\nXero’s new Xforce by Xero announcement puts hands-on support alongside the technology: forward-deployed engineers and partner consultants working with firms on AI workflows. Xero says it is in beta with a small group of design partners in Australia, New Zealand and the UK.\n\nThat focus on adoption matters. Choosing a tool is one step. Making it fit the way a firm works is another.\n\nAt AgenticAI, our proposal is to be an accounting firm’s AI partner from day one. We help firms in New Zealand and Australia with AI adoption and customisation, with the aim of making AI useful in their day-to-day work.\n\nFlynn is part of that partnership. It is not software we hand over and leave the firm to work out on its own.\n\nOur approach is to work alongside the firm: understand how it works, adapt AI to that context, and support adoption. The scope needs to be agreed with each firm, rather than assuming one setup will suit everyone.\n\nFlynn complements Xero. AI does the preparation work; people supervise, review and approve it. Professional judgement and the decision to send or file stay with the firm.\n\nFor me, success is not simply that a firm has AI software. It is that its people can use AI confidently in work they remain accountable for.\n\n#AI #AINative #AIinAccounting #AgenticAI #Accounting #Xero #NewZealand #Australia",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+        "universalName": null,
+        "publicIdentifier": "binstevenwang",
+        "type": "profile",
+        "name": "Bin Wang",
+        "linkedinUrl": "https://www.linkedin.com/in/binstevenwang?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+        "info": "CTO | Co-founder | PhD in AI",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": null,
+        "urn": "379546283",
+        "profileId": "ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8"
+      },
+      "postedAt": {
+        "timestamp": 1794771347179,
+        "date": "2026-11-15T19:35:47.179Z",
+        "postedAgoShort": "1mo",
+        "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/binstevenwang_ai-ainative-aiinaccounting-activity-7527816640558845952-TVPn?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7527816640558845952",
+      "shareUrn": "urn:li:share:7527816638700769280",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7527816638700769280",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7527816640558845952",
+        "likes": 23,
+        "comments": 5,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 18
+          },
+          {
+            "type": "EMPATHY",
+            "count": 3
+          },
+          {
+            "type": "PRAISE",
+            "count": 1
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7527873778815598592",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7420569821970333696",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-we-have-been-thinking-about-activity-7420569821970333696-Qvsi",
+    "content": "Here's something we have been thinking about as we build, create and lead a new category of Work-as-a-Service for Accountants and Bookkeepers across Australia and New Zealand.\n\nMost of economics exists because intelligence and labour are scarce. Wages, work, pricing, organisational structure, they're all responses to human limitation.\n\nWhen intelligence becomes cheap, tireless, and scalable, labour stops being the constraint. And once that happens, work stops being the thing society organises itself around.\n\nMarkets start to behave differently because they were built to price human time, not infinite capability. Wages start to feel misaligned, not because effort disappears, but because it's no longer what limits us.\n\nThis is the lens through which we've built Flynn, our flagship digital worker and AI Accountant.\n\nFlynn is AI-native labour, not software that tries to makes accounting work more efficient, but labour that actually does the work.\n\nWe're leading a new category in Work-as-a-Service for accountants and bookkeepers across Australia and New Zealand.\n\nWhen you hire Flynn, you're not paying for time,you're paying for outcomes.\n\nWe track converted labour hours so you can see the work being done, but the real shift is this - human time is no longer the bottleneck.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1769201713078,
+      "date": "2026-01-23T20:55:13.078Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFdNLfrFhERcQ/feedshare-image-high-res/B4EZvso7gNGkAU-/0/1769201712335?e=1799280000&v=beta&t=XYEehCLx1kWbCbQiyesTfy0L4g64o9uFYlSFhZ2sv4g",
+        "width": 2048,
+        "height": 1075
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-we-have-been-thinking-about-activity-7420569821970333696-Qvsi?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7420569821970333696",
+    "shareUrn": "urn:li:share:7420569820858912768",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7420569820858912768",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7420569821970333696",
+      "likes": 9,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7528233314793500673",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-agenticai-activity-7528233314793500673-3bys",
+    "content": "Important news for New Zealand accounting firms: Inland Revenue has approved our application for Gateway Services access, and we’re starting technical onboarding. Our co-founder and CTO, Bin Wang, explains what this means and what comes next. #AgenticAI #AIinAccounting #NewZealand",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1794870690058,
+      "date": "2026-11-16T23:11:30.058Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7528192058453385217",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-agenticai-activity-7528233314793500673-3bys?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7528233314793500673",
+    "shareUrn": "urn:li:share:7528233314206326784",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7528233314206326784",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7528192058453385217",
+      "linkedinUrl": "https://www.linkedin.com/posts/binstevenwang_ai-ainative-agenticai-activity-7528192058453385217-xjy5",
+      "content": "A milestone for our team, and for New Zealand accounting firms.\nInland Revenue has approved our application for Gateway Services access, and we’re starting technical onboarding.\nGetting here took real work. Inland Revenue first reviewed our company and its directors. It then assessed Flynn against its security framework for software providers. That framework has dozens of requirements, covering access control, data protection, logging, backup and recovery, incident response, secure development and staff security.\nWe provided our written security policies and configuration evidence. We carried out a tested restore of our data and a business continuity exercise, ran security awareness training for our team, and checked every company device. After a follow-up round of evidence, Inland Revenue confirmed we meet the framework.\nFor a product that prepares GST work for accounting firms, this matters. Firms trust us with their clients’ data, and this was a detailed review by Inland Revenue of how we look after it.\nApproval is the start of the work, not the end of it. Technical onboarding comes next, and we will share more when there is something firms can use.\nWhat does not change is the principle. AI does the prep, and people supervise it. Flynn prepares the work. The firm’s accountants review, approve and file.\n#AI #AINative #AgenticAI #AIinAccounting #Accounting #GST #InlandRevenue #NewZealand",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+        "universalName": null,
+        "publicIdentifier": "binstevenwang",
+        "type": "profile",
+        "name": "Bin Wang",
+        "linkedinUrl": "https://www.linkedin.com/in/binstevenwang?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8",
+        "info": "CTO | Co-founder | PhD in AI",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": null,
+        "urn": "379546283",
+        "profileId": "ACoAABafaqsB3KBhtE1dDyAUDgX55LmpmVtnfU8"
+      },
+      "postedAt": {
+        "timestamp": 1794860853780,
+        "date": "2026-11-16T20:27:33.780Z",
+        "postedAgoShort": "1mo",
+        "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQEBy_p63wh7CA/feedshare-shrink_1280/B56aHmCyMfIwAI-/0/1794860852231?e=1799280000&v=beta&t=cERwBqI4EB9q0Jg0t7Wo3KqfwT6bSRfGuGEOiERXkBY",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/binstevenwang_ai-ainative-agenticai-activity-7528192058453385217-xjy5?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7528192058453385217",
+      "shareUrn": "urn:li:share:7528192055316185091",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7528192055316185091",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7528192058453385217",
+        "likes": 29,
+        "comments": 8,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 25
+          },
+          {
+            "type": "PRAISE",
+            "count": 2
+          },
+          {
+            "type": "EMPATHY",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7528233314793500673",
+      "likes": 4,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7426473366338891776",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_owning-job-done-is-very-different-from-activity-7419911678903099392-1FL7",
+    "content": "Owning “job done” is very different from producing suggestions or first passes.\n\nThat distinction sits at the centre of how we think about Flynn, our AI Accountant providing Work-as-a-Service, and where I see AI pricing models are heading.\n\nMost AI tools today are still framed as software. \n\nYou pay for access, for features, for seats, for usage and what you get is capability, not outcomes. The tool might help you do the work faster, but it doesn’t actually do the work.\n\nWork-as-a-Service is a different relationship entirely,you’re not paying for access to a tool, you’re paying for the work to be completed.\n\nThe unit of value isn’t a login or an API call, it’s a finished task, a closed loop, a real outcome.\n\nThat’s why we think so much about ownership - owning “job done” means the system is accountable for the output, not just involved in the process.\n\n It has to be transparent about what it did, how it did it, and why and it has to be auditable, reliable and fit into real operational workflows, not just demo environments.\n\nThis is also why outcome-based pricing starts to make more sense in an AI-native world. If a system can genuinely complete work end to end, then pricing based on time, seats, or vague usage becomes less relevant. What matters is the outcome delivered.\n\nFlynn, our AI Accountant, is being built around this idea, not as a black box that produces text, but as a digital worker that shows its workings, exposes its decisions, and can be trusted with real responsibilities. \n\nThis is not about how the system works but more about what the system is accountable for.\n\nWhere I think AI is heading isn’t toward cheaper software, it’s toward new forms of labour,and labour has always been priced on outcomes, not features.\n\nThat shift changes a lot in  how products are built, how trust is earned, and how value is measured = Work- as -a Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1770609227738,
+      "date": "2026-02-09T03:53:47.738Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1770609227738,
+      "date": "2026-02-09T03:53:47.738Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_owning-job-done-is-very-different-from-activity-7419911678903099392-1FL7?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7426473366338891776?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7426473366338891776%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=vbWQ8U8SVIfSP2ij1krpvQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7426473366338891776",
+    "shareUrn": "urn:li:share:7419911676852088832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7419911676852088832",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7419911678903099392",
+      "likes": 2,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7447393501991944192",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_heres-a-prediction-the-systems-of-record-activity-7447393501991944192-wwAe",
+    "content": "Here's a prediction: the systems of record that accounting runs on today are going to change significantly over the next five years.\n\nNot because they're broken, but because they were designed for humans, and humans are no longer the only ones doing the work.\n\nRight now, Flynn, our AI Accountants operates within those systems the same way a skilled accountant would. Xero, MYOB, the existing stack, Flynn reads them, works through them and gets the job done inside the infrastructure firms already use. That's intentional, because you don't rip out your systems of record on day one.\n\nBut the direction of travel is clear as AI agents take on more of the actual work, the platforms underneath will need to be rebuilt around that reality. Different data structures,different interfaces,different workflows,designed for agents, not operators.\nFlynn is already on that side of the line, built AI-native, from first principles, to reason through accounting work rather than just assist with it.\nI believe the firms embedding that capability now aren't just solving today's capacity problem,they're positioning themselves for the infrastructure shift that's coming.\nWe are onboarding our next cohort of new clients this month across ANZ now - book a 15min demo on our website to see what Flynn can do.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1775596976755,
+      "date": "2026-04-07T21:22:56.755Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_heres-a-prediction-the-systems-of-record-activity-7447393501991944192-wwAe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7447393501991944192",
+    "shareUrn": "urn:li:share:7447393499211083778",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7447393499211083778",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7447393501991944192",
+      "likes": 9,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7411497155976249344",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7411497155976249344-9dyF",
+    "content": "Lately we’ve been spending more time thinking about how we evaluate AI, not just what it can do in a demo.\n\nOne framework that keeps coming up in serious AI conversations is METR (Model Evaluation & Threat Research).\n\nWhat we like about METR is that it doesn’t treat AI as a trivia engine.\n\nInstead, it asks questions that feel very familiar to anyone who runs a business.\nCan a system handle real work over longer periods of time?\nHow much human oversight does it actually need?\nWhen something goes wrong, is it obvious and recoverable?\nDoes capability scale in a way that’s predictable and safe?\n\nIn short, METR is less about how impressive a model sounds and more about whether it can be trusted to do useful work.\n\nThat framing has been helpful for us as we build Flynn, our AI Accountant.\n\nWe don’t think of Flynn as “autonomous accounting”, and we don’t try to replace professional judgment.\n\nInstead, Flynn is designed to take on clearly defined, high-volume accounting tasks, operating inside deterministic workflows, with full audit trails and explicit human sign-off where it matters.\n\nSo rather than asking “how smart is the model?”, we ask, how many minutes of qualified human review are needed per completed outcome?\n\nThat’s a much more practical way to think about AI in the context of real businesses.\n\nWhich leads to a simple synthesis that resonates with METR-style thinking:\nFlynn is designed to replace labour, not judgment, operating with bounded autonomy, measurable supervision effort, and contained failure modes.\n\nIt’s also why outcomes-based pricing makes sense for us, when the unit of value is work delivered, not software access, conversations naturally become clearer and more transparent.\n\nFor us, that’s where AI starts to feel mature ,not louder or flashier, just more dependable = Work as a Service #WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1767038620943,
+      "date": "2025-12-29T20:03:40.943Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7411497155976249344-9dyF?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7411497155976249344",
+    "shareUrn": "urn:li:share:7411497154696925184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7411497154696925184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7411497155976249344",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7426715631837818880",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_theres-this-narrative-going-around-that-activity-7426715631837818880-DcOL",
+    "content": "There's this narrative going around that AI is \"collapsing\" our careers.\n\nCollapse may sound terrifying, but the more I think about it, the more I don't think that's what's actually happening.\n\nWhat's happening is compression.\n\nAI is compressing work that used to require five different specialists into something one person can orchestrate. Engineers, product managers, designers, marketers, those lines are blurring fast, not disappearing.\n\nWhat's emerging on the other side is something I find genuinely exciting. We're all becoming managers of a digital workforce. Your value isn't just what you know about finance or design or operations anymore, it's how well you can point AI agents at real problems and actually get outcomes.\n\nAnd I'm not talking about this in the abstract ,we're living it right now.\n\nWe've built Flynn, an AI accountant that does the work traditionally sent offshore by accountants and bookkeepers across Australia and New Zealand.\nAnd what we're seeing firsthand is that the junior accountants coming through aren't being replaced,their role is evolving. \nThey're becoming the managers of digital workers like Flynn,less data entry, more oversight,less grunt work, more judgement.\n\nIt's not theoretical for us, it's happening right now in real practices.\n\nWe now have 19 early adopter accounting businesses (with client bases ranging from 50- 9000)  join us in just the last 5 months in both New Zealand and Australia using Flynn, our AI accountant.\n\nThere are a lot of businesses I speak to that think the smart move is to wait, let the tech mature,see where things land. It sounds responsible, but it's like riding a bike ,going slower doesn't make you safer, it actually makes you wobble. You need momentum to stay upright, there is a learning curve, and I suggest you start right now.\n\nThe companies we're working with right now, who are leaning in, they're building something with us the wait-and-see crowd can't catch up to easily. Because they are getting comfortable with knowing what working with an AI colleague starts to look like, and they can leverage that.\n\nThe half-life of any single AI skill is tiny, but the muscle of learning how to work alongside a digital workforce? That compounds every single day = Work-as-a-Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1770666988334,
+      "date": "2026-02-09T19:56:28.334Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFnPayJ3Ttpeg/feedshare-image-high-res/B4EZxD.godGkAU-/0/1770666987329?e=1799280000&v=beta&t=xgv3Bvx420pxwBOsIBJ8wCeuqB5DaJ75MWnBFUvIJi8",
+        "width": 2048,
+        "height": 1101
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_theres-this-narrative-going-around-that-activity-7426715631837818880-DcOL?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7426715631837818880",
+    "shareUrn": "urn:li:share:7426715630470496257",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7426715630470496257",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7426715631837818880",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7530720216008384512",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ai-aiinaccounting-agenticai-activity-7530720216008384512-IaQZ",
+    "content": "Accounting firms are right to be cautious about putting client ledgers and source documents near an AI system. They should be.\n\nA few principles we work to when building Flynn:\n\nThe firm stays in control of the work. Flynn prepares. Accountants review, approve, and file, as they do today. We are not asking a practice to hand professional sign-off to a model.\n\nOutputs need a record, not a chat history. The workpaper pack is the artefact: what was checked, what was flagged, and a time-stamped trail a reviewer can stand behind.\n\nAccess and data handling have to be good enough for compliance work, not just for a software demo. Flynn is hosted in AWS ANZ. Data is protected with TLS 1.2 and 1.3 in transit. File storage is encrypted with AES-256, and the production database is configured to encrypt at rest. Microsoft 365 and FYI credentials are stored encrypted.\n\nWe would rather go slowly on a capability than ship something a practice cannot defend to a client or a regulator.\n\nIf you are evaluating AI for GST, BAS or other compliance work, ask where the data lives, who can see it, what is logged, and what a reviewer can reconstruct six months later. Those questions are more useful than a polished screenshot.\n\nhttps://www.agenticai.nz/\n\n#AI #AIinAccounting #AgenticAI #DataSecurity #Accounting #Xero #NewZealand #Australia",
+    "contentAttributes": [
+      {
+        "start": 1222,
+        "length": 25,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://www.agenticai.nz/"
+      }
+    ],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1795463613512,
+      "date": "2026-11-23T19:53:33.512Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGCJN9xd_CDSw/feedshare-image-high-res/B4EaIJ.IWFJUAQ-/0/1795463612090?e=1799280000&v=beta&t=a7ccU50nB__xNVoFK4HJXgvik_3qgBztEjAvdso4_to",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ai-aiinaccounting-agenticai-activity-7530720216008384512-IaQZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7530720216008384512",
+    "shareUrn": "urn:li:share:7530720214909550593",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7530720214909550593",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7530720216008384512",
+      "likes": 5,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7470631342775541760",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_following-the-recent-achievement-of-our-aws-activity-7470631342775541760-0rB1",
+    "content": "Following the recent achievement of our AWS AI Infrastructure Competency, AgenticAI has been invited by AWS to present at its Sydney partner event as a standout partner.\n\nWe will be sharing the story behind Flynn, our AI Accountant, and how we are helping accounting firms across Australia and New Zealand automate compliance work that is traditionally sent offshore.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1781137309736,
+      "date": "2026-06-11T00:21:49.736Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFvdc9og2cD6Q/feedshare-image-high-res/B4EZ60DnH8HsAU-/0/1781137307185?e=1799280000&v=beta&t=ySrL_Ca3QusEQZnl71gXFJnSIv0ARNKr9sLzHru2IKg",
+        "width": 2048,
+        "height": 1018
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF_4MaBwKXQhA/feedshare-image-high-res/B4EZ60DnN2KsAU-/0/1781137307845?e=1799280000&v=beta&t=wpLxsH-ZS3pdkdFlxm_DZC2-Jdr-m354DrlKRDOBmFU",
+        "width": 2048,
+        "height": 1034
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_following-the-recent-achievement-of-our-aws-activity-7470631342775541760-0rB1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7470631342775541760",
+    "shareUrn": "urn:li:ugcPost:7470631341965901824",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7470631341965901824",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7470631341965901824",
+      "likes": 14,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7526016177479892992",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ask-flynn-is-the-ai-layer-on-top-of-the-activity-7526016177479892992-6SyQ",
+    "content": "*Ask Flynn* is the AI layer on top of the deterministic infrastructure we’ve built for Flynn, our AI accountant.\nFine-tuned for accuracy and reliability, *Ask Flynn* works within the context of your accounting practice, with a version tailored to each accountant and the clients they look after.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1794342083330,
+      "date": "2026-11-10T20:21:23.330Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEX1jDbuqK7cg/feedshare-shrink_800/B56aHHH1aLHUAk-/0/1794342082522?e=1799280000&v=beta&t=XuwlaQM803ddhl-P8p092p8zc_boFIWHDWpt4PfsPMk",
+        "width": 616,
+        "height": 1244
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ask-flynn-is-the-ai-layer-on-top-of-the-activity-7526016177479892992-6SyQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7526016177479892992",
+    "shareUrn": "urn:li:share:7526016176641101825",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7526016176641101825",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7526016177479892992",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7412741640878075904",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7402807474250014721-QnfT",
+    "content": null,
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1767335329265,
+      "date": "2026-01-02T06:28:49.265Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7402807448652414976",
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1767335329265,
+      "date": "2026-01-02T06:28:49.265Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7402807474250014721-QnfT?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7412741640878075904?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7412741640878075904%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=2aKhnCQlQ7QbHRUkTUIbWg%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7412741640878075904",
+    "shareUrn": "urn:li:share:7402807473717374976",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7402807473717374976",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7402807448652414976",
+      "linkedinUrl": "https://www.linkedin.com/posts/briandewil_waas-activity-7402807448652414976-IAEE",
+      "content": "Every week Flynn, our AI Accountant, gets smarter.\n\nThis week, Flynn went deeper into GST treatments and transaction-level coding and uncovered something important.\n\nAcross multiple accounting businesses the same issue kept appearing,\nlong-standing miscoding patterns that had become “business as usual.”\n\nFlynn brought the intelligence layer these firms didn’t even realise they were missing.\n\nFlynn now flags inconsistencies in real time and applies trained GST coding logic as solutions\n\nAnd when accountants accept or reject a suggestion, they’re not just correcting the work, they’re training Flynn with knowledge that becomes part of the firm’s operating system permanently.\n\nThis is the future of accounting in New Zealand and Australia.\n\nAI doing the labour-heavy compliance work, while accountants focus on judgment, advisory and quality.\n\nIt also means something else.\n\nA step-change away from the billions spent offshore on accounting skills across ANZ each year on routine tasks that AI can now handle with higher accuracy, much lower cost and working 24/7 within your control.\n\nThe way accountants will work is changing forever and Flynn is at the centre of that shift = Work as a Service is already here!  #WaaS",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAAQAnQcByhI-Bs3YR_J4nMDHnl0KsZXSCT8",
+        "universalName": null,
+        "publicIdentifier": "briandewil",
+        "type": "profile",
+        "name": "Brian Dewil",
+        "linkedinUrl": "https://www.linkedin.com/in/briandewil?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAQAnQcByhI-Bs3YR_J4nMDHnl0KsZXSCT8",
+        "info": "CEO/Co -founder - Our mission is to establish our Agentic AI digital workers as the trusted digital workforce for business.",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E03AQFTZAgcO_FLWg/profile-displayphoto-crop_800_800/B4EaHgtgFEGsAI-/0/1794771388978?e=1799280000&v=beta&t=4FiBk1QtJ6owpn6ve2bwZDjJnio6BkLYvfmP7IuBtt8",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "67149063",
+        "profileId": "ACoAAAQAnQcByhI-Bs3YR_J4nMDHnl0KsZXSCT8"
+      },
+      "postedAt": {
+        "timestamp": 1764966833270,
+        "date": "2025-12-05T20:33:53.270Z",
+        "postedAgoShort": "1yr",
+        "postedAgoText": "1 year ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQF91fxNZPy_FA/feedshare-image-high-res/B56ZrwOI8IL8Ao-/0/1764966831381?e=1799280000&v=beta&t=UStnqsxSzl7ZxHPjLr4An_HVAm1_lSvERbTS5irR1jw",
+          "width": 2048,
+          "height": 1099
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/briandewil_waas-activity-7402807448652414976-IAEE?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7402807448652414976",
+      "shareUrn": "urn:li:share:7402807445594595328",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7402807445594595328",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7402807448652414976",
+        "likes": 20,
+        "comments": 0,
+        "shares": 3,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 18
+          },
+          {
+            "type": "PRAISE",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7402807474250014721",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7411176479847297024",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_we-believe-the-traditional-saas-model-is-activity-7411176479847297024-Uwgc",
+    "content": "We believe the traditional SaaS model is broken and AI is going to further expose that.\nBusinesses are tired of paying for complex, bloated software where only a small fraction of features are ever used.\n\nSeats, licences, and feature tiers belong to a model that prices access rather than outcomes.\n\nAt AgenticAI, we believe there's a better, more transparent way to price and with Flynn, our AI accountant, we're introducing a new paradigm: Work-as-a-Service.\n\nFlynn doesn’t just give you tools, Flynn does the work. \n\nWhen parts of accounting and bookkeeping task workflows are executed autonomously, the value shifts from the software to the service delivered.\n\nYou are paying for accounting and bookkeeping work to be completed accurately, securely, and transparently.\n\nAI makes this possible at scale for the first time, by measuring, timestamped and auditing work from end to end, we can align cost directly with outcomes.\n\nWe're moving from seats to outcomes, from Software as a service to Work-as -a-Service and from inputs to results and we see this as the future of enterprise software and pricing models.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1766962165796,
+      "date": "2025-12-28T22:49:25.796Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_we-believe-the-traditional-saas-model-is-activity-7411176479847297024-Uwgc?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7411176479847297024",
+    "shareUrn": "urn:li:share:7411176479155458049",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7411176479155458049",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7411176479847297024",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7418751672665042946",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418751672665042946-r-qW",
+    "content": "The future of Accounting.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1768768232504,
+      "date": "2026-01-18T20:30:32.504Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7418015743813914624",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418751672665042946-r-qW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7418751672665042946",
+    "shareUrn": "urn:li:share:7418751672102981632",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7418751672102981632",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7418015743813914624",
+      "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418015743813914624-U5sz",
+      "content": "Every week, we train Flynn, our AI Accountant, on a new accounting and bookkeeping skill.\n\nRecently, we’ve opened access to Flynn for Australian accountants and bookkeepers.\nAs a result, we’ve onboarded several new accounting businesses and we’ve begun training Flynn directly on the BAS (Business Activity Statement) preparation and reconciliation processes.\n\nThere’s an overlap with New Zealand monthly , period and annual GST reconciliation and processing , but BAS introduces a set of distinct extensions such as PAYG withholding, PAYG instalments, and fuel tax credits, each with its own defined preparation, calculation, and reconciliation workflow.\n\nThis isn’t a feature or a demo trick, we are training Flynn to do actual work.\n\nIt’s real accounting skills that firms have historically outsourced because the industry has been backed into a corner.\n\nA shortage of qualified accountants.\nThe cost of having local teams do high-volume compliance work.\nTeams stretched thin trying to protect time for advisory and client relationships.\nClient expectations for faster turnaround.\n\nSo we decided to solve the problem at the source. Flynn, our AI Accountant, was built to support Australian and New Zealand Accountants and Bookkeepers by doing the work that is traditionally outsourced offshore at a fraction of the cost.\n\nWe’re training Flynn on the exact workflows that get sent overseas:\n\nBAS preparation and GST reconciliations\nTransaction coding\nBookkeeping tasks likes Accountant Payable.\nReview preparation\nWorkpaper population\nPeriod and annual compliance tasks\n\nWe’re doing this using the same training materials firms use to train their offshore teams but applying them to Flynn that operates consistently 24/7, within your control and as your own AI asset.\n\nEvery new capability moves the industry closer to something better,\nkeeping the value inside the firm, while AI handles the operational load that’s been pushed offshore for years.\n\nFlynn is showing that the future of accounting isn’t outsourced.\n\nIt’s built, trained, and working right here at home = Work as a Service hashtag\n#WaaS",
+      "contentAttributes": [],
+      "author": {
+        "id": "105593564",
+        "universalName": "agenticainz",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "AgenticAI",
+        "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+        "info": "1,654 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "105593564",
+        "companyId": "105593564"
+      },
+      "postedAt": {
+        "timestamp": 1768592773393,
+        "date": "2026-01-16T19:46:13.393Z",
+        "postedAgoShort": "11mo",
+        "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHhLveEGPNBTg/feedshare-image-high-res/B4EZvIWAkbGoAU-/0/1768592772164?e=1799280000&v=beta&t=Vr3Mxvqs8HEdWFJOFBx7kNZmcj-sMFWpjlBQizBGwd0",
+          "width": 1972,
+          "height": 1020
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7418015743813914624-U5sz?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7418015743813914624",
+      "shareUrn": "urn:li:share:7418015742706589697",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7418015742706589697",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7418015743813914624",
+        "likes": 2,
+        "comments": 0,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "PRAISE",
+            "count": 1
+          },
+          {
+            "type": "LIKE",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7418751672665042946",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7425740458464546816",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7425740458464546816-63cJ",
+    "content": "We’ve been reading Anthropic’s newly released Claude Constitution, and while there’s a lot of discussion about AI “consciousness”, that wasn’t the part that stuck with us\nWhat caught our attention, as a team building digital workers,was how clearly it tackles a problem we see all the time when businesses try to use AI in the real world.\n\nMost AI agents behave like bureaucrats.\n\nThey’re great at following rules right up until something slightly unexpected happens. Then they freeze, escalate, or default to a hard “no” because the situation wasn’t explicitly covered.\n\nAnthropic’s approach is different. Instead of just teaching the AI what to do, they spend a lot of time teaching it why it should behave a certain way.\n\nThat sounds subtle, but it changes everything.\n\nA rules-only system might reject a VIP client request because it technically falls outside business hours. A principles-driven system understands the actual goal i.e keeping an important client happy, and can apply judgment instead of blindly following a script.\n\nThat distinction explains a lot about why we’re seeing large enterprises increasingly choose Claude for serious workloads.\n\nIt’s also very close to how we think about Flynn, our AI accountant at Agentic AI.\n\nAccounting isn’t clean. It’s full of exceptions, judgement calls, and context that rarely fits neatly into a rulebook. Flynn isn’t built to just follow a rigid playbook, it’s built to understand intent, operate within guardrails, and handle real-world messiness the way a good team member would.\n\nIt feels like we’re in the middle of an important shift.\n\nWe’re moving away from brittle bots (RPA) that break the moment reality gets complicated, and toward digital workers that can actually function in grey areas.\n\nThis isn’t about writing longer lists of rules, it’s about giving AI enough context and values to think through situations sensibly.\n\nThe “computer says no” era is on the way out = Work-as-a Service #WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1770434488884,
+      "date": "2026-02-07T03:21:28.884Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFGTT6I-20Hug/feedshare-image-high-res/B4EZw2HmTGGwAU-/0/1770434488166?e=1799280000&v=beta&t=FKAVIDKowtL_z90omDUwOR4oY7B6YFKI2NmdqxZ7y_I",
+        "width": 1892,
+        "height": 1036
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7425740458464546816-63cJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7425740458464546816",
+    "shareUrn": "urn:li:share:7425740457323827200",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7425740457323827200",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7425740458464546816",
+      "likes": 16,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7440925482625445888",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-i-have-been-thinking-about-activity-7440925482625445888-R4PE",
+    "content": "Here's something I have been thinking about as we build, create and lead a new category of Work-as-a-Service for Accountants and Bookkeepers across Australia and New Zealand.\n\nMost of economics exists because intelligence and labour are scarce. Wages, work, pricing, organisational structure, they're all responses to human limitation.\n\nWhen intelligence becomes cheap, tireless, and scalable, labour stops being the constraint. And once that happens, work stops being the thing society organises itself around.\n\nMarkets start to behave differently because they were built to price human time, not infinite capability. Wages start to feel misaligned, not because effort disappears, but because it's no longer what limits us.\n\nThis is the lens through which we've built Flynn, our flagship digital worker and AI Accountant.\n\nFlynn is AI-native labour, not software that tries to makes the tedious and time consuming accounting and bookkeeping work more efficient, but labour that actually does the work.\n\nFlynn is leading a new category in Work-as-a-Service for accountants and bookkeepers across Australia and New Zealand.\n\nWhen you hire Flynn, you're not paying for time,you're paying for outcomes.\n\nWe track converted labour hours so you can see the work being done, but the real shift is this - human time is no longer the bottleneck.\n\nSome client feedback:\n\n\"Conservatively, we are saving 50–70% of our time, getting our clients GST returns done in under five minutes now that we are using Flynn. This is the kind of capability I’ve been asking software providers for years for, and they just haven’t delivered\" -  Gareth , Managing Director\n\nWhat Gareth is describing wasn't a software gap,it was a timing gap. Work-as-a-Service only became possible when AI became capable enough to actually do the work, and that moment is recent, even six months ago, Flynn couldn't exist.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1774054880768,
+      "date": "2026-03-21T01:01:20.768Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-i-have-been-thinking-about-activity-7440925482625445888-R4PE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7440925482625445888",
+    "shareUrn": "urn:li:share:7440925481987866624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7440925481987866624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7440925482625445888",
+      "likes": 9,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7496361830290837504",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_every-agenticai-workflow-or-system-needs-activity-7496361830290837504-U0cN",
+    "content": "Every AgenticAI workflow or system needs an evaluation system. It is one of the most fundamental parts of improving AI output, reliability and accuracy.\n\nThere are different ways to evaluate AI, including automated tests, rules and model-based evaluation. But for complex professional work, one of the most valuable evaluation loops is human-in-the-loop.\n\nThe AI does the work,a human reviews the result, applies their experience, taste and judgement, and provides feedback. That feedback becomes part of the evaluation loop, helping us identify what worked, what didn’t, and where the system needs to improve.\n\nThis is the essence of human + AI augmentation: combining the speed and scale of AI with human expertise and judgement to achieve consistently high levels of accuracy.\n\nIt’s also why we built feedback directly into Ask Flynn.\n\nWhen an accountant reviews Flynn’s work and provides feedback, that information helps us evaluate Flynn’s performance, improve the workflow and make Flynn more accurate over time - it's also added to Flynn's knowledge base/memory.\n\nAI gets better when it can be evaluated.\n\nAnd for professional work, the human expert is a critical part of that evaluation loop.\n\nAI isn't a magic wand that you wave at your workflows and expect 100% accuracy without also putting in some work.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1787271936009,
+      "date": "2026-08-21T00:25:36.009Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQE6_f_mKDgyxQ/feedshare-image-high-res/B4EaAhtXJaHwAY-/0/1787271935263?e=1799280000&v=beta&t=F7c5IbSQZej7Br8ACT6VHBWGUacG1ONOA9OL3KOfdfo",
+        "width": 2048,
+        "height": 1005
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_every-agenticai-workflow-or-system-needs-activity-7496361830290837504-U0cN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7496361830290837504",
+    "shareUrn": "urn:li:share:7496361829045149696",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7496361829045149696",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7496361830290837504",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7472448566586949632",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_there-seems-to-be-a-misconception-in-ai-activity-7472448566586949632-RbvV",
+    "content": "There  seems to be a misconception in AI right now is that better models automatically mean better businesses. \n\nWhat I think matters is whether the intelligence is actually embedded into a workflow that can do real work, with accountability, guardrails and a clear commercial model around it.\n\nI like to keep coming back to the distinction between software that helps people work and digital workers that actually take on the work itself. \n\nOne gives you a better tool, the other changes the economics, the operating model and, over time, the structure of the business using it.\n\nThis is exactly why we’ve built Flynn, our AI Accountant the way we have. \n\nThe opportunity in accounting isn’t to add another AI feature into existing software and call it innovation, it’s to build AI-native labour that can take on the operational layer of the work while keeping judgement, review and accountability where they belong - with the accountant.\n\n I think the firms that understand this early will have a real advantage, because they won’t just be using AI to move a little faster, they’ll be redesigning how work gets done inside the firm.\n\nBuilding a new category such as AI-powered digital workers is not easy, and it becomes even more challenging when deploying that technology across businesses whose teams are still at the early stages of AI adoption. \n\nThroughout this journey, we have received valuable feedback from our clients every day, helping us continuously refine both our platform and the service delivered by our AI Accountant, Flynn. \nThe demand is there and in a very short time (7 months)  we have over 35 Accounting companies representing 35k plus businesses on their AI journey with us. \n\nWhat initially felt like a challenge is increasingly looking like the future of the profession. We believe it will become the norm for AI Accountants to complete accounting work end-to-end  that has traditionally been outsourced overseas ,while enabling accountants to focus on higher-value advisory and client-facing activities.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1781570569655,
+      "date": "2026-06-16T00:42:49.655Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_there-seems-to-be-a-misconception-in-ai-activity-7472448566586949632-RbvV?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7472448566586949632",
+    "shareUrn": "urn:li:share:7472448563864834049",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7472448563864834049",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7472448566586949632",
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7419911678903099392",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_owning-job-done-is-very-different-from-activity-7419911678903099392-1FL7",
+    "content": "Owning “job done” is very different from producing suggestions or first passes.\n\nThat distinction sits at the centre of how we think about Flynn, our AI Accountant providing Work-as-a-Service, and where I see AI pricing models are heading.\n\nMost AI tools today are still framed as software. \n\nYou pay for access, for features, for seats, for usage and what you get is capability, not outcomes. The tool might help you do the work faster, but it doesn’t actually do the work.\n\nWork-as-a-Service is a different relationship entirely,you’re not paying for access to a tool, you’re paying for the work to be completed.\n\nThe unit of value isn’t a login or an API call, it’s a finished task, a closed loop, a real outcome.\n\nThat’s why we think so much about ownership - owning “job done” means the system is accountable for the output, not just involved in the process.\n\n It has to be transparent about what it did, how it did it, and why and it has to be auditable, reliable and fit into real operational workflows, not just demo environments.\n\nThis is also why outcome-based pricing starts to make more sense in an AI-native world. If a system can genuinely complete work end to end, then pricing based on time, seats, or vague usage becomes less relevant. What matters is the outcome delivered.\n\nFlynn, our AI Accountant, is being built around this idea, not as a black box that produces text, but as a digital worker that shows its workings, exposes its decisions, and can be trusted with real responsibilities. \n\nThis is not about how the system works but more about what the system is accountable for.\n\nWhere I think AI is heading isn’t toward cheaper software, it’s toward new forms of labour,and labour has always been priced on outcomes, not features.\n\nThat shift changes a lot in  how products are built, how trust is earned, and how value is measured = Work- as -a Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1769044799543,
+      "date": "2026-01-22T01:19:59.543Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_owning-job-done-is-very-different-from-activity-7419911678903099392-1FL7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7419911678903099392",
+    "shareUrn": "urn:li:share:7419911676852088832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7419911676852088832",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7419911678903099392",
+      "likes": 2,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7487600651569459200",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_we-built-flynn-our-ai-accountant-in-response-activity-7487600651569459200-UZZ9",
+    "content": "We built Flynn, our AI Accountant, in response to what we kept hearing from accounting firms across Australia and New Zealand,  they wanted an alternative to outsourcing.\n\nOutsourcing itself isn't inherently a problem, many firms have built successful businesses around it. But managing remote teams, the increasing costs, maintaining consistency, transferring knowledge and carrying the operational overhead creates complexity that many firms would rather avoid.\n\nAs we researched the market, we were astonished by the sheer volume of compliance work being sent offshore. At the same time, AI was advancing rapidly. Models became better at reasoning, capable of maintaining longer-term memory and able to operate as autonomous agents across complex workflows.\n \nIt became clear that AI could take on much of the repetitive compliance work that had traditionally required large offshore teams.\n\nThat realisation led us to build Flynn, our AI Accountant with our Accounting partners.\n\nOur goal isn't to replace accountants, it's to replace the dependency on offshore compliance capacity, allowing firms to keep more of their cost, expertise, quality and control while using AI to complete the repetitive work.\n\nWe're still in the early stages of building this new category of \"work- as- a- service\" using AI, but we're incredibly optimistic about where it's heading.\nWe don't want to just build another version of accounting software, we want the \"software\" to actually do the work.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1785183108227,
+      "date": "2026-07-27T20:11:48.227Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_we-built-flynn-our-ai-accountant-in-response-activity-7487600651569459200-UZZ9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7487600651569459200",
+    "shareUrn": "urn:li:share:7487600650629922816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7487600650629922816",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7487600651569459200",
+      "likes": 5,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7532290582572990464",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_weve-built-flynn-our-ai-accountant-from-activity-7532290582572990464-1ybO",
+    "content": "We've built Flynn, our AI accountant, from the ground up and in public with accountants.\n\nWe've also built it as Work-as-a-Service, Flynn does the work, and we only get paid once that work is done.\n\nThat doesn't mean it's 100% automated, because it won't work that way, the accountant needs to be in the loop, for two reasons:\n\n1.They learn how to work with an AI agent.\n\n2. They become a key part of how we evaluate Flynn and keep the quality and accuracy of its output high and consistently reliable.\n\nFlynn runs the reconciliation and produces a completed work paper, ready for the accountant to review, and we charge for that completed work paper, if there's no work paper, there's no charge.\n\nThat puts the pressure on us, and I think that's where it belongs. If Flynn doesn't do the work, we don't get paid, so we have to deliver something that's actually commercially valuable to the firm, every time.\n\nFor me, that's the test for AI in any workflow - does it produce an outcome the business would actually pay for?",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1795838018077,
+      "date": "2026-11-28T03:53:38.077Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_weve-built-flynn-our-ai-accountant-from-activity-7532290582572990464-1ybO?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7532290582572990464",
+    "shareUrn": "urn:li:share:7532290581746704384",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7532290581746704384",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7532290582572990464",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7421321883071074304",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-we-have-been-thinking-about-activity-7420569821970333696-Qvsi",
+    "content": "Here's something we have been thinking about as we build, create and lead a new category of Work-as-a-Service for Accountants and Bookkeepers across Australia and New Zealand.\n\nMost of economics exists because intelligence and labour are scarce. Wages, work, pricing, organisational structure, they're all responses to human limitation.\n\nWhen intelligence becomes cheap, tireless, and scalable, labour stops being the constraint. And once that happens, work stops being the thing society organises itself around.\n\nMarkets start to behave differently because they were built to price human time, not infinite capability. Wages start to feel misaligned, not because effort disappears, but because it's no longer what limits us.\n\nThis is the lens through which we've built Flynn, our flagship digital worker and AI Accountant.\n\nFlynn is AI-native labour, not software that tries to makes accounting work more efficient, but labour that actually does the work.\n\nWe're leading a new category in Work-as-a-Service for accountants and bookkeepers across Australia and New Zealand.\n\nWhen you hire Flynn, you're not paying for time,you're paying for outcomes.\n\nWe track converted labour hours so you can see the work being done, but the real shift is this - human time is no longer the bottleneck.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1769381018417,
+      "date": "2026-01-25T22:43:38.417Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFdNLfrFhERcQ/feedshare-image-high-res/B4EZvso7gNGkAU-/0/1769201712335?e=1799280000&v=beta&t=XYEehCLx1kWbCbQiyesTfy0L4g64o9uFYlSFhZ2sv4g",
+        "width": 2048,
+        "height": 1075
+      }
+    ],
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1769381018417,
+      "date": "2026-01-25T22:43:38.417Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_heres-something-we-have-been-thinking-about-activity-7420569821970333696-Qvsi?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7421321883071074304?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7421321883071074304%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=00F3dKjbAzuA9gvAnPwQbg%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7421321883071074304",
+    "shareUrn": "urn:li:share:7420569820858912768",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7420569820858912768",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7420569821970333696",
+      "likes": 9,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7465259508576022528",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_the-great-thing-about-work-as-a-service-with-activity-7465259508576022528-EpNi",
+    "content": "The great thing about Work-as-a-Service with Flynn, our AI accountant, is that you can delegate and schedule work for Flynn to complete autonomously.\n\nFlynn can run unlimited workloads (in this case end-to -end period GST reconciliations and BAS reconciliations)  in the background, only bringing the accountant into the loop when review is needed, or when there is an edge case, outlier, or nuance that requires human judgement.\n\nBecause the accountant remains part of the workflow, they can review Flynn’s work and provide feedback on its outputs. \n\nThis creates a continuous evaluation and learning loop, building Flynn’s context around how your firm works and improving the quality of its outputs over time",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1779856564659,
+      "date": "2026-05-27T04:36:04.659Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQF6LXjwDa8c2g/feedshare-image-high-res/B4EZ5nt95UGUAU-/0/1779856564083?e=1799280000&v=beta&t=oj9ko3eXEGDwUFM12h8NuL3v8R_Qtwp_zdQEABdyGrw",
+        "width": 2048,
+        "height": 1047
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_the-great-thing-about-work-as-a-service-with-activity-7465259508576022528-EpNi?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7465259508576022528",
+    "shareUrn": "urn:li:share:7465259507611414530",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7465259507611414530",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7465259508576022528",
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7432531993223098368",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_when-we-were-working-out-how-to-price-flynn-activity-7432531993223098368-oLn0",
+    "content": "When we were working out how to price Flynn, our AI accountant, we kept coming back to the same question: what are we actually replacing?\n\nIts not really software, its labour and in our case its specifically offshore resources used for outsourced accounting and bookkeeping work  across ANZ.\n\nFlynn doesn't sit alongside your team as another tool in the stack. It does the accounting work , reconciliations, GST/BAS filings, AP processing , workpapers, supporting schedules etc, all autonomously, with your accountants reviewing outcomes rather than grinding through tasks. \n\nThat's a fundamentally different value proposition to anything the SaaS industry has built pricing models around.\n\nI've been reading a lot lately about the shift from traditional SaaS to agentic AI, and one framing really stuck with me. In the legacy SaaS world, value lived in enablement, the user took the wheel and drove the software to produce an output. \nThe vendor's marginal cost to add another seat was near zero, so seat-based pricing made sense.\n\nBut in the Agentic AI era, every action carries a real cost in compute and inference, and value shifts from enablement to completion. The software isn't the engine anymore, it's the driver.\n\nThat changes which budget AI should actually come from,and it changes how firms should be calculating the ROI.\n\nLabour budgets are traditionally around 10x larger than IT software budgets, because humans have always been the primary driver of real business outcomes. When Flynn replaces offshore accounting work, it's not competing with your practice management software or your cloud ledger. It's competing with ,and replacing ,a labour cost.\n\nSo we don't charge per seat, we charge for work done. \nYou pay for outcomes, not access, in the same way you'd pay an offshore accounting team. We call it Work-as-a-Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1772053716951,
+      "date": "2026-02-25T21:08:36.951Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_when-we-were-working-out-how-to-price-flynn-activity-7432531993223098368-oLn0?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7432531993223098368",
+    "shareUrn": "urn:li:share:7432531992568819712",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7432531992568819712",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7432531993223098368",
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7457557250845421569",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_we-recently-spoke-on-an-ey-tax-directors-activity-7457557250845421569-6qEr",
+    "content": "We recently spoke on an EY Tax Directors AI panel about what AI in accounting looks like in practice.\n\nThe focus was on execution and real world productivity and outcomes.\n\nWe shared how Flynn, our AI Accountant, is already delivering end-to-end GST work for accounting firms across New Zealand and Australia. \n\nFrom transaction coding through to reconciliations and supporting workpapers, Flynn is completing work that would traditionally sit with offshore teams.\n\nWork-as -a-Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1778020203315,
+      "date": "2026-05-05T22:30:03.315Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHCNZe_enakAw/feedshare-shrink_1280/B4EZ36QxmkJEAM-/0/1778020195228?e=1799280000&v=beta&t=EXdknqEAaC1_WHQfh1pL_SNi9pD6wWfW0lBfIIM-cmM",
+        "width": 1124,
+        "height": 748
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_we-recently-spoke-on-an-ey-tax-directors-activity-7457557250845421569-6qEr?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7457557250845421569",
+    "shareUrn": "urn:li:share:7457557221162299392",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457557221162299392",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7457557250845421569",
+      "likes": 11,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7527201905802985472",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-agenticai-activity-7527201905802985472-RvIU",
+    "content": "Firms spent part of this week dealing with a Microsoft 365 outage. It was a reminder of how much client communication runs through Outlook.\n\nThis week we launched the first step of Flynn's Microsoft 365 integration: Outlook drafts.\n\nWhen Flynn finishes a GST workpaper, or needs to ask a client about unclear transactions, it writes the email and saves it straight into your Outlook Drafts folder. That covers GST payable and refund emails, and client enquiries.\n\nFlynn creates the draft. A person opens it, checks it, and presses Send.\n\nThat is not a limitation. It is how we think AI should work in a practice. AI should actually do the work, not just make suggestions. But it should be supervised by people, especially when it comes to anything a client will see.\n\nA Microsoft 365 admin approves Flynn once for the organisation, and then each team member connects their mailbox.\n\nThis is the first step. There is more to come in the Microsoft 365 integration, built on the same principle: AI does the work, and people stay in charge.\n\n#AI #AINative #AgenticAI #AIinAccounting #Accounting #GST #BAS #Xero #Microsoft365 #NewZealand #Australia",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1794624782992,
+      "date": "2026-11-14T02:53:02.992Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQESjAq4h39fVQ/feedshare-shrink_1280/B4EaHX.Pr8JwAI-/0/1794624781387?e=1799280000&v=beta&t=LSCg76MsmpLMDoOMk662ExNgZBZ7cgIVJnpzBR01M3w",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_ai-ainative-agenticai-activity-7527201905802985472-RvIU?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7527201905802985472",
+    "shareUrn": "urn:li:share:7527201903982698496",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7527201903982698496",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7527201905802985472",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7427854566983127040",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_theres-this-narrative-going-around-that-activity-7426715631837818880-DcOL",
+    "content": "There's this narrative going around that AI is \"collapsing\" our careers.\n\nCollapse may sound terrifying, but the more I think about it, the more I don't think that's what's actually happening.\n\nWhat's happening is compression.\n\nAI is compressing work that used to require five different specialists into something one person can orchestrate. Engineers, product managers, designers, marketers, those lines are blurring fast, not disappearing.\n\nWhat's emerging on the other side is something I find genuinely exciting. We're all becoming managers of a digital workforce. Your value isn't just what you know about finance or design or operations anymore, it's how well you can point AI agents at real problems and actually get outcomes.\n\nAnd I'm not talking about this in the abstract ,we're living it right now.\n\nWe've built Flynn, an AI accountant that does the work traditionally sent offshore by accountants and bookkeepers across Australia and New Zealand.\nAnd what we're seeing firsthand is that the junior accountants coming through aren't being replaced,their role is evolving. \nThey're becoming the managers of digital workers like Flynn,less data entry, more oversight,less grunt work, more judgement.\n\nIt's not theoretical for us, it's happening right now in real practices.\n\nWe now have 19 early adopter accounting businesses (with client bases ranging from 50- 9000)  join us in just the last 5 months in both New Zealand and Australia using Flynn, our AI accountant.\n\nThere are a lot of businesses I speak to that think the smart move is to wait, let the tech mature,see where things land. It sounds responsible, but it's like riding a bike ,going slower doesn't make you safer, it actually makes you wobble. You need momentum to stay upright, there is a learning curve, and I suggest you start right now.\n\nThe companies we're working with right now, who are leaning in, they're building something with us the wait-and-see crowd can't catch up to easily. Because they are getting comfortable with knowing what working with an AI colleague starts to look like, and they can leverage that.\n\nThe half-life of any single AI skill is tiny, but the muscle of learning how to work alongside a digital workforce? That compounds every single day = Work-as-a-Service.",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1770938531633,
+      "date": "2026-02-12T23:22:11.633Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFnPayJ3Ttpeg/feedshare-image-high-res/B4EZxD.godGkAU-/0/1770666987329?e=1799280000&v=beta&t=xgv3Bvx420pxwBOsIBJ8wCeuqB5DaJ75MWnBFUvIJi8",
+        "width": 2048,
+        "height": 1101
+      }
+    ],
+    "repostedBy": {
+      "name": "AgenticAI",
+      "publicIdentifier": null,
+      "universalName": "agenticainz",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564"
+    },
+    "repostedAt": {
+      "timestamp": 1770938531633,
+      "date": "2026-02-12T23:22:11.633Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_theres-this-narrative-going-around-that-activity-7426715631837818880-DcOL?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7427854566983127040?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7427854566983127040%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=KzQ7Y2ohp9nA4ryx4BJYRQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticainz/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A105593564",
+      "text": "AgenticAI reposted this"
+    },
+    "entityId": "7427854566983127040",
+    "shareUrn": "urn:li:share:7426715630470496257",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7426715630470496257",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7426715631837818880",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7414509805593292800",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7414509805593292800-wnAK",
+    "content": "Every week, we train Flynn on a new accounting and bookkeeping skill.\n\nRecently, we’ve opened access to Flynn for Australian accountants and bookkeepers.\nAs a result, we’ve onboarded several new accounting businesses and we’ve begun training Flynn directly on the BAS (Business Activity Statement) preparation and reconciliation processes.\n\nThere’s an overlap with New Zealand monthly , period and annual GST reconciliation and processing , but BAS introduces a set of distinct extensions such as PAYG withholding, PAYG instalments, and fuel tax credits, each with its own defined preparation, calculation, and reconciliation workflow.\n\nThis isn’t a feature or a demo trick, we are training Flynn to do actual work.\n\nIt’s real accounting skills that firms have historically outsourced because the industry has been backed into a corner:\n\nA shortage of qualified accountants.\nThe cost of having local teams do high-volume compliance work.\nTeams stretched thin trying to protect time for advisory and client relationships.\nClient expectations for faster turnaround.\n\nSo we decided to solve the problem at the source. Flynn, our AI Accountant, was built to support Australian and New Zealand Accountants and Bookkeepers by doing the work that is traditionally outsourced offshore at a fraction of the cost.\n\nWe’re training Flynn on the exact workflows that get sent overseas:\n\nBAS preparation and GST reconciliations\nTransaction coding\nBookkeeping tasks likes Accountant Payable.\nReview preparation\nWorkpaper population\nPeriod and annual compliance tasks\n\nWe’re doing this using the same training materials firms use to train their offshore teams but applying them to Flynn that operates consistently 24/7, within your control and as your own AI asset.\n\nEvery new capability moves the industry closer to something better,\nkeeping the value inside the firm, while AI handles the operational load that’s been pushed offshore for years.\n\nFlynn is showing that the future of accounting isn’t outsourced.\n\nIt’s built, trained, and working right here at home = Work as a Service #WaaS",
+    "contentAttributes": [],
+    "author": {
+      "id": "105593564",
+      "universalName": "agenticainz",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AgenticAI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticainz/posts",
+      "info": "1,654 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQH-M_qPnkoylQ/company-logo_400_400/B4EZ__RxCtIkAU-/0/1786694275490/agenticainz_logo?e=1799280000&v=beta&t=9zeU4fV4Xc5-d2Lm6RUn7YpI6OHbZ1jlMHIsPSWDXrw",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "105593564",
+      "companyId": "105593564"
+    },
+    "postedAt": {
+      "timestamp": 1767756892584,
+      "date": "2026-01-07T03:34:52.584Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQGVswj69_370A/feedshare-image-high-res/B4EZuWhXn_GkAo-/0/1767756892187?e=1799280000&v=beta&t=X1O0kx3fGZdLu_dZyrHptFaMFlfrTSjO4afrfdFQzyg",
+        "width": 2048,
+        "height": 1088
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticainz_waas-activity-7414509805593292800-wnAK?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7414509805593292800",
+    "shareUrn": "urn:li:share:7414509804519612416",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7414509804519612416",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7414509805593292800",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticainz",
+      "sessionId": "bb7817d1-9488-42dc-988a-a203020cbfa3"
+    }
+  }
+]

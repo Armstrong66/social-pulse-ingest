@@ -1,0 +1,45 @@
+{
+  "run_id": "harvest_backfill_20261217T024539Z",
+  "stage": "harvest:datamagnet:backfill",
+  "started_at": "2026-12-17T02:45:39.259656+00:00",
+  "finished_at": "2026-12-17T02:46:38.410044+00:00",
+  "duration_seconds": 59.14,
+  "fetched": 450,
+  "inserted": 450,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "company:the-go-to-market-handbook-for-b2b-saas-leaders": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:automation-anywhere": {
+      "source": "serpapi_xray",
+      "fetched": 200,
+      "inserted": 200,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:marketingblocks": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:go-to-market-strategist": {
+      "source": "serpapi_xray",
+      "fetched": 150,
+      "inserted": 150,
+      "updated": 0,
+      "errors": 0
+    }
+  }
+}

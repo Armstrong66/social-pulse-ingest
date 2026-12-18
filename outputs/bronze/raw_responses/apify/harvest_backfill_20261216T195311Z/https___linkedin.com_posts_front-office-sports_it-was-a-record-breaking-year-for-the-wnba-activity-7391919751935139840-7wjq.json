@@ -1,0 +1,103 @@
+[
+  {
+    "type": "post",
+    "id": "7391919751935139840",
+    "linkedinUrl": "https://www.linkedin.com/posts/front-office-sports_it-was-a-record-breaking-year-for-the-wnba-activity-7391919751935139840-7wjq",
+    "content": "It was a record-breaking year for the WNBA. The league saw over 43 Billion social impressions over the course of the regular season. \n\nWhile broadcast remains the key source of exposure and value for advertisers and sponsors, TikTok set a new standard for efficiency, delivering nearly double the average value per exposure compared to broadcast:\n- Broadcast: 1.3M total exposures (76% of all)\n- TikTok: $484 average value per exposure vs. $265 on broadcast\n\nRead the full report from Relo Metrics: gofos.co/4oTFqQz\n\nPresented by Relo Metrics",
+    "contentAttributes": [
+      {
+        "start": 499,
+        "length": 16,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://gofos.co/4oTFqQz"
+      },
+      {
+        "start": 530,
+        "length": 12,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/72388711/",
+        "textLink": null,
+        "company": {
+          "id": "72388711",
+          "name": "Relo Metrics",
+          "linkedinUrl": "https://www.linkedin.com/company/72388711/"
+        }
+      }
+    ],
+    "author": {
+      "id": "9469933",
+      "universalName": "front-office-sports",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Front Office Sports",
+      "linkedinUrl": "https://www.linkedin.com/company/front-office-sports/posts",
+      "info": "542,864 followers",
+      "website": "https://gofos.co/3JEQtbp",
+      "websiteLabel": "Visit website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D0BAQEcL04_5X_ZMg/company-logo_400_400/company-logo_400_400/0/1630536270862/front_office_sports_logo?e=1799280000&v=beta&t=2nVxjzJHfCSNEJARAbTmbfIvV4S5u_Gvx-D15US4nTs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "9469933",
+      "companyId": "9469933"
+    },
+    "postedAt": {
+      "timestamp": 1762371004089,
+      "date": "2025-11-05T19:30:04.089Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFFvRqYBInHgg/feedshare-shrink_1280/B56ZpUpg6JJQAs-/0/1762356761160?e=1799280000&v=beta&t=_bngnQoHUiACLUd8f7lWXxw9z2PERpqg0UIEW0abYsg",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/front-office-sports_it-was-a-record-breaking-year-for-the-wnba-activity-7391919751935139840-7wjq?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7391919751935139840",
+    "shareUrn": "urn:li:share:7391860017706164224",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7391860017706164224",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7391919751935139840",
+      "likes": 62,
+      "comments": 0,
+      "shares": 6,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 56
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/front-office-sports_it-was-a-record-breaking-year-for-the-wnba-activity-7391919751935139840-7wjq",
+      "sessionId": "15157aeb-87e5-4521-ba66-969469350aa4"
+    }
+  }
+]

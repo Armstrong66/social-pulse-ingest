@@ -1,0 +1,222 @@
+[
+  {
+    "type": "post",
+    "id": "7457057878219264000",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticaicommunity_agentic-ai-is-moving-from-concept-to-operating-activity-7457057878219264000-Io9g",
+    "content": "Agentic AI is moving from concept to operating reality.\n\nThe launch of The Human-Agent Orchestrator reflects a shift we’re all seeing across the community:\n\nAI is no longer just something you build.\n It’s something you need to lead, structure, and scale.\n\nStrong work by Pascal BORNET and co-authors bringing together real-world lessons on how humans and AI agents actually work together inside organizations.\n\nFor the Agentic AI Community, this is exactly the conversation that matters now:\n\n • How do we operationalize agents\n • How do we define roles between humans and AI\n • How do we move from pilots to real impact\n\nThis is the layer most companies are still missing.\nGood to see it being addressed head-on.\n\navailable here :\nhttps://lnkd.in/eigYDztY",
+    "contentAttributes": [
+      {
+        "start": 271,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw",
+          "firstName": "Pascal",
+          "lastName": "BORNET",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 732,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eigYDztY"
+      }
+    ],
+    "author": {
+      "id": "68762225",
+      "universalName": "agenticaicommunity",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "The Agentic AI Community",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticaicommunity/posts",
+      "info": "4,587 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQFURlMu9VH0lQ/company-logo_400_400/B4DZWkfOGsHIAk-/0/1742221403525/intelligentautomationcommunity_logo?e=1799280000&v=beta&t=0Zced8JfwCoP3YoqTe5wh8azFGUK4995IAkllLk0_ZY",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "68762225",
+      "companyId": "68762225"
+    },
+    "postedAt": {
+      "timestamp": 1777901143603,
+      "date": "2026-05-04T13:25:43.603Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQEgvK8XqeuV9w/feedshare-shrink_1280/B4EZ3zKn.rHUAU-/0/1777901142182?e=1799280000&v=beta&t=gT9gdOusu3OQwRVkSTaUBeJ8PzKEV86_wfqqitAdktY",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticaicommunity_agentic-ai-is-moving-from-concept-to-operating-activity-7457057878219264000-Io9g?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7457057878219264000",
+    "shareUrn": "urn:li:share:7457057876981821441",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457057876981821441",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7457057878219264000",
+      "likes": 271,
+      "comments": 19,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 196
+        },
+        {
+          "type": "EMPATHY",
+          "count": 39
+        },
+        {
+          "type": "PRAISE",
+          "count": 17
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 13
+        },
+        {
+          "type": "INTEREST",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticaicommunity",
+      "sessionId": "db7eeec6-ed64-462a-9e46-6ae940a13209"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7475106446246965248",
+    "linkedinUrl": "https://www.linkedin.com/posts/pascalbornet_agenticai-aiagents-humanagentorchestration-activity-7475093947921653761-kcPz",
+    "content": "When we started writing The Human-Agent Orchestrator, we were not trying to write “another AI book,” because the world already has enough books about tools, models, prompts, and platforms.\n\nWe were trying to answer a different question, one that feels more urgent every day:\n👉 What happens to leadership when work is no longer done only by humans?\n\nThe more we researched, discussed, tested, and learned from real implementations, the clearer the answer became.\n\nMost organizations are focused on building AI agents, but far fewer are asking how to manage them, govern them, assign work to them, measure their performance, decide their autonomy, and redesign human roles around them.\n\nThat is the missing layer this book was written to address.\n\n50 days after launch, the response has been incredible: top AI book rankings, 5 languages already, pictures of the book traveling around the world, and messages from leaders using it to support real transformation work.\n\n🔥 To thank readers and help more leaders join the conversation, the ebook is available for $1.99 from June 23 to June 26. 🔥\n\nFind the discounted book here: https://amzn.to/4xGxI1F\n\nThat last part matters to me, because a book is not successful simply because people buy it.\n\nA book becomes meaningful when it changes how people think, how they lead, and how they work.\n\nThank you to everyone who has read it, shared it, challenged it, reviewed it, and brought it into your teams.\n\nWe are just getting started.\n\n#AgenticAI #AIAgents #HumanAgentOrchestration #FutureOfLeadership",
+    "contentAttributes": [
+      {
+        "start": 1123,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://amzn.to/4xGxI1F"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw",
+      "universalName": null,
+      "publicIdentifier": "pascalbornet",
+      "type": "profile",
+      "name": "Pascal BORNET",
+      "linkedinUrl": "https://www.linkedin.com/in/pascalbornet?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw",
+      "info": "#1 AI & Automation Thought Leader | Award-Winning Expert | Best-Selling Author | Recognized Keynote Speaker | Agentic AI Pioneer | Forbes Tech Council | 2M+ Followers ✔️",
+      "website": "https://pascalbornet.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQH2VjWzDl985w/profile-displayphoto-crop_800_800/B4EZu.6slqI4AM-/0/1768434617033?e=1799280000&v=beta&t=xrA5ptSApMf2vyxzjdcHIlLoYr-u_wrOe4iWu16mlz8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "42227252",
+      "profileId": "ACoAAAKEVjQBM4PP23JNBCKIUq63CjrjVkvJIDw"
+    },
+    "postedAt": {
+      "timestamp": 1782204257547,
+      "date": "2026-06-23T08:44:17.547Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFGb4dqzFqU8Q/feedshare-shrink_1280/B4EZ7zeVJpIAAM-/0/1782201275313?e=1799280000&v=beta&t=j3foImMOjqhq7JUAdvdARAFamPREXBxGJ20oeDb-uRE",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "repostedBy": {
+      "name": "The Agentic AI Community",
+      "publicIdentifier": null,
+      "universalName": "agenticaicommunity",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticaicommunity/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A68762225"
+    },
+    "repostedAt": {
+      "timestamp": 1782204257547,
+      "date": "2026-06-23T08:44:17.547Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/pascalbornet_agenticai-aiagents-humanagentorchestration-activity-7475093947921653761-kcPz?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7475106446246965248?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7475106446246965248%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=1JJ651p%2BtNNcJlPYcLRJAA%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticaicommunity/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A68762225",
+      "text": "The Agentic AI Community reposted this"
+    },
+    "entityId": "7475106446246965248",
+    "shareUrn": "urn:li:share:7475093945849479169",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7475093945849479169",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7475093947921653761",
+      "likes": 880,
+      "comments": 108,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 842
+        },
+        {
+          "type": "PRAISE",
+          "count": 15
+        },
+        {
+          "type": "EMPATHY",
+          "count": 11
+        },
+        {
+          "type": "INTEREST",
+          "count": 10
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticaicommunity",
+      "sessionId": "db7eeec6-ed64-462a-9e46-6ae940a13209"
+    }
+  }
+]

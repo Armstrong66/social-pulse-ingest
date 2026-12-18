@@ -1,0 +1,164 @@
+[
+  {
+    "type": "post",
+    "id": "7457829036346597376",
+    "linkedinUrl": "https://www.linkedin.com/posts/modularmarketing_an-ai-coding-agent-at-a-saas-company-recently-activity-7457829036346597376-DyC0",
+    "content": "An AI coding agent at a SaaS company recently obliterated that company’s production database in less than ten seconds — even though it's own context instructions explicitly prohibited destructive actions.\n\nGuess what? This was *always* going to happen.\n\nThe agent in the story quoted what’s called a “memory file” — instructions, conventions, project notes that get loaded into the model’s working context to help it behave well. \n\nNotes and files like this are extremely useful, but they are also, fundamentally, suggestions. The model can (and will) ignore them! A memory-file rule has exactly the same enforcement power as a sticky note on a server rack that says “please don’t unplug.”\n\nHere's the deal: AI agents are like interns with all the knowledge in the world and *zero* experience using any of it (we've said this before). And — this is the part that makes them more dangerous than an actual intern — they don’t slow down when they’re uncertain.\n\nWe have some better ways to safeguard against rogue agent actions (listed below): \n\n1. Audit your credential scopes. Whatever feels too convenient about giving an agent a token that can “do everything” is exactly the convenience you’re going to regret.\n\n2. Use protected environments. GitHub deployment environments offer protection rules and manual approval gates. \n\n3. Configure deny rules in your agent’s settings for the destructive commands you can anticipate. Imperfect, bypassable, but still meaningful protection within the agent’s session.\n\n4. Treat memory files as guidance for the agent’s behavior, not as a security control. They help the model do the right thing more often — but don't stop it from doing the wrong thing.\n\n5. Don’t expect the agent to police itself adequately. You must police the environment around it.\n\nFull post here: https://lnkd.in/gKjKpU-2",
+    "contentAttributes": [
+      {
+        "start": 1810,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gKjKpU-2"
+      }
+    ],
+    "author": {
+      "id": "17998412",
+      "universalName": "modularmarketing",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Modular Marketing",
+      "linkedinUrl": "https://www.linkedin.com/company/modularmarketing/posts",
+      "info": "658 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C560BAQEPu3-qDukzSg/company-logo_400_400/company-logo_400_400/0/1633992200290/modularmarketing_logo?e=1799280000&v=beta&t=qj_HRmycypLOYDDdNK0kpYOjYJTk51Q44JbOTppJ1Is",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "17998412",
+      "companyId": "17998412"
+    },
+    "postedAt": {
+      "timestamp": 1778085002028,
+      "date": "2026-05-06T16:30:02.028Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQE8AgjY1vNBTA/feedshare-shrink_1280/B56Z35ErlkIQAU-/0/1778000247406?e=1799280000&v=beta&t=kvASu9U_laH3oTiDAeEpW0_GEVxFqNRq1wIR5QULC-w",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/modularmarketing_an-ai-coding-agent-at-a-saas-company-recently-activity-7457829036346597376-DyC0?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7457829036346597376",
+    "shareUrn": "urn:li:share:7457473551701516291",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457473551701516291",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7457829036346597376",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/modularmarketing",
+      "sessionId": "f758ce07-52f3-454a-8689-40db282f5b9b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451044041913237504",
+    "linkedinUrl": "https://www.linkedin.com/posts/modularmarketing_were-excited-to-be-a-sponsor-of-iterable-activity-7451044041913237504-JbfD",
+    "content": "We’re excited to be a sponsor of Iterable’s Activate Summit in Los Angeles April 21-23! 🎉\n\nCalling all Iterable friends and clients — come see us in LA!\n\nhttps://lnkd.in/eCGxGNq2",
+    "contentAttributes": [
+      {
+        "start": 154,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eCGxGNq2"
+      }
+    ],
+    "author": {
+      "id": "17998412",
+      "universalName": "modularmarketing",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Modular Marketing",
+      "linkedinUrl": "https://www.linkedin.com/company/modularmarketing/posts",
+      "info": "658 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C560BAQEPu3-qDukzSg/company-logo_400_400/company-logo_400_400/0/1633992200290/modularmarketing_logo?e=1799280000&v=beta&t=qj_HRmycypLOYDDdNK0kpYOjYJTk51Q44JbOTppJ1Is",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "17998412",
+      "companyId": "17998412"
+    },
+    "postedAt": {
+      "timestamp": 1776467333296,
+      "date": "2026-04-17T23:08:53.296Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQE_3pBc_Dpocg/feedshare-shrink_1280/B56Z2dtEsgKQAM-/0/1776467332098?e=1799280000&v=beta&t=AbJ75gUXYf3u-leA0rDLepBuoSJNyp4Kv8qCDonuE7w",
+        "width": 1200,
+        "height": 627
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/modularmarketing_were-excited-to-be-a-sponsor-of-iterable-activity-7451044041913237504-JbfD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451044041913237504",
+    "shareUrn": "urn:li:share:7451044041103708160",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7451044041103708160",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451044041913237504",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/modularmarketing",
+      "sessionId": "f758ce07-52f3-454a-8689-40db282f5b9b"
+    }
+  }
+]

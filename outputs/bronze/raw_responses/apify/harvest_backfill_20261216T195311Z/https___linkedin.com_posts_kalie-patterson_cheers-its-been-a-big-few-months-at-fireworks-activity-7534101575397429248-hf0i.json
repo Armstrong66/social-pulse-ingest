@@ -1,0 +1,94 @@
+[
+  {
+    "type": "post",
+    "id": "7534101575397429248",
+    "linkedinUrl": "https://www.linkedin.com/posts/kalie-patterson_cheers-its-been-a-big-few-months-at-fireworks-activity-7534101575397429248-hf0i",
+    "content": "Cheers, it’s been a big few months at Fireworks AI. So excited to be here doing this incredible work for this amazing company!! 🥂",
+    "contentAttributes": [
+      {
+        "start": 38,
+        "length": 12,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/91174981/",
+        "textLink": null,
+        "company": {
+          "id": "91174981",
+          "name": "Fireworks AI",
+          "linkedinUrl": "https://www.linkedin.com/company/91174981/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAABXBP-wBSiM7BA5o5krJWI5hfwnpq4wjQ4A",
+      "universalName": null,
+      "publicIdentifier": "kalie-patterson",
+      "type": "profile",
+      "name": "Kalie Patterson",
+      "linkedinUrl": "https://www.linkedin.com/in/kalie-patterson?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABXBP-wBSiM7BA5o5krJWI5hfwnpq4wjQ4A",
+      "info": "Head of Brand & Web @FireworksAI - xGong xMongoDB",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGVq5ORH1Ou9A/profile-displayphoto-crop_800_800/B56aFnQJm3IcAI-/0/1792733653287?e=1799280000&v=beta&t=PLlYFOosNktGmC2Wty1CxNYdWvf7ZM_aHXbi0aw3jxk",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "364986348",
+      "profileId": "ACoAABXBP-wBSiM7BA5o5krJWI5hfwnpq4wjQ4A"
+    },
+    "postedAt": {
+      "timestamp": 1796269792413,
+      "date": "2026-12-03T03:49:52.413Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGy5EFBup6h9A/feedshare-shrink_1280/B56aI6BcIeKMAI-/0/1796269791998?e=1799280000&v=beta&t=v6vNCvcq1Tgv8NAuF2zCvBWUIxED_4aFROFKl_fIcKQ",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/kalie-patterson_cheers-its-been-a-big-few-months-at-fireworks-activity-7534101575397429248-hf0i?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7534101575397429248",
+    "shareUrn": "urn:li:share:7534101574608936960",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7534101574608936960",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7534101575397429248",
+      "likes": 102,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 78
+        },
+        {
+          "type": "PRAISE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 12
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/kalie-patterson_cheers-its-been-a-big-few-months-at-fireworks-activity-7534101575397429248-hf0i",
+      "sessionId": "48c216ee-d323-49bb-8646-e5071e69f617"
+    }
+  }
+]

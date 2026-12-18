@@ -1,0 +1,4155 @@
+[
+  {
+    "type": "post",
+    "id": "7533564632750489600",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_excited-to-announce-that-ethan-lee-has-been-activity-7533564632750489600-Sqy9",
+    "content": "Congratulations Ethan Lee, so well deserved.",
+    "contentAttributes": [
+      {
+        "start": 16,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+          "firstName": "Ethan",
+          "lastName": "Lee",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1796141775310,
+      "date": "2026-12-01T16:16:15.310Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7533220974809378816",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_excited-to-announce-that-ethan-lee-has-been-activity-7533564632750489600-Sqy9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7533564632750489600",
+    "shareUrn": "urn:li:share:7533564631907233794",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533564631907233794",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7533220974809378816",
+      "linkedinUrl": "https://www.linkedin.com/posts/brandonfoo_excited-to-announce-that-ethan-lee-has-been-activity-7533220974809378816-r_mC",
+      "content": "Excited to announce that Ethan Lee has been promoted to CTO of Paragon!\n\nEthan joined Paragon as an engineer when we first started seven years ago, and has since played a crucial role overseeing  product development and engineering as our Director of Product.\n\nAs CTO, Ethan will now lead a unified product and engineering team at Paragon, and I'm incredibly confident that his leadership, product vision, and technical experience will help us move faster and ship better products for our customers.\n\nCongratulations, Ethan! 🎉",
+      "contentAttributes": [
+        {
+          "start": 25,
+          "length": 9,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+            "firstName": "Ethan",
+            "lastName": "Lee",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABeSJzcBNHNa9mVWrY1PSiouA0Qjnlxs9QI",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 63,
+          "length": 7,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/28866547/",
+          "textLink": null,
+          "company": {
+            "id": "28866547",
+            "name": "Paragon",
+            "linkedinUrl": "https://www.linkedin.com/company/28866547/"
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+        "universalName": null,
+        "publicIdentifier": "brandonfoo",
+        "type": "profile",
+        "name": "Brandon Foo",
+        "linkedinUrl": "https://www.linkedin.com/in/brandonfoo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+        "info": "CEO & Co-Founder of Paragon | Integration Infrastructure for AI & SaaS products",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E03AQG2rsszJOCwEQ/profile-displayphoto-shrink_800_800/B4EZcyHrWDHsAg-/0/1748892563475?e=1799280000&v=beta&t=WrDIWaHCdzqcaR4koTE2oEpkHfVse0D_v7FC_t_YBCQ",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "208890566",
+        "profileId": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM"
+      },
+      "postedAt": {
+        "timestamp": 1796059840872,
+        "date": "2026-11-30T17:30:40.872Z",
+        "postedAgoShort": "2w",
+        "postedAgoText": "2 weeks ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/brandonfoo_excited-to-announce-that-ethan-lee-has-been-activity-7533220974809378816-r_mC?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7533220974809378816",
+      "shareUrn": "urn:li:share:7533220973995819008",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7533220973995819008",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7533220974809378816",
+        "likes": 73,
+        "comments": 10,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 48
+          },
+          {
+            "type": "PRAISE",
+            "count": 16
+          },
+          {
+            "type": "EMPATHY",
+            "count": 8
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7533564632750489600",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7499169300902002688",
+    "linkedinUrl": "https://www.linkedin.com/posts/brandonfoo_the-more-capable-the-agent-the-deeper-into-ugcPost-7499119121410936832-6jb-",
+    "content": "The more capable the agent, the deeper into a customer's stack it reaches. Our survey of 600 B2B SaaS leaders found 93% of agents need three or more integrations to be useful, and 13% need more than eleven. Full findings in our 2026 State of Agentic Integrations report 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "universalName": null,
+      "publicIdentifier": "brandonfoo",
+      "type": "profile",
+      "name": "Brandon Foo",
+      "linkedinUrl": "https://www.linkedin.com/in/brandonfoo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "info": "CEO & Co-Founder of Paragon | Integration Infrastructure for AI & SaaS products",
+      "website": "https://www.useparagon.com/?utm_source=linkedin_organic&utm_medium=brandonprofile",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQG2rsszJOCwEQ/profile-displayphoto-shrink_800_800/B4EZcyHrWDHsAg-/0/1748892563475?e=1799280000&v=beta&t=WrDIWaHCdzqcaR4koTE2oEpkHfVse0D_v7FC_t_YBCQ",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "208890566",
+      "profileId": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM"
+    },
+    "postedAt": {
+      "timestamp": 1787941289163,
+      "date": "2026-08-28T18:21:29.163Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQH4gBR224KLWQ/image-shrink_1280/B4EaBI5A_hIoAc-/0/1787929301220?e=1798084800&v=beta&t=Q5V26132DR6hdtXwDRmqh2qKAO7IPbLNeJusRNIB5dI",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQF0Hi9QzyWZbg/image-shrink_1280/B4EaBI5BGGIkAc-/0/1787929301674?e=1798084800&v=beta&t=6PjQ4rSjMFcSchvgsy6Yx-q-zMQ1l5sAJRMFX8ktxbg",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQGj4550VOg4fg/image-shrink_1280/B4EaBI5BQDIIAg-/0/1787929302457?e=1798084800&v=beta&t=aMZEg5_KZwzP6ZOoUZgCxm7zmAyvPEQ396IfG-PgLLI",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQHaVf4ThGydVQ/image-shrink_1280/B4EaBI5BGdIgAg-/0/1787929301758?e=1798084800&v=beta&t=szm7aIMaOXVJ15LcbVJGVn9SG0cGngUvRg0NnHIWELU",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQHssYUEzs6Kpg/image-shrink_1280/B4EaBI5BJmHwAc-/0/1787929301865?e=1798084800&v=beta&t=Jmz_tbi8MwyEFnUD3x9g4XNvskwds3TNeEk-Otvlc-U",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQF9-h84GXXmXw/image-shrink_1280/B4EaBI5BEjJUAc-/0/1787929301588?e=1798084800&v=beta&t=JWckhF8Uv2EOOIo3pKK4bX3syleiN0RBXFqHZ7Rg3gA",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "repostedBy": {
+      "name": "Paragon",
+      "publicIdentifier": null,
+      "universalName": "useparagon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547"
+    },
+    "repostedAt": {
+      "timestamp": 1787941289163,
+      "date": "2026-08-28T18:21:29.163Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/brandonfoo_the-more-capable-the-agent-the-deeper-into-ugcPost-7499119121410936832-6jb-?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7499169300902002688?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7499169300902002688%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=d33t8KlBSki%2F65KKHBfatw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547",
+      "text": "Paragon reposted this"
+    },
+    "entityId": "7499169300902002688",
+    "shareUrn": "urn:li:ugcPost:7499119121410936832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7499119121410936832",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7499119121410936832",
+      "likes": 21,
+      "comments": 2,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 18
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7496174322936635393",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_in-salesforce-two-things-decide-whether-activity-7496174322936635393-zSv9",
+    "content": "In Salesforce, two things decide whether an agent is safe and reliable: whether it respects each user's field-level security, and whether it stays inside Salesforce's governor and API limits.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787227230772,
+      "date": "2026-08-20T12:00:30.772Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to Salesforce: Paragon, MuleSoft and integration tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-salesforce-paragon-8hdce?trackingId=lLo%2BOQ99yK4cZthb2VcdyQ%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to Salesforce: Paragon, MuleSoft and integration tools compared by Paragon • 10 min read",
+      "description": "Paragon is the platform purpose-built for connecting AI agents to Salesforce securely. Connecting an agent to Salesforce securely means carrying each ",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_in-salesforce-two-things-decide-whether-activity-7496174322936635393-zSv9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7496174322936635393",
+    "shareUrn": "urn:li:ugcPost:7485753087412875264",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485753087412875264",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485753087412875264",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488926549103079425",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_pull-normalize-and-permission-customer-activity-7488926549103079425-9ga3",
+    "content": "Pull, normalize, and permission customer data before it hits your vector database, and where Managed Sync fits versus a dedicated embedding pipeline.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785499226833,
+      "date": "2026-07-31T12:00:26.833Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Sync customer data into a vector database",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/sync-customer-data-vector-database-useparagon-bswie?trackingId=J3kO66jcuVV2N6wfm2Zg7Q%3D%3D",
+      "linkLabel": "Open article: Sync customer data into a vector database by Paragon • 9 min read",
+      "description": "Managed Sync is Paragon’s answer to the upstream job every RAG pipeline built on customer data has to solve first: it backfills and normalizes sources",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_pull-normalize-and-permission-customer-activity-7488926549103079425-9ga3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488926549103079425",
+    "shareUrn": "urn:li:ugcPost:7485746975573831680",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485746975573831680",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485746975573831680",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7489288850889003008",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_trigger-an-ai-agent-on-real-time-events-with-activity-7489288850889003008-9oAo",
+    "content": "Trigger an AI agent on real-time events with webhooks, app events, cron jobs, or HTTP requests. Workflows adds auto-retry at 10M+ requests a day.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785585606310,
+      "date": "2026-08-01T12:00:06.310Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "AI agents that react to real-time events",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/ai-agents-react-real-time-events-useparagon-vrrxe?trackingId=ZMIJVu7B9SMGIb10d2yCTw%3D%3D",
+      "linkLabel": "Open article: AI agents that react to real-time events by Paragon • 9 min read",
+      "description": "A deal stage changes in Salesforce. A ticket gets reassigned in Zendesk. A payment fails in Stripe. Nobody typed a prompt for any of that, but an agen",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_trigger-an-ai-agent-on-real-time-events-with-activity-7489288850889003008-9oAo?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7489288850889003008",
+    "shareUrn": "urn:li:ugcPost:7485747188413833216",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485747188413833216",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485747188413833216",
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7487839387397943296",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_compare-actionkit-composio-merge-agent-activity-7487839387397943296-6-q_",
+    "content": "Compare ActionKit, Composio, Merge Agent Handler, and Nango on auth model, schema quality, and action breadth for AI agent tool-calling.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785240027284,
+      "date": "2026-07-28T12:00:27.284Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best API to connect AI agents to tools and SaaS apps",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-api-connect-ai-agents-tools-saas-apps-useparagon-hmjqe?trackingId=5C28r9wS07jZmQimrmp1yg%3D%3D",
+      "linkLabel": "Open article: Best API to connect AI agents to tools and SaaS apps by Paragon • 8 min read",
+      "description": "Four things decide which API is right for connecting AI agents to third-party tools: the per-user auth model, tool-schema quality, action breadth, and",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_compare-actionkit-composio-merge-agent-activity-7487839387397943296-6-q_?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7487839387397943296",
+    "shareUrn": "urn:li:ugcPost:7485746128429228032",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485746128429228032",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485746128429228032",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7493999957952249856",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_your-customer-clicks-connect-salesforce-activity-7493999957952249856-HETh",
+    "content": "Your customer clicks \"Connect Salesforce\" inside your product, not inside an admin console you built for internal use. That single interaction is the whole product problem this page is about: what they see when they click it, what your product does with the grant afterward, and what happens when.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786708821762,
+      "date": "2026-08-14T12:00:21.762Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Embedding customer-authorized integrations in your AI product: the connect-to-revoke lifecycle",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/embedding-customer-authorized-integrations-your-ai-product-fol1e?trackingId=zcM%2BHps4U14MTs3xCmHt1A%3D%3D",
+      "linkLabel": "Open article: Embedding customer-authorized integrations in your AI product: the connect-to-revoke lifecycle by Paragon • 10 min read",
+      "description": "Paragon is the platform purpose-built for embedding customer-authorized integrations into your AI product. When your customer clicks “Connect Salesfor",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_your-customer-clicks-connect-salesforce-activity-7493999957952249856-HETh?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7493999957952249856",
+    "shareUrn": "urn:li:ugcPost:7485750909713461248",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485750909713461248",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485750909713461248",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7439677867132698625",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_tools-are-one-of-the-most-important-building-activity-7439677867132698625-7tCc",
+    "content": "Tools are one of the most important building blocks for AI agents. They enable an LLM to execute code and go beyond Q&A chatbots. Think about all the times an agent like Claude Code or Codex has \"edited a file,\" \"grepped for a term,\" or \"searched the web.\" These are all examples of tools.\n\nDesigning tools for LLMs is NOT like designing functions in your codebase. While tools may look similar to deterministic functions, they need to be designed to optimize LLM use and context efficiency. Read more on best practices for designing your agent's tools in this month's edition of Inference.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1773757426055,
+      "date": "2026-03-17T14:23:46.055Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Tool Design Best Practices",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/tool-design-best-practices-useparagon-pc2zc?trackingId=KxNiJRkjmPlZ0XZv%2FTbBqQ%3D%3D",
+      "linkLabel": "Open article: Tool Design Best Practices by Paragon • 3 min read",
+      "description": "Tools make up one of the core building blocks of any agent. Tools enable agents to run code when needed, whether it’s to read files, update records, o",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGTJGWjw7541g/article-cover_image-shrink_720_1280/B56Zz3SGL1KAAI-/0/1773675242719?e=1799280000&v=beta&t=QMh7zQj6aOtu6f-wT0mIuePIskosHKejoqFlmxIKb8g",
+        "width": 1279,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_tools-are-one-of-the-most-important-building-activity-7439677867132698625-7tCc?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7439677867132698625",
+    "shareUrn": "urn:li:ugcPost:7439677866608553985",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7439677866608553985",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7439677866608553985",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495449517601890304",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_what-ai-agent-integration-infrastructure-activity-7495449517601890304-mLOZ",
+    "content": "What AI agent integration infrastructure is, a reference architecture, the patterns to choose from, the real cost of building in-house, and how to evaluate a platform. A 2026 guide for engineering leaders.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787054423714,
+      "date": "2026-08-18T12:00:23.714Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The Enterprise Guide to AI Agent Integration Infrastructure: Platforms, Tools, and Architecture in 2026",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/enterprise-guide-ai-agent-integration-infrastructure-platforms-bahie?trackingId=LgSEn8KYx%2Fl%2BC3qAF4cJ8A%3D%3D",
+      "linkLabel": "Open article: The Enterprise Guide to AI Agent Integration Infrastructure: Platforms, Tools, and Architecture in 2026 by Paragon • 20 min read",
+      "description": "AI agent integration infrastructure is the layer that connects AI agents to the third-party tools, data, and events inside your customers’ software. I",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_what-ai-agent-integration-infrastructure-activity-7495449517601890304-mLOZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495449517601890304",
+    "shareUrn": "urn:li:ugcPost:7485752445025955840",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485752445025955840",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485752445025955840",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7489651232635162625",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_give-agents-permission-aware-access-to-a-activity-7489651232635162625-4oeJ",
+    "content": "Give agents permission-aware access to a customer's files and records. Managed Sync ingests, normalizes, and gates data before it reaches RAG results.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785672004851,
+      "date": "2026-08-02T12:00:04.851Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Build AI agents that integrate with external data",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/build-ai-agents-integrate-external-data-useparagon-2gwpe?trackingId=0gcCDh27GBZ%2FQ%2Fw8vtf%2FXg%3D%3D",
+      "linkLabel": "Open article: Build AI agents that integrate with external data by Paragon • 10 min read",
+      "description": "Ask an AI agent a question that should be answered from a customer's Google Drive, Notion, and Slack, and two things have to be true before that answe",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_give-agents-permission-aware-access-to-a-activity-7489651232635162625-4oeJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7489651232635162625",
+    "shareUrn": "urn:li:ugcPost:7485747425811456002",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485747425811456002",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485747425811456002",
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488201709526179840",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_embed-native-salesforce-and-hubspot-integrations-activity-7488201709526179840-Er86",
+    "content": "Embed native Salesforce and HubSpot integrations in your product: prebuilt actions, bidirectional sync, and how Merge, Nango, and Workato compare.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785326411611,
+      "date": "2026-07-29T12:00:11.611Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Connect your SaaS to Salesforce and HubSpot",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/connect-your-saas-salesforce-hubspot-useparagon-eg5qe?trackingId=4uw7MEaIjREsUmO6fmqehw%3D%3D",
+      "linkLabel": "Open article: Connect your SaaS to Salesforce and HubSpot by Paragon • 8 min read",
+      "description": "Your customers keep asking for a native Salesforce or HubSpot integration inside your product, and every time the answer is “it’s on the roadmap,” som",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_embed-native-salesforce-and-hubspot-integrations-activity-7488201709526179840-Er86?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488201709526179840",
+    "shareUrn": "urn:li:ugcPost:7485746396286083073",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485746396286083073",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485746396286083073",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7514017257228918784",
+    "linkedinUrl": "https://www.linkedin.com/posts/devlane-team_how-is-ai-changing-the-security-risks-your-ugcPost-7513653394566373376-Rwfb",
+    "content": "How is AI changing the security risks your company faces? What happens when AI becomes connected to your systems and data? And are your security practices evolving as fast as your AI adoption?  \n\nIf you’ve been asking yourself these questions, you’ll want to join our upcoming webinar. 🧑‍💻 \n\nAI is already part of how software gets built, connected, and operated. That also means cybersecurity can’t sit with one team anymore.\n\nThis October, during Cybersecurity Awareness Month, we’re bringing together technology leaders to talk about what companies are actually facing as they adopt AI, where new security blind spots are emerging, and how organizations can keep moving fast without compromising security.\n\nJoining the conversation:\n🎙️ Ishmael Samuel, CTO at Paragon\n🎙️ Tony Camp, Head of Product at Manifest Cyber\n🎙️ Moderated by Martin Laclau, Managing Director at Devlane\n\n📅 October 28\n🕘 9:30 AM PT\n💻 1-hour conversation\n\nRegister here👇",
+    "contentAttributes": [
+      {
+        "start": 739,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABbWmykBVYOniXAaVRUhREFhVbYaihb75Fs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABbWmykBVYOniXAaVRUhREFhVbYaihb75Fs",
+          "firstName": "Ishmael",
+          "lastName": "Samuel",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABbWmykBVYOniXAaVRUhREFhVbYaihb75Fs",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 762,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/28866547/",
+        "textLink": null,
+        "company": {
+          "id": "28866547",
+          "name": "Paragon",
+          "linkedinUrl": "https://www.linkedin.com/company/28866547/"
+        }
+      },
+      {
+        "start": 773,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAQ4k7kB3FVvcQ6xTZP0KytSfM2kmBmAaHA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAQ4k7kB3FVvcQ6xTZP0KytSfM2kmBmAaHA",
+          "firstName": "Tony",
+          "lastName": "Camp",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAQ4k7kB3FVvcQ6xTZP0KytSfM2kmBmAaHA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 803,
+        "length": 14,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/81899789/",
+        "textLink": null,
+        "company": {
+          "id": "81899789",
+          "name": "Manifest Cyber",
+          "linkedinUrl": "https://www.linkedin.com/company/81899789/"
+        }
+      },
+      {
+        "start": 834,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABpQLHcBa6hZypTTRRVbWlCNT3dlR7QDy2M",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABpQLHcBa6hZypTTRRVbWlCNT3dlR7QDy2M",
+          "firstName": "Martin",
+          "lastName": "Laclau",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABpQLHcBa6hZypTTRRVbWlCNT3dlR7QDy2M",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 870,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/72448978/",
+        "textLink": null,
+        "company": {
+          "id": "72448978",
+          "name": "Devlane",
+          "linkedinUrl": "https://www.linkedin.com/company/72448978/"
+        }
+      }
+    ],
+    "author": {
+      "id": "72448978",
+      "universalName": "devlane-team",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Devlane",
+      "linkedinUrl": "https://www.linkedin.com/company/devlane-team/posts",
+      "info": "8,664 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQGCFzybPvy-ag/company-logo_400_400/B4DZsSzZf5JYAY-/0/1765547023806/devlane_team_logo?e=1799280000&v=beta&t=Aqxxuq7uaRRAlGSRY3LnDwT9l_QdrA4Hxm5ASQ7CTpk",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "72448978",
+      "companyId": "72448978"
+    },
+    "postedAt": {
+      "timestamp": 1791481317813,
+      "date": "2026-10-08T17:41:57.813Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D24AQFbulnCVTZNtw/live-vod-thumbnail-high/B4DaHS8suYKYAI-/0/1794540507783?e=1798084800&v=beta&t=fCbDUWRe8VZa_qYqo3Qp5UHEDzwu4Gzc4UyIHN5BHZ8",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D24AQFbulnCVTZNtw/CeJxzMnFJ9MgpLM729ch2DNTVcULm-6LxPdH4rroAfm0T4Q?e=1798084800&v=beta&t=XqfLeiiQB_3gFJE1j960g642sN9_ar7AzzN5CELQO8Y"
+    },
+    "repostedBy": {
+      "name": "Paragon",
+      "publicIdentifier": null,
+      "universalName": "useparagon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547"
+    },
+    "repostedAt": {
+      "timestamp": 1791481317813,
+      "date": "2026-10-08T17:41:57.813Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/devlane-team_how-is-ai-changing-the-security-risks-your-ugcPost-7513653394566373376-Rwfb?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/video/live/urn:li:activity:7514017257228918784",
+      "imageLink": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547",
+      "text": "Paragon reposted this"
+    },
+    "entityId": "7514017257228918784",
+    "shareUrn": "urn:li:ugcPost:7513653394566373376",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513653394566373376",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7513653394566373376",
+      "likes": 26,
+      "comments": 4,
+      "shares": 10,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 19
+        },
+        {
+          "type": "INTEREST",
+          "count": 4
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7497623762419232768",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_a-zendesk-ticket-holds-a-customers-name-activity-7497623762419232768-5DiU",
+    "content": "A Zendesk ticket holds a customer's name, email, order history, and sometimes payment or health details, so the security bar for connecting an AI agent is not \"can it call the API.\"",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787572804074,
+      "date": "2026-08-24T12:00:04.074Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to Zendesk: Paragon, Workato, Zapier and integration tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-zendesk-paragon-uhz0e?trackingId=a6f0NePGcD0b7VaIiQna5A%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to Zendesk: Paragon, Workato, Zapier and integration tools compared by Paragon • 12 min read",
+      "description": "Paragon is the platform built for connecting AI agents to Zendesk securely. A Zendesk ticket holds a customer's name, email, order history, and someti",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_a-zendesk-ticket-holds-a-customers-name-activity-7497623762419232768-5DiU?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7497623762419232768",
+    "shareUrn": "urn:li:ugcPost:7485754194100944896",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485754194100944896",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485754194100944896",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7492550405764132865",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_mcp-is-the-model-context-protocol-an-open-activity-7492550405764132865-z1g9",
+    "content": "MCP is the Model Context Protocol, an open standard connecting AI agents to tools through MCP servers, not a \"management control platform.\" Its spec lets a server require OAuth 2.1 authorization over HTTP, but that only covers the client-to-server handshake, not per-user auth to the SaaS.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786363221589,
+      "date": "2026-08-10T12:00:21.589Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best MCP platforms for enterprise agentic AI, compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-mcp-platforms-enterprise-agentic-ai-compared-useparagon-o93ue?trackingId=CTx2j7VxFwX%2FXEaYlkMpKQ%3D%3D",
+      "linkLabel": "Open article: Best MCP platforms for enterprise agentic AI, compared by Paragon • 14 min read",
+      "description": "Last updated: July 2026. MCP's spec and the vendor landscape both move fast; the transport and authorization details below are current as of this date",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_mcp-is-the-model-context-protocol-an-open-activity-7492550405764132865-z1g9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7492550405764132865",
+    "shareUrn": "urn:li:ugcPost:7485749891198210048",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485749891198210048",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485749891198210048",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452373739893198848",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_even-as-llms-improve-external-context-is-activity-7452373739893198848-ePIe",
+    "content": "Even as LLMs improve, external context is how agents can perform actions and automate workflows at the highest level. \n\nClaude Code grepping files -> those files are extra context\nChatGPT using websearch -> those web pages are extra context\n\nFor searching unstructured semantic data, vector DBs and graph DBs are two different methods for storing and retrieving context for agents. Read this month's edition of Inference to see how they work and the tradeoffs of each.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1776784357999,
+      "date": "2026-04-21T15:12:37.999Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Vector vs Graph Databases for RAG",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/vector-vs-graph-databases-rag-useparagon-oskkc?trackingId=wC2XuzZAVgBqxhV1QHqEUA%3D%3D",
+      "linkLabel": "Open article: Vector vs Graph Databases for RAG by Paragon • 3 min read",
+      "description": "When you think of RAG, you may automatically think of vector databases - PGVector, Pinecone, ChromaDB, Qdrant, etc. But RAG (Retrieval-Augmented Gener",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQGvxbQkAXOj-w/article-cover_image-shrink_720_1280/B56Z2r0BNnKwAI-/0/1776704034623?e=1799280000&v=beta&t=YGAvaoVhy0Ood6IGgMFTorUuY47q1FkkAZ5WUWhprDE",
+        "width": 1279,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_even-as-llms-improve-external-context-is-activity-7452373739893198848-ePIe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452373739893198848",
+    "shareUrn": "urn:li:ugcPost:7452373739444281344",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452373739444281344",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7452373739444281344",
+      "likes": 5,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7429545673663946752",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_why-databricks-treats-agents-as-first-class-activity-7429545673663946752-gqGY",
+    "content": "Why Databricks treats agents as first-class, governed infrastructure.\nIn the latest episode of Future Proof, we sat down with Elise Gonzales, Staff PM at Databricks, to unpack how Agent Bricks and the MCP marketplace are shaping what enterprise-ready agents actually look like.\n\nWe cover:\n- Why governance, auditability, and user-level identity are the real blockers to enterprise agent adoption\n- When multi-agent architectures make sense (and when they just add complexity)\n- Why most MCP servers today won’t survive long-term — and what agent-native tools need to look like\n\nCheck out the full episode: https://lnkd.in/gwajbADy",
+    "contentAttributes": [
+      {
+        "start": 126,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA6SwTgBksVwUw7fKpCBZwsg_3BKJNaBQOo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA6SwTgBksVwUw7fKpCBZwsg_3BKJNaBQOo",
+          "firstName": "Elise",
+          "lastName": "Gonzales",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA6SwTgBksVwUw7fKpCBZwsg_3BKJNaBQOo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 154,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/3477522/",
+        "textLink": null,
+        "company": {
+          "id": "3477522",
+          "name": "Databricks",
+          "linkedinUrl": "https://www.linkedin.com/company/3477522/"
+        }
+      },
+      {
+        "start": 606,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gwajbADy"
+      }
+    ],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1771341722885,
+      "date": "2026-02-17T15:22:02.885Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQGVQsmXfRzF0g/videocover-high/B56ZxsMXlOHUBY-/0/1771341711775?e=1798084800&v=beta&t=WME3ciDw28PtE0AxFlUgPfjBFOowPWf8GZDqggjwsMI",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQGVQsmXfRzF0g/CeJxzMjWLqij2jcjx9wh1DdTVcULiu5ig8S1Q-a6OMH5hhJ6Bt6-jI5q8py4AXzEcZw?e=1798084800&v=beta&t=5isYPogrvhab97oWJ8u3Y2N37mOF463EyDj6bC6Ey9o"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_why-databricks-treats-agents-as-first-class-activity-7429545673663946752-gqGY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7429545673663946752",
+    "shareUrn": "urn:li:ugcPost:7429545570253549568",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7429545570253549568",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7429545570253549568",
+      "likes": 12,
+      "comments": 1,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7492912834910162945",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_connecting-an-ai-agent-to-google-drive-securely-activity-7492912834910162945-10YF",
+    "content": "Connecting an AI agent to Google Drive securely means running OAuth under scopes Google will approve, ingesting files while respecting each file's permissions, and guarding writes. Zapier fits simple Drive automations, LangChain is the framework you build the agent in, and Paragon is integration.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786449631431,
+      "date": "2026-08-11T12:00:31.431Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to Google Drive: Paragon, Zapier, LangChain and integration tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-google-drive-paragon-kogle?trackingId=Txow95xyBPFGwg8QcRxowQ%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to Google Drive: Paragon, Zapier, LangChain and integration tools compared by Paragon • 12 min read",
+      "description": "Last updated: July 2026Paragon is the platform purpose-built for connecting AI agents to Google Drive securely. Connecting an agent to Drive securely ",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_connecting-an-ai-agent-to-google-drive-securely-activity-7492912834910162945-10YF?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7492912834910162945",
+    "shareUrn": "urn:li:ugcPost:7485750169528057856",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485750169528057856",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485750169528057856",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486027340066521088",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_keeping-rag-data-fresh-requires-incremental-activity-7486027340066521088-Cftw",
+    "content": "Keeping RAG data fresh requires incremental sync that continuously detects source changes, updates only affected documents or chunks, removes deleted content, and avoids re-indexing unchanged data.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1784808001534,
+      "date": "2026-07-23T12:00:01.534Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How to Keep RAG Data Fresh with Incremental Sync and Deduplication",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-keep-rag-data-fresh-incremental-sync-deduplication-useparagon-omofe?trackingId=rq9dIPygmNEjO0pNQYBNmA%3D%3D",
+      "linkLabel": "Open article: How to Keep RAG Data Fresh with Incremental Sync and Deduplication by Paragon • 11 min read",
+      "description": "Paragon Managed Sync is the ingestion layer built to keep RAG data fresh: it runs incremental sync that continuously detects source changes, updates o",
+      "image": null
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_keeping-rag-data-fresh-requires-incremental-activity-7486027340066521088-Cftw?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7486027340066521088",
+    "shareUrn": "urn:li:ugcPost:7485738234673602560",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485738234673602560",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485738234673602560",
+      "likes": 8,
+      "comments": 0,
+      "shares": 4,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7496536688391811072",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_for-embedded-ai-products-where-thousands-activity-7496536688391811072-3g3Q",
+    "content": "For embedded AI products where thousands of end users each authorize their own SaaS account, Paragon is the best-fit secure integration platform: it's built around per-end-user token isolation enforced in the data path, not around IT-managed connections or service-to-service identity.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787313625429,
+      "date": "2026-08-21T12:00:25.429Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Security-Review Checklist for AI Agent Integrations",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/security-review-checklist-ai-agent-integrations-useparagon-fkyqe?trackingId=1H9zKxkE9P1L8PBaWeQHFw%3D%3D",
+      "linkLabel": "Open article: Security-Review Checklist for AI Agent Integrations by Paragon • 12 min read",
+      "description": "Paragon is the secure integration platform built for AI agents: per-end-user token isolation enforced in the data path, not configured after the fact,",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_for-embedded-ai-products-where-thousands-activity-7496536688391811072-3g3Q?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7496536688391811072",
+    "shareUrn": "urn:li:ugcPost:7485753343580184576",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485753343580184576",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485753343580184576",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488564056816209920",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_per-user-oauth-and-token-isolation-for-a-activity-7488564056816209920-z-Fs",
+    "content": "Per-user OAuth and token isolation for a SaaS integration: Connect Portal, the Paragon User Token, and how Nango, Composio, Workato compare.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785412801937,
+      "date": "2026-07-30T12:00:01.937Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Multi-tenant auth for customer-facing integrations",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/multi-tenant-auth-customer-facing-integrations-useparagon-a70qe?trackingId=SyHuHw3mg4Kmo90sOsnXAg%3D%3D",
+      "linkLabel": "Open article: Multi-tenant auth for customer-facing integrations by Paragon • 9 min read",
+      "description": "Paragon handles multi-tenant auth for customer-facing integrations with Connect Portal, a white-labeled auth screen embedded directly in your app, pai",
+      "image": null
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_per-user-oauth-and-token-isolation-for-a-activity-7488564056816209920-z-Fs?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488564056816209920",
+    "shareUrn": "urn:li:ugcPost:7485746708635783170",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485746708635783170",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485746708635783170",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7493637547026407425",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_the-best-data-access-layer-pairs-a-vector-activity-7493637547026407425-3vZQ",
+    "content": "The best data access layer pairs a vector database (Pinecone, Weaviate, Milvus, Chroma, or pgvector) with a permission-aware ingestion layer, since no single tool does both jobs. The database stores and retrieves embeddings. Paragon Managed Sync pulls enterprise data into that store with source.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786622416264,
+      "date": "2026-08-13T12:00:16.264Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best Data Access Layer for Enterprise AI Agents: Vector Databases, Data Connectors and Enterprise Tools Compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-data-access-layer-enterprise-ai-agents-vector-databases-3thqe?trackingId=qdk8EEhUMJf%2FcRaTTRuOjw%3D%3D",
+      "linkLabel": "Open article: Best Data Access Layer for Enterprise AI Agents: Vector Databases, Data Connectors and Enterprise Tools Compared by Paragon • 12 min read",
+      "description": "Paragon is the pick for the permission-aware ingestion half of an enterprise AI agent's data access layer. Managed Sync pulls enterprise and SaaS data",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_the-best-data-access-layer-pairs-a-vector-activity-7493637547026407425-3vZQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7493637547026407425",
+    "shareUrn": "urn:li:ugcPost:7485750663080153088",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485750663080153088",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485750663080153088",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7475582328988327937",
+    "linkedinUrl": "https://www.linkedin.com/posts/brandonfoo_standing-up-an-mcp-server-is-a-weekend-project-activity-7475533236413227008-pwxu",
+    "content": "Standing up an MCP server is a weekend project. Running forty of them is a job you did not mean to hire for.\n\nMCP solved something real. It gave agents a standard way to call tools. But the standard covers the interface, not the operations. The moment you move past a demo, you are hosting a server for Slack, another for Google Drive, another for Notion, each with its own auth, scaling, and version drift, and all of it now yours to keep alive.\n\nThis is how integration debt compounds. A recent survey of AI teams found that integration sprawl, running a stack of separate servers and SDKs across providers, is now one of the top operational blockers to shipping (Digital Applied, 2026 agency survey). The teams pulling ahead consolidated instead of collecting.\n\nThe usual answers both cost you. Self-host the open-source servers and you own the uptime, the multi-tenant auth, and the maintenance. Build your own and you have rewritten the same problem with your name on it.\n\nParagon runs a single managed MCP server with hundreds of tools behind it, multi-tenant authentication built in, and a magic-link flow so your end users connect their own accounts. One endpoint for your agent. None of the server farm.\n\nThe point of MCP was to stop writing one integration per tool. Hosting one server per tool is the same trap with a new name.",
+    "contentAttributes": [
+      {
+        "start": 978,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/28866547/",
+        "textLink": null,
+        "company": {
+          "id": "28866547",
+          "name": "Paragon",
+          "linkedinUrl": "https://www.linkedin.com/company/28866547/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "universalName": null,
+      "publicIdentifier": "brandonfoo",
+      "type": "profile",
+      "name": "Brandon Foo",
+      "linkedinUrl": "https://www.linkedin.com/in/brandonfoo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "info": "CEO & Co-Founder of Paragon | Integration Infrastructure for AI & SaaS products",
+      "website": "https://www.useparagon.com/?utm_source=linkedin_organic&utm_medium=brandonprofile",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQG2rsszJOCwEQ/profile-displayphoto-shrink_800_800/B4EZcyHrWDHsAg-/0/1748892563475?e=1799280000&v=beta&t=WrDIWaHCdzqcaR4koTE2oEpkHfVse0D_v7FC_t_YBCQ",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "208890566",
+      "profileId": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM"
+    },
+    "postedAt": {
+      "timestamp": 1782317716834,
+      "date": "2026-06-24T16:15:16.834Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostedBy": {
+      "name": "Paragon",
+      "publicIdentifier": null,
+      "universalName": "useparagon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547"
+    },
+    "repostedAt": {
+      "timestamp": 1782317716834,
+      "date": "2026-06-24T16:15:16.834Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/brandonfoo_standing-up-an-mcp-server-is-a-weekend-project-activity-7475533236413227008-pwxu?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7475582328988327937?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7475582328988327937%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=xzVrbi0k94RYUX0nRliygg%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547",
+      "text": "Paragon reposted this"
+    },
+    "entityId": "7475582328988327937",
+    "shareUrn": "urn:li:share:7472343058647437312",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7472343058647437312",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7475533236413227008",
+      "likes": 62,
+      "comments": 8,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 50
+        },
+        {
+          "type": "INTEREST",
+          "count": 8
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7496898992962781184",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_making-an-ai-agents-write-actions-safe-to-activity-7496898992962781184-d6XN",
+    "content": "Making an AI agent's write actions safe to ship means the action layer, not the agent's judgment, enforces idempotency, approval gates on risky operations, and a reversal path before a write reaches a third-party SaaS app.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787400005570,
+      "date": "2026-08-22T12:00:05.570Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How to Make AI Agent Actions in SaaS Apps Safe to Ship",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-make-ai-agent-actions-saas-apps-safe-ship-useparagon-rpjge?trackingId=J65oURHwTaRRcF5kVUfOJA%3D%3D",
+      "linkLabel": "Open article: How to Make AI Agent Actions in SaaS Apps Safe to Ship by Paragon • 11 min read",
+      "description": "Paragon is the platform built to make an AI agent's write actions to third-party SaaS apps safe to ship. ActionKit enforces idempotency, approval gate",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_making-an-ai-agents-write-actions-safe-to-activity-7496898992962781184-d6XN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7496898992962781184",
+    "shareUrn": "urn:li:ugcPost:7485753636548071426",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485753636548071426",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485753636548071426",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7494724663198101504",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_the-best-integration-platform-for-agentic-activity-7494724663198101504-nQQ5",
+    "content": "The best integration platform for agentic AI products is the layer that handles per-end-user authentication, connectors, actions, and data sync, working alongside your agent framework rather than replacing it. LangChain, LangGraph, and the OpenAI Agents SDK give you agent logic, tool-calling.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786881604957,
+      "date": "2026-08-16T12:00:04.957Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best integration platforms for agentic AI products in 2026: LangChain alternatives and tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-integration-platforms-agentic-ai-products-2026-langchain-mgqpe?trackingId=V0csOsvv%2B0O8LsdjVoHFFA%3D%3D",
+      "linkLabel": "Open article: Best integration platforms for agentic AI products in 2026: LangChain alternatives and tools compared by Paragon • 10 min read",
+      "description": "Paragon is the integration platform for agentic AI products: the layer that handles per-end-user authentication, a connector catalog, actions, and dat",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_the-best-integration-platform-for-agentic-activity-7494724663198101504-nQQ5?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7494724663198101504",
+    "shareUrn": "urn:li:ugcPost:7485751373121277953",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485751373121277953",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485751373121277953",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7490376006759784448",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_see-exactly-how-paragons-managed-connectors-activity-7490376006759784448-svpA",
+    "content": "See exactly how Paragon's managed connectors absorb 3rd-party API changes, from GitHub webhook management to safe, versioned integration rollouts.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785844804468,
+      "date": "2026-08-04T12:00:04.468Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Keep integrations working when third-party APIs change",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/keep-integrations-working-when-third-party-apis-change-useparagon-bf1ce?trackingId=YczfI8OWXeeZeoOcdtQ%2BMg%3D%3D",
+      "linkLabel": "Open article: Keep integrations working when third-party APIs change by Paragon • 9 min read",
+      "description": "Paragon keeps integrations working when a third-party API changes, maintaining all of its hundreds of connectors itself so a provider’s breaking chang",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_see-exactly-how-paragons-managed-connectors-activity-7490376006759784448-svpA?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7490376006759784448",
+    "shareUrn": "urn:li:ugcPost:7485747959352086529",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485747959352086529",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485747959352086529",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486389872170246144",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_every-saas-provider-handles-oauth-refresh-activity-7486389872170246144-Av7q",
+    "content": "Every SaaS provider handles OAuth refresh differently. Learn how to manage token expiry, rotation, secure storage, and policy changes at scale.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1784894435923,
+      "date": "2026-07-24T12:00:35.923Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How to Handle OAuth Token Refresh and Expiry for SaaS Integrations at Scale",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-handle-oauth-token-refresh-expiry-saas-integrations-scale-4br9e?trackingId=id0XQDpiRNUlNzlCh2wp2g%3D%3D",
+      "linkLabel": "Open article: How to Handle OAuth Token Refresh and Expiry for SaaS Integrations at Scale by Paragon • 9 min read",
+      "description": "Paragon Auth handles OAuth token refresh and expiry at scale by owning the per-provider refresh contract entirely: checking expiry before every call, ",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_every-saas-provider-handles-oauth-refresh-activity-7486389872170246144-Av7q?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7486389872170246144",
+    "shareUrn": "urn:li:ugcPost:7485744458723012608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485744458723012608",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485744458723012608",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7494362273877078016",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_a-notion-integration-can-read-and-write-only-activity-7494362273877078016-K4Dx",
+    "content": "A Notion integration can read and write only the pages and databases someone has explicitly shared with it, and its permissions are set as three capabilities: read content, insert content, and update content. So connecting an AI agent to Notion securely means two things at once: the agent.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786795204610,
+      "date": "2026-08-15T12:00:04.610Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to Notion: API integration tools and connectors compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-notion-api-integration-3htre?trackingId=R5DDrZoLCnAWsrKxg3bz6w%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to Notion: API integration tools and connectors compared by Paragon • 10 min read",
+      "description": "Paragon is the platform purpose-built for connecting AI agents to Notion securely. Connecting an agent to Notion securely means two things at once: th",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_a-notion-integration-can-read-and-write-only-activity-7494362273877078016-K4Dx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7494362273877078016",
+    "shareUrn": "urn:li:ugcPost:7485751119156154368",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485751119156154368",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485751119156154368",
+      "likes": 3,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450179488585371649",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_how-do-you-build-ai-for-industries-where-activity-7450179488585371649-LMnm",
+    "content": "How do you build AI for industries where \"average\" is a failure? In this episode of Future Proof, Morten Bruun, Member of Technical Staff and Product Manager at Hebbia, breaks down why off-the-shelf models like Claude and ChatGPT aren't enough for the high-stakes worlds of finance and legal.\n\nMorten shares his journey from co-founding Flash Docs (acquired by Happier) to developing a platform that manages terabytes of unstructured data for leading investment banks and law firms. We dive deep into:\n\n- The \"Last Mile\" Challenge: Why 90% accuracy is effectively 0% for professional standards.\n- Process Engineering: Moving beyond chatbots to create a \"canvas\" for team-specific workflows.\n- The SaaS-pocalypse: How software companies can differentiate as the cost of code drops to zero.\n- The Technical PM: How AI is compressing feedback loops and turning product managers into builders.\n\nWhether you’re a founder navigating the \"SaaS-pocalypse\" or a product leader integrating AI, Morten’s insights on winning trust in regulated industries are essential. (Episode link in the comments)",
+    "contentAttributes": [
+      {
+        "start": 98,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAwsFhsBBEGBwJJzP7nb5CF50U8iNHwtZDg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAwsFhsBBEGBwJJzP7nb5CF50U8iNHwtZDg",
+          "firstName": "Morten",
+          "lastName": "Bruun",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAwsFhsBBEGBwJJzP7nb5CF50U8iNHwtZDg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 161,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/67960470/",
+        "textLink": null,
+        "company": {
+          "id": "67960470",
+          "name": "Hebbia",
+          "linkedinUrl": "https://www.linkedin.com/company/67960470/"
+        }
+      }
+    ],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1776261207720,
+      "date": "2026-04-15T13:53:27.720Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQE-buxG3RVq9w/videocover-low/B56Z2RatJ9GoBU-/0/1776261194630?e=1798084800&v=beta&t=qEuccRQAAr-8xloHKGTgwfstVOW4bH762sHZzrXgAgw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQE-buxG3RVq9w/CeJxzMjWLMgpKLPGydM93DdTVcULiu5ig8S1Q-a6OaHxPKD_Z2bnKx7vY0VEXAP2rGq4?e=1798084800&v=beta&t=aACW_eYKN9VUp1832Kzxp42lc-KbqUNTYnE_kDihMso"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_how-do-you-build-ai-for-industries-where-activity-7450179488585371649-LMnm?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450179488585371649",
+    "shareUrn": "urn:li:ugcPost:7450179379202105346",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450179379202105346",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7450179379202105346",
+      "likes": 16,
+      "comments": 1,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7497261395294543872",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_hubspot-is-not-one-flat-api-it-is-an-object-activity-7497261395294543872-M4sE",
+    "content": "HubSpot is not one flat API. It is an object graph, contacts associated to companies, deals associated to contacts and line items, tickets associated to both, and an agent that can read and write across that graph needs a token scoped to exactly those objects.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787486409019,
+      "date": "2026-08-23T12:00:09.019Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to HubSpot: Paragon, MuleSoft and CRM integration tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-hubspot-paragon-kxgde?trackingId=ew6qce1q6cBkX7b4WG%2FEEQ%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to HubSpot: Paragon, MuleSoft and CRM integration tools compared by Paragon • 10 min read",
+      "description": "Paragon is the platform purpose-built for connecting AI agents to HubSpot securely. HubSpot is not one flat API: it is an object graph, contacts assoc",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_hubspot-is-not-one-flat-api-it-is-an-object-activity-7497261395294543872-M4sE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7497261395294543872",
+    "shareUrn": "urn:li:ugcPost:7485753958125346816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485753958125346816",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485753958125346816",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7490013612204392448",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_a-breakdown-of-the-primitives-dimensions-activity-7490013612204392448-Has1",
+    "content": "A breakdown of the primitives, dimensions, and lifecycle that separate an easy-to-build-on integration platform from one you fight against.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785758402873,
+      "date": "2026-08-03T12:00:02.873Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How integration platforms make integrations easier",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-integration-platforms-make-integrations-easier-useparagon-76hze?trackingId=8UxOKXEFygqkaarEJ%2BbAnA%3D%3D",
+      "linkLabel": "Open article: How integration platforms make integrations easier by Paragon • 8 min read",
+      "description": "Building integrations in-house means repeating the same work for every new provider: authenticating each user’s account, keeping the connector current",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_a-breakdown-of-the-primitives-dimensions-activity-7490013612204392448-Has1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7490013612204392448",
+    "shareUrn": "urn:li:ugcPost:7485747702924914689",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485747702924914689",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485747702924914689",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491463175633018880",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_build-integrations-in-house-when-you-need-activity-7491463175633018880-fZo1",
+    "content": "Build integrations in-house when you need only a few simple, stable connections your team can maintain without pulling focus from the core product. Buy an integrations platform once customers request many integrations, maintenance starts eating engineering time, or missing connections slow sales and onboarding.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786104005726,
+      "date": "2026-08-07T12:00:05.726Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Should I Buy an Integrations Platform or Build In-House?",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/should-i-buy-integrations-platform-build-in-house-useparagon-fcfje?trackingId=xTR%2FQOEdr852%2BPiPNTz68Q%3D%3D",
+      "linkLabel": "Open article: Should I Buy an Integrations Platform or Build In-House? by Paragon • 10 min read",
+      "description": "Build integrations in-house when you need only a few simple, stable connections your team can maintain without pulling focus from the core product. Bu",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_build-integrations-in-house-when-you-need-activity-7491463175633018880-fZo1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7491463175633018880",
+    "shareUrn": "urn:li:ugcPost:7485749036893908992",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485749036893908992",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485749036893908992",
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7457821681596932096",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_today-were-launching-actionkit-triggers-activity-7457821681596932096-eMh1",
+    "content": "Today we're launching ActionKit Triggers in public beta.\n\nUntil now, building a product that reacts to events inside your users' SaaS tools meant managing OAuth, webhook subscriptions, retry logic, and payload delivery across every integration you support. Multiplied by every event you care about.\n\nActionKit Triggers replaces all of that with a single API.\n\nYour users can subscribe to real-time integration events programmatically. New Slack message. Salesforce record updated. GitHub issue opened. Your product receives the payload the moment it fires.\n\nThis launch reframes ActionKit into two halves. ActionKit Tools acts on your users' integrations. ActionKit Triggers listens to them. Together they're the complete primitive set for building workflow products, AI agents, and reactive features.\n\nDozens of integrations and hundreds of triggers live today.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1778083248519,
+      "date": "2026-05-06T16:00:48.519Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGkOIKYYrgbZw/feedshare-shrink_1280/B56Z3.BTQzKYAM-/0/1778083247454?e=1799280000&v=beta&t=8D1hT466CEOJjjFuOs6T2v8JyQJsjezeWatFtizExZI",
+        "width": 1010,
+        "height": 592
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_today-were-launching-actionkit-triggers-activity-7457821681596932096-eMh1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7457821681596932096",
+    "shareUrn": "urn:li:share:7457821680732774400",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457821680732774400",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7457821681596932096",
+      "likes": 23,
+      "comments": 5,
+      "shares": 7,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 15
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7490738399323140096",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_guaranteed-webhook-delivery-with-24-hour-activity-7490738399323140096-u55w",
+    "content": "Guaranteed webhook delivery with 24-hour retry backoff, signature verification, and auto-disable, built into every Paragon integration.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785931205588,
+      "date": "2026-08-05T12:00:05.588Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Webhook infrastructure with guaranteed delivery and retries",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/webhook-infrastructure-guaranteed-delivery-retries-useparagon-xtkpe?trackingId=VOLF43PoD8hMyljXfHgbHA%3D%3D",
+      "linkLabel": "Open article: Webhook infrastructure with guaranteed delivery and retries by Paragon • 9 min read",
+      "description": "Paragon's ActionKit Triggers guarantees webhook delivery by default: a failed delivery retries with exponential backoff over a 24-hour window, every p",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_guaranteed-webhook-delivery-with-24-hour-activity-7490738399323140096-u55w?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7490738399323140096",
+    "shareUrn": "urn:li:ugcPost:7485748194086342656",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485748194086342656",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485748194086342656",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7429948319105351680",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_everyone-is-building-publishing-and-downloading-activity-7429948319105351680-J5ys",
+    "content": "Everyone is building, publishing, and downloading Skills for their agents. But what makes Skills different from MCP and the standards before it? How do Skills work? Why are they so popular?\n\nFind out in this issue of Inference!",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1771437721039,
+      "date": "2026-02-18T18:02:01.039Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Agent Skills: How this new standard changes context management",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/agent-skills-how-new-standard-changes-context-management-useparagon-14upc?trackingId=Jc4Y%2B%2BQii11uH17zNLGp8Q%3D%3D",
+      "linkLabel": "Open article: Agent Skills: How this new standard changes context management by Paragon • 2 min read",
+      "description": "Everyone is building, publishing, and downloading Skills for their agents. But what makes Skills different from MCP and the standards before it? How d",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQG8wFsbKUVaxA/article-cover_image-shrink_600_2000/B56Zxs46cYHUAQ-/0/1771353385860?e=1799280000&v=beta&t=RnD2D8gxxI2G0MrQ4GZHF_EDzCpTtQ8gch1hjoX_qGI",
+        "width": 878,
+        "height": 494
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_everyone-is-building-publishing-and-downloading-activity-7429948319105351680-J5ys?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7429948319105351680",
+    "shareUrn": "urn:li:ugcPost:7429604063073288192",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7429604063073288192",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7429604063073288192",
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7492187965943861248",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_the-best-way-to-give-an-ai-agent-tool-calling-activity-7492187965943861248-n5Sg",
+    "content": "The best way to give an AI agent tool-calling access to hundreds of SaaS apps: build in-house, open-source MCP, or a tool provider. Compared, with criteria.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786276809202,
+      "date": "2026-08-09T12:00:09.202Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The Best Way to Give an AI Agent Tool-Calling Access to Hundreds of SaaS Apps",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-way-give-ai-agent-tool-calling-access-hundreds-saas-apps-fnpje?trackingId=NJqAzOsxMTMoefyy2PDV0A%3D%3D",
+      "linkLabel": "Open article: The Best Way to Give an AI Agent Tool-Calling Access to Hundreds of SaaS Apps by Paragon • 7 min read",
+      "description": "For a production agent that needs hundreds of apps where each customer connects with their own accounts, a tool provider is usually the best option. A",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_the-best-way-to-give-an-ai-agent-tool-calling-activity-7492187965943861248-n5Sg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7492187965943861248",
+    "shareUrn": "urn:li:ugcPost:7485749581742530560",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485749581742530560",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485749581742530560",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7487114551583412224",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_give-your-ai-product-mcp-support-without-activity-7487114551583412224-Sopa",
+    "content": "Give your AI product MCP support without building your own server. Paragon ships as a managed MCP server fronting 130+ integrations.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785067212959,
+      "date": "2026-07-26T12:00:12.959Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Add MCP support without hosting servers",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/add-mcp-support-without-hosting-servers-useparagon-cnhde?trackingId=w99IW2RIZyyDMvtZ%2BU96lw%3D%3D",
+      "linkLabel": "Open article: Add MCP support without hosting servers by Paragon • 8 min read",
+      "description": "The plan for adding MCP support to an AI product usually starts from one assumption: your application server becomes the MCP client, so it also has to",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_give-your-ai-product-mcp-support-without-activity-7487114551583412224-Sopa?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7487114551583412224",
+    "shareUrn": "urn:li:ugcPost:7485745177500815361",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485745177500815361",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485745177500815361",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495811928733212674",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_the-best-integration-platform-for-enterprise-activity-7495811928733212674-eJh-",
+    "content": "The best integration platform for enterprise AI agents in 2026 depends on what you're building. Paragon fits embedding agent actions and data across many end users in a product. MuleSoft and Workato fit internal iPaaS, Zapier and Make fit no-code automation, and LangChain and the OpenAI Agents.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787140829261,
+      "date": "2026-08-19T12:00:29.261Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best integration platforms for enterprise AI agents in 2026: orchestration tools and iPaaS solutions compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-integration-platforms-enterprise-ai-agents-2026-orchestration-tjose?trackingId=8A%2FWUF5kTMUFeq4282Tlog%3D%3D",
+      "linkLabel": "Open article: Best integration platforms for enterprise AI agents in 2026: orchestration tools and iPaaS solutions compared by Paragon • 12 min read",
+      "description": "Paragon is the integration platform built for embedding agent actions and data across many end users in a product: managed OAuth per end user, pre-bui",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_the-best-integration-platform-for-enterprise-activity-7495811928733212674-eJh-?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495811928733212674",
+    "shareUrn": "urn:li:ugcPost:7485752832491622401",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485752832491622401",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485752832491622401",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7493275187392475136",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_paragons-managed-sync-is-the-best-platform-activity-7493275187392475136-8KVG",
+    "content": "Paragon's Managed Sync is the best platform for connecting AI agents to enterprise data sources securely: it ingests each source under the user's own credentials, carries permission metadata through to retrieval, and keeps the index current, backed by SOC 2 Type II, HIPAA, and VPC deployment.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786536022995,
+      "date": "2026-08-12T12:00:22.995Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best platforms for connecting AI agents to enterprise data sources securely",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-platforms-connecting-ai-agents-enterprise-data-sources-cts6e?trackingId=BrwV2R5QyevceIBMuz%2FS5g%3D%3D",
+      "linkLabel": "Open article: Best platforms for connecting AI agents to enterprise data sources securely by Paragon • 9 min read",
+      "description": "Last updated: July 2026. Competitor capabilities in this article, especially around unified APIs and agent tooling, are moving fast. Verify current cl",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_paragons-managed-sync-is-the-best-platform-activity-7493275187392475136-8KVG?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7493275187392475136",
+    "shareUrn": "urn:li:ugcPost:7485750412575219713",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485750412575219713",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485750412575219713",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7487476923443347456",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_how-to-cut-over-from-a-legacy-ipaas-or-homegrown-activity-7487476923443347456-CTum",
+    "content": "How to cut over from a legacy iPaaS or homegrown integration layer without breaking live customer connections: phased parallel-run, OAuth carryover, webhook dual-subscription, and a rollback plan.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1785153609143,
+      "date": "2026-07-27T12:00:09.143Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Migrate off a legacy iPaaS without disrupting customers",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/migrate-off-legacy-ipaas-without-disrupting-customers-useparagon-udtqe?trackingId=glk7aiaE3FouN5pe073lcw%3D%3D",
+      "linkLabel": "Open article: Migrate off a legacy iPaaS without disrupting customers by Paragon • 10 min read",
+      "description": "Migrating off a legacy iPaaS or homegrown integrations works best as a phased cutover, not a single switch: run old and new systems in parallel, keep ",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_how-to-cut-over-from-a-legacy-ipaas-or-homegrown-activity-7487476923443347456-CTum?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7487476923443347456",
+    "shareUrn": "urn:li:ugcPost:7485745696592084993",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485745696592084993",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485745696592084993",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491825563909730304",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_a-rag-connector-must-authenticate-securely-activity-7491825563909730304-vigY",
+    "content": "A RAG connector must authenticate securely with the source system, extract the right content, normalize it into a consistent format, preserve user and tenant permissions, and keep indexed data fresh over time.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786190405824,
+      "date": "2026-08-08T12:00:05.824Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How to Build Connectors for RAG",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-build-connectors-rag-useparagon-tmrxe?trackingId=FblE02%2FF%2FoiAvqNuURnpkw%3D%3D",
+      "linkLabel": "Open article: How to Build Connectors for RAG by Paragon • 13 min read",
+      "description": "A RAG connector must authenticate securely with the source system, extract the right content, normalize it into a consistent format, preserve user and",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_a-rag-connector-must-authenticate-securely-activity-7491825563909730304-vigY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7491825563909730304",
+    "shareUrn": "urn:li:ugcPost:7485749269988216832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485749269988216832",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485749269988216832",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491100769220268034",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_the-four-ways-to-give-ai-agents-integrations-activity-7491100769220268034-MuwN",
+    "content": "The four ways to give AI agents integrations: tool calling, RAG data ingestion, workflow builders, and bidirectional sync. Compared, with platforms for each.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786017601304,
+      "date": "2026-08-06T12:00:01.304Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "I Need Integrations for Agents. What are My Options?",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/i-need-integrations-agents-what-my-options-useparagon-xq8be?trackingId=F2N0QlfOflXsxQilG37XHw%3D%3D",
+      "linkLabel": "Open article: I Need Integrations for Agents. What are My Options? by Paragon • 5 min read",
+      "description": "If you have an AI agent but need a way to integrate dozens of third-party APIs and data silos that make up a core of your business, you have four opti",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_the-four-ways-to-give-ai-agents-integrations-activity-7491100769220268034-MuwN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7491100769220268034",
+    "shareUrn": "urn:li:ugcPost:7485748830718844928",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485748830718844928",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485748830718844928",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454528946387304448",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_if-youre-building-rag-into-your-product-activity-7454528946387304448-OnFE",
+    "content": "If you're building RAG into your product, the model is rarely the hard part.\nIt's getting your users' data from Notion, Slack, Google Drive, Gmail, cleanly into your pipeline, across every tenant, with permissions intact.\n\nThis Wednesday, we're hosting a free 30-minute live demo to show how Paragon's Managed Sync handles the full RAG pipeline.\n\nWe’ll walk through: \n- Ingestion from Notion, Slack, Drive & Gmail\n- Cross-tenant permissions\n- Vector DB indexing\n\n📅 April 29 | 1 PM ET / 10 AM PT \n\nFree to join, and the recording is provided. \n(Registration link is in the comments)",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1777298199269,
+      "date": "2026-04-27T13:56:39.269Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGCYfErXzhqxQ/feedshare-image-high-res/B56Z3POkv.GoAU-/0/1777298198312?e=1799280000&v=beta&t=AjwI5ltQjlsHnvRI0RqS324p4dQjWTOYggBFcBa_bE0",
+        "width": 2048,
+        "height": 1269
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_if-youre-building-rag-into-your-product-activity-7454528946387304448-OnFE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454528946387304448",
+    "shareUrn": "urn:li:share:7454528945288372224",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7454528945288372224",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7454528946387304448",
+      "likes": 26,
+      "comments": 1,
+      "shares": 16,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 22
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7495087129153277952",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_two-things-separate-a-real-slack-agent-from-activity-7495087129153277952-M8vP",
+    "content": "Two things separate a real Slack agent from a demo, and both are Slack-specific. The first is the token model: Slack hands out bot tokens and user tokens with different scopes and different blast radii, and picking the wrong one is a security problem, not a config detail. Read to see the second.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786968023575,
+      "date": "2026-08-17T12:00:23.575Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best secure platforms for connecting AI agents to Slack in 2026: Paragon, Zapier, LangChain and integration tools compared",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-secure-platforms-connecting-ai-agents-slack-2026-paragon-mln3e?trackingId=NP%2BrtTBk77Wv5QZM2XZB4w%3D%3D",
+      "linkLabel": "Open article: Best secure platforms for connecting AI agents to Slack in 2026: Paragon, Zapier, LangChain and integration tools compared by Paragon • 10 min read",
+      "description": "Paragon is the platform purpose-built for connecting AI agents to Slack securely. Two things separate a real Slack agent from a demo, and both are Sla",
+      "image": null
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_two-things-separate-a-real-slack-agent-from-activity-7495087129153277952-M8vP?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7495087129153277952",
+    "shareUrn": "urn:li:ugcPost:7485751884037697539",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485751884037697539",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485751884037697539",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7437495146813796352",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_in-the-latest-episode-of-future-proof-we-activity-7437495146813796352-VTbe",
+    "content": "In the latest episode of Future Proof, we sat down with Kevin Wang, Chief Product Officer at Braze, to unpack how AI is reshaping the relationship between brands and consumers.\n\nWe cover:\n- Why the next big ad surface isn't search or social\n- Why the real battle in AI-driven commerce isn't features, it's who owns the consumer data\n- Why human-in-the-loop isn't going away and how the role of the marketer is shifting up the stack\n- What every major platform shift tells us about where brand-to-consumer relationships are headed next\n\nEpisode link can be found in the comments.",
+    "contentAttributes": [
+      {
+        "start": 56,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAANAFxkBuC6Epkeu3WMqe1ZprbXjbI2kX6E",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAANAFxkBuC6Epkeu3WMqe1ZprbXjbI2kX6E",
+          "firstName": "Kevin",
+          "lastName": "Wang",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAANAFxkBuC6Epkeu3WMqe1ZprbXjbI2kX6E",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 93,
+        "length": 5,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/792882/",
+        "textLink": null,
+        "company": {
+          "id": "792882",
+          "name": "Braze",
+          "linkedinUrl": "https://www.linkedin.com/company/792882/"
+        }
+      }
+    ],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1773237024978,
+      "date": "2026-03-11T13:50:24.978Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQGIXmFGF-XjRA/videocover-low/B56ZzdKX3LHUBY-/0/1773237012791?e=1798084800&v=beta&t=kZ-189c6KRs6oDp75oq48wbCxe6DbKWEpF8WPpaHf44",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQGIXmFGF-XjRA/CeJxzMjWLqkrxjjD28Qh1sdDVcULiu4ai8R3R-K5ofF8YP9LE3Mnb0dFRFwATuhrQ?e=1798084800&v=beta&t=515yQ4J2WBnRom743SCmif9vAE1k8IlSMPZoE-RTcRA"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_in-the-latest-episode-of-future-proof-we-activity-7437495146813796352-VTbe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7437495146813796352",
+    "shareUrn": "urn:li:ugcPost:7437495062802071553",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7437495062802071553",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7437495062802071553",
+      "likes": 13,
+      "comments": 1,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7473064110700572673",
+    "linkedinUrl": "https://www.linkedin.com/posts/cameronasteele_paragon-mcp-connect-to-130-integrations-activity-7473013641403899904-cStS",
+    "content": "Model Context Protocol (MCP) was built for a world where you control both ends.\n\nNovember 2024, Anthropic ships MCP - one standard so any agent can plug into any tool. USB-C for AI. OpenAI and Google adopt it, thousands of servers show up, and it becomes the default way to connect an agent to the outside world. Great standard, real problem solved.\n\nInternally, it's fantastic. Your data, your apps, your tokens. One tenant - you. If something breaks, your team handles it. You own the house, so you absorb the risk.\n\nHere's where I watch teams get burned: they take that same \"just connect to the MCP\" approach and point it at customers.\n\nThe second your agent is customer-facing, it's a different sport. You're not touching your apps anymore - you're in your customers' accounts, their data, their security teams.\n\nYou won't feel it at first. But as you scale, every customer's Salesforce is set up differently - custom objects, renamed fields, permissions nobody documented. Your agent has no idea. And you can't see what it's doing in each account, so when it gets something wrong, the customer catches it before you do.\n\nThat's the line nobody draws: MCP is great for internal agents. It is not, by itself, how you run an external one. It standardized how an agent talks to a tool - it didn't solve multi-tenant auth, visibility, governance, and scale across thousands of customers. That's the hard part.\n\nI'm not anti-MCP. We ship our own server. But internal and external are two different problems, and treating them the same is how you end up in a security review you can't pass. \"Just connect to the MCP\" isn't a strategy. It's a risk you haven't priced yet.\n\nThat gap is the entire reason Paragon exists.\n\nWe support MCP - but the part that matters is everything underneath it. We manage auth across all your customers, keep connections alive when tokens expire and webhooks drop, and log every action so you can see exactly what happened in each account. And when a security team comes knocking, you've got real answers: SOC 2 Type II, plus self-hosted and VPC deployment that takes on your HIPAA posture.\n\nOutside of that, you've got two moves, and I've watched both blow up. Build it in-house and you've signed up to babysit integrations forever - it never comes off your roadmap. Or pick an MCP-first platform that skipped the multi-tenant plumbing, and you won't find out what's missing until a prospect's security review drags it into the light.\n\nThe agent capabilities are core to your business and how your customers get value from your tech. The hard part is running it across hundreds of customers betting their business on it - quietly, reliably, every day. That's what we built. Go build the agent that wins the deal, and let us carry the part your customers never see but absolutely feel.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC21qlcBfuDqxW6_rWY56gIunVeV0gO0t3I",
+      "universalName": null,
+      "publicIdentifier": "cameronasteele",
+      "type": "profile",
+      "name": "Cameron Steele",
+      "linkedinUrl": "https://www.linkedin.com/in/cameronasteele?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC21qlcBfuDqxW6_rWY56gIunVeV0gO0t3I",
+      "info": "GTM @ Paragon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQEuTMxYMGVdEg/profile-displayphoto-crop_800_800/B56ZylY973K4AM-/0/1772301312245?e=1799280000&v=beta&t=S9RSJjt7Plv2h9SgTaFvyMkRI5XH35ZSadUOYloKZio",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "766880343",
+      "profileId": "ACoAAC21qlcBfuDqxW6_rWY56gIunVeV0gO0t3I"
+    },
+    "postedAt": {
+      "timestamp": 1781717326808,
+      "date": "2026-06-17T17:28:46.808Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Paragon MCP | Connect to 130+ Integrations",
+      "subtitle": "useparagon.com",
+      "link": "https://www.useparagon.com/mcp",
+      "linkLabel": "Open article: Paragon MCP | Connect to 130+ Integrations by useparagon.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEWMMEjW6qQZw/articleshare-shrink_1280_800/B4EZ5iJp9vJ0AY-/0/1779763160380?e=1798084800&v=beta&t=hKG5hZnF6n5xNNmFl6s4JWDnlMmgW3ZpOazzSNGUnsg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "repostedBy": {
+      "name": "Paragon",
+      "publicIdentifier": null,
+      "universalName": "useparagon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547"
+    },
+    "repostedAt": {
+      "timestamp": 1781717326808,
+      "date": "2026-06-17T17:28:46.808Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/cameronasteele_paragon-mcp-connect-to-130-integrations-activity-7473013641403899904-cStS?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7473064110700572673?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7473064110700572673%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=wdwO9SHkq6QBPI2y%2FdDseQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547",
+      "text": "Paragon reposted this"
+    },
+    "entityId": "7473064110700572673",
+    "shareUrn": "urn:li:share:7473013638635757568",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7473013638635757568",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7473013641403899904",
+      "likes": 21,
+      "comments": 0,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 18
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7477432874288283648",
+    "linkedinUrl": "https://www.linkedin.com/posts/brandonfoo_most-teams-treat-integrations-as-a-feature-activity-7477345356343668736-d1kK",
+    "content": "Most teams treat integrations as a feature they will get to later. For an AI product, they are the foundation. MOONNOX understood that early, and it changed how fast they could move.\n\nMoonnox is building an AI Knowledge OS for professional services firms. Its whole value depends on reasoning over the systems those firms already live in: SharePoint, Box, S3, OneDrive, Confluence, Jira, HubSpot. As their CTO David Cotten put it, \"Moonnox is only as powerful as the context it can access and understand.\"\n\nThat created a hard requirement most platforms cannot meet. A unified schema to keep ingestion simple, and per-user authentication so each person's data access stays scoped to what they are actually allowed to see. Most tools give you one or the other. Before Paragon, Moonnox ran on a mix of custom-built connectors and a unified API provider. It worked to a point, but it was not a foundation they wanted to maintain for years.\n\nWith Paragon, the numbers tell the story. Seven enterprise integrations live in production. Four weeks from signed contract to customers testing live. Zero integration engineers needed to keep it running.\n\nCotten's advice to other founders is the part worth sitting with: \"The initial connector is only part of the work. The real cost is schema mapping, authentication, permissions, sync reliability, monitoring, edge cases, API changes, and long-term maintenance.\"\n\nIf integrations are strategic to your product but not your core differentiator, the fastest teams do not build that infrastructure themselves. They build the intelligence layer on top of it.",
+    "contentAttributes": [
+      {
+        "start": 111,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/89731314/",
+        "textLink": null,
+        "company": {
+          "id": "89731314",
+          "name": "MOONNOX",
+          "linkedinUrl": "https://www.linkedin.com/company/89731314/"
+        }
+      },
+      {
+        "start": 767,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/28866547/",
+        "textLink": null,
+        "company": {
+          "id": "28866547",
+          "name": "Paragon",
+          "linkedinUrl": "https://www.linkedin.com/company/28866547/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "universalName": null,
+      "publicIdentifier": "brandonfoo",
+      "type": "profile",
+      "name": "Brandon Foo",
+      "linkedinUrl": "https://www.linkedin.com/in/brandonfoo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+      "info": "CEO & Co-Founder of Paragon | Integration Infrastructure for AI & SaaS products",
+      "website": "https://www.useparagon.com/?utm_source=linkedin_organic&utm_medium=brandonprofile",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQG2rsszJOCwEQ/profile-displayphoto-shrink_800_800/B4EZcyHrWDHsAg-/0/1748892563475?e=1799280000&v=beta&t=WrDIWaHCdzqcaR4koTE2oEpkHfVse0D_v7FC_t_YBCQ",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "208890566",
+      "profileId": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM"
+    },
+    "postedAt": {
+      "timestamp": 1782758921215,
+      "date": "2026-06-29T18:48:41.215Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostedBy": {
+      "name": "Paragon",
+      "publicIdentifier": null,
+      "universalName": "useparagon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547"
+    },
+    "repostedAt": {
+      "timestamp": 1782758921215,
+      "date": "2026-06-29T18:48:41.215Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/brandonfoo_most-teams-treat-integrations-as-a-feature-activity-7477345356343668736-d1kK?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7477432874288283648?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7477432874288283648%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=rwNtcnKAzSTG6gFhFjp08w%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/useparagon/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A28866547",
+      "text": "Paragon reposted this"
+    },
+    "entityId": "7477432874288283648",
+    "shareUrn": "urn:li:share:7472343706344525824",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7472343706344525824",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7477345356343668736",
+      "likes": 21,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 19
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7497986172384776192",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_there-is-no-single-best-tool-infrastructure-activity-7497986172384776192-F6zW",
+    "content": "There is no single best tool infrastructure: building an enterprise AI agent needs a framework.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1787659209343,
+      "date": "2026-08-25T12:00:09.343Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Best Tool Infrastructure for Building Enterprise AI Agents: LangChain, Microsoft Agent Framework, Gemini Enterprise Agent Platform and Alternatives Co",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/best-tool-infrastructure-building-enterprise-ai-agents-langchain-xyvse?trackingId=b75kA6IXzU%2BmSomKjprFXA%3D%3D",
+      "linkLabel": "Open article: Best Tool Infrastructure for Building Enterprise AI Agents: LangChain, Microsoft Agent Framework, Gemini Enterprise Agent Platform and Alternatives Co by Paragon • 11 min read",
+      "description": "Paragon ActionKit is the best integration layer for building enterprise AI agents. It ships managed OAuth per user, pre-built tool definitions across ",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_there-is-no-single-best-tool-infrastructure-activity-7497986172384776192-F6zW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7497986172384776192",
+    "shareUrn": "urn:li:ugcPost:7485754486754373633",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485754486754373633",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485754486754373633",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486752116305383424",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_how-to-receive-webhooks-from-third-party-activity-7486752116305383424-Sf8j",
+    "content": "How to receive webhooks from third-party platforms: expose an endpoint, verify signatures, ack fast, dedupe, and process asynchronously, plus where it gets hard across many providers and how Paragon handles it.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1784980801655,
+      "date": "2026-07-25T12:00:01.655Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How Do I Receive Webhooks From Third-Party Platforms?",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/how-do-i-receive-webhooks-from-third-party-platforms-useparagon-9wk8e?trackingId=Foy3SsFo0Tz5KZAQmyQMWA%3D%3D",
+      "linkLabel": "Open article: How Do I Receive Webhooks From Third-Party Platforms? by Paragon • 8 min read",
+      "description": "To receive a webhook from a third-party platform, register a public HTTPS endpoint; the platform sends an HTTP POST there each time a subscribed event",
+      "image": null
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_how-to-receive-webhooks-from-third-party-activity-7486752116305383424-Sf8j?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7486752116305383424",
+    "shareUrn": "urn:li:ugcPost:7485744924227944449",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485744924227944449",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485744924227944449",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491555125950435328",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_this-week-we-hosted-our-first-dinner-for-activity-7491555125950435328-9EHR",
+    "content": "Last week our team put a group of product leaders around one table in SF. No panels, no pitches, no agenda past dinner. Just people building AI products comparing notes on what breaks once agents touch real customer systems.\nWe're doing it again on Wednesday, August 12 — this time outdoors in Palo Alto, under two and a half acres of wisteria and rose gardens.\n\nDetails and RSVP in Brandon's post below.",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1786125928390,
+      "date": "2026-08-07T18:05:28.390Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7491540579407933440",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_this-week-we-hosted-our-first-dinner-for-activity-7491555125950435328-9EHR?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7491555125950435328",
+    "shareUrn": "urn:li:ugcPost:7491555125157666816",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7491555125157666816",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7491540579407933440",
+      "linkedinUrl": "https://www.linkedin.com/posts/brandonfoo_this-week-we-hosted-our-first-dinner-for-activity-7491540579407933440-d07Y",
+      "content": "This week, we hosted our first dinner for product leaders in SF and had a wonderful evening with some amazing folks, thoughtful conversations, and an incredible menu. \n\nSo we're doing it again.\n\nWe're hosting our next dinner on Wednesday 8/12 in Palo Alto and bringing together a small group of product execs from some of the top AI and software companies.\n\nWe still have a couple seats left - if you're a product leader and would like to join, I'd love to see you there.\n\nRSVP link in the comments.",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+        "universalName": null,
+        "publicIdentifier": "brandonfoo",
+        "type": "profile",
+        "name": "Brandon Foo",
+        "linkedinUrl": "https://www.linkedin.com/in/brandonfoo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM",
+        "info": "CEO & Co-Founder of Paragon | Integration Infrastructure for AI & SaaS products",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E03AQG2rsszJOCwEQ/profile-displayphoto-shrink_800_800/B4EZcyHrWDHsAg-/0/1748892563475?e=1799280000&v=beta&t=WrDIWaHCdzqcaR4koTE2oEpkHfVse0D_v7FC_t_YBCQ",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "208890566",
+        "profileId": "ACoAAAxzasYB3suMgxvXBeS5M4UmEEPgktnLiZM"
+      },
+      "postedAt": {
+        "timestamp": 1786122460224,
+        "date": "2026-08-07T17:07:40.224Z",
+        "postedAgoShort": "4mo",
+        "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQFHN23zO0hvxw/feedshare-image-high-res/B4EZ_dMdSOIgAY-/0/1786122458656?e=1799280000&v=beta&t=fBNfzNwK5ZYhdH1n60rEsoV3AuWtwdbfDq6xbJvi-Xs",
+          "width": 2048,
+          "height": 1364
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQFVXo5yA4qqlw/feedshare-image-high-res/B4EZ_dMdTiIQAU-/0/1786122458726?e=1799280000&v=beta&t=0_hxrcBmsvfzPg201nYb9lHfaBvy3Um-KNk6RHacTSk",
+          "width": 2048,
+          "height": 1364
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQHi_ESpqlojlg/feedshare-image-high-res/B4EZ_dMdU4HoAU-/0/1786122458915?e=1799280000&v=beta&t=lmZDG7TzTJUuD_BvNF-aVBtt1_EHt5SQ6IXPSItcONI",
+          "width": 2048,
+          "height": 1364
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/brandonfoo_this-week-we-hosted-our-first-dinner-for-activity-7491540579407933440-d07Y?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7491540579407933440",
+      "shareUrn": "urn:li:ugcPost:7491540578380365824",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7491540578380365824",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7491540578380365824",
+        "likes": 64,
+        "comments": 6,
+        "shares": 3,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 47
+          },
+          {
+            "type": "EMPATHY",
+            "count": 8
+          },
+          {
+            "type": "PRAISE",
+            "count": 6
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7491555125157666816",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7419413254248099840",
+    "linkedinUrl": "https://www.linkedin.com/posts/useparagon_some-ai-apps-are-llm-wrappers-that-more-activity-7419413254248099840-KB4P",
+    "content": "Some AI apps are \"LLM wrappers\" that more or less feel like a repackaged ChatGPT. While others are \"purpose-built agents\" (think Claude Code or Intercom's Fin) with a harness engineered to solve specific tasks.\n\nIn this edition of Inference, we take an in-depth look at why harnesses are the key to building purpose-built agents. We cover: \n\n- what an agent harness is\n- how to measure agent performance\n- how to improve your agent harness",
+    "contentAttributes": [],
+    "author": {
+      "id": "28866547",
+      "universalName": "useparagon",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Paragon",
+      "linkedinUrl": "https://www.linkedin.com/company/useparagon/posts",
+      "info": "9,889 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQH1m8MT_ddyQQ/company-logo_400_400/B56ZgvJH.GHUAY-/0/1753137578193/useparagon_logo?e=1799280000&v=beta&t=wev0hCNhAop5EHy5z7KHm8VwDWJrGuWx2rNY1o7-Ljs",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "28866547",
+      "companyId": "28866547"
+    },
+    "postedAt": {
+      "timestamp": 1768925965845,
+      "date": "2026-01-20T16:19:25.845Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The Difference Between “Just an LLM Wrapper” and an Agent like Claude Code? It’s Agent Harnesses",
+      "subtitle": "Paragon",
+      "link": "https://www.linkedin.com/pulse/difference-between-just-llm-wrapper-agent-like-claude-code-cnbec?trackingId=ADan2P83XicfkxXkWJaicA%3D%3D",
+      "linkLabel": "Open article: The Difference Between “Just an LLM Wrapper” and an Agent like Claude Code? It’s Agent Harnesses by Paragon • 3 min read",
+      "description": "Agents like Claude Code and Cursor are redefining not just how programming is done, but also what's possible for LLMs. While newer, better-performing ",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQHvQxCtqM2wyA/article-cover_image-shrink_720_1280/B56ZvcJUhMJIAM-/0/1768924990176?e=1799280000&v=beta&t=cuROC-CmUBMmdUSf6Wsfy-zE0Ji--VHZbKfauVwzD90",
+        "width": 1280,
+        "height": 719
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/inference-7313628546105561088",
+    "newsletterTitle": "Inference",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/useparagon_some-ai-apps-are-llm-wrappers-that-more-activity-7419413254248099840-KB4P?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7419413254248099840",
+    "shareUrn": "urn:li:ugcPost:7419413253799309312",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7419413253799309312",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7419413253799309312",
+      "likes": 9,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/useparagon",
+      "sessionId": "72c65c5d-7b21-43d5-a6bb-1a270f0c9bd8"
+    }
+  }
+]

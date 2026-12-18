@@ -1,0 +1,18 @@
+{
+  "run_id": "recover_20261217T051413Z",
+  "stage": "recover:brightdata_posts",
+  "started_at": "2026-12-17T05:14:13.073463+00:00",
+  "finished_at": "2026-12-17T05:24:15.136239+00:00",
+  "duration_seconds": 602.06,
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 1
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

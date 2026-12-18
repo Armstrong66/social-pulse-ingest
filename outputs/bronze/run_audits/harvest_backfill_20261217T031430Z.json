@@ -1,0 +1,1885 @@
+{
+  "run_id": "harvest_backfill_20261217T031430Z",
+  "stage": "harvest:auto:backfill",
+  "started_at": "2026-12-17T03:14:30.771091+00:00",
+  "finished_at": "2026-12-17T03:48:55.333740+00:00",
+  "duration_seconds": 2064.56,
+  "fetched": 3503,
+  "inserted": 3472,
+  "updated": 31,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 46,
+    "no_configured_adapter": 29
+  },
+  "anomaly_count": 13,
+  "anomalies": [
+    {
+      "kind": "timestamp_drift",
+      "id": "7514761701032968192",
+      "detail": "Snowflake (2026-10-10T19:00:07.047000+00:00) vs API (2026-10-13T16:22:48.473000+00:00) drift=69.38h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7482812900777271296",
+      "detail": "Snowflake (2026-07-14T15:06:59.486000+00:00) vs API (2026-07-17T16:17:20.215000+00:00) drift=73.17h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7523802575620468737",
+      "detail": "Snowflake (2026-11-04T17:45:19.520000+00:00) vs API (2026-11-18T21:40:18.455000+00:00) drift=339.92h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7515412883376226304",
+      "detail": "Snowflake (2026-10-12T14:07:41.016000+00:00) vs API (2026-11-18T21:40:58.731000+00:00) drift=895.55h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7477479761334935553",
+      "detail": "Snowflake (2026-06-29T21:54:59.958000+00:00) vs API (2026-07-09T22:24:36.066000+00:00) drift=240.49h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7521234426819756032",
+      "detail": "Snowflake (2026-10-28T15:40:25.132000+00:00) vs API (2026-11-18T21:40:30.194000+00:00) drift=510.0h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7519043287232602112",
+      "detail": "Snowflake (2026-10-22T14:33:36.745000+00:00) vs API (2026-11-18T21:40:44.155000+00:00) drift=655.12h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7520989439058173952",
+      "detail": "Snowflake (2026-10-27T23:26:55.498000+00:00) vs API (2026-10-29T01:56:36.814000+00:00) drift=26.49h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7528056793537650688",
+      "detail": "Snowflake (2026-11-16T11:30:04.111000+00:00) vs API (2026-11-17T23:52:37.434000+00:00) drift=36.38h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7521599407822352384",
+      "detail": "Snowflake (2026-10-29T15:50:43.384000+00:00) vs API (2026-11-02T17:48:48.651000+00:00) drift=97.97h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7513653394566373376",
+      "detail": "Snowflake (2026-10-07T17:36:06.194000+00:00) vs API (2026-10-08T17:41:57.813000+00:00) drift=24.1h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7525665108547608576",
+      "detail": "Snowflake (2026-11-09T21:06:21.974000+00:00) vs API (2026-11-11T20:08:17.545000+00:00) drift=47.03h"
+    },
+    {
+      "kind": "timestamp_drift",
+      "id": "7515566323008114688",
+      "detail": "Snowflake (2026-10-13T00:17:23.875000+00:00) vs API (2026-10-15T18:42:53.789000+00:00) drift=66.42h"
+    }
+  ],
+  "per_seed": {
+    "in:tomas-seliokas": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:brownben": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sammcroberts": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:brendan-roeschel-059093b5": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:julien-sauvage": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:lisacole01": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:andreamallard": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sherehanross": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sandeep-dinodiya": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mjmaresca": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:manasdasgupta": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ai-agents-46b2b8385": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:camilohjimenez": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ritik-kansal": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:zachoneal": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tamasmotajcsek": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tara-murray-0127159": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jnanankurghosh": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:akanksha-varia": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:hanssayyadi": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vitush-agarwal": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:johnsentz": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nirdosh-kapoor-09257b21b": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rishab-kumar-13b70b17a": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tushitdave": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sbardwaj": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:wanlu-wang-49b20951": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sajals": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:hcury": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nickolauslachman": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ozgur123a": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ian-m1": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shanexia-llm": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:m-simsek": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:belindaprofile": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:marcocar": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alberto-bermudez-ds-ml": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ohadmeirov": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vidyuthkrishna": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:manoharaepuru": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:baranitharan-muruganandam": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:neha-mayekar": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ahmadimrannn": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:naveen-maddela1610": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:highfivebrian": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:emmanuel-osanebi-1a7042222": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:zainaliagenticai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rahul-sawant-sre": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vasundra": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:farah-farchoukh": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ralph-baxter-20b00092": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rob-martin-b508677": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:seth-kaplan-22b1a1a4": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jransome": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jon-hyman": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:amanda-lowe": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:christianajorgensen": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:johnhenrystyle": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:chris-wood-95b3094": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ruby-lee": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:adamellington": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kimberly-seabrook-782640": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tarawatson": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dan-lefton-2b3b86b": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:markpdiamond": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:monaramamurthy": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anschwab": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tenitrusbethel": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:chantal-laurie-below-04a867": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:samuel-axelrod-4a14a33a": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nicolaiskabo": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jobst-joachim-neuss-546b4428": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:matt-vitale-5a34aa": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jesse-butler": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kaustubh-patil-7202a21": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:guy-bar-617349111": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:michael-kornhauser-8aa331": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:michaelsadicario": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gingerconlon": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aaron-woodman-5210156": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:terry-patton-8b00b913": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:robertzimmermann": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alexvogenthaler": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:stormtussey": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:cthorpe1": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gokulbotminds": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sayanchowdhuryai": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:itshahmir": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aryanax": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vsachar": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aaronattias": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nouman-anwar-486a11376": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:siddharth-varerkar-78a69815": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:som-jaiswal": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:arvindna": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vvassalos": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gregasquith": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shuhao-dong": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ciensolon": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anil-kumar-m-63838a238": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shravankc": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:olivier-debeugny": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rashoodkhan": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mandar-navare": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:juanreyero": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:lawrencewill": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jngiam": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dorogoy": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:samuel-david-egwu-aa6484184": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abhirupdutta11": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:michael-kim-8a72b95": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:bbehnamfar": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alexeyza": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kristianschmidt1": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:matoushavlena": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shalev-shalit": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:akshar-chanchlani": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:massimo-hoehn": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:eladgocode": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:john-adeojo": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vtataru": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abdelkhalekbakkari": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:andreashorn1": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sahil-dev": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alex-polyakov-cyber": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shawn-wen-51b7b958": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ben-ahronson-21699224a": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aryaniyaps": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sarthak-shukla-9983351b4": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:paul-keen": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abhinavasthana": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:evanfeinberg": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:benjamine-liu-54306518": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:reggieaggarwal": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:daraghjmurphy": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jainankit01": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:billrmcdermott": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gminks": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:monicamahale": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rosalyn-santa-elena": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:chloefang95": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:huilanchu": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ofer-hermoni": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ayush-poddar-62b7b35b": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:amol-punekar-3760671": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abhishek-ranjan-engg": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:amandafetch": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:piyushchoudhry": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abhishekbhatn": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shankarsha": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vaishaksankar89": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:brad-veregin": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:edbiden": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:hamiltonai": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nirmalmukhi": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:timhillison": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ramakattunga": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:danielbarnesgsd": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:smauvais": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mathewsweezey": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jacquelyngoldberg": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:fshafiq": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:olegrogynskyy": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:latifhamlani": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:yuyan-duan": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mehrotraprashant": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mrbritton": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:brennarobinson": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:pankaj-chugh": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:peterajensen": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:amitverma26": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:randalldefauw": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mackinnonheather": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:productfaculty": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:joshwhitfieldai": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ashok-chennuru": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vasudhabadri": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:madhav-chinta-6aa32b1": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:conor-drago": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:claire-melamed-54853b31": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:starkosae": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:lewiscarhart": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:manojjoshi": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jason-ambrose-0b223": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:premp1983": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:lax-gopisetty": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:azfarhasib": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jaimalkani": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:emmanuelgomezsoler": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:constance-l-hunter": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dr-nneka-okekearu-0bab99a": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:clarebarclaymsft": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:bernie-neville-a22214": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:wali-malik-835874b": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dushyanth-sekhar-6603105": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:natarajan": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:yensam": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:paulomi-shah-498b5737": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:pivar": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:paulbrowne": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:cliffjustice": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:khanhluu": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jukkarautio": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:karan-tewari": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tara-allston-b12a6769": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tomrosamilia": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anishagarwal": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:marcbown": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:matt-horner-a38b713": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gilljasvir": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:swarnimsrivastava": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tim-giulianelli-3049b622": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:meghana-puvvadi-709b1a56": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anne-blackwood-2bab325": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:annelanigan": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:marco-goergmaier": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kiranyalavarthy": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:geanlau": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:steve-holdridge": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mdacay": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:searsmerritt": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:benolsen3": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:naikkrish": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:bhaskarbasu": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:colby-clegg-860460a": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:david-morse-b248014": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:emilyemcconnell": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:narinderkapoor": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:pascalbornet": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anna-marie-turley-465a339": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:raosurapaneni": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:clusterzapai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:tovim-media": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:frisbee-one": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:data-entry-jobs-work-from-home": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:london-reinforcement-learning-community": {
+      "source": "serpapi_xray",
+      "fetched": 4,
+      "inserted": 3,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:ima-it-marketing-automation": {
+      "source": "serpapi_xray",
+      "fetched": 1,
+      "inserted": 1,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generativeseries": {
+      "source": "serpapi_xray",
+      "fetched": 13,
+      "inserted": 13,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:stealth-startup-generative-ai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generativexai": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:generative-ai-for-good-now": {
+      "source": "serpapi_xray",
+      "fetched": 27,
+      "inserted": 27,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:bizstori": {
+      "source": "serpapi_xray",
+      "fetched": 71,
+      "inserted": 71,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:havik-digital": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:berkeleygenerativeai": {
+      "source": "serpapi_xray",
+      "fetched": 3,
+      "inserted": 3,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentive-ai-agents": {
+      "source": "serper_xray",
+      "fetched": 19,
+      "inserted": 19,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:agentic-ai-engineering": {
+      "source": "serper_xray",
+      "fetched": 16,
+      "inserted": 16,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:cogimatic-architects-of-the-automated-future": {
+      "source": "serper_xray",
+      "fetched": 5,
+      "inserted": 0,
+      "updated": 5,
+      "errors": 0
+    },
+    "company:ada-cx": {
+      "source": "serper_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:ai24x7-tech": {
+      "source": "serper_xray",
+      "fetched": 12,
+      "inserted": 12,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:yellowdotai": {
+      "source": "serper_xray",
+      "fetched": 50,
+      "inserted": 47,
+      "updated": 3,
+      "errors": 0
+    },
+    "company:exa-ai": {
+      "source": "serper_xray",
+      "fetched": 50,
+      "inserted": 49,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:observeai": {
+      "source": "serper_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:useparagon": {
+      "source": "serper_xray",
+      "fetched": 50,
+      "inserted": 50,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:genworx-ai": {
+      "source": "serper_xray",
+      "fetched": 18,
+      "inserted": 18,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:zetaglobal": {
+      "source": "serper_xray",
+      "fetched": 49,
+      "inserted": 48,
+      "updated": 1,
+      "errors": 0
+    },
+    "company:spyne-ai": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:european-chatbot-summit": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

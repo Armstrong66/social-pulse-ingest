@@ -1,0 +1,54 @@
+{
+  "run_id": "harvest_backfill_20261217T025647Z",
+  "stage": "harvest:rapidapi:backfill",
+  "started_at": "2026-12-17T02:56:47.910506+00:00",
+  "finished_at": "2026-12-17T02:58:02.639868+00:00",
+  "duration_seconds": 74.73,
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 5
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:tomas-seliokas": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:brownben": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:sammcroberts": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:brendan-roeschel-059093b5": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:julien-sauvage": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

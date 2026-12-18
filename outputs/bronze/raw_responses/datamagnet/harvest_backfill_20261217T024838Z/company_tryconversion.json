@@ -1,0 +1,1018 @@
+{
+  "credit_used": 1,
+  "cursor": "eyJwIjogImRtMSIsICJwYWdlIjogMn0=",
+  "message": [
+    {
+      "attachments": [],
+      "author": {
+        "followers": 25745,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFXuRvcJvO3Ug/company-logo_400_400/company-logo_400_400/0/1738364852122/tryconversion_logo?e=1799280000&v=beta&t=AQCMfdu_tj6eZdidoWev_K6NYlUd9WK4TyrItg7A0-k",
+        "name": "Conversion",
+        "public_identifier": "tryconversion",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/tryconversion",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-15T16:45:38.045Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:35679319",
+          "name": "Sequel.io",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7538603975609290752",
+      "original_post_urn": "urn:li:activity:7538603975609290752",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQG4IEldASFmWA/feedshare-image-high-res/B4EaJ3dWK7IoAU-/0/1797300511766?e=1799280000&v=beta&t=9hYZbgBumIO-yiBowM7_urv4eOoSdUpAcbUyEHgelwI",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Kathleen Booth",
+          "public_identifier": "kathleenslatterybooth",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/kathleenslatterybooth",
+          "urn": ""
+        },
+        "comments": 9,
+        "created_at": "2026-12-15T14:00:48.274Z",
+        "is_repost": false,
+        "likes": 20,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:35679319",
+            "name": "Sequel.io",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_company:90662302",
+            "name": "Conversion",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAACbj8lIB7xZleDtgGNLp0ZXGWMuBeuBz7bg",
+            "name": "Neil Tewari",
+            "type": "profileMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 13,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 5,
+            "reaction_type": "EMPATHY"
+          },
+          {
+            "count": 2,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 3,
+        "text": "If your team runs webinars on Sequel.io and campaigns in Conversion, I've got great news!  🎉 \n\nMost webinar create two jobs for Marketing Ops: \n\n1) Get registrants into the campaign tool before the event\n2) Get attendance data in after it\n\nWhen that depends on manual data exports and imports, it usually means event follow up gets delayed or doesn't happen at all.\n\nThe new Sequel x Conversion native integration connects those steps:\n\n✅ Registrations sync both ways\n✅ Personal join links land on each member record\n✅ Attendance updates automatically after the event\n✅ Workflows can branch on Attended, Attended On-Demand, or No Show, without an import\n\nSetup happens in Conversion, with nothing to configure in Sequel.\n\nWe've loved working with Neil Tewari and the team at Conversion on this and I'm excited to see how our customers use it to amplify the ROI of their virtual events.\n\nLearn more  👉 https://lnkd.in/e3gGw9_q\n\n#webinars #marketing #kathleenhq",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538603975609290752",
+        "urn": "urn:li:activity:7538603975609290752"
+      },
+      "shares": 0,
+      "text": "Excited to get this integration into the hands of our customers 🫶\n\nConversion 🤝 Sequel.io now live.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538645456315125760",
+      "urn": "urn:li:activity:7538645456315125760"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 213266,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4D10AQEYWTgtXVf0jA/mp4-720p-30fp-crf28/B4DaJCHuPIHIBk-/0/1796405674702?e=1798081200&v=beta&t=b0SJfG3KBQ00y-PHSgmCpemzeoLdomW4Sg3rY_gCJNE"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Kyle Wonzen",
+        "public_identifier": "kylewonzen",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/kylewonzen",
+        "urn": ""
+      },
+      "comments": 72,
+      "created_at": "2026-12-04T23:41:32.341Z",
+      "is_repost": true,
+      "likes": 347,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:106863934",
+          "name": "Claude",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105930095",
+          "name": "Paper",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3650502",
+          "name": "Figma",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:77727215",
+          "name": "Remotion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534671517675216896",
+      "original_post_urn": "urn:li:ugcPost:7534671517675216896",
+      "reactions": [
+        {
+          "count": 298,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 5,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 32,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 8,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 4,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 6,
+      "text": "We now use AI end-to-end to create launch videos that used to take a month and cost $10,000+.\n\nHere's how it works:\n\n- Storyboard with Claude and Paper /Figma\n- Build in Remotion based on aforementioned storyboard\n- Work iteratively with Annotate, an internal tool we vibe-coded, to comment and improve\n\nQuick walkthrough below:",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534763855697129474",
+      "urn": "urn:li:activity:7534763855697129474"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQFHlrzLBx7tJA/feedshare-shrink_1280/B56aHseApkJEAM-/0/1794968653452?e=1799280000&v=beta&t=Kghnii8avvuFcsbRlgcZUdm6UFtGoBDQrDFPwviQiBE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Sabreen Haziq",
+        "public_identifier": "sabreenhaziq",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/sabreenhaziq",
+        "urn": ""
+      },
+      "comments": 6,
+      "created_at": "2026-11-18T23:32:30.114Z",
+      "is_repost": false,
+      "likes": 27,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 18,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 5,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 4,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "This one's a thank-you to my marketing ops people. ❤️\n\nA few years ago, I was the growth marketing lead for North America and owned our webinar program end to end. We ran 8+ webinars every month, and they carried a big share of our lead and pipeline goals.\n\nI came into that role thinking like a strategist. Then I opened our marketing automation platform.\n\nEvery landing page needed the right tokens pulled in, and grabbing them was painful every single time.\n\nEvery invite needed an audience built carefully enough that North America, EMEA, and APAC stayed cleanly separate.\n\nAnd webinars were just one of SEVERAL growth programs running at once, each with its own settings to fine-tune.\n\nTruth be told, we were spraying and praying more than I'd like to admit. I was rarely 100% sure the experience a prospect got from us felt custom to them.\n\nThe whole time, our marketing ops champions were the ones holding it all together. A strategist can think at a high level all day, but someone has to plug in every pipe that brings the system to life. It's tedious work, and it takes serious technical chops to know how all those tools and their APIs interact.\n\nI've been in awe of them ever since. \n\nSo when I saw what Conversion launched today, my brain went straight back to that role.\n\nIt's called Orchestrator, and it puts an AI agent on every contact and account. You set the goal once, and the agent decides what each person gets and when, inside the limits you set.\n\nHere are a few of the decisions it can make for a single contact:\n\n→ Move an email to Thursday so they don't get two in one day\n→ Skip a webinar invite because they've ignored the last 11\n→ Send the pricing guide in place of the feature spotlight because they just booked a pricing call\n→ Shift them to LinkedIn ads after 60 days without an open\n\nAs someone who sent a LOT of webinar invites, that second one stung a little. 😅\n\nEvery decision is logged with the reason behind it, and you can reverse any of them. That's the per-person customization I was chasing with audience lists and settings. If it had existed back then, I would have been promoted twice.\n\nIf you're in marketing ops, demand gen, or lifecycle, take a target account list to the Conversion team and they'll show you what Orchestrator would do for every person on it. I'll put the link in the comments.\n\nMarketing ops has spent years making these calls by hand, one contact at a time. I'm so glad the tools are finally catching up to them! 👏🏽 👏🏽 👏🏽\n\n🔗 https://lnkd.in/gATEtCm5\n\n#ConversionPartner",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528963375582576640",
+      "urn": "urn:li:activity:7528963375582576640"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 78333,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQHPZreZinyRUg/mp4-720p-30fp-crf28/B56aHt0erpGgB8-/0/1794991332303?e=1798081200&v=beta&t=ken8civVwjoIo7bDxmVBEVlOBF6vGfLENtpSVnRX2FQ"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 116,
+      "created_at": "2026-11-18T17:36:17.501Z",
+      "is_repost": false,
+      "likes": 223,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 153,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 25,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 40,
+          "reaction_type": "PRAISE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "ENTERTAINMENT"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Today, I'm excited to announce Orchestrator from Conversion, a long-horizon marketing agent that sits across every contact and builds the ideal customer journey for each one.\n\nHistorically, marketing teams have reached customers through a maze of workflows, triggers, and complicated logic. Some customers might be early in their evaluation, others might be deep in the sales process, and some might be qualified buyers who are looking to buy right now.\n\nMarketing teams have tried to fix this through segmentation, complex audience building, triggers, holdout workflows, etc., but it's always been an attempt to solve a fundamentally different problem. Historical marketing automation platforms were built for a world before AI.\n\nWith Orchestrator, you pick a group of contacts, provide a clear goal, and choose the actions the agent is able to take. An agent will then sit across each contact with complete context from your data warehouse, Salesforce, Gong, and your native Conversion data, and will choose the next best action for each one.\n\nIt can reschedule emails, personalize email and asset copy, prevent messages from being sent, add people to ad audiences, or enroll them in campaigns. It already works with the complete scaffolding of the blasts, workflows, and campaigns you run and has complete auditability, so you can always understand the actions it took, and it uses them to recursively self-improve.\n\nOrchestrator is available in early access today for Conversion customers, and the full launch is in the comments!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528873732346380291",
+      "urn": "urn:li:activity:7528873732346380291"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 36366,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQG3uDdmM55aNg/mp4-720p-30fp-crf28/B56aGoC4bOG0Bk-/0/1793820695309?e=1798081200&v=beta&t=UTs4cQhbgYnuf5Ic_wsV4CltqDDqOc9e-bBSu6CLmbo"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-11-04T19:32:15.936Z",
+      "is_repost": true,
+      "likes": 45,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523829330863652864",
+      "original_post_urn": "urn:li:ugcPost:7523829330863652864",
+      "reactions": [
+        {
+          "count": 34,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 9,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 4,
+      "text": "A quick, fun update: Conversion now supports custom fonts.\n\nUpload your brand fonts once, and they show up in every font picker across your emails, landing pages and forms in Conversion. Google Fonts are built in by default too.\n\nA few fun little details:\n\n- Fonts are by default supported in your theme panel so net-new assets automatically look and feel on brand\n- Many email clients like Gmail and Outlook don't load web fonts, so every font gets email-safe fallbacks automatically\n- Replace a font's files and every page and email using it updates within minutes\n- Conversion AI can use your custom fonts. Just ask it to \"use our brand font for headings\"\n\nWe have plenty of BIG launches coming soon, but some of the small ones are still our most requested features :)\n\nLive now for all customers!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523829488019914752",
+      "urn": "urn:li:activity:7523829488019914752"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 42066,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFJXuHjVC8u2w/mp4-720p-30fp-crf28/B56aE7l3oqGcB4-/0/1792001151125?e=1798081200&v=beta&t=HiESjNAuHzKKkflKhfRYO5yf54-p6Tej_gkjRz_nLog"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 9,
+      "created_at": "2026-10-14T18:16:35.358Z",
+      "is_repost": true,
+      "likes": 85,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516197562928754688",
+      "original_post_urn": "urn:li:ugcPost:7516197562928754688",
+      "reactions": [
+        {
+          "count": 56,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 18,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 9,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 7,
+      "text": "Today, I'm excited to announce Conversion in Slack.\n\nHistorically, most AI at work has been completely single-player instead of collaborative. Users are confined to one chat window, and all of that context disappears when you close the tab.\n\nMarketing teams don't work that way.\n\nMOps handles requests from everyone across your team: demand gen, sales, RevOps, product marketing, and more. And truthfully, the busiest tool at most companies is actually just a Slack channel.\n\nWith Conversion in Slack, you just tag @Conversion in any channel and it does the work.\n\nSince the whole thread is one session, the next person doesn't have to re-explain anything. They can jump in, make changes, and collaborate right there in the thread. Every message also lands in the same session natively in Conversion, so anyone can open it and see exactly what it did.\n\nConversion in Slack is live today. Add it to any channel with /invite @Conversion!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516200298277916673",
+      "urn": "urn:li:activity:7516200298277916673"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 127766,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E10AQESBP9cHsUB4w/mp4-720p-30fp-crf28/B4EaEcjiANGUBo-/0/1791480455833?e=1798081200&v=beta&t=sYjMpH3tdKTMKhTAhg3FrB8iDt28JRcyHt3HSo7p0NQ"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 12,
+      "created_at": "2026-10-08T18:16:28.439Z",
+      "is_repost": true,
+      "likes": 86,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7514013682817888256",
+      "original_post_urn": "urn:li:ugcPost:7514013682817888256",
+      "reactions": [
+        {
+          "count": 60,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 22,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 4,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 11,
+      "text": "Leaving Marketo used to mean a 6-month migration and a team of consultants. With Conversion’s MCP 2.0, it’s now just a sentence you type into ChatGPT.\n\nToday, MCP 2.0 is officially live for all Conversion customers. Connect it alongside your Marketo, HubSpot, or Salesforce MCP, point Claude or ChatGPT at a campaign or webinar program, and it rebuilds the full thing in Conversion.\n\nWhat makes it special is that our MCP was built to support every tool call you could think of. Building an email, a landing page, or a form. Running and activating workflows. Pulling data across your entire audience. Adjusting your lead scoring model. Building a report. If you can do it in Conversion, you can do it from Claude at the speed of thought. An MCP that can only read your data is just a fancier export!!\n\nSo once you’re in, you can do a lot more than migrate your programs. Here are a few of the workflows customers are already running:\n→ Webinar agent: one prompt creates the event in Goldcast, spins up the landing page in GitHub with the Goldcast registration baked in, then builds a 4-step email nurture in Conversion that auto-links to the right page at every step\n→ Link agent: every link across your emails and landing pages gets UTM-tagged automatically as it’s built, so attribution in Conversion is clean from the first click\n→ Gong + Conversion: a weekly agent pulls the most requested problems from your Gong calls, matches them to the features that solve them, and drafts a new weekly email in Conversion around them\n→ Figma + Conversion: an email designer skill that generates hero graphics in Figma and drops them into on-brand emails and landing pages in Conversion, ready to ship\n→ Meta/LinkedIn Ads + Conversion: launch a lead gen form natively through Conversion, and use the MCP to send your demand gen team weekly suggestions in Slack on how to reallocate budget\n\nExcited to finally get this into everyone’s hands. :)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7514025942063837184",
+      "urn": "urn:li:activity:7514025942063837184"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 25745,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFXuRvcJvO3Ug/company-logo_400_400/company-logo_400_400/0/1738364852122/tryconversion_logo?e=1799280000&v=beta&t=AQCMfdu_tj6eZdidoWev_K6NYlUd9WK4TyrItg7A0-k",
+        "name": "Conversion",
+        "public_identifier": "tryconversion",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/tryconversion",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-09-29T16:21:45.465Z",
+      "is_repost": true,
+      "likes": 14,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7510735443701735424",
+      "original_post_urn": "urn:li:activity:7510735443701735424",
+      "reactions": [
+        {
+          "count": 11,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "duration": 17000,
+            "type": "Video",
+            "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQG4pWZH5iQ4hQ/mp4-720p-30fp-crf28/B56aDt.Dx4G4Bk-/0/1790698867747?e=1798081200&v=beta&t=PLe-dvPuTpRUdAxF0zam6pvFbG3l8fBnrkNuKqIfijw"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Neil Tewari",
+          "public_identifier": "neiltewari",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/neiltewari",
+          "urn": ""
+        },
+        "comments": 12,
+        "created_at": "2026-09-29T16:21:12.495Z",
+        "is_repost": false,
+        "likes": 79,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:90662302",
+            "name": "Conversion",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAADI-31IBNP5sc6EkFrAn_mX69QGAzbwow9I",
+            "name": "Vikram Sivashankar",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAADvU9C8BemnCYs968ABYjCVxSzug9Ec_18Y",
+            "name": "Leo Tian",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAABBw_ZcBC_HFneU1B6EfB8jyUJS7c-TR5bU",
+            "name": "Levi Kline",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAACKMoYcB0FkCnPptvzgUEyPNoUz36xSRpxQ",
+            "name": "Jimmy Li",
+            "type": "profileMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 59,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 12,
+            "reaction_type": "EMPATHY"
+          },
+          {
+            "count": 8,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 8,
+        "text": "Today we're announcing Conversion Labs, our new AI research initiative, alongside our team's results in optimizing context for long-running agents. Our small team of AI engineers took roughly 70,000 tokens out of every request our agent makes, which cuts about two seconds off every turn.\n\nThey've been researching how to optimize agent context, which models best tackle long-horizon agent tasks for marketing use cases, and how to orchestrate agents amongst complex datasets with 100+ potential tool calls triggered by ambiguous queries. Building an audience from a plain-English request used to take frontier models like Claude 45 seconds. Our agent now does it in about 2, with the same accuracy, and it's already live for our customers.\n\nIf you're curious, our team (Vikram Sivashankar, Leo Tian, Levi Kline , Jimmy Li) has produced two releases:\n(1) One-to-One: our benchmark for how well AI personalizes marketing content\n(2) Tool search with Jev: how we pick the right tools for our agent out of 100+\n\nWe're especially proud of these releases because the team worked deeply alongside our product team to define how agentic experiences actually touch the lives of our customers. Marketing is one of the hardest use cases for agents as success criteria are qualitative and no two companies model their data the same way.\n\nSee more at https://lnkd.in/genkAn5R. If you're an engineer curious about how technology touches the lives of real enterprise marketing and growth teams, we're hiring.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510735443701735424",
+        "urn": "urn:li:activity:7510735443701735424"
+      },
+      "shares": 0,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510735581988036608",
+      "urn": "urn:li:activity:7510735581988036608"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 97866,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQHKiLU5rAN5mA/mp4-720p-30fp-crf28/B56aDJ9lLoJ4Bk-/0/1790094773055?e=1798081200&v=beta&t=i0QSOvrP0epe5ptqHtlfAjJrO5by-Xzv-PHFDEO29S0"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 68,
+      "created_at": "2026-09-22T16:41:24.630Z",
+      "is_repost": true,
+      "likes": 228,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAC_f2jIBeSKvD85NgFU1GtlQBOuHxMb7tvA",
+          "name": "Aidan Murphy",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508201675774509057",
+      "original_post_urn": "urn:li:ugcPost:7508201675774509057",
+      "reactions": [
+        {
+          "count": 175,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 19,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 31,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 30,
+      "text": "Today, I'm excited to launch Conversion Mosaic! Apparently the CEO does the launch video now. Nobody told me this in advance 👇\n\nWhen we talk to B2B marketing teams, the complaint we hear more than any other is attribution. In fact, I think it's the most hated category in B2B software!!! Pretty reliably, we've never met a team that fully trusts the data in their attribution platform.\n\nThis isn't because attribution is a bad idea. Every team wants to know what's actually driving pipeline when there are 50+ touchpoints on every account (and it's SUPER useful to know)!! The problem has been the software.\n\nHistorically, your attribution tooling has sat outside your core MAP. It rebuilds your buyer journey from UTM parameters, exports, and scheduled syncs, and data quickly becomes unreliable or missing. So the reports you get back describe a version of your business that doesn't match what you know is happening qualitatively, and eventually nobody trusts the data enough to make a decision off of them.\n\nWe spent the last year getting agents to absorb the manual work inside marketing operations, and for the most part it's worked. Our customers are spending a lot less time building emails, QAing nurtures, and debugging UTMs than they were a year ago. Which puts a new question in front of them. Now that the manual work is handled, the most valuable thing a marketing team can do is figure out which channels to prioritize, which new bets to take, and what to stop spending on. This is all predicated on understanding incrementality and what is really influencing revenue.\n\nMosaic is attribution and reporting built natively into Conversion. Since Conversion ran the campaign, the touchpoints and logic are already stored natively and nothing has to be reconstructed. You ask what's working in plain English, get a report back, and can audit the decision history down to the exact touchpoints behind it.\n\nMosaic is available today in Conversion.\n\nI'll also be hosting a livestream tomorrow with Aidan Murphy walking through the product in depth! Link to that and the blog post in the comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508203812705427456",
+      "urn": "urn:li:activity:7508203812705427456"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQEJeftm1UTpog/image-shrink_1280/B56aBZlhPkJ4Ac-/0/1788209403425?e=1798081200&v=beta&t=JfBTsxd3Es7CIS7Grk_o_AWq5DFww-XKqlCMRrePLXk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 4,
+      "created_at": "2026-09-01T02:31:36.146Z",
+      "is_repost": true,
+      "likes": 39,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7500293858933657600",
+      "original_post_urn": "urn:li:activity:7500293858933657600",
+      "reactions": [
+        {
+          "count": 35,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 2,
+      "text": "I heard the best conversations at Dreamforce don't happen at Moscone...\n\nSo this year the Conversion team chartered a sail boat to take 40 marketing leaders around the San Francisco Bay for a private sunset cruise.\n\nWe'll sail past the skyline as the sun sets and out toward Alcatraz and the Golden Gate. Hors d'oeuvres, charcuterie, and an open bar on deck.\n\nDirectors and VPs of Marketing at high-growth B2B companies, this one is for you!\n\nCome sail with us:\n📆 Wednesday, September 16th\n🕐 Boarding at 6:30 PT\n📍 San Francisco Bay (boarding location shared with confirmed guests)\n\nWe have 9 spots left and expect them to fill fast.\n\nLink to grab your free ticket in the comments!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7500379806325329920",
+      "urn": "urn:li:activity:7500379806325329920"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 25745,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFXuRvcJvO3Ug/company-logo_400_400/company-logo_400_400/0/1738364852122/tryconversion_logo?e=1799280000&v=beta&t=AQCMfdu_tj6eZdidoWev_K6NYlUd9WK4TyrItg7A0-k",
+        "name": "Conversion",
+        "public_identifier": "tryconversion",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/tryconversion",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-18T16:37:36.517Z",
+      "is_repost": true,
+      "likes": 12,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7495519145762009089",
+      "original_post_urn": "urn:li:activity:7495519145762009089",
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 4,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D5610AQHhn4pRKyNnpg/image-shrink_1280/B56aAVu8UqH4Ag-/0/1787071022748?e=1798081200&v=beta&t=Pq5iQFvnY3oWlC7a0HzqZ-BR_uwlglt0rFvXibIhgvM",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Neil Tewari",
+          "public_identifier": "neiltewari",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/neiltewari",
+          "urn": ""
+        },
+        "comments": 4,
+        "created_at": "2026-08-18T16:37:04.361Z",
+        "is_repost": false,
+        "likes": 71,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAAAFVDUUBVTT7CLUBpc9mY_wqqFF9RQZnnP8",
+            "name": "Jeff Canada",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_company:11130470",
+            "name": "OpenAI",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAAAVPaSQBwykcrkYKGACsxYQkXymhx1OZv-I",
+            "name": "Mike Rizzo",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_company:11130470",
+            "name": "OpenAI",
+            "type": "companyMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 56,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "APPRECIATION"
+          },
+          {
+            "count": 8,
+            "reaction_type": "EMPATHY"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          },
+          {
+            "count": 5,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 4,
+        "text": "I am incredibly excited to have two of the sharpest minds in marketing operations and building marketing agents joining me this Thursday for a live panel!\n\nJeff Canada leads Marketing Ops at OpenAI. Few people on earth have had to answer \"what does marketing ops look like when agents do the work\" under more pressure, at more scale.\n\nMike Rizzo is the CEO of MarketingOps.com and the person who gave the MOps profession a home. Nobody has a better read on how thousands of operators are adapting their careers and their stacks right now.\n\nWe're going deep on marketing operations in the agent era.\n\nSome of the things we'll be discussing live:\n\n- How OpenAI runs agentic marketing operations\n- The current problems MOps professionals are facing and how top teams are solving them\n- What work (if any) should a human remain in the loop?\n\nJoin us!\n🗓 Thursday, August 20\n🕚 11:00 AM PST, 45 minutes\n📍 Virtual and free\n\nLink to register for the livestream in the comments.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495519145762009089",
+        "urn": "urn:li:activity:7495519145762009089"
+      },
+      "shares": 1,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495519280633901056",
+      "urn": "urn:li:activity:7495519280633901056"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 114000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQF5TqritcqAgQ/mp4-720p-30fp-crf28/B56Z4_MBq7KIB4-/0/1779176588810?e=1798081200&v=beta&t=6-Fl5KUOe3FG9hwk4zzdNNkh2KEWCNtuPgp9VpLblNI"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Neil Tewari",
+        "public_identifier": "neiltewari",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/neiltewari",
+        "urn": ""
+      },
+      "comments": 522,
+      "created_at": "2026-05-19T17:57:14.776Z",
+      "is_repost": true,
+      "likes": 973,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACCEVBUB67vo5Tb9UVhSSTDbqSDfuStFXoQ",
+          "name": "James Jiao",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAALftBgBXG0Ib0T8MevAbwx4_mSS23An8wM",
+          "name": "Tammy Chan",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAKj1vABa0Qq2dI69CKJ_29Jm2VCkRcCHwo",
+          "name": "Steve Young",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAhGEH4BNeN5VwVVQomDSGk5_ejJC3HQ_Po",
+          "name": "Jasen Henderson",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABXur54B_h5ddf9161MMsisXFFSeFQmPPUw",
+          "name": "Korey Beaver",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABPUwVwBRxpDO4rw8sZ3kpslJ645oR47UkI",
+          "name": "Yenchun (Bailey) Liu",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAe-BzgBIGrmsowWCl3kluXrM0E2A9yt9tY",
+          "name": "Stewart Price",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAt3580B2fGc1j0pU_JKQekW9RX77TcEuWM",
+          "name": "Nathan Meyer",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAZxVeABNj6R1sk60WjUI5fNvlDhp0U_igo",
+          "name": "Jacob Wittenberg",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADThDucBnkdC8Wp7ZgHHE5RTVS0bz3_jLy4",
+          "name": "Shannon Jhanji",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABVOhWwBjxv7h1BmilqOZE3c9evHqVO_TyU",
+          "name": "Jason Ginsberg",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAjN_vEBGwF0nGV6A0ziFnxfAN0Ku2R-g8c",
+          "name": "Jaimie Anzelone",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABxKNQkB0X2HUpuHyo6cVkaJZMjoxKTtA4g",
+          "name": "Brad Cartier",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACzucS0B10-1JqUUHinmDt6Oua8yLlNurFo",
+          "name": "Sabrina Schmid",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAVPaSQBwykcrkYKGACsxYQkXymhx1OZv-I",
+          "name": "Mike Rizzo",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAA3JiBUB0dv-GAIeoha1LxbsOz15FWcyIl4",
+          "name": "Megan Prindle",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACam7SoBRmluCiIOrQiNeGEu1ig4niRuju4",
+          "name": "Max Beauroyre",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACLM7eEBQcMIxW-3c-FPjuaAfuMY_-4mmwc",
+          "name": "Steph Bian",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACPjsz8BTMRgaj_UjRGXBS0O0kFYKOqh0gY",
+          "name": "Aliza Schaffer",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAA5COecBAh1FTvcchCgbhq98INgTIH93rps",
+          "name": "Austin Nasso",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABQJVacBkpIWUnFYOAWwKjlKZsg5JIvqEFI",
+          "name": "Avni Barman",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACFmBY0B_HE63da5qfeQrOcqQxjabeJN5IQ",
+          "name": "David Kwon",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAABfJQBP-uCUPMd9VNJzXp1W31bcgTdBEg",
+          "name": "Puneet Agarwal",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAI0dxQBgtEnk0E4AkrkObAc0PeCcHb2OoE",
+          "name": "Victor Wang",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAnBcbYB_aMmgFdLYJ90d7e9WcVRQRHuYh4",
+          "name": "Chris Millisits",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:90662302",
+          "name": "Conversion",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462524432989978624",
+      "original_post_urn": "urn:li:ugcPost:7462524432989978624",
+      "reactions": [
+        {
+          "count": 696,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 10,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 109,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 9,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 132,
+          "reaction_type": "PRAISE"
+        },
+        {
+          "count": 17,
+          "reaction_type": "ENTERTAINMENT"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 69,
+      "text": "We raised $30M for this moment. Today, we launch Conversion Agents.\n\nAI is changing the world. But marketing teams still spend 50%+ of their time on monotonous work: making emails, cleaning lists, and auditing workflows. We've cut that down to 5%.\n\nNow, the best marketing teams describe what they want and agents ship it. Campaigns go from idea to live in an afternoon. Teams run 10x more experiments. We call it \"vibe marketing.\"\n\nThe marketing playbook is being rewritten in real time.\n\nHere's what teams are seeing:\n\n1/ Campaigns shipped in plain English.\n\nType \"send a re-engagement nurture to enterprise accounts that haven't logged in this month, A/B test two subject lines.\" Conversion builds the segment, drafts the copy, sets up the test, and hands it back for review. One click to launch when you're ready. What used to take hours takes 10 minutes.\n\n2/ Recurring agents that run while you sleep.\n\nThey post Friday digests in Slack, qualify and route every new lead, monitor sync health, and catch broken nurtures before your VP does, so your Monday starts clean.\n\n3/ AI native to your real data.\n\nConversion is built directly on Salesforce, your data warehouse, product events, and intent signals. No other platform gives agents this much real-time context across your marketing stack.\n\nBut the MOps craft doesn't go away. The best operators still own the judgment, the timing, and the calls only a human can make.\n\nOver four years ago, James Jiao and I started Conversion to bet against Marketo, HubSpot, Pardot, and Eloqua. We saw that the category had stopped making customer love a priority. So we spent the next four years sitting with MOps teams: the people debugging syncs at 2am, cleaning lists on Sundays, and holding the back-end of every revenue org together. They told us what the category was missing. Today, we ship the product they asked us to build and the one we wished we had.\n\nA few special thank-yous:\n\n1/ Our customers, who shaped this product into what it is today: Tammy Chan, Steve Young, Jasen Henderson, Korey Beaver, Yenchun (Bailey) Liu, Stewart Price, Nathan Meyer, Jacob Wittenberg, Shannon Jhanji, Jason Ginsberg, Jaimie Anzelone, Brad Cartier, Sabrina Schmid, and many more.\n\n2/ The marketers and MOps community members who helped shape our thinking along the way: Mike Rizzo, Megan Prindle, Max Beauroyre, Steph Bian, and Aliza Schaffer.\n\n3/ Austin Nasso and Avni Barman, for bringing the launch film to life with the care MOps work deserves.\n\n4/ Our incredible investor group led by David Kwon, Puneet Agarwal, Victor Wang, and Chris Millisits, for believing in our vision.\n\n5/ And most importantly, the Conversion team. Founders are only as strong as their team. There's no team I'd rather build with.\n\nMOps deserves better tools. Today is day one.\n\nLink to our full blog and product walkthrough below 👇",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462562026335203329",
+      "urn": "urn:li:activity:7462562026335203329"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 25745,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFXuRvcJvO3Ug/company-logo_400_400/company-logo_400_400/0/1738364852122/tryconversion_logo?e=1799280000&v=beta&t=AQCMfdu_tj6eZdidoWev_K6NYlUd9WK4TyrItg7A0-k",
+        "name": "Conversion",
+        "public_identifier": "tryconversion",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/tryconversion",
+        "urn": ""
+      },
+      "comments": 9,
+      "created_at": "2026-04-20T16:23:44.984Z",
+      "is_repost": false,
+      "likes": 53,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 42,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 6,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 8,
+      "text": "Conversion is hiring an Executive Assistant 🚀 \n\nWe’re growing faster than ever. However, through all of it, culture is still our most important pillar. This role owns it!\n\nFriday night basketball. Team dinners. And most recently? A weekend retreat to an undisclosed location 👀 \n\nYou’d be the one making these happen and we’re wide open to whatever you bring to the table next!\n\nThe rest: founder support, keeping logistics tight, and supporting multiple functions across the company.\n\n💸  $1,500 referral bonus for any successful hire! Tag a friend below and have them apply via the link in the comments!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7452029249059807232",
+      "urn": "urn:li:activity:7452029249059807232"
+    }
+  ],
+  "status": "success",
+  "total": 14
+}

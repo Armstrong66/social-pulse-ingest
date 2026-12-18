@@ -1,0 +1,972 @@
+{
+  "run_id": "harvest_backfill_20261217T035152Z",
+  "stage": "harvest:auto:backfill",
+  "started_at": "2026-12-17T03:51:52.048750+00:00",
+  "finished_at": "2026-12-17T04:02:36.581669+00:00",
+  "duration_seconds": 644.53,
+  "fetched": 1042,
+  "inserted": 869,
+  "updated": 173,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 61,
+    "no_configured_adapter": 36
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:neudata": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:actively-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:agupta24": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jaredrobin": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shravantickoo": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:deanhouston-inc": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:apolloio": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:valantehr": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:diogomda": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gc-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:adriaan-dekker-google-ads-freelancer-rotterdam": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:pacer-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:shafolikapur": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:samfjacobs": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nathan-ruberto": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:garyburtka": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gregbaines": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sundarpichai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:quantified-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aryamann": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:philip-lacor-3a4167": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mgarimella": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ontra-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:arize-phoenix": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:arizeai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dharmesh": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aravind-srinivas-16051987": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vipulmshah": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:manasgarg": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:iankarnell": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:abacusai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ddex": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ian-gass": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:elliot-cook-uk": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jillianstacy-compliance": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:charlywargnier": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alexolley": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:swayable": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:totogi": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:paulsonbrett": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:rapidcanvas": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:simonsinek": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:the-new-yorker": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:fullstack-labs": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:craigrosenberg": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:datongsun": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ryanlechner": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dthakker": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alexeaton1": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:davidongchoco": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jellyfish-co": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:arcolano": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:vijil": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:yujiantang": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:hashtag-ai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:smecai": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:swinburne-innovation-studio": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:oleg-shchegolev": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:matthewvolm": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:brentcsutoras": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dilawerh": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:guilherme-conti-teixeira": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gradientlabs": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:clay-cockrell": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:janiszech": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aviso-inc": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:claude": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:stasbel": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:petra-hajal": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:larissagerlach": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:langleybarth": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:antonkrav4enko": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anthonypu": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sovos-apac-ai-based-gst-e-invoicing-compliance-": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:startupro-in": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:emollick": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kirschkatie": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:blake-brock-2080b641": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:freepik-corp": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:anilhari": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:seangrealy": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:arbelle-dolev-a50786": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:xjet": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:galimichaeli": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:adamseligman": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:pauljarratt": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:cognizant-ai-lab": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mattlowrysaas": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:thegermanaz": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:manishksinha": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:iwao-fusillo-33051747": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:sydney-runkle": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:claude-for-business": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:adamschoenfeld": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:evokevalley": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nowasysltd": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alex-pivovarov1": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:kylerobinsonplgtm": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:martech-pulse": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:saifali41": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:stevenouri": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:francesco-tinto": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:robertbukits": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:danielsmart1908": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:infinityn-international": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:autodesk-flow-studio": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:dropbox": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:progress-chef": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:xanthewells": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ceciliaziniti": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ykiriki": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:haquefarazul": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ecoreservices": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:nidaateeq": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:alberto-bermudez-ai-eng": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:olekanma-chinonso-5b9782199": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ira-robbins": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ramsrinivasanmit": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:aalo-atomics": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:philippbaldauf": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:ziaukhan": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:universityatbuffalo": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:chayennezhao": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:gabag26": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:mehmet-tasan-msc": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:priyadharshini-suresh12": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:itag-skillnet": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tirupati-tirumala-info-227495135": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:tllloyd": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:stefaniacervantes": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:monica-adriana-panait": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:annie-reiss": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "in:jim-tan-zx": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:sales-agentic-ai": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:nachonacho": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "company:sestek": {
+      "source": "serper_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

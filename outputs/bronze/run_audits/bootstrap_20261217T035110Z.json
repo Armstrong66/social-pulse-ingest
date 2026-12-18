@@ -1,0 +1,16 @@
+{
+  "run_id": "bootstrap_20261217T035110Z",
+  "stage": "bootstrap",
+  "started_at": "2026-12-17T03:51:10.126253+00:00",
+  "finished_at": "2026-12-17T03:51:10.416290+00:00",
+  "duration_seconds": 0.3,
+  "fetched": 37,
+  "inserted": 0,
+  "updated": 37,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

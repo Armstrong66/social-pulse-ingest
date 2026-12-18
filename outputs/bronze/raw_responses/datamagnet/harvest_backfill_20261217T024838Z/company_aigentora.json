@@ -1,0 +1,1680 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEOSNynQEuCgw/feedshare-image-high-res/B4DaJQI6ecJcAU-/0/1796640843918?e=1799280000&v=beta&t=aVfGOZYfcW-QXw1MGyYMk2mVmffrIa9P0CpcTj6A_KE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-07T10:54:05.929Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "A customer sends a message: \"My order arrived damaged. I need a replacement before Friday.\"\n\nWhat happens next?\n\nIt depends on what your business has implemented.\n\n\nScenario 1: Traditional automation\n----------\nAn email arrives. A rule detects the word \"refund\", creates a support ticket and sends an automatic acknowledgement.\n\nThe process works exactly as configured. But the customer's actual problem remains unresolved.\n\n\nScenario 2: A chatbot\n----------\nThe chatbot understands the complaint, explains the return policy and shares the replacement request form.\n\nMuch better. But the customer still needs someone to take action.\n\n\nScenario 3: An AI agent\n----------\nThe AI agent checks the order, verifies replacement stock, reviews delivery options, creates the replacement order if authorised, generates the return label and updates the customer.\n\nNow we're talking about a different level of business automation. 🤖\n\n\nThis is the difference between three technologies that are often confused:\n----------\n⚙️ Automation: Executes predefined, rule-based tasks.\n\n💬 Chatbots: Understand questions and communicate with people.\n\n🧠 AI Agents: Work toward a goal by reasoning, using tools and taking actions across connected systems.\n\n\nBut here's the important part:\n----------\nYou don't always need an AI agent.\n\nFor repetitive tasks, traditional automation is often faster, cheaper and more predictable.\n\nFor customer questions, a chatbot may be enough.\n\nFor multi-step tasks involving decisions, exceptions and multiple business systems, an AI agent can add significant value.\n\n\nIn fact, the best architecture often combines all three:\n----------\n- Chatbot as the conversation layer.\n- AI agent as the reasoning and decision layer.\n- Automation as the execution backbone.\n\n\nAt Aigentora, we help businesses identify the right approach and build AI agents, intelligent chatbots and workflow automation around real operational requirements.\n\nWe've published a beginner-friendly guide explaining the differences, real-world examples across industries, implementation considerations and how to choose the right solution.\n\n📖 Read the complete guide:\nhttps://lnkd.in/dXSCcxGU\n\nDon't implement AI just because it's trending. Implement the right technology for the problem you're solving.\n\n\n#AIAgents #AgenticAI #AIAutomation #AIChatbots #BusinessAutomation #WorkflowAutomation #DigitalTransformation #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535657886644076544",
+      "urn": "urn:li:activity:7535657886644076544"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQH59vrXLT1Ptg/feedshare-image-high-res/B4DaIrxihXGYAQ-/0/1796030736704?e=1799280000&v=beta&t=eLTwVrNbj-ePcBPKAJZTs3-3tBodOCfGNVNtphqR5Gc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-11-30T09:25:38.439Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 10,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Imagine a potential customer asking ChatGPT:\n\n\"Which AI development company should I consider for my business?\"\n\nChatGPT gives an answer. It mentions a few companies, explains their expertise and provides sources.\n\nBut your company isn't mentioned.\n\nNow imagine this happening across hundreds of potential customer searches.\n\nYour website may have good SEO rankings. Your content may be indexed by Google. You may even be investing consistently in content marketing.\n\nBut are AI search engines discovering, understanding and citing your brand?\n\nThis is where Generative Engine Optimization (GEO) comes in. 🤖\n\nSearch is evolving.\n\nPeople are no longer just searching for websites. They're asking AI tools such as ChatGPT, Google AI Overviews, Gemini, Perplexity and Claude for recommendations, comparisons and answers.\n\nAnd brands need to adapt.\n\nGEO focuses on making your content easier for AI systems to discover, understand, trust and cite.\n\nSo, what should businesses start doing?\n\n🔹 Answer questions directly: Structure content around the actual questions customers ask.\n\n🔹 Publish original insights: Share expertise, real data, customer experiences and practical knowledge.\n\n🔹 Build brand authority: Earn genuine mentions and references across trusted websites and communities.\n\n🔹 Strengthen content credibility: Support important claims with evidence, statistics and reliable sources.\n\n🔹 Make your website AI-accessible: Ensure important content is crawlable, indexable and technically accessible to search engines.\n\n🔹 Measure AI visibility: Monitor brand mentions, citations and referral traffic from AI platforms.\n\nHere's something important:\n\nGEO doesn't replace SEO. It builds on it.\n\nTraditional SEO helps your pages compete in search results. GEO helps your brand become a credible source within AI-generated answers.\n\nAt Aigentora, we're exploring how businesses can prepare their digital presence for this new search experience.\n\nWe've published a practical guide covering GEO fundamentals, SEO vs GEO, how AI engines select sources, eight actionable optimisation tactics and ways to measure AI visibility.\n\n📖 Read the complete guide:\nhttps://lnkd.in/dCNw9TWs\n\nThe next question businesses should ask isn't only:\n\n\"Are we ranking on Google?\"\n\nIt's also:\n\n\"When AI answers our customers' questions, is our brand part of that answer?\"\n\n#GEO #GenerativeEngineOptimization #AISEO #AISearch #SEO #AEO #DigitalMarketing #AIVisibility #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533098910358249474",
+      "urn": "urn:li:activity:7533098910358249474"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFFhxs8968xag/feedshare-image-high-res/B4DaIHs03uHcAU-/0/1795425521396?e=1799280000&v=beta&t=D_zNd_C2K1pjrtsSFOM-azQTAkCbxV5bIBiuiv3OKWI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-23T09:18:43.374Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 10,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🚢 What if your logistics team stopped chasing shipments and started managing exceptions?\n\nEvery day, logistics and supply chain teams deal with:\n\n❌ Checking multiple carrier tracking portals  \n❌ Following up with vendors for dispatch updates  \n❌ Manually updating shipment ETAs  \n❌ Responding to repeated \"Where is my order?\" questions  \n❌ Identifying shipment delays too late  \n\nThese repetitive activities consume valuable time and slow down operations.\n\nAI agents can change how logistics teams work. 🤖\n\nImagine an AI-powered logistics agent that can:\n\n✅ Track shipments across carriers, ports and transport networks.  \n✅ Read vendor emails, PDFs and shipment documents.  \n✅ Match updates with purchase orders and customer orders.  \n✅ Predict delivery delays and update estimated arrival times.  \n✅ Automatically follow up with vendors.  \n✅ Notify customers about delivery changes proactively.  \n✅ Escalate critical exceptions to the right team members.\n\nThe real opportunity isn't simply automating shipment tracking. It's connecting information, making it actionable, and allowing routine operational decisions to happen automatically with appropriate human oversight.\n\nAt Aigentora, we explore how AI agents can connect existing ERP, TMS, WMS, carrier APIs, EDI and communication systems to create smarter supply chain operations.\n\nWe have explained the complete workflow, practical use cases and a 90-day implementation approach in our latest article.\n\n📖 Read the complete article:\nhttps://lnkd.in/dtUj-7j8\n\nStop chasing shipments. Start managing exceptions.\n\n#AgenticAI #AIinLogistics #SupplyChainAutomation #LogisticsTechnology #AIAgents #WorkflowAutomation #DigitalTransformation #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530560454390128640",
+      "urn": "urn:li:activity:7530560454390128640"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHJlWOvYLvw3w/feedshare-image-high-res/B4DaHiuB.lGYAQ-/0/1794805080445?e=1799280000&v=beta&t=f9gWPNfXYxzH9y5T2xBwkr6HIczNoQRzyUK6g8V11fI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-11-16T04:58:01.473Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Real estate businesses don't just lose deals because of pricing. Sometimes, they lose them because they respond too late.\n\nWhat if every property enquiry received an instant response, every prospect was automatically qualified, and serious buyers or tenants were routed to the right agent?\n\nAI can make this possible.\n\nFrom WhatsApp and website enquiries to lead scoring, CRM updates, and property viewing bookings, intelligent automation helps real estate teams focus on the leads that matter.\n\nRespond faster. Qualify smarter. Close more opportunities.\n\nExplore how AI is transforming real estate lead qualification. 👇\n\nhttps://lnkd.in/d_5vR6Ni\n\n#RealEstate #PropTech #AIinRealEstate #PropertyManagement #AIAutomation #LeadGeneration #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527958132443148288",
+      "urn": "urn:li:activity:7527958132443148288"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEG-S036GdEWA/feedshare-shrink_1280/B4DaHJ2bpnLUAI-/0/1794387852171?e=1799280000&v=beta&t=l6SGzHcNgYUdbCPXgW0G-YJPUqTx6x9enq7blyRO3yY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-11T09:04:14.029Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Imagine managing an ecommerce catalogue with 5,000 products.\n\nEvery product needs a title, description, specifications, images, categories, and accurate product information.\n\nYour team spends hours importing spreadsheets, rewriting descriptions, fixing inconsistent data, and updating product listings.\n\nAnd just when everything is ready, another batch of products arrives. The process starts all over again. 😓\n\nWhat if AI could take care of much of this repetitive work?\n\nFrom transforming raw product data into engaging descriptions to automating catalogue imports and organizing product information, AI is changing how ecommerce businesses manage their catalogues.\n\nThe result? Less manual effort, faster product launches, and more time to focus on growing the business.\n\nAt Aigentora, we're exploring practical ways to bring AI into everyday ecommerce operations.\n\n👇 Discover how AI can automate product descriptions and catalogue imports:\n\nhttps://lnkd.in/dCNXXxUn\n\nYour team should focus on growing the business, not spending hours managing spreadsheets.\n\n#AIinEcommerce #EcommerceAutomation #ArtificialIntelligence #AIAutomation #ProductCatalog #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526208153705914368",
+      "urn": "urn:li:activity:7526208153705914368"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFaN9-yxHQvgA/feedshare-image-high-res/B4DaF315S8JQAY-/0/1793011979697?e=1799280000&v=beta&t=sl6nEsDE59oROfBhk3qYOm8tYmMoObGDHKQ8r4kPr2s",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-26T10:53:01.785Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🏦 Can AI help insurance and financial services move from reactive operations to smarter, faster decisions?\n\nFrom claims processing to fraud detection, AI is creating new opportunities to improve efficiency, strengthen risk assessment, and deliver more personalized customer experiences.\n\nAt Aigentora, we explore how AI and machine learning can help insurance and financial organizations with:\n\n🤖 Automated underwriting and claims processing  \n🔍 Fraud detection and risk analytics  \n📄 Intelligent document processing and KYC  \n💬 AI-powered customer support and virtual assistants  \n📊 Real-time financial insights and compliance workflows  \n\nThe real opportunity isn't just adopting AI. It's applying it to the right business challenges—with security, accountability, and measurable outcomes in mind.\n\nExplore how AI can transform insurance and financial services in our latest guide. 👇\n\n🔗 https://lnkd.in/dNUZUyAs\n\n#AIinFinance #InsurTech #FinTech #AIAutomation #ArtificialIntelligence #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7520437327249166336",
+      "urn": "urn:li:activity:7520437327249166336"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFIXAmQsUtA4g/feedshare-shrink_1280/B4DaFSrgdJLMAM-/0/1792388499488?e=1799280000&v=beta&t=r3pgYvLdFueNqbt6PrFrQqAHShzQp2hTH3vSEQ1mL_c",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHeeEUIgb1KiA/feedshare-shrink_800/B4DaFSrgdXKkAc-/0/1792388499511?e=1799280000&v=beta&t=5Us89pztI2oyWdpFhRvl0IirnoTrggA2_tuAAWWrO2A",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-19T05:41:41.444Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "What if your support team could stop investigating repetitive integration errors and focus on solving more complex problems? 🚀\n\nAs businesses scale, managing errors across #Shopify, #ERP, #WMS, #CRM, and other connected systems becomes increasingly complex.\n\nAt Aigentora, we partnered with Patchworks to transform manual error monitoring into an AI-driven automation framework.\n\n🤖 Intelligent error classification\n⚡ Automated diagnostics and resolution\n🔔 Real-time alerts and monitoring\n📈 Scalable, AI-powered operations\n\nThe outcomes speak for themselves:\n✅ 70% reduction in manual error triaging\n✅ 85% improvement in system uptime and reliability\n\nThis is where AI delivers real business value — not just by automating tasks, but by improving reliability, reducing operational overhead, and enabling businesses to scale more efficiently.\n\nCurious how AI can make your business operations smarter and more resilient? Explore the full case study. 👇\n\n🔗 https://lnkd.in/eW5Qib3K\n\n#AI #AIAutomation #AIAgents #SystemIntegration #Ecommerce #DigitalTransformation #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517822261161267200",
+      "urn": "urn:li:activity:7517822261161267200"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-12T06:43:55.645Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:50780",
+          "name": "Xero",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:784652",
+          "name": "Shopify",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7515298304512106496",
+      "original_post_urn": "urn:li:activity:7515298304512106496",
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [],
+        "author": {
+          "followers": 1769,
+          "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGLxDAKhM3i7w/company-logo_400_400/company-logo_400_400/0/1667652760693/borntechies_logo?e=1799280000&v=beta&t=7aou8V8_zwJ4OaA9yfBnN76eYRmqtvNtexNTrJ75-HY",
+          "name": "Born Techies",
+          "public_identifier": "borntechies",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/borntechies",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-10-12T06:32:23.286Z",
+        "is_repost": false,
+        "likes": 5,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 3,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          },
+          {
+            "count": 1,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "How do you scale B2B ecommerce with 100,000+ industrial products?\n\nOur work with Precishop combined Shopify, ERP integrations, smarter product discovery, and AI-powered assistance to help achieve 3× growth in B2B online orders. 🚀\n\nRead the case study 👇\n\n#B2BEcommerce #Shopify #ERPIntegration #IndustrialEcommerce #BornTechies",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515298304512106496",
+        "urn": "urn:li:activity:7515298304512106496"
+      },
+      "shares": 1,
+      "text": "Amazing results for Precishop! 🚀 Proud to see how Aigentora’s AI-enabled Xero and Shopify integration is transforming ecommerce operations and delivering real business value.\n\nConnecting ecommerce with accounting is about much more than syncing orders and transactions.\n\nIt’s about reducing manual work, improving financial data accuracy, streamlining reconciliation, and giving businesses better visibility into their operations.\n\nWhen Shopify and Xero work seamlessly together, businesses can spend less time managing data and more time focusing on growth.\n\nAdding AI to the equation creates even more opportunities to automate workflows and improve operational efficiency.\n\nThe real value of AI lies in solving practical business challenges and delivering measurable outcomes.\n\nA great example of how the right combination of integration and intelligent automation can make a real difference!\n\n#AI #Shopify #Xero #ERPIntegration #EcommerceAutomation #DigitalTransformation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515301208476229632",
+      "urn": "urn:li:activity:7515301208476229632"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 25733,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGkKnMO3jA5AA/mp4-720p-30fp-crf28/B4DaCKhiQBHUB8-/0/1789030444253?e=1798081200&v=beta&t=3CIXwz3Qr9fnvMmmvj34srW6LKl9nzL6_UenfDtTnGY"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Jaydeep Patel",
+        "public_identifier": "jaydeeppatelse",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/jaydeeppatelse",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-10T17:31:26.816Z",
+      "is_repost": true,
+      "likes": 14,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503737539271479296",
+      "original_post_urn": "urn:li:ugcPost:7503737539271479296",
+      "reactions": [
+        {
+          "count": 13,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 2,
+      "text": "AI agents are becoming the next generation of shoppers. 🤖🛍️\n\nMeta’s new Muse is a great signal of where ecommerce is heading. \"AI agents that can discover products, compare options and eventually complete purchases\".\n\nFor Shopify merchants, this means one thing:\n----------\nYour store needs to be ready not only for human shoppers, but also for AI shoppers.\nProduct data, catalog structure, discoverability and checkout will become more important than ever.\n\nAgentic Commerce is here. Are your Shopify stores ready?\n\n#Shopify #AI #Ecommerce #AgenticCommerce #AIAgents #ShopifyPlus",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7503867750398930944",
+      "urn": "urn:li:activity:7503867750398930944"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-24T07:15:49.810Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7497547631070449664",
+      "original_post_urn": "urn:li:activity:7497547631070449664",
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQEi4CvByeffDw/feedshare-shrink_1280/B4DaAyjtPsKwAM-/0/1787554616535?e=1799280000&v=beta&t=Nm0bNAJ1B5IGfLT53kN3izcVBevMO_aqkxqP9njRX3w",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          },
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQHJ4o8KvN4OTw/feedshare-shrink_1280/B4DaAyj1K4JIAM-/0/1787554650889?e=1799280000&v=beta&t=UAVT8P1fcxJXPGTHz2RMog_gL7xEHyP2X-6Bt5kPBOc",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 1769,
+          "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGLxDAKhM3i7w/company-logo_400_400/company-logo_400_400/0/1667652760693/borntechies_logo?e=1799280000&v=beta&t=7aou8V8_zwJ4OaA9yfBnN76eYRmqtvNtexNTrJ75-HY",
+          "name": "Born Techies",
+          "public_identifier": "borntechies",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/borntechies",
+          "urn": ""
+        },
+        "comments": 1,
+        "created_at": "2026-08-24T06:57:32.946Z",
+        "is_repost": false,
+        "likes": 11,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 10,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 4,
+        "text": "How we helped TUMLE build a stronger Shopify D2C growth engine\n\nTUMLE, a Danish children's lifestyle brand, had a strong product and an established customer base - but there was an opportunity to make its digital customer journey work harder.\n\n----------\n\nBorn Techies worked across 4 key growth pillars:\n\n🔹 CRO: Improved key conversion touchpoints, CTAs, trust signals and product information.\n\n🔹 UX: Made product benefits, safety, use cases and purchase information clearer for parents.\n\n🔹 Ads: Better aligned campaign messaging with the Shopify experience and landing journey.\n\n🔹 AEO & LLM Search Optimization 🤖: Structured product and brand content around conversational search and AI-powered discovery.\n\n----------\n\nOne measurable outcome: Ads conversion rate improved from 1.1% to 2.8%.\n\nThe bigger takeaway?\n\nFor modern D2C brands, Shopify growth is no longer just about optimizing the store.\n\nIt's about connecting:\n\nTraffic → UX → Conversion → Customer Experience → AI Search Visibility\n\n----------\n\nRead the full TUMLE case study 👇\n\nhttps://lnkd.in/dEruC2Cz\n\n#Shopify #ShopifyCRO #EcommerceGrowth #D2C #AEO #LLM #AI #ShopifyPlus #ConversionRateOptimization",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7497547631070449664",
+        "urn": "urn:li:activity:7497547631070449664"
+      },
+      "shares": 0,
+      "text": "🤖 AI Search is changing how customers discover products.\n\nAnd brands need to prepare for it.\n\nIn our recent work with TUMLE, a Danish children's lifestyle brand, we went beyond traditional SEO and optimized its product and brand content for AEO (Answer Engine Optimization) and LLM-powered search.\n\nWe structured the brand's information around the questions customers - and increasingly AI systems - need to understand:\n\n→ What is the product?\n→ Who is it for?\n→ What problems does it solve?\n→ How is it used?\n→ What are its benefits?\n→ Is it safe?\n→ Why should someone choose it?\n\nFor TUMLE, this meant creating clearer relationships between its products, children's motor development, balance, active play, safety, and family use.\n\nThe goal wasn't simply to rank higher.\n\nIt was to become easier for AI systems to understand, retrieve and recommend.\n\nThis is the shift we're seeing:\n\nSEO → Search Visibility\nAEO → Answer Visibility\nLLM Optimization → AI Recommendation Visibility\n\nAnd this is only the beginning.\n\nRead the full case study:\nhttps://lnkd.in/dEruC2Cz\n\n#AI #AEO #LLM #GenerativeAI #AIsearch #AnswerEngineOptimization #EcommerceAI #D2C #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7497552231651618816",
+      "urn": "urn:li:activity:7497552231651618816"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-18T11:48:56.397Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495446634785501184",
+      "urn": "urn:li:activity:7495446634785501184"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHnHkCLvmA2Qw/feedshare-image-high-res/B4DZ_G4RgaI4AU-/0/1785748068625?e=1799280000&v=beta&t=e0BhpYxw9XX6yIHoKWp3MMUh1eo7Sw5kNYcWBKdjqTY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-03T09:07:50.430Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "The Doctor Isn't Being Replaced. The Paperwork Is.\n\nA few years ago, the conversation around AI in healthcare was:\n\n\"Will AI replace doctors?\"\n\nToday, the conversation has changed.\n\nHealthcare organizations are asking:\n\n\"How can AI help our doctors spend more time with patients instead of paperwork?\"\n\nThat's where the real opportunity lies.\n\nImagine a healthcare system where AI can:\n\n🩺 Assist clinicians with faster, more accurate diagnostics\n📅 Automate appointment scheduling and patient follow-ups\n🤖 Provide 24/7 virtual patient support\n📊 Predict patient risks before complications occur\n💊 Reduce medication errors with intelligent decision support\n📁 Streamline documentation, billing, and claims processing\n\nAI isn't replacing healthcare professionals.\n\nIt's helping them make faster decisions, reduce administrative burden, and deliver more personalized care. As adoption grows, organizations are using AI for diagnostics, workflow automation, predictive analytics, and patient engagement while keeping clinicians at the center of care.\n\nAt Aigentora, we build secure, enterprise-grade AI solutions that integrate with healthcare workflows to improve operational efficiency, patient experiences, and clinical outcomes.\n\nLearn more:\nhttps://lnkd.in/dRsbmhRu\n\nIf you could automate one healthcare workflow today, what would it be?\n\n#AI #Healthcare #HealthTech #ArtificialIntelligence #DigitalHealth #AIAgents #MachineLearning #HealthcareInnovation #HospitalAutomation #PatientExperience #HealthcareAI #WorkflowAutomation #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7489970274797420544",
+      "urn": "urn:li:activity:7489970274797420544"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-07-22T20:51:43.325Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAbj0hwBLXi38wZHuC9FZpPNpNOnwDY_hzk",
+          "name": "Jaydeep Patel",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7485391761939316736",
+      "original_post_urn": "urn:li:activity:7485391761939316736",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQHRdb2hiq5Erg/feedshare-shrink_1280/B4DZ.F0GykH0AM-/0/1784656466713?e=1799280000&v=beta&t=OLWZE1I-Q3sQiRuj1ayFqjcTzvbbX3UjIk00WsyrNVo",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Jaydeep Patel",
+          "public_identifier": "jaydeeppatelse",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/jaydeeppatelse",
+          "urn": ""
+        },
+        "comments": 2,
+        "created_at": "2026-07-21T17:54:27.900Z",
+        "is_repost": false,
+        "likes": 46,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 43,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 3,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 3,
+        "text": "@DotDev Shopify",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7485391761939316736",
+        "urn": "urn:li:activity:7485391761939316736"
+      },
+      "shares": 0,
+      "text": "Exchanging thoughts on AI workflows in Shopify?\nconnect with Jaydeep Patel at #DotDev 2026.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7485798758010777601",
+      "urn": "urn:li:activity:7485798758010777601"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEv2hUCaZ5zgg/feedshare-shrink_1280/B4DZ.K0kGQI0AM-/0/1784740463603?e=1799280000&v=beta&t=h-EKOMoZGA-MchXsyqAED7zCVTdpmFx5uzn-q5KS-P8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGmlU4bjy-iDQ/feedshare-shrink_1280/B4DZ.K0kEeIIAM-/0/1784740465876?e=1799280000&v=beta&t=HDRhQgxr9ypwc41CR6_ME3FdGPIptkzA8MfFD3OMWLs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEpybpGQRYa8g/feedshare-image-high-res/B4DZ.K0kHhIYAU-/0/1784740469449?e=1799280000&v=beta&t=QoVDvduPfMHcfPJZJfUuSUAFZ1Qw9DFMoifJ4cAXd2Q",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFG78MCYf-mPA/feedshare-image-high-res/B4DZ.K0kFiK8AU-/0/1784740468502?e=1799280000&v=beta&t=3evNLJgF_H_IuHB7dtAraoqbw275izBh2YPUfgziSEA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHou7z3iD_MPA/feedshare-image-high-res/B4DZ.K0kBJI4AU-/0/1784740465003?e=1799280000&v=beta&t=ZCyfhTml_Av9FlZUazh_PaIA_mSQ_RSnNhvmFSBXry0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEWNCdHmNpqWA/feedshare-image-high-res/B4DZ.K0kEbK0AU-/0/1784740465837?e=1799280000&v=beta&t=uQfZzbd4BCzFqXEGu4PKwqZpdsBxEFBEPKvONDIZCRM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1769,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGLxDAKhM3i7w/company-logo_400_400/company-logo_400_400/0/1667652760693/borntechies_logo?e=1799280000&v=beta&t=7aou8V8_zwJ4OaA9yfBnN76eYRmqtvNtexNTrJ75-HY",
+        "name": "Born Techies",
+        "public_identifier": "borntechies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/borntechies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-07-22T20:49:58.894Z",
+      "is_repost": true,
+      "likes": 14,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485744096750276608",
+      "original_post_urn": "urn:li:ugcPost:7485744096750276608",
+      "reactions": [
+        {
+          "count": 14,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "We are at Shopify #DotDev 2026\n\nSo far -\n\nIntro + Shopify talks + App Developers + sessions + UCP & AI + friends from different countries + Toronto vibes\n\n…",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7485798319995416577",
+      "urn": "urn:li:activity:7485798319995416577"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Viral Shah",
+        "public_identifier": "viral-shah-9606b7103",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/viral-shah-9606b7103",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-07-17T09:55:46.498Z",
+      "is_repost": true,
+      "likes": 6,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAbj0hwBLXi38wZHuC9FZpPNpNOnwDY_hzk",
+          "name": "Jaydeep Patel",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7481236054939979776",
+      "original_post_urn": "urn:li:activity:7481236054939979776",
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQG5xs8JCDTkZw/feedshare-shrink_1280/B4DZ9KwjAHKYAM-/0/1783665668594?e=1799280000&v=beta&t=zNrHyPcm3AqAaVTLWs6WKdZ-bwsrjgtRBScezFKU-YQ",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Jaydeep Patel",
+          "public_identifier": "jaydeeppatelse",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/jaydeeppatelse",
+          "urn": ""
+        },
+        "comments": 1,
+        "created_at": "2026-07-10T06:41:10.142Z",
+        "is_repost": false,
+        "likes": 19,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 18,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "EMPATHY"
+          }
+        ],
+        "shared_post": null,
+        "shares": 2,
+        "text": "Hello Shopify Folks - glad to connect with those attending DotDev 2026 in Toronto, would love to exchange talks -\n1. What Shopify community is currently building.\n2. What consumers want in 2026-2030.\n3. Industry insights.\n4. UCP by Shopify + Google.\n5. How AI is helping grow eCommerce.\n6. And, networking + attending meetups around the DotDev event days between 📆 19-25 July, 2026.\n\nSee you in Toronto 🙋‍♂️ 🇨🇦\n\n#DotDev #ShopifyDotDev #DotDev2026 #TorontoTechEvents #Shopify",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7481236054939979776",
+        "urn": "urn:li:activity:7481236054939979776"
+      },
+      "shares": 2,
+      "text": "All the best to connect with amazing people, learn from the Shopify community, explore what's next for commerce, and return with fresh ideas that help us build even better solutions.\nIf you're attending, Jaydeep Patel would love to connect!\n\n#DotDev #Toronto #Canada #ShopifyCommunity #ShopifyEcosystem #ShopifyPartner #AI #Networking #ShopifyEditions #TorontoTech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483821744185753601",
+      "urn": "urn:li:activity:7483821744185753601"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-06-29T08:44:17.647Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Most B2B businesses think AI is about replacing people.\n\nThey're asking the wrong question.\n\nThe real question is:\n\n\"Which repetitive tasks are slowing down your team's growth?\"\n\nImagine if your business could:\n----------\n✅ Respond to every lead within seconds, 24/7\n✅ Automatically qualify prospects before they reach sales\n✅ Prepare meeting summaries and update your CRM instantly\n✅ Generate proposals and follow-up emails in minutes\n✅ Answer customer support queries around the clock\n✅ Analyze business data and provide actionable insights daily\n✅ Automate repetitive back-office workflows across departments\n\nAI isn't replacing your sales team, support team, or operations team.\n\nIt's helping them focus on what humans do best:\n----------\n1. Building relationships\n2. Solving complex problems\n3. Closing deals\n4. Making strategic decisions\n\nThe companies that gain the biggest advantage won't necessarily have the largest AI budgets.\n\nThey'll be the ones that identify the right business processes to automate and implement AI thoughtfully.\n\nIn the next few years, the gap won't be between businesses that use AI and those that don't.\n\nIt will be between businesses that use AI strategically and those that continue relying on manual processes.\n\nThe question isn't whether AI will impact your business.\n\nThe question is: Which business process will you automate first?\n\n#ArtificialIntelligence #B2B #BusinessAutomation #AIAgents #WorkflowAutomation #DigitalTransformation #BusinessGrowth #Productivity #Innovation #AIAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477280773860089856",
+      "urn": "urn:li:activity:7477280773860089856"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-22T07:18:31.246Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7464593440291348482",
+      "original_post_urn": "urn:li:activity:7464593440291348482",
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQHaK-g8tRw-CA/feedshare-shrink_800/B4DZ5eQLWXJoAc-/0/1779697759868?e=1799280000&v=beta&t=VO5oO2ThWGxkji8R8Ac2AW3kuLBkgtiFb_WiNnLz04Q",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          },
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQEQRKorG0pxBg/feedshare-image-high-res/B4DZ5eQLa1G4AU-/0/1779697760166?e=1799280000&v=beta&t=Hx1QcQP5zl12a1fmYuvtokanRQoyo2ywRlQX6I0XyU0",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 123,
+          "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+          "name": "Aigentora - Automate With AI Agents",
+          "public_identifier": "aigentora",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/aigentora",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-05-25T08:29:21.605Z",
+        "is_repost": false,
+        "likes": 7,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 6,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 3,
+        "text": "AI-Driven Error Detection & Resolution Automation for Patchworks\n\nWe solved with AI:- Patchworks is a leading integration platform enabling fast, scalable connections between eCommerce(Shopify / BigCommerce / Adobe Commerce), ERP, WMS, CRM, and retail systems. As integration volume increased, so did the complexity of monitoring, diagnosing, and resolving system errors across client environments.\n\nLearn full case study here:-\nhttps://lnkd.in/eW5Qib3K",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7464593440291348482",
+        "urn": "urn:li:activity:7464593440291348482"
+      },
+      "shares": 2,
+      "text": "Most companies don't have an AI problem.\n\nThey have an operations problem.\n\nAs businesses connect Shopify, ERPs, WMS, CRMs, marketplaces, and third-party systems, thousands of transactions move through those integrations every day.\n\nThe challenge isn't moving the data.\n\nThe challenge is what happens when something breaks.\n\nA failed order sync.\nA missing inventory update.\nA customer record that doesn't reach the ERP.\nAn integration error buried somewhere in thousands of log entries.\n\nTraditionally, teams discover the issue after a customer complains or an operations team member manually investigates it.\n\nWhat if AI could monitor, classify, diagnose, and even resolve many of these issues automatically?\n\nThat's exactly why we built this solution for Patchworks.\n\nAI isn't just about chatbots and content generation. Some of the highest ROI AI implementations happen behind the scenes—reducing operational overhead, improving system reliability, and helping teams focus on growth instead of troubleshooting.\n\nA great example of AI delivering measurable business value.\n\nRead the full case study below 👇\n\n#AI #AIAgents #AgenticAI #Automation #Patchworks #eCommerce #ERP #Operations #DigitalTransformation #AIgentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7474722473230372864",
+      "urn": "urn:li:activity:7474722473230372864"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEy4ERjQ24ISA/feedshare-image-high-res/B4DZ6mbXHiG8AU-/0/1780908651227?e=1799280000&v=beta&t=Kmxiv7rwcuDWNQycKeY57fh2IF1Nj15GX0nxSefqXWE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-08T08:50:52.449Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🚀 Just Dropped: How We Strengthened Platform Integrity & Safety for elai.io\n\nAt Aigentora.ai, we recently partnered with elai.io to tackle one of the most critical challenges in AI video platforms: scaling without compromising safety and integrity.\n\n🎯 The Challenge:\nWhen AI video platforms scale without proper guardrails, they face business, legal, and trust risks that can derail growth. elai.io needed robust solutions to maintain platform integrity while expanding their user base.\n\n💡 What We Delivered:\n✅ Enhanced platform safety mechanisms\n✅ Strengthened integrity guardrails\n✅ Scalable security architecture\n✅ Trust-focused risk management\n\n🔥 The Impact:\nelai.io now has a fortified platform that can scale confidently while maintaining the highest standards of safety and user trust.\n\nThis case study proves that AI safety isn't just about preventing unsafe answers—it's about building runtime governance that enables enterprise-scale growth.\n\n📖 Read the full case study: https://lnkd.in/dd5YRH9d\n\n🤖 Building trustworthy AI requires the right balance of innovation + guardrails. Let's connect if you're scaling AI products and need robust safety infrastructure.\n\n#AI #AISafety #MachineLearning #AIAgents #EnterpriseAI #TechInnovation #Aigentora #elai #PlatformSecurity #AIDevelopment\n\nAigentora.ai\nAI & ML Development Services | Helping companies build trustworthy AI at scale",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7469672284602085376",
+      "urn": "urn:li:activity:7469672284602085376"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-01T09:32:15.852Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467145985689927680",
+      "urn": "urn:li:activity:7467145985689927680"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHaK-g8tRw-CA/feedshare-shrink_800/B4DZ5eQLWXJoAc-/0/1779697759868?e=1799280000&v=beta&t=VO5oO2ThWGxkji8R8Ac2AW3kuLBkgtiFb_WiNnLz04Q",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEQRKorG0pxBg/feedshare-image-high-res/B4DZ5eQLa1G4AU-/0/1779697760166?e=1799280000&v=beta&t=Hx1QcQP5zl12a1fmYuvtokanRQoyo2ywRlQX6I0XyU0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-25T08:29:21.605Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 3,
+      "text": "AI-Driven Error Detection & Resolution Automation for Patchworks\n\nWe solved with AI:- Patchworks is a leading integration platform enabling fast, scalable connections between eCommerce(Shopify / BigCommerce / Adobe Commerce), ERP, WMS, CRM, and retail systems. As integration volume increased, so did the complexity of monitoring, diagnosing, and resolving system errors across client environments.\n\nLearn full case study here:-\nhttps://lnkd.in/eW5Qib3K",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7464593440291348482",
+      "urn": "urn:li:activity:7464593440291348482"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E1FAQFQQcUJbFmvXg/feedshare-document-cover-images_1920/B4EZ4585odKkBQ-/0/1779088728350?e=1798081200&v=beta&t=ow2jvfYAEMHIDD7SWT-CQbn7BI9b9jQGEqE2o33Dh-M",
+          "page_count": 17,
+          "title": "AI-Enabled eCommerce Growth - By Born Techies",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D4E1FAQFQQcUJbFmvXg/feedshare-document-url-metadata-scrapper-pdf/B4EZ4585odKkA4-/0/1779088727930?e=1798081200&v=beta&t=IDdafiv5xTNTFGeyGXTeG0NWQXfPDyR_fRwkCbNwkHY"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Jaydeep Patel",
+        "public_identifier": "jaydeeppatelse",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/jaydeeppatelse",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-18T07:35:46.985Z",
+      "is_repost": true,
+      "likes": 16,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:17992454",
+          "name": "Born Techies",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7462039390241067008",
+      "original_post_urn": "urn:li:ugcPost:7462039390241067008",
+      "reactions": [
+        {
+          "count": 12,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "AI is transforming how online stores attract, convert, and retain customers.\n\nWe Born Techies design and implement practical AI solutions that automate merchandising, customer support, marketing, and operations - helping eCommerce brands grow revenue while reducing manual effort.\n\nLearn more through these slides 👇",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462043242138763264",
+      "urn": "urn:li:activity:7462043242138763264"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGz_n3YCaXEqA/feedshare-shrink_1280/B4EZ4WPvv6GkAM-/0/1778489687268?e=1799280000&v=beta&t=kHq3VJ5N9r_elcHQ3F6yPkuG3Nr1nbPff21bQxaSkmg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-05-11T08:54:48.349Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "A traveler calls at 11:47 PM.\n\nThey want to book a sunrise tour for the next morning.\n\nThe human booking team has gone home.\n\nThe call goes unanswered.\n\nRequired information is not available on their website, unable to buy online.\n\nThe traveler moves on and books with a competitor.\n\nNo complaint.\nNo bad review.\nJust lost revenue.\n\n==========\n\nThis is the invisible problem many travel businesses face.\n\nNot poor service.\nNot bad pricing.\nNot weak marketing.\n\nJust missed calls.\n\nAnd in travel, a missed call often means a missed booking.\n\n==========\n\nDayTours4U, a tours and activities company operating across Latin America, faced exactly this challenge.\n\nCustomers were calling in multiple languages.\nThey wanted real-time availability.\nThey asked about cancellations, discounts, and payment options.\n\nThe business was growing, but the booking process was still heavily dependent on human agents.\n\n==========\n\nSo they introduced a Voice AI booking agent.\n\nNow, when someone calls:\n\n=> The AI answers instantly\n=> Checks live availability\n=> Applies discounts\n=> Processes payments\n=> Sends confirmations\n\nAll in natural conversation.\n\nAt any hour.\n\nIn multiple languages.\n\n==========\n\nThe result?\n\nThe business was able to automate a significant portion of its booking calls, reduce support workload, and increase completed reservations.\n\nMore importantly, they stopped losing customers simply because no one was available to answer the phone.\n\n==========\n\nVoice AI is not about replacing humans.\n\nIt is about ensuring your business never says:\n\n“Sorry, we missed your call.”\n\n==========\n\nFor travel companies, the question is no longer whether AI can take bookings.\n\nThe real question is:\n\nHow many bookings are being lost after business hours?\n\nFull case study: https://lnkd.in/eFs9dWtb\n\n#VoiceAI #TravelTech #AI #BookingAutomation #TravelIndustry #CustomerExperience #ConversationalAI #TourismTech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7459526413801611264",
+      "urn": "urn:li:activity:7459526413801611264"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-27T09:50:03.004Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7454466886353854464",
+      "urn": "urn:li:activity:7454466886353854464"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-20T08:45:20.433Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7451913886611730432",
+      "urn": "urn:li:activity:7451913886611730432"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-04-13T08:40:12.293Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7449375879119396864",
+      "urn": "urn:li:activity:7449375879119396864"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-06T07:27:33.623Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446820882473373696",
+      "urn": "urn:li:activity:7446820882473373696"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHPnRjc7xZW1A/feedshare-shrink_1280/B4EZ1hqK6rI0AM-/0/1775459938228?e=1799280000&v=beta&t=0wQJvvX-Y9JLt0YjCk6ccRt_tSTiKCLtTscL3WI_WI4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Zian Gabriel",
+        "public_identifier": "zian-gabriel-8327673b0",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/zian-gabriel-8327673b0",
+        "urn": ""
+      },
+      "comments": 3,
+      "created_at": "2026-04-06T07:20:05.214Z",
+      "is_repost": true,
+      "likes": 7,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:98828489",
+          "name": "Retell AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:86583130",
+          "name": "ElevenLabs",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:100651155",
+          "name": "Vapi",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:400528",
+          "name": "Twilio",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446818727846809600",
+      "original_post_urn": "urn:li:activity:7446818727846809600",
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Why Voice Agent Is Better Than an IVR or Human Receptionist?\n\nA traditional IVR frustrates callers with \"press 1 for billing.\" A human receptionist costs $35,000–$55,000 per year, works fixed hours, and can only handle one call at a time. A Voice AI Agent is neither.\n\nA Voice AI Agent answers the phone in a natural, human-like voice. It understands what the caller actually said — not just keywords — holds a full back-and-forth conversation, takes actions in your booking system or CRM in real time, and resolves the call without human involvement. When something genuinely needs a person, it transfers the call with full context already provided.\n\nAt Aigentora, we build Voice AI Agents for businesses that receive repetitive inbound calls — clinics, hotels, salons, agencies, law firms, real estate offices, and event platforms. We use Retell AI, ElevenLabs, Vapi, Twilio, and custom LLM pipelines to deliver agents that sound human, act intelligently, and run at any scale.\n\nSee Voice AI Agent our case studies here:-\nhttps://lnkd.in/ecH2scZN\n\n#VoiceAI #VoiceAIAgent #AIAgent #IVR #Receptionist #RetellAI #ElevenLabs #Vapi #Twilio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446819001709584384",
+      "urn": "urn:li:activity:7446819001709584384"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-03-30T08:23:32.843Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Most businesses think they've \"done AI\" because they added a chatbot.\nThey haven't.\n\nA chatbot answers questions. An AI agent takes action.\n\nHere's why that gap is worth millions 🧵",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444298257003986944",
+      "urn": "urn:li:activity:7444298257003986944"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEB6Ra8OxbY9w/feedshare-image-high-res/B4DZ0aN8OAKUAU-/0/1774261355638?e=1799280000&v=beta&t=W5TgtENCS9EFL7btgKhNFvkkFtM5B_nZ2yJxPOrJL8U",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 7,
+      "created_at": "2026-03-23T10:22:37.561Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Most companies today say they want AI.\n\nBut when discussions go deeper, the real question becomes:\n👉 Where exactly should AI fit inside the business? 👈 \n\nBecause not every business needs a chatbot.\n\nSome need:\n\n-> an internal assistant trained on SOPs\n-> faster document understanding\n-> automated report generation\n-> AI that reads business data before people do\n-> systems that answer using private company knowledge, not public internet\n\nThat is where LLMs start creating actual business value.\n\nRecently, one thing has become very clear across industries:\n\nThe strongest use of LLMs is not replacing people.\n\nIt is reducing friction in how teams work.\n\nA support team replying faster.\nA finance team understanding contracts quicker.\nA retail team generating thousands of product descriptions.\nA manufacturing team finding technical instructions instantly.\n\nThe model itself is not the product.\n\nThe business workflow around it is.\n\nAt Aigentora, we are seeing most successful LLM projects built around:\n\n- secure private data access\n- retrieval-based intelligence (RAG)\n- domain-specific fine-tuning\n- workflow integration\n- measurable operational impact\n\nBecause AI becomes meaningful only when it solves a repetitive business bottleneck.\n\nWhere do you think LLMs are creating the strongest practical value right now — operations, support, analytics, or decision-making? Comment below!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441791509064179712",
+      "urn": "urn:li:activity:7441791509064179712"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQE_ilqDxr_9OA/feedshare-shrink_1280/B4DZz1f3JMG0AM-/0/1773645296524?e=1799280000&v=beta&t=Vj20RuLheYSQBHTQj6trXiPRx1QYJweJ2ocJb0U0VWE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-16T07:14:57.926Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Most businesses don’t realize how many daily operations still depend on manual effort until workflows start slowing growth.\n\nA lead comes in -> someone updates CRM manually\nA report is needed -> someone exports data manually\nA customer query arrives -> multiple systems need checking\n\nThis is exactly why tools like n8n are becoming so important.\n\nWhat makes n8n powerful is not just automation — it’s the ability to combine:\n----------\n- APIs\n- AI models\n- databases\n- business tools\n- decision logic\n\ninto one intelligent workflow.\n\n\nA few practical examples:\n----------\n1. qualify leads automatically before sales sees them\n2. generate AI-powered customer replies\n3. sync ecommerce orders across systems\n4. create daily reports without manual effort\n5. trigger internal actions across Slack, CRM, email, and dashboards\n\nThe real shift happening now:\n----------\nBusinesses are moving from basic automation to AI-driven workflows that can operate 24/7.\nAnd in many cases, this is reducing repetitive operational work significantly while improving response speed and decision quality. \n\nOne important point:\n----------\nMany teams still start with small workflows, but the biggest impact usually comes when automation is designed around business bottlenecks — not around tools.\n\nIf you're exploring where automation can create immediate ROI, understanding n8n properly is a strong place to begin.\n\nFull guide here: https://lnkd.in/dngFAt6B\n\n#AI #Automation #n8n #WorkflowAutomation #BusinessAutomation #AIWorkflows #DigitalTransformation #AIAgents #EcommerceAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439207567672684544",
+      "urn": "urn:li:activity:7439207567672684544"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGwpax13om0Hg/feedshare-shrink_1280/B4EZzRSgddHkAM-/0/1773037815898?e=1799280000&v=beta&t=tLmetk3X3o9ZYue7A91Q3tjc9j6IM8qXeJJvUITBuMg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-09T06:30:17.188Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "☀️ Summer is when the travel industry sees its biggest surge — but also its biggest operational pressure.\n\nThousands of travelers are planning trips, comparing destinations, and asking the same questions:\n\"Best itinerary?\"\n\"Is this tour available?\"\n\"Can I change my booking?\"\n\nNow imagine handling all of that instantly.\n\nAI is quietly transforming how modern tours & travel companies operate:\n• Personalized trip planning based on traveler preferences\n• Dynamic pricing and demand forecasting\n• 24/7 voice and chat agents handling bookings\n• Automated itinerary adjustments when plans change\n\nBusinesses using AI-driven systems can boost bookings by 20–30% while reducing operational costs through automation and better demand prediction.\n\nFor travel companies, the opportunity isn’t just automation — it’s creating smarter, more personalized travel experiences at scale.\n\nSummer travel demand is rising.\nThe question is: Is your tech stack ready for it?\n\n👉 Explore how AI is transforming tours & travel:\nhttps://lnkd.in/e-NhEY3N\n\n#AI #TravelTech #AITravel #TourismInnovation #SummerTravel #ArtificialIntelligence #TravelIndustry #AIAgents",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7436659608783515649",
+      "urn": "urn:li:activity:7436659608783515649"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEQ96RHhHqGtQ/feedshare-image-high-res/B4EZytU5P3JgAU-/0/1772434461914?e=1799280000&v=beta&t=9HpGAAe83l3gDCciDYq3oSttwGxiFpqBPacz_-YGMOI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHBgoz7kH7NTA/feedshare-image-high-res/B4EZytU5QTGYAU-/0/1772434461993?e=1799280000&v=beta&t=dzhEeC-WEYeJOpPG1gxdqLul3_Jo9IFQFEhBNw50kL4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGQGiwhTRN53w/feedshare-image-high-res/B4EZytU5NFGsAU-/0/1772434461808?e=1799280000&v=beta&t=wlwtnEYcM6hrDwb6iltOC-M25ohSjIKmEba1XxBnSos",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-03-02T06:54:24.356Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🔎 📈 AI Case Study: How AI Transformed Error Detection & Resolution for Patchworks\n\nIn fast-moving integration platforms, manual error handling can quickly become a bottleneck — especially when you’re supporting eCommerce, CRM, ERP, and retail systems at scale. That’s exactly the challenge Patchworks faced as their operations grew.\n\n🧠 The Problem:\nSupport teams were spending too much time manually:\n• monitoring integration errors\n• diagnosing issues across systems\n• investigating root cause analysis\n• responding to recurring problems\n\nThese manual workflows slowed response times and limited scalability.\n\n🔍 Our Solution:\nWe built a tailored AI-driven error detection & resolution automation framework that:\n✔ Automatically classifies errors by type and severity\n✔ Triggers contextual diagnostic workflows\n✔ Suggests smart resolution steps based on historical patterns\n✔ Executes corrective actions for predefined issues\n✔ Provides real-time monitoring dashboards with live insights📊\n\n🛠 Outcome Highlights:\n• Major reduction in manual error triaging\n• Automated alerting via email/stack notifications\n• Faster issue detection and resolution\n• Improved uptime, reliability & scalability\n• Support teams freed to focus on higher-value tasks\n\nThis is a great example of AI + automation working together to eliminate repetitive work and drive operational efficiency at scale.\n\n👉 Read the full case study and learn how intelligent automation can transform complex systems:\nhttps://lnkd.in/eW5Qib3K\n\n#AI #Automation #AIAgents #WorkflowAutomation #TechCaseStudy #DigitalTransformation #eCommerceTech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434128963586867200",
+      "urn": "urn:li:activity:7434128963586867200"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-23T06:39:59.859Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7431588622564417536",
+      "urn": "urn:li:activity:7431588622564417536"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGi1tdt9AnMdQ/feedshare-image-high-res/B4DZxmG_FUKEAU-/0/1771239633481?e=1799280000&v=beta&t=hoqfpqSKPP616jlCut-j8P4yRbegUyuJRGIusB1NOFw",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-16T11:00:34.751Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 11,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "⚙️ Still managing repetitive tasks manually?\n\nIt’s time to automate smarter.\n\nWith n8n Workflow Automation, we help businesses connect apps, eliminate manual work, and build powerful automated systems — without overcomplicating your tech stack.\n\nWhat we can automate:\n✅ Lead capture & CRM updates\n✅ Email & Slack notifications\n✅ Data syncing between tools\n✅ AI-powered workflows\n✅ Custom API integrations\n\nSave time. Reduce errors. Scale faster.\n\nExplore how we build intelligent automation systems:\n👉 https://lnkd.in/dBHGmse6\n\n#Automation #n8n #WorkflowAutomation #AI #NoCode #BusinessGrowth",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429117484995088385",
+      "urn": "urn:li:activity:7429117484995088385"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGibmAvOzAGCQ/feedshare-shrink_1280/B4DZxBCGD0IgAk-/0/1770617594328?e=1799280000&v=beta&t=jS4kKEPlUgDxU9E0Q1kfAefVziQKtvjXldj655yCr-U",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-09T06:13:15.408Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🤖 AI Development Services for Real Business Impact\n\n#AI isn’t about experiments anymore — it’s about solving real business problems.\n\nAt Aigentora, we help startups and enterprises build production-ready AI solutions:\n✅ Custom AI & ML development\n✅ AI agents & automation\n✅ NLP, computer vision & predictive models\n✅ Secure, scalable, and business-aligned AI systems\n\nIf you’re looking to turn AI into a competitive advantage (not just a buzzword), this is for you 👇\n👉 https://lnkd.in/d5VQJgXm\n\n#AIDevelopment #ArtificialIntelligence #AIForBusiness #MachineLearning #Automation #AIAgents",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426508462890663936",
+      "urn": "urn:li:activity:7426508462890663936"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFtjMcgrig_Fg/feedshare-shrink_1280/B4DZv5EtPfHgAc-/0/1769410319583?e=1799280000&v=beta&t=j3nT4oJEBwU3GoWURAbdlPp4Udnyc_HaPH1uvkCQSwM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-26T06:52:00.877Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Voice AI agents and virtual receptionists are no longer futuristic tools — they’re transforming how retail & eCommerce brands in the USA engage customers and drive conversions. 🇺🇸\n\nFrom instant voice-powered support to personalized shopper experiences, AI agents help businesses:\n🔹 Reduce response times\n🔹 Improve customer satisfaction\n🔹 Scale support without massive staffing\n🔹 Enhance brand engagement across channels\n\nDiscover how this technology is reshaping the retail customer journey and empowering teams to focus on high-value work.\n\n👉 Read more: https://lnkd.in/dHawizkn\n\n#VoiceAI #VirtualReceptionist #RetailInnovation #EcommerceGrowth #CustomerExperience #AIAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421444786496241664",
+      "urn": "urn:li:activity:7421444786496241664"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGCkfmybPSJ6Q/feedshare-image-high-res/B4DZvVype8JsAc-/0/1768818382983?e=1799280000&v=beta&t=gFnkHyPyvjwNNDZVRsQSGBC1nNHfMYu7tPxyaPk1xTg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-19T10:26:24.016Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "AI is reshaping #insurance and #financial services faster than ever 🚀\n\nFrom intelligent AI agents to end-to-end workflow automation, discover how businesses are improving efficiency, reducing risk, and delivering better customer experiences.\n\nRead the full blog here 👉 https://lnkd.in/dgyHAnAq\n\n#AIinFinance #AIinInsurance #AIAgents #WorkflowAutomation #FinTechInnovation #InsurTech #DigitalTransformation #EnterpriseAI #MachineLearning #FutureOfFinance",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7418962023352483841",
+      "urn": "urn:li:activity:7418962023352483841"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQH9DwfXMJ_IgA/feedshare-image-high-res/B4DZuxTSHcJgAY-/0/1768206181089?e=1799280000&v=beta&t=a_ftbGFMYq13P2kniNBkx347LXi-QoE8HSuLn2PNxA0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-12T08:23:02.602Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Top 10 #AI 🤖  Events, EXPOs & #BigData #Conferences in the USA 🇺🇸 to Attend in 2026!\n\nAs AI agents, intelligent automation, and data-driven systems reshape industries, attending the right conferences in 2026 can give your business a decisive edge. From autonomous #AIAgents and #GenAI workflows to enterprise automation and advanced analytics, these events bring together innovators, decision-makers, and builders shaping the future.\n\n👇  Below is a curated list of the Top 10 #AIAgent, #Automation & #DataConferences in the #USA to Attend in #2026, specially selected for founders, CTOs, AI product teams, and enterprise leaders.\n\n🔗 https://lnkd.in/dVWMZ-cE\n\n#AiEvents #AiConferences #AiEXPO",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416394264512905217",
+      "urn": "urn:li:activity:7416394264512905217"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQELTi25Ptf5uw/feedshare-image-high-res/B4DZuMiJLvIEAo-/0/1767589320003?e=1799280000&v=beta&t=OyNhdePGXoBqat3yKorCYD4fQGEggEgsRlYWJsjk4r0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-05T05:02:01.319Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "The Growing Communication Challenge in Healthcare:\nHospitals and clinics today face increasing pressure to manage high patient volumes, continuous inbound calls, appointment scheduling, follow-ups, and urgent inquiries—all while maintaining quality care.\n\nHere is the solution: 👇 \nVoice AI Agents for Hospitals and Clinics: Enhancing Patient Communication While Reducing Staff Workload\n\nLearn more: 🔗 \nhttps://lnkd.in/d8ZTsVt3\n\n#HealthcareAI #VoiceAI #AIAgents #DigitalHealth #HealthTech #PatientEngagement #HospitalAutomation #AIInHealthcare #VirtualReceptionist #MedicalAI #HealthcareInnovation #ClinicManagement #AIAutomation #Aigentora",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413806960766095360",
+      "urn": "urn:li:activity:7413806960766095360"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQG6w5FTkKMvVg/feedshare-shrink_1280/B4DZttwGUDJUAs-/0/1767072885088?e=1799280000&v=beta&t=OncoKgzjenfm-bQxWcZui3VFzpf7UgKXdxbVTkxxCdg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 123,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEmeNSsjldHYA/company-logo_400_400/B4DZZnMp0hG4Ag-/0/1745488093253/neobayes_logo?e=1799280000&v=beta&t=-0KI_qEPf3wN3lcNvvV-IQgilfeRNhgvAg_NCQA7O7s",
+        "name": "Aigentora - Automate With AI Agents",
+        "public_identifier": "aigentora",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aigentora",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-30T05:34:46.781Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Explore how #VoiceAIAgents and Virtual #AIReceptionists are transforming customer interactions, #automating front-desk operations, and driving business efficiency across industries.\n\nSounds interesting? Want to learn more?\n\n👇  Here you go -\n🔗  https://lnkd.in/dPv4gyK4\n\n#AIAgents #VoiceAI #AIBookings #Appointments",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7411640877317681152",
+      "urn": "urn:li:activity:7411640877317681152"
+    }
+  ],
+  "status": "success",
+  "total": 40
+}

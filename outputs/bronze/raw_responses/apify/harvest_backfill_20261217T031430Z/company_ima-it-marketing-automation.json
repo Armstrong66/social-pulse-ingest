@@ -1,0 +1,79 @@
+[
+  {
+    "type": "post",
+    "id": "7409619361679724544",
+    "linkedinUrl": "https://www.linkedin.com/posts/ima-it-marketing-automation_%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%BC%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%9A%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%98%80-%F0%9D%97%B3%F0%9D%97%BF%F0%9D%97%BC-activity-7409619361679724544-IMse",
+    "content": "𝗦𝗲𝗮𝘀𝗼𝗻’𝘀 𝗚𝗿𝗲𝗲𝘁𝗶𝗻𝗴𝘀 𝗳𝗿𝗼𝗺 𝗜𝗠𝗔! ✨\n\nAs we celebrate Christmas, we’re thankful for the trust, collaboration, and relationships we’ve built together.\n\nWishing you peace, joy, and continued success as we step into the new year. 🎄",
+    "contentAttributes": [],
+    "author": {
+      "id": "103284549",
+      "universalName": "ima-it-marketing-automation",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "IMA - IT Marketing Automation",
+      "linkedinUrl": "https://www.linkedin.com/company/ima-it-marketing-automation/posts",
+      "info": "36 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQG_e5g9uBMl4A/company-logo_400_400/company-logo_400_400/0/1718594495717?e=1799280000&v=beta&t=P_pe4qkZhm2h6xMRdpMiYFdZmANFVRi_Tiqrr48Dsig",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "103284549",
+      "companyId": "103284549"
+    },
+    "postedAt": {
+      "timestamp": 1766590919895,
+      "date": "2025-12-24T15:41:59.895Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5610AQEbKNTCpVDPEg/image-shrink_1280/B56ZtRBgFhGwAc-/0/1766590907082?e=1798084800&v=beta&t=vZL6aYDSSriq4ydMRxDOA6xi4CaB79fIJBQ4X-IBkbg",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ima-it-marketing-automation_%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%BC%F0%9D%97%BB%F0%9D%98%80-%F0%9D%97%9A%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%98%80-%F0%9D%97%B3%F0%9D%97%BF%F0%9D%97%BC-activity-7409619361679724544-IMse?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7409619361679724544",
+    "shareUrn": "urn:li:share:7409619360866066432",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7409619360866066432",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7409619361679724544",
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ima-it-marketing-automation",
+      "sessionId": "cc3ab3a7-cf05-4e58-b637-ba8f0831d6e3"
+    }
+  }
+]

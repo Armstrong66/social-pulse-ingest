@@ -1,0 +1,572 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQFD6RX0vzcvtQ/image-shrink_1280/B4DZ2RA0fQJoAc-/0/1776254404843?e=1798081200&v=beta&t=2Gd7r2PS-5Hk0iHsndAdTtbZecYneXH29YH1IG0qwLc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-15T12:00:05.215Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "How many hours per month does your team spend creating reports that could be automated?\n\nFor Alpha Nova we built a Stripe → invoices → Slack integration.\nResult: 0 hours of manual work per month.\n\nEvery order in Stripe automatically:\n→ Generates an invoice\n→ Sends it to the client\n→ Notifies the right department on Slack\n→ Updates data in the financial system\n\nSounds simple? Because it is simple — when you know how to do it.\n\nFinancial, operational, sales reports — all can be built automatically.\nYour team gets the data ready. No need to gather it.\n\nMessage us — we will assess for free which reports in your company we can automate first.\n\n#automation #reporting #Stripe #n8n #finance",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450150956811460610",
+      "urn": "urn:li:activity:7450150956811460610"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQHcRGzH-wf4sA/image-shrink_1280/B4DZ2GtpA2HUAc-/0/1776081604954?e=1798081200&v=beta&t=C0z_PtNw3TsP3Ed-HfV1AwYQCmuB58vzy2xOYjcHg1Q",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-13T12:00:05.309Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "NASA satellite data in a sales proposal. Sounds like science fiction. For RichGrow it is everyday reality.\n\nRichGrow sells agricultural products — fertilizers, crop protection agents.\nTheir proposals must account for soil data, humidity, and crop yield forecasts.\nBefore, a salesperson spent half a day gathering data from various sources.\n\nWe built an AI RAG Assistant:\n→ Pulls NASA data in real time\n→ Combines it with the product database and pricing\n→ Generates a personalized proposal in 60 seconds\n\nThis is not a \"FAQ chatbot\".\nThis is a system that knows more about a client's field than most agronomists.\n\nTake the quiz and check if a similar system makes sense in your industry → www.iki9.pl\n\n#RAG #AIassistant #automation #agritech #casestudy",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7449426181474488320",
+      "urn": "urn:li:activity:7449426181474488320"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQEorkx4u3KShA/image-shrink_1280/B4DZ1yHR7bHUAc-/0/1775736004627?e=1798081200&v=beta&t=uclmPl75FL3EbsBDLNVQeBLz3ZafySkyeke7P7zk6P0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-09T12:00:04.994Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Cold mailing has a bad reputation. Mostly because most companies do it wrong.\n\nBad cold mailing: mass send, generic content, low deliverability, spam folder.\nGood cold mailing: personalized, technically sound, sent to the right people.\n\nFor client Partner Connect we built a Cold Mailing AI system:\n→ 70% deliverability (industry standard is 40–60%)\n→ Personalization based on LinkedIn data and the client website\n→ Follow-up sequences adapted to recipient behavior\n\nResult: leads that did not exist before — started coming in.\n\nIf your company has no pipeline — Cold Mailing AI is the fastest way to build one.\n\nMessage us — we will show you what a cold mailing system would look like for your company.\n\n#coldmailing #leadgeneration #automation #B2B #sales",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7447976628690984960",
+      "urn": "urn:li:activity:7447976628690984960"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQHypS9uI715aQ/image-shrink_1280/B4DZ1s9sSbIEAc-/0/1775649605019?e=1798081200&v=beta&t=Sj0EXqMIfOVvQu6NeaeMnJPVKc1yYSfQElX-qH-unP0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-08T12:00:05.484Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "1 month of a full-time hire = 24 months of automation running. Not a slogan. Math.\n\nFull-time hire: ~6,000 PLN/month gross (simple operational role).\nAutomation: 3,500–8,000 PLN one-time + optional 600–1,500 PLN retainer.\n\nAfter 12 months: the automation costs less than 2 months of salary.\nAfter 24 months: savings in the range of 100,000+ PLN.\n\nAnd it does not get sick. Does not take vacation. Does not make careless mistakes.\n\nI am not saying let people go.\nI am saying stop hiring them for tasks that a system can handle.\n\nCheck www.iki9.pl — pricing and case studies with real numbers are there.\n\n#ROI #automation #operationalcosts #scaling #AI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7447614242880430080",
+      "urn": "urn:li:activity:7447614242880430080"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQG56zJBfY6_kw/image-shrink_1280/B4DZ1iqglQJQAc-/0/1775476804144?e=1798081200&v=beta&t=rn35cW8Ti0JweYE8eCKIocQX60SQ3z5dplFhknCaNdA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-06T12:00:04.655Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "What does automation look like on the inside? Here is the 5-step framework I use for every client.\n\nEvery automation we build looks like this:\n\n1. TRIGGER — what starts the process? (form, email, webhook, timer)\n2. DATA — where do we pull it from and how do we connect sources\n3. LOGIC — conditions, decisions, branching\n4. ACTION — what the system does with the result (email, CRM, Slack, invoice)\n5. ERROR HANDLING — what happens if something goes wrong (notification, retry, log)\n\nIt is not complicated. It is a repeatable framework that works regardless of industry.\n\nDeployment time for a simple automation: 1–2 weeks.\nDeployment time for a complex system: 4–8 weeks.\n\nTell us which process you want to automate — we will give you a free assessment of whether it is possible and how much it would cost.\n\n#n8n #automation #workflow #AI #processes",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446889463672291328",
+      "urn": "urn:li:activity:7446889463672291328"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQFm7ri0R3W9bg/image-shrink_1280/B4DZ1TNvR2G4Ac-/0/1775217604145?e=1798081200&v=beta&t=hHm72a-agXU60y8Y1oXf-n1UvVRGP6tDqZ7Xi0_d5OA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T12:00:04.409Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Hey, CEO of a 10–100 person company. This post is for you.\n\nIf your company generates 2–30M PLN per year and you have repeatable processes — you are probably losing money on manual work that could be automated.\n\nYou do not need to be a tech company.\nYou do not need an IT department.\nYou do not need to understand how N8N works.\n\nYou just need to point to a problem: \"this takes us X hours and it is boring\".\nWe will handle the rest.\n\nWe have a quiz that shows in 2 minutes what we can automate in your company — no sales calls, no pressure.\n\nTake the quiz here → www.iki9.pl\n\n#CEO #automation #scaling #AI #IKI9",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445802299043536896",
+      "urn": "urn:li:activity:7445802299043536896"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQGldCUWEr8kQw/image-shrink_1280/B4DZ1MxwCjIgAc-/0/1775109603764?e=1798081200&v=beta&t=1UOAbxGAZXFPBrae4bFClWs4zm_baLfs4HELf4JSxJw",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-02T06:00:04.266Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Your receptionist goes home at 5 PM. Your clients call at 7 PM, 8 PM, 9 PM too.\n\nAI Receptionist is not an IVR with a \"press 1\" menu.\nIt is a voice agent that holds a real conversation:\n→ Books appointments by checking calendar availability\n→ Answers questions about services, pricing, location\n→ Escalates urgent matters to the right person\n→ Works 24/7, no vacations, no sick days\n\nDeployment: 2 weeks.\nIndustries: clinics, practices, service centers, hotels, salons.\n\nEvery unanswered call is a lost client.\n\nWant to see a demo? Message us — we will schedule a quick call.\n\n#AIreceptionist #automation #VoiceAgent #clinics #customerservice",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445349313611767809",
+      "urn": "urn:li:activity:7445349313611767809"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQH5MBjDRSbZPw/image-shrink_1280/B4DZ1HoKaDKUAc-/0/1775023204292?e=1798081200&v=beta&t=8BZHzp5SzvJvuknV-sdGiTC23fm0Gs0VkyQcu0UOPh4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T06:00:04.766Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "3 hours → 60 seconds. This is not a webinar title. This is a real client result.\n\nRichGrow. Fertilizer manufacturer. Hundreds of proposals per week.\n\nEvery proposal involves working with NASA data, exchange rates, weather forecasts.\nBefore: a salesperson spent 3 hours on one proposal.\nNow: the system does it in 60 seconds.\n\nNot magic. N8N + API + RAG.\nDesigned for a specific process, for a specific company.\n\nQuestion for you: how many hours per week does your team spend on tasks an automation could handle?\n\nCheck www.iki9.pl — the full RichGrow case study is there.\n\n#AIautomation #RAG #n8n #efficiency #casestudy",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444986927843360769",
+      "urn": "urn:li:activity:7444986927843360769"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQHo_hWDM7hX0A/image-shrink_1280/B4DZ09U..LIIAc-/0/1774850404581?e=1798081200&v=beta&t=9lqyfVlB2lgOj1wWjs9ago-ZW1uGqMAxZjoviHzML7g",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-30T06:00:04.937Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Here is what a lead flow looks like BEFORE automation and AFTER. The difference is painful.\n\nBEFORE:\n→ Lead arrives by email\n→ Someone manually enters it into CRM\n→ Salesperson gets a task (maybe tomorrow, maybe the day after)\n→ Follow-up? Depends on good will\n\nAFTER automation:\n→ Lead enters the system\n→ Instantly classified and assigned\n→ Salesperson gets a notification with full context in 60 seconds\n→ Follow-ups go out automatically on schedule\n\nSame lead. Completely different conversion.\n\nMessage us — we will map your new lead flow before you pay anything.\n\n#automation #sales #CRM #n8n #businessprocesses",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444262152829345792",
+      "urn": "urn:li:activity:7444262152829345792"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQHik0cAwR3CAg/image-shrink_1280/B4DZ0uF8uGJQAc-/0/1774594804890?e=1798081200&v=beta&t=AZ5Mjq2Az7qRtyq0S5_vRGO5MHZGZu8yVBuG__hvmLU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-27T07:00:05.319Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "How many leads does your company lose every month? Probably more than you think.\n\nLeads disappear for three reasons:\n1. Slow response (see: the 5-minute effect)\n2. No follow-up (most companies stop after 1-2 attempts)\n3. Wrong timing — contact at the wrong moment, no reminder system\n\nEach of these problems has one solution: lead flow automation.\n\nA system that responds instantly, sends follow-ups at the right moment, and never forgets.\n\nWe build these systems in N8N. Deployment time: 2–3 weeks. Price: from 2,000 PLN.\n\nTake the quiz — see exactly what we can automate → www.iki9.pl\n\n#leads #sales #automation #followup #CRM",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443190090329374720",
+      "urn": "urn:li:activity:7443190090329374720"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQG9-juRuev92Q/image-shrink_1280/B4DZ0jyw56KgAc-/0/1774422003667?e=1798081200&v=beta&t=gdEZbHGmaV4Ckydamp6KrdQjbAmP1SHVo5tXSYHZ26o",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-25T07:00:03.954Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "A proposal that used to take 3 hours. Now it takes 60 seconds.\n\nRichGrow sells agricultural products. Prices depend on NASA satellite data, weather, and exchange rates.\n\nEvery proposal required manually gathering data from multiple sources, calculating figures, and formatting a document.\n3 hours of work. Repeated dozens of times per week.\n\nWe built an AI Assistant that pulls real-time data, processes it, and generates a ready proposal.\n60 seconds.\n\nIt is not about the salesperson being \"free\" — it is about being able to handle 3x more clients per day.\n\nCheck www.iki9.pl — there are more stories like this.\n\n#salesautomation #AI #RAG #n8n #efficiency",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442465308872826880",
+      "urn": "urn:li:activity:7442465308872826880"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQGhjpTgz4B2Eg/image-shrink_1280/B4DZ0ZfleFKQAg-/0/1774249203941?e=1798081200&v=beta&t=wjQvgAZGx8Lv3hDNrF1ipW7zw1Uq4AMz74c0xuZr-dY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-23T07:00:04.250Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Your lead submitted a form at 7:37 PM. When did you call back? The next morning at 9:00?\n\nToo late.\n\nResearch shows: response time to a lead is critical within the first 5 minutes.\nAfter one hour — the chances of contact drop 10x.\nAfter 24 hours — they barely exist.\n\nLead qualifier automation does what your salesperson does, but instantly:\n→ Gets notified the moment a lead appears\n→ Sends a personalized message within 60 seconds\n→ Qualifies the lead based on your criteria\n→ Reminds your salesperson with full context ready\n\nYou no longer lose leads due to delay.\n\nMessage us — we will build a qualifier tailored to your sales process.\n\n#leadqualification #sales #automation #CRM #AI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441740534383263744",
+      "urn": "urn:li:activity:7441740534383263744"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQHQ5MWhEbT-OA/image-shrink_1280/B56Z0KC0oNKsAc-/0/1773990005542?e=1798081200&v=beta&t=xlhSAQi63Gfocr83ZsrboVCqs8x_AMR-TxDltNeGPcM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-20T07:00:06.062Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "1 employee: ~8,000 PLN/month. Automation: from 1,200 PLN/month. Both do the same job.\n\nI'm not saying fire people.\nI'm saying stop hiring someone to copy data from Excel into CRM.\n\nAutomation doesn't sleep, doesn't get sick, doesn't make typos, doesn't forget follow-ups.\nYour employee can do what automation can't — think, build relationships, sell.\n\nOur retainers start from 600 PLN/month.\nOne-time implementations from 3,500 PLN.\n\nBefore you hire someone for repetitive tasks — it's worth checking if it can be automated.\n\nCheck what we can automate for you → www.iki9.pl\n\n#ROI #automation #operationalefficiency #AI #business",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440653378386505728",
+      "urn": "urn:li:activity:7440653378386505728"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D10AQG8nV0AoXPnZA/image-shrink_1280/B4DZz_7T_xKQAc-/0/1773820264804?e=1798081200&v=beta&t=2Nx9ilKHjOFFyoOT97oGp3m628nD9C4xWPeH0pFkJF4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-18T07:51:05.182Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "A clinic was losing patients because the phone went silent after 6 PM.\n\nImperial Clinic had a simple problem: after business hours, no one answered the phones.\nPatients called, got no response, went to the competition.\n\nWe deployed a Voice Agent AI — it picks up every call, 24 hours a day, 7 days a week.\nSchedules appointments. Answers questions. Escalates urgent cases.\n\nDeployment time: 2 weeks.\nResult: zero missed calls.\n\nEvery clinic, dental office, and medical center loses patients after 6 PM.\nMost owners know it. Few do anything about it.\n\nDo you run a practice or clinic? Message us — we will show you what it looks like for you.\n\n#AIreceptionist #clinics #automation #VoiceAI #medtech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439941433534484480",
+      "urn": "urn:li:activity:7439941433534484480"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFe_RgR11FD8Q/feedshare-shrink_1280/B4DZz6zZ7wH4AQ-/0/1773734305888?e=1799280000&v=beta&t=wIdyiZbnPG_JSTjcAAUQxx0vLz3hZkqsr7vpBnQAd_o",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-17T07:58:27.216Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "12 completed projects in 2026. This is not a pitch. It is a scorecard for IKI9.\n\nWe don't talk about automation theory.\nWe talk about real results: leads, reach, orders, revenue.\n\nWe've built systems that run non-stop — collecting data, generating content, qualifying leads, sending proposals.\n\nNo weekends. No vacations. No errors from fatigue.\n\nIf your company has 10–100 people and repeatable processes — there's a good chance we can do the same for you. Faster than you think.\n\nCheck www.iki9.pl — case studies and pricing are there.\n\n#automationAI #scaling #AI #n8n #IKI9",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439580899693715456",
+      "urn": "urn:li:activity:7439580899693715456"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 31,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHE4QEo_DGHRg/company-logo_400_400/B4DZdonBsGGsAg-/0/1749806750807?e=1799280000&v=beta&t=8Me4FeC9HOmmaxUE4duHrSfey2SWlXHkO3u3DGaycMA",
+        "name": "IKI9 AI Marketing Automation",
+        "public_identifier": "iki9-ai-marketing-automation",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/iki9-ai-marketing-automation",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-05T10:47:15.163Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7425127632486342656",
+      "original_post_urn": "urn:li:activity:7425127632486342656",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4D22AQEgfkw2a9OFIw/feedshare-image-high-res/B4DZwtaPJ0HEAU-/0/1770288378730?e=1799280000&v=beta&t=Y8U7Kxlr9vUJgEf5L637QeQuAZ79PTA2X8gTyxua1e4",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Daniel Piątek",
+          "public_identifier": "danielpiatek",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/danielpiatek",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-02-05T10:46:19.785Z",
+        "is_repost": false,
+        "likes": 3,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 3,
+            "reaction_type": "LIKE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "Zwiększyliśmy bazę leadów klienta o 467% w zaledwie 3 dni.\n\nZanim zaczęliśmy współpracę, proces wyglądał tak: ręczne wyszukiwanie kontaktów na LinkedIn, wklejanie ich do Excela i żmudna weryfikacja stron www. Klasyczne „wąskie gardło”, które blokowało dział sprzedaży.\n\nW IKI9 zamieniliśmy ten manualny proces w zautomatyzowaną maszynę do prospectingu.\n\nNasz workflow zrobił w 72 godziny to, co zespołowi zajęłoby miesiące:\n- Automatycznie pobrał precyzyjnie stargetowane profile z LinkedIn.\n- Odwiedził każdą stronę internetową potencjalnego leada.\n- Przeskanował sekcje partnerskie – w jednym przypadku system samodzielnie zweryfikował ponad 90 partnerów na jednej stronie!\n- Przeszukaliśmy lokalizacje tych partnerów na całym świecie, kategoryzując ich pod kątem potencjału biznesowego.\n\nEfekt? Cały „wsad” trafił automatycznie do arkusza gotowego do importu do systemu klienta.\n\nWynik to 467% więcej jakościowych leadów w 3 dni. A przypominam – mamy dopiero początek miesiąca. To nie jest kwestia „szybszego klikania”. To kwestia zmiany architektury pracy.\n\n3 IKI’s z tej automatyzacji:\nIKI #1 – Skala, której nie przeskoczysz ludźmi. Algorytm nie męczy się po sprawdzeniu 10. strony partnerów, tak samo precyzyjnie analizuje setną.\n\nIKI #2 – Dane to paliwo, ale automatyzacja to silnik. Posiadanie dostępu do LinkedIn to połowa sukcesu, drugą połową jest umiejętność masowej ekstrakcji wniosków.\n\nIKI #3 – Globalny zasięg w lokalnym czasie. Przeszukanie rynków na całym świecie zajmuje tyle samo czasu, co analiza jednego miasta, jeśli masz odpowiedni workflow (np. n8n + AI).\n\nTwój zespół nadal ręcznie uzupełnia tabele, czy pozwala algorytmom budować Twoją przewagę rynkową?\n\nPS. Jeśli chcesz sprawdzić, jakie procesy w Twojej firmie można oddać w ręce AI, napisz do mnie.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425127632486342656",
+        "urn": "urn:li:activity:7425127632486342656"
+      },
+      "shares": 0,
+      "text": "467% więcej leadów w 3 dni. Bez zatrudniania nowych osób.\n\nDla naszego klienta zautomatyzowaliśmy research, który do tej pory był robiony ręcznie. Nasz system sam przeskanował strony partnerów na całym świecie — w tym jedną z ponad 90 kontaktami do weryfikacji.\n\nWszystko trafiło prosto do systemu, gotowe do domykania sprzedaży.\n\nA Ty w jaki sposób budujesz swoją bazę w tym miesiącu?\n\nPS. Raport o stanie AI w twojej firmie: https://tally.so/r/D4pK5b",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425127864758468610",
+      "urn": "urn:li:activity:7425127864758468610"
+    }
+  ],
+  "status": "success",
+  "total": 16
+}

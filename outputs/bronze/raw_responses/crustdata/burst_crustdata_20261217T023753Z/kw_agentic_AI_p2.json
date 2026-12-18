@@ -1,0 +1,1358 @@
+[
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/faiz-aziz-01524425a_i-spent-my-first-three-months-with-ibm-watsonx-activity-7538691809284300800-zkzZ",
+    "text": "I spent my first three months with IBM watsonx Orchestrate getting my head around the theory behind agentic AI, from MCP and context poisoning to agent governance. By April, I was the tech lead on a project putting Orchestrate agents into production.\n\nI’ve now earned my Level 5 badge, the highest level in IBM’s watsonx Orchestrate badge programme. It recognises technical expertise and thought leadership. For me, it’s about helping people think through what they’re building and why, talking to clients about where agentic AI could help, and bringing new ideas back to the product team.\n\nVoice agents are where I’ve gone deepest. I’m one of the technical go-to-market leads for our work with ElevenLabs, and I work closely with the Orchestrate product team on what else we can do with voice. I’ve spoken with clients about voice agents at Tech After Hours in London and at the Expert Labs Data Platform Summit in Hursley.\n\nI’ve mentored interns on their first projects, helped colleagues build their expertise, and co-led an internal technical deep dive for over 100 IBMers. At IBM Gen AI Society, I helped introduce early-career professionals from inside and outside IBM to agentic AI using Orchestrate.\n\nI wrote the wxO Starter Kit to pass on what I’d learnt, from building a first agent to getting one ready for production. It started as an internal guide, but colleagues asked if they could share it with clients, so I made it public:\n\nhttps://lnkd.in/e2EF2NGS\n\nOne of the internal accelerators I’ve built is Agent Chat Studio. It started as a way to give Orchestrate agents personalised interfaces without having to build a front end from scratch. With IBM Bob, it’s grown into a tool where you can turn an idea into an agent project from a single prompt, with best practices built in, then add a custom UI and manage the whole project in one place. The product team asked me to walk them through how I designed and built it to see what might be useful in Orchestrate itself.\n\nI’m honoured to have earned my Level 5 and proud of the work that got me here. Thank you to everyone who’s helped me learn along the way. I’m looking forward to giving even more back to the Orchestrate community.",
+    "post_type": "original",
+    "date_posted": "2026-12-15T19:49:49Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 131595061,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAD_AVxEBGKoyww9D-UxeGmafpNLOIOxOEfA",
+      "name": "Faiz Aziz",
+      "headline": "",
+      "location": {
+        "city": "London",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "raw": "London, England, United Kingdom",
+        "state": "England"
+      },
+      "title": "Data & AI Delivery Consultant - Expert Labs",
+      "company_name": "IBM",
+      "professional_network_url": "https://www.linkedin.com/in/faiz-aziz-01524425a",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 40,
+      "total_comments": 7
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/meganlieu_hpz-activity-7538663509451046912-511H",
+    "text": "2 years ago, I attended my first ever Gartner conference. Last month, I was a speaker at Gartner IT Symposium 🥹\n\n2 years ago, I walked around the same conference floor as a newbie data scientist, absolutely terrified to network with anyone. Last week, I was moderating a panel with HP Z Workstations & Solutions on the same conference floor about enterprise applications of local AI.\n\nBefore this panel, I had only ever worked with cloud AI applications, and I think that’s true for most people. Ask your AI engine of choice a question, and crunches tokens in some remote server sitting in a data center before returning your answer.\n\nBecause for the longest time, cloud AI was the only choice. This created concerns about data privacy, latency and responsiveness, data gravity, and cost. And all of these issues have been exacerbated by the rise of agentic AI. \n\nBut with the rise of local AI, enterprises can address all of these shortcomings while also having a choice in where their AI runs.\n\nOn this Panel with Jim Nottingham from HP and Ryan Foutty from Perplexity, we talked about use cases of local compute, like updating models with data overnight using HP workstations to reduce the time and spend normally needed for updating datasets in the cloud.\n\nAnd with the power of Perplexity built into these same workstations, users can choose the best local models for their unique workflows, and go to the cloud only when they need it to keep data secure on device.\n\nTLDR: AI is moving out of the data center, and users now get to choose where their AI compute actually happens. \n\nIf you want to learn more about how local solutions are helping enterprises move from AI experimentation to adoption, check the link in my comments 👇\n\nHave you experimented with local AI solutions before?\n\n#HPZ",
+    "post_type": "original",
+    "date_posted": "2026-12-15T17:57:22Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 3441453,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAABkqOT4BoJ5ABwTuUsh5DxW7oJYSSQiOquE",
+      "name": "Megan Lieu",
+      "headline": "",
+      "location": {
+        "city": "Washington",
+        "continent": "North America",
+        "country": "United States",
+        "raw": "Washington DC-Baltimore Area",
+        "state": "District of Columbia"
+      },
+      "title": "Developer Advocate and Founder",
+      "company_name": "ML Data",
+      "professional_network_url": "https://www.linkedin.com/in/meganlieu",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQHXJ3-tBfMQYA/profile-displayphoto-scale_400_400/B4EZ5QPZ7PG8Ag-/0/1779462676497?e=2147483647&v=beta&t=AzWuBtcX60g0q8pcKPzeboqzQWG_TSdPM154xjTJfnk"
+    },
+    "engagement": {
+      "total_reactions": 44,
+      "total_comments": 21
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/sanastech_soundslikesanas-speechai-activity-7538662435436601344-mv47",
+    "text": "🎉 Big news for Sanas: Ratna Puri joins us as General Manager of Customer Experience.\n\nRatna will run our CX business end to end, from product strategy to what customers hear on every call - and we’re thrilled to have her aboard! She's spent more than 20 years in enterprise CX technology and has worked from every seat at the table:\n\nAs a buyer inside one of the world's largest CX companies, she reimagined CX for enterprise clients in banking, healthcare, technology and telecom.\n\nAs a builder, she created and ran an enterprise AI product portfolio. She was among the first to take GenAI, and then agentic AI, into production at enterprise scale.\n\nMost recently, she ran an agentic AI platform like a startup inside a global enterprise. In two years she took it from an idea to more than 100 enterprise clients. Earlier in her career, she co-founded a talent-technology startup and worked at IBM.\n\nRatna believes that autonomy should be earned, not switched on. That will be her focus as she leads Sanas’s customer experience business: voice agents that win trust call by call, with people stepping in on the exceptions - which will  make the agent better. Ratna has bought AI for the frontline, built it and scaled it. She knows the moment it breaks. Supervised AI is built for exactly that moment.\n\nWelcome to Sanas, Ratna!\n\n#SoundslikeSanas #SpeechAI\nSharath Keshava Narayana Shawn Zhang Saralynn Pizano, MS Priya Jain Dan Burkland Ashish Nagpal Monal P.",
+    "post_type": "original",
+    "date_posted": "2026-12-15T17:53:06Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 636959,
+      "linkedin_id": "74107329",
+      "professional_network_urn": "https://www.linkedin.com/company/74107329",
+      "name": "Sanas",
+      "headline": "",
+      "location": {
+        "country": "USA",
+        "raw": "Palo Alto, California, United States",
+        "state": "California"
+      },
+      "company_name": "Sanas",
+      "industry": "Software Development",
+      "professional_network_url": "https://www.linkedin.com/company/sanastech",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/C560BAQG7QMZ3zg35Uw/company-logo_100_100/company-logo_100_100/0/1655762254586/sanastech_logo?e=2147483647&v=beta&t=-QpAjjlcxJFSnswM3twXY9kSwDkCYH4oTsIP4fG_l8M"
+    },
+    "engagement": {
+      "total_reactions": 72,
+      "total_comments": 20
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/laurenizaks_2026-word-of-the-year-agency-activity-7538660836781998080-L2xq",
+    "text": "I own an agency. I value human agency. And I’m fascinated by AI agents. Three interpretations. One very powerful word.\n\nSo, naturally, Merriam-Webster Inc.’s selection of “agency” as its 2026 Word of the Year caught my attention.\n\nAt a time when we’re teaching machines to think and act more independently, shouldn’t we be encouraging humans to do the same?\n\nAs a business owner, I place tremendous value on people who demonstrate what has become known as “high agency.” They are curious, resourceful, and entrepreneurial. They don’t wait to be told what to do. They see opportunities, challenge assumptions and make things happen. As AI becomes increasingly capable, I believe human initiative, independent thinking, creativity and judgment will become even more valuable.\n\nOne of my priorities as a leader in 2027 is to continue building an agency full of people with agency while embracing the possibilities of agentic AI. Read more: https://lnkd.in/ggXx7gbr",
+    "post_type": "original",
+    "date_posted": "2026-12-15T17:46:45Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 2956662,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAACkJmqUBVFky88BqmcFRQsZIFIud4-KCDMA",
+      "name": "Lauren Izaks",
+      "headline": "",
+      "location": {
+        "city": "Chicago",
+        "continent": "North America",
+        "country": "United States",
+        "raw": "Chicago, Illinois, United States",
+        "state": "Illinois"
+      },
+      "title": "COO & Executive Vice President",
+      "company_name": "All Points Public Relations",
+      "professional_network_url": "https://www.linkedin.com/in/laurenizaks",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQEM3YbidBbbDw/profile-displayphoto-scale_400_400/B56ZevDS1RH8A4-/0/1750988566255?e=2147483647&v=beta&t=FbFUfdWWSRvsavszcE0Lr5ZPaROPu3lwYTEv5Rqvh3Y"
+    },
+    "engagement": {
+      "total_reactions": 16,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/npoole8_innovatoroftheyear-cio-cto-activity-7538652221689876480-THIp",
+    "text": "I am honored to receive the 2026 Innovator of the Year Award 🏆 in the Public Sector category, presented by the Technology Association of Georgia (TAG) Data Science & AI Society. \n\nInnovation is not defined by industry, organizational size, or budget. It is defined by vision, execution, and the courage to challenge conventional thinking.\nThroughout my career, spanning global enterprises, cloud technology, retail, and government, I have remained passionate about translating emerging technologies into meaningful business outcomes.\n\nThis recognition reflects our execution across several strategic AI initiatives:\n\n▪️ Enterprise AI strategy and workforce enablement.\n\n▪️ Evolution of generative AI solutions into agentic AI capabilities.\n\n▪️ AI-powered cybersecurity threat detection and resilience.\n\n▪️ Responsible AI governance, risk management, and policy development.\n\n▪️ Secure AI workflow automation to advance operational efficiency.\n\nThe true measure of innovation is the ability to translate vision into execution, emerging technology into business value, and organizational challenges into opportunities for growth.\n\nThank you to TAG, the Data Science & AI Society, the City of Powder Springs  leadership, my technology team, and our strategic partners for supporting this vision.\n\nCongratulations to my fellow finalists and award recipients who continue to advance the technology and AI ecosystem.\nAmit Dingare Nolan S. Code, MBA, MSc\nJan Zirnstein Shalmali Joshi Dr. Matthew Alberts Stacey Young Rivers, Ph.D. Gabriel Charvat Kelly Moncrief Mabby Amouie Rohit Kuruppath \n\nSpecial thanks to Rachel Mines Beverly Wright, PhD, CAP-X 🌱 Faizan J. Nelson Davis Alva Jones \n\nI look forward to continuing to shape the intersection of AI, enterprise technology, business strategy, and human-centered innovation across industries.\n\n#InnovatorOfTheYear #CIO #CTO #ArtificialIntelligence #AgenticAI #ExecutiveLeadership #EnterpriseAI #DigitalTransformation #BusinessTransformation #Innovation",
+    "post_type": "original",
+    "date_posted": "2026-12-15T17:12:31Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 104355132,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAAGWfeUBQLy5ispHKFwpVGYSJH6r_EwM8Yc",
+      "name": "Nicholas Poole",
+      "headline": "",
+      "location": {
+        "continent": "North America",
+        "country": "United States",
+        "raw": "Atlanta Metropolitan Area",
+        "state": "Georgia"
+      },
+      "title": "Chief Information Officer",
+      "company_name": "City of Powder Springs",
+      "professional_network_url": "https://www.linkedin.com/in/npoole8",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 175,
+      "total_comments": 58
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538645492704989184",
+    "share_url": "https://www.linkedin.com/posts/up-state-ai_communitybanking-creditunions-agenticai-activity-7538645590314811394-rHzH",
+    "text": "AI in Banking Today 👇 \nFinancial Institutions and regulators are lining up on one rule for agentic AI. Let assistants prep the work, even execute it, but only on clean data, independent tests, and transaction controls the bank still holds.\n#CommunityBanking #Creditunions #AgenticAI #Banking #AIGovernance #RiskManagement",
+    "post_type": "original",
+    "date_posted": "2026-12-15T16:46:09Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 4213762,
+      "linkedin_id": "100566870",
+      "professional_network_urn": "https://www.linkedin.com/company/100566870",
+      "name": "Upstate AI",
+      "headline": "213 followers",
+      "location": {
+        "country": "USA",
+        "raw": "Manlius, New York, United States",
+        "state": "New York"
+      },
+      "company_name": "Upstate AI",
+      "industry": "IT Services and IT Consulting",
+      "professional_network_url": "https://www.linkedin.com/company/up-state-ai",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQFkck6vJU_eeQ/company-logo_100_100/B56Z3CYp.HJIAQ-/0/1777082737136/up_state_ai_logo?e=2147483647&v=beta&t=niaybN5O3Fuyr8iUl3euwFwTH9qkscxKCWTXTlZT2BM"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 1
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/avi49_sage-hiring-aiengineering-activity-7538632199747637248-1cnz",
+    "text": "🚀 We’re expanding our AI Engineering team at Sage!\n\nExcited to share a few opportunities within our team for engineers who are passionate about building the next generation of AI-powered developer platforms and agentic systems.\n\nOpen roles: Bangalore, KA\n🔹 Senior AI Engineer\n🔹 AI Engineer\n\nWhat we’re building and working on:\n▪️ Agentic AI platforms, multi-agent orchestration, MCP and tool ecosystems.\n▪️ AI coding and code review agents for large, complex codebases.\n▪️ Repository-aware context engineering, RAG and long-term memory management.\n▪️ Agent evaluation frameworks, observability and continuous feedback loops.\n▪️ Model routing, prompt caching and inference cost optimization.\n▪️ Developer tooling, internal SDKs and AI-driven SDLC automation.\n▪️ Scalable, reliable and distributed AI systems.\n\nWe’re particularly interested in engineers with 3-7 years of strong software engineering fundamentals, distributed systems experience, cloud-native development skills and hands-on experience building with LLMs.\n\nBeyond technical expertise, we value curiosity, ownership, humility and collaboration.\n\nIf you enjoy solving challenging engineering problems and want to go beyond building conventional LLM applications to engineering production-grade agentic platforms, I’d love to connect with you.\n\nFeel free to reach out to Bhagath Sundar, Vishnu Nagabandi or me directly with your profile or share this with someone who might be interested.\n\n#Sage #Hiring #AIEngineering #AgenticAI #GenerativeAI #LLM #MCP #SoftwareEngineering #DeveloperProductivity #AIInfrastructure",
+    "post_type": "original",
+    "date_posted": "2026-12-15T15:52:57Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 3950923,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAACSYUQ4BsLfkH2c3Q6OYZb_B7PsbjQhqfBo",
+      "name": "Avirup M.",
+      "headline": "",
+      "location": {
+        "city": "Bengaluru",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Bengaluru, Karnataka, India",
+        "state": "Karnataka"
+      },
+      "title": "Senior Engineer",
+      "company_name": "DISH Network Technologies",
+      "professional_network_url": "https://www.linkedin.com/in/avi49",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 261,
+      "total_comments": 34
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/abdullah-ahmad-0b89a9251_digitaldubai-gitexglobal2026-agenticai-activity-7538625979187945472-lCgP",
+    "text": "Beyond ERP. Beyond Automation. Towards an Agentic Government. 🚀\n\nProud to be part of Digital Dubai’s journey at GITEX GLOBAL 2026, showcasing how Agentic AI is shaping the next generation of government enterprise systems.\n\nAs an ERP Architect, Finance Lead, and Product Manager for Smart Supplier, my focus has been on bridging business, technology, and artificial intelligence to transform complex government operations into intelligent, connected, and proactive digital experiences.\n\nThis year, we showcased our evolving ecosystem of AI-powered solutions across Finance, Procurement, Supplier Management, and Human Resources — moving beyond traditional automation towards intelligent agents that can analyze, reason, recommend, and act within governed enterprise workflows.\n\nThe real innovation is not simply introducing AI into ERP systems. It is reimagining how government operations work in the AI era.\n\nProud of what we are building together at Digital Dubai, and grateful to our leadership, colleagues, and partners who are turning this vision into reality.\n\nThe future of ERP is not just digital. It is intelligent, connected, and agentic.\n\nــــــــــــــــــــــــــــــــــــ\n\nما بعد الأنظمة التقليدية والأتمتة… نحو حكومة مدعومة بوكلاء الذكاء الاصطناعي. 🚀\n\nفخور بأن أكون جزءًا من رحلة دبي الرقمية في معرض جيتكس العالمي 2026، واستعراض دور وكلاء الذكاء الاصطناعي في تشكيل الجيل القادم من الأنظمة المؤسسية الحكومية.\n\nمن خلال دوري في تصميم الأنظمة المؤسسية، وقيادة الحلول المالية، وإدارة منتج المورد الذكي (Smart Supplier)، أعمل على الربط بين الأعمال والتكنولوجيا والذكاء الاصطناعي، لتحويل العمليات الحكومية المعقدة إلى تجارب رقمية ذكية ومتكاملة واستباقية.\n\nاستعرضنا هذا العام منظومة متطورة من حلول ووكلاء الذكاء الاصطناعي في مجالات الموارد المالية والمشتريات وإدارة الموردين والموارد البشرية، للانتقال من الأتمتة التقليدية إلى منظومة ذكية قادرة على التحليل والاستنتاج والتوصية والتنفيذ ضمن أطر الحوكمة المؤسسية.\n\nفالابتكار الحقيقي لا يكمن فقط في دمج الذكاء الاصطناعي داخل الأنظمة، بل في إعادة تصور كيفية إدارة العمليات الحكومية في عصر الذكاء الاصطناعي.\n\nكل الفخر بما نبنيه معًا في دبي الرقمية، وكل التقدير لقيادتنا وزملائنا وشركائنا الذين يساهمون في تحويل هذه الرؤية إلى واقع.\n\nمستقبل الأنظمة المؤسسية ليس رقميًا فحسب، بل ذكي ومتكامل ومدعوم بوكلاء الذكاء الاصطناعي.\n\n#DigitalDubai #GITEXGLOBAL2026 #AgenticAI #ArtificialIntelligence #ERP #DigitalTransformation #SmartGovernment #SmartSupplier #GovTech",
+    "post_type": "original",
+    "date_posted": "2026-12-15T15:28:14Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 18387961,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAD5C40wB7WFZ5QMGmSfhb8eoLBS0uc17bRA",
+      "name": "Abdullah Ahmad",
+      "headline": "",
+      "location": {
+        "city": "Dubai",
+        "continent": "Asia",
+        "country": "United Arab Emirates",
+        "raw": "Dubai, United Arab Emirates",
+        "state": "Dubai"
+      },
+      "title": "ERP Architect | Product Manager",
+      "company_name": "Digital Dubai",
+      "professional_network_url": "https://www.linkedin.com/in/abdullah-ahmad-0b89a9251",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQEcbRmIDHIiCA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1690920721486?e=2147483647&v=beta&t=-IFuWiD5YOPj5R64YkFFGNoXnafgPF1SvQNTX7tijjo"
+    },
+    "engagement": {
+      "total_reactions": 15,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538616113375367168",
+    "share_url": "https://www.linkedin.com/posts/renet0_how-agentic-ai-is-transforming-dynamics-365-activity-7538616114122076160-18uq",
+    "text": "⏳ Manual sales tasks can steadily eat away at the time you need for closing deals.\r\n\r\nAgentic AI is transforming the way we work.\r\n\r\nCheck out the blog below to discover how agentic AI enables sales teams to move away from manual tasks and focus on more impactful selling. Microsoft Dynamics 365",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:49:02Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 69343932,
+      "linkedin_id": "101416320",
+      "professional_network_urn": "https://www.linkedin.com/company/101416320",
+      "name": "RENET0",
+      "headline": "10 followers",
+      "location": {
+        "country": "ITA",
+        "raw": "Ravenna, Emilia-Romagna, Italy",
+        "state": "Emilia-Romagna"
+      },
+      "company_name": "RENET0",
+      "industry": "Financial Services",
+      "professional_network_url": "https://www.linkedin.com/company/renet0",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQEbo4zwWDP9WQ/company-logo_100_100/company-logo_100_100/0/1703862214718?e=2147483647&v=beta&t=5rt1UHgKhPx9E1jrkPEqOOudaYfKzXnsrAdmcFZUYqM"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/khetam-almasrany-2197a5300_graduation-nileuniversity-artificialintelligence-activity-7538610084873011201-zuSr",
+    "text": "🎓 Officially Graduated | Excellent – High Honor 🤍\n(هَٰذَا مِنْ فَضْلِ رَبِّي )\n\nAlhamdulillah, first and always, for every step, every opportunity, and the strength to overcome every challenge.\n\nI’m happy to share that I have officially graduated from the School of Information Technology and Computer Science at Nile University, specializing in Artificial Intelligence, with an overall grade of Excellent – High Honor. 🎓✨\n\nFour years of learning, growth, challenges, and unforgettable memories. Through sleepless nights, moments of doubt, beautiful friendships, and small victories, I’ve grown in ways I never imagined. Looking back, it was all worth it.\n\nI’m especially proud of BASEET, our graduation project, combining Agentic AI, Computer Vision, wearable IoT sensors, and VR-based learning to support children with autism through personalized education.\n\nA heartfelt thank you to Dr. Ensaf Hussein , Dr. Walid Al-Atabany , Dr. Mustafa Elattar, PhD , Dr. Dr. Noha GamalEldin , Dr. Mohamed ElHelw , Dr. Ghada Khoriba , Dr. Walaa Medhat  , Dr. Islam Tharwat Abdel Halim  , Dr. Amira Tarek Dr. Alshafee Ahmed .\n\nMy sincere appreciation to Eng. Yomna Eid , Eng. Salma Khaled , Eng. Salma Khaled ,Eng. Mohamed Ibrahim  Eng. Nada Salah , Eng .Ismail Ahmed Eng. Amr El Azzazy , Eng. Muhammad Murad , Eng.  Gamal , Eng. @Ahmed ahmed, Eng. Zeyad Mohamed Elshaer , Eng. Mohammed Ashraf , Eng. @Rahma, Eng.Salma Zakzouk and Eng.Gannat Sharaf elden    \n\n\nTo the many other professors and teaching assistants, especially those in Mathematics and Physics, thank you for believing in me. Some of you may never know how much a simple word of encouragement meant to me along the way.\n\nTo my family, friends, and teammates, thank you for making the difficult days easier and the beautiful ones unforgettable.\n\nIt’s hard to say goodbye to a place that has been such a big part of my life. I’m leaving with a grateful heart, beautiful memories, and excitement for what lies ahead. 🤍\n\nالحمد لله على ما مضى، والحمد لله على ما هو آتٍ.\n( وَقُل رَّبِّ زِدْنِي عِلْمًا )\n\n#Graduation #NileUniversity #ArtificialIntelligence #ComputerScience #ExcellentHighHonor #ClassOf2026",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:25:04Z",
+    "actor": {
+      "name": "Khetam Almasrany",
+      "headline": "",
+      "professional_network_url": "https://www.linkedin.com/in/khetam-almasrany-2197a5300",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQHzZ_K_yB3rSQ/profile-displayphoto-scale_400_400/B4EaDqNYcpG0Ag-/0/1790635772525?e=2147483647&v=beta&t=3GGnNk0b-wol3gqzRA6iNd2ZBZAarvmIoEGf3ip2KGI"
+    },
+    "engagement": {
+      "total_reactions": 62,
+      "total_comments": 15
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538609654399000576",
+    "share_url": "https://www.linkedin.com/posts/indianstartuptimes_humanizetechai-ianalphafund-iangroup-activity-7538609655632084992-KcsR",
+    "text": "humanizetech.ai Raises ₹25 Crore in First Institutional Funding Round Led by IAN Alpha Fund\n\nNoida and Bengaluru-based enterprise technology startup humanize tech ai has raised ₹25 crore in its first institutional funding round, led by IAN Alpha Fund, with participation from IAN Group through IAN Alpha Fund and IAN Angel Fund.\n\nFounded in August 2024 by Jagdish Mitra, former Chief Strategy and Growth Officer at Tech Mahindra, and Raja Roy, former Head of Digital Transformation at Tech Mahindra, the startup develops AI solutions for enterprise software implementation, migration and management.\n\nIts flagship agentic AI platform, humanAIze, works with enterprise applications such as SAP, ServiceNow and Salesforce. The company claims its platform has reduced execution time by up to four times and costs by 50% in certain use cases.\n\nThe fresh capital will support AI development, product enhancement, international expansion across the US, Europe, the Middle East and Australia, and team growth. The company is also exploring opportunities in Japan and Southeast Asia.\n\nhumanizetech.ai has onboarded customers across India, Europe and the US, including Fortune 500 companies, and works with three of the Big Four consulting firms and several global system integrators.\n\nThe startup was also selected for the Anthropic and AWS Agentic AI Accelerator, featuring 40 startups, and ranked among the top three participants in Accenture's startup challenge.\n\nRead More: https://lnkd.in/g8kKBYds\n#humanizetechAI #IANAlphaFund #IANGroup #AgenticAI #EnterpriseAI #StartupFunding #IndianStartups #ArtificialIntelligence #TechMahindra #Anthropic #AWS #Accenture #IndianStartupTimes",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:23:22Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 1936674,
+      "linkedin_id": "99944081",
+      "professional_network_urn": "https://www.linkedin.com/company/99944081",
+      "name": "Indian Startup Times",
+      "headline": "42,896 followers",
+      "location": {
+        "country": "IND",
+        "raw": "Kurla, Netajinagar, Kurla North, Maharashtra, India",
+        "state": "Maharashtra"
+      },
+      "company_name": "Indian Startup Times",
+      "industry": "Internet News",
+      "professional_network_url": "https://www.linkedin.com/company/indianstartuptimes",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQGk6QQBHkuDnw/company-logo_100_100/company-logo_100_100/0/1694357185799/indianstartuptimes_logo?e=2147483647&v=beta&t=tJ4yHZGlA0qwBdAs4HrjYovwXyRU3ixda4sK1n04zXQ"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/juan-gimenez-9806282b_telecom-latam-agenticai-activity-7538606380027543552-zkUJ",
+    "text": "Tuesday in Lima. 🇵🇪 Thursday in Santiago. 🇨🇱\n\nIt's remarkable how much ground you can cover in a single week.\n\nA great way to wrap up the year with two executive workshops, bringing together 70+ senior executives from telecom operators across two of Latin America's key markets to discuss their challenges and opportunities in the agentic AI era.\n\nThanks to all our speakers and panelists, and to Amdocs CALA for making these gatherings possible and for more than 15 years of collaboration with TeleSemana.com\n\nA special thanks to the executives who made time to join us despite their particularly busy schedules at this time of year.\n\nA few snapshots from both cities.\n\nLooking forward to 2027 and to creating more opportunities, both online and in person, for the industry to come together and exchange ideas.\n\n#Telecom #LATAM #AgenticAI",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:10:21Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 1725153,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAAZSVXABOlbgkkwpUcbM0quNTfS7cjSt9AE",
+      "name": "Juan Gimenez",
+      "headline": "",
+      "location": {
+        "continent": "South America",
+        "country": "Argentina",
+        "raw": "Argentina"
+      },
+      "title": "Co-Founder & Marketing Director",
+      "company_name": "TeleSemana.com",
+      "professional_network_url": "https://www.linkedin.com/in/juan-gimenez-9806282b",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQGmNI-nP8jX8w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1707404703323?e=2147483647&v=beta&t=182a9AgObMfm5Sgatq1CMnqLhHkoKBJK7WtMwgm9wn4"
+    },
+    "engagement": {
+      "total_reactions": 10,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/abhishek-veeramalla_every-developer-should-think-about-security-activity-7538605165520609282-rmPx",
+    "text": "Every developer should think about security and it's non-negotiable.\n\n96% of developers today use AI coding tools, but only 18% apply security best practices continuously while generating code.\n\nUnfortunately, AI-generated code can introduce insecure coding patterns, vulnerable dependencies, exposed secrets and even infrastructure misconfigurations.\n\nHere's an even bigger concern.\n\nToday, most security issues are caught during code reviews or CI/CD scans, when the code has already been written and committed. \nDevelopers then have to go back, investigate and fix them.\n\nWouldn't it be better to catch these issues while the code is being written?\n\nThat's the idea behind shifting security left that major tech giants are talking about.\n\nCan we achieve this today? Yes.\n\nCheckmarx Developer Assist is an agentic AI security solution that helps developers and AI coding agents detect, fix and verify security issues as code is created.\n\nYou can integrate it with your existing IDEs and AI coding agents in just a few steps, without changing your workflow.\n\nHere's what you can achieve with Developer Assist:\n🔹Detect vulnerabilities as you code\nIdentify issues in human-written and AI-generated code, including application vulnerabilities, vulnerable and malicious packages, exposed secrets, IaC misconfigurations and container risks.\n🔹AI-powered remediation\nIt doesn't just flag vulnerabilities. It uses security findings, surrounding code and Checkmarx intelligence to generate targeted fixes that developers can review.\n🔹Verify before you commit\nRescan modified code to confirm that the original vulnerability has been resolved.\n🔹Self-healing code\nIn supported autonomous workflows, Developer Assist can send findings back to the coding agent, trigger remediation and verify the changes until the relevant security check passes.\n\nIt also includes Safe Refactor to help upgrade vulnerable packages, assess compatibility and generate the required code changes.\n\nDefinitely worth exploring. Give it a try with your own project.\n\nCheckmarx offers a 30-day free trial with full Developer Assist capabilities.\n\nGet started for FREE:\nhttps://fandf.co/4AddigA\n\nYou can also join the Checkmarx Discord for setup help, developer discussions and access to security experts.\nhttps://fandf.co/4tWuF44\n\nThanks to Checkmarx for collaborating on this post.",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:05:31Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 3596675,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAABRWuA8BGctuT6U4bQahGSjnz0vblT81afs",
+      "name": "Abhishek Veeramalla",
+      "headline": "",
+      "location": {
+        "city": "Hyderabad",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Hyderabad, Telangana, India",
+        "state": "Telangana"
+      },
+      "title": "Founder",
+      "company_name": "Esc Bash",
+      "professional_network_url": "https://www.linkedin.com/in/abhishek-veeramalla",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQEZJpgv5DwnBg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1697117065781?e=2147483647&v=beta&t=Evbh-o3S3DxkkoV6ZNlRnNvodJIj-g1lIhDXIO0Z2Bo"
+    },
+    "engagement": {
+      "total_reactions": 66,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538604328639619072",
+    "share_url": "https://www.linkedin.com/posts/martech-pulse_onecom-launches-ask-aida-to-automate-website-activity-7538604331420381185-waZz",
+    "text": "onecom Expands Aida AI Suite with New Agentic Assistant.\n\nRead more on our website: https://lnkd.in/dGaBw4_8\none.com has launched Ask Aida, an agentic AI assistant that helps small businesses manage website administration, update DNS records, configure email accounts and resolve technical issues through simple conversations.\n\nThe company reports that Ask Aida completes most supported tasks in a median time of 1 minute and 59 seconds, with 96% positive customer feedback.\n\nChris Blaine, COO at one.com, said the expansion aims to make AI more accessible and affordable for small businesses, reducing technical complexity and supporting business growth.\n\n#onecom #AskAida #AgenticAI #SmallBusiness #AIInnovation #MarTechPulse",
+    "post_type": "original",
+    "date_posted": "2026-12-15T14:02:13Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 4691601,
+      "linkedin_id": "99207008",
+      "professional_network_urn": "https://www.linkedin.com/company/99207008",
+      "name": "MarTech Pulse",
+      "headline": "2,687 followers",
+      "location": {
+        "country": "USA",
+        "raw": "New York, New York, United States",
+        "state": "New York"
+      },
+      "company_name": "MarTech Pulse",
+      "industry": "Book and Periodical Publishing",
+      "professional_network_url": "https://www.linkedin.com/company/martech-pulse",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQHfGV2Z8u27Pw/company-logo_100_100/B4DZhVw92WHYAQ-/0/1753785556856/martech_pulse_logo?e=2147483647&v=beta&t=3RMAZN2GMhuk_8Pquf-oenwPkJPdSHMpoB9IrzWZnnc"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538581765540671490",
+    "share_url": null,
+    "text": "SMARTECH ATHENA/ISI at #IEEE #GLOBECOM #2026\n\n 📍 Macau S.A.R., China | 🗓️ 7–11 December 2026\n\nOur team, led by Prof. Christos Verikoukis, had a great week presenting our research on #6G networks.\n\n🎤 Speakers: Kyriakos Stratakos, Panagiotis Marantis and Srushti Gangadhar Surpur\n\n📑 Research presented:\n\n 🔹 Capability-Aware Scalable Multi-Snake Distributed Learning for Heterogeneous 6G Edge Networks\n\n 🔹 KG-Orchestrator: Graph Neural Network-Driven Resource Orchestration for 6G Distributed Networks\n\n 🔹 Coordinated Offloading: Cooperative Multi-Agent Reinforcement Learning for the Edge–Cloud Continuum\n\n🎇 Prof. Christos Verikoukis also joined the Young Professionals panel “#6G, Digital Twins, and Agentic #AI: Connecting the Dots with Sustainability”, presenting our key research areas and projects to a packed room.\n\nMany thanks to the organisers and to everyone who joined us for the questions and discussions! 👏\n\n🔗 https://lnkd.in/eZ3ybzRV\n#GLOBECOM2026 #6G #AgenticAI #DigitalTwins #EdgeAI #SNSJU\nIsi Athena Athena Research Center ADROIT6G 6G-INTENSE Project SUNRISE-6G FLECON-6G 6G-DALI SOVEREIGN-6G EXACT-6G 6G-TERRAIN EMPOWER6G Industrial Systems Institute / Research Centre ATHENA European Commission Dr. Odysseas Pyrovolakis Tambiama Madiega Pavlos Fournogerakis",
+    "post_type": "repost_without_thoughts",
+    "date_posted": "2026-12-15T13:55:11Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 65554287,
+      "linkedin_id": "106813669",
+      "professional_network_urn": "https://www.linkedin.com/company/106813669",
+      "name": "SMARTECH ATHENA/ISI",
+      "headline": "141 followers",
+      "company_name": "SMARTECH ATHENA/ISI",
+      "industry": "Research Services",
+      "professional_network_url": "https://www.linkedin.com/company/smartech-athena-isi",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E0BAQGWRpVlCWNkuQ/company-logo_100_100/B4EZfu6YZyHEAQ-/0/1752059971597/smartech_isi_athena_logo?e=2147483647&v=beta&t=Vnk1KgcFvGpHHgzkzDJQnLg6hXu-RT4dvXjKaNSUrnY"
+    },
+    "engagement": {
+      "total_reactions": 29,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538590951645245442",
+    "share_url": "https://www.linkedin.com/posts/xdc-innovation-lab_gitexglobal2026-xdcnetwork-gitexglobal2026-activity-7538590954988036096-0kfB",
+    "text": "At #GITEXGLOBAL2026, Saloi Benbaha, Head of Enterprise Alliance & Ventures at XDC Network, moderated an insightful discussion with Vaibhavv Ali, Growth Lead at Minds by Animoca Brands, during the session “The GTM Red Flags That Kill a Round.”\n\nThe conversation explored several critical aspects of building and scaling successful ventures, including:\n* Understanding the problem before focusing on the technology.\n* Demonstrating sustainable growth, customer retention and strong business fundamentals.\n* Understanding key business metrics and investor expectations.\n* Aligning fundraising strategies with the right investors and remaining open to market feedback.\n\nThe discussion also covered the evolving Agentic AI landscape and its emerging opportunities.\n\nAt XDC Network, we are currently working towards supporting the Agentic AI economy through initiatives such as DiComputeAI, decentralized GPU infrastructure and blockchain-enabled agentic payments, enabling a future where autonomous AI agents can access computing resources and exchange value. \n\nThank you to Vaibhavv Ali, Minds by Animoca Brands and the GITEX GLOBAL - The World's Largest Tech, AI & Startup Show community for an engaging exchange of perspectives.\n\n#XDCNetwork #GITEXGLOBAL2026 #AgenticAI #DiCompute #AnimocaBrands #VentureCapital #Startups #Blockchain #DecentralizedAI",
+    "post_type": "original",
+    "date_posted": "2026-12-15T13:09:03Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 73945821,
+      "linkedin_id": "99263155",
+      "professional_network_urn": "https://www.linkedin.com/company/99263155",
+      "name": "XDC Innovation Lab",
+      "headline": "1,521 followers",
+      "location": {
+        "country": "ARE",
+        "raw": "Dubai, Dubai, United Arab Emirates",
+        "state": "Dubai"
+      },
+      "company_name": "XDC Innovation Lab",
+      "industry": "Technology, Information and Internet",
+      "professional_network_url": "https://www.linkedin.com/company/xdc-innovation-lab",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQHF_XXknT9D5w/company-logo_100_100/company-logo_100_100/0/1727847831004/xdc_dev_center_logo?e=2147483647&v=beta&t=L_cv-siETgmqC7E7QPQE_gabnbXATyTw8kIcoFZCLK8"
+    },
+    "engagement": {
+      "total_reactions": 4,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538578562816188417",
+    "share_url": "https://www.linkedin.com/posts/7bots-ai_hiring-activity-7538578563323830272-Xz98",
+    "text": "We're #hiring a new Agentic AI Engineer in Egypt. Apply today or share this post with your network.",
+    "post_type": "original",
+    "date_posted": "2026-12-15T12:19:49Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 14281172,
+      "linkedin_id": "101916574",
+      "professional_network_urn": "https://www.linkedin.com/company/101916574",
+      "name": "7Bots.ai",
+      "headline": "1,031 followers",
+      "location": {
+        "country": "SVN",
+        "raw": "RIYADH, Riyadh Province, Slovenia",
+        "state": "Riyadh Province"
+      },
+      "company_name": "7Bots.ai",
+      "industry": "Software Development",
+      "professional_network_url": "https://www.linkedin.com/company/7bots-ai",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQGUg9H_AA3Tqw/company-logo_100_100/company-logo_100_100/0/1709524158201/7bots_ai_logo?e=2147483647&v=beta&t=d6UfdPgW3wGMLQfCSzpKO3pso-Es2jy2AAAPqcfKjbE"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538577828984909824",
+    "share_url": "https://www.linkedin.com/posts/akswave_datascience-generativeai-agenticai-activity-7538577829807030272-2tlO",
+    "text": "Build a Future-Ready Career in Data Science with Gen AI & Agentic AI!\n\nLearn Python, SQL, Power BI, Machine Learning, Generative AI and AI Agent Development with real-time projects and practical training.\n\n🎯 Online & Classroom Training | Placement Assistance\n\n📞 Call: +91 9849722100 / 9849722230\n🌐 Visit: https://www.akswave.com/\n\nStart your AI journey with AKSWAVE Trainings!\n\nREGISTER NOW :  https://lnkd.in/dn_TD6wA\n#DataScience #GenerativeAI #AgenticAI #ArtificialIntelligence #MachineLearning #PythonTraining #SQLTraining #PowerBI #AIAgents #GenAITraining #DataScienceTraining #AITraining #MLops #CareerInAI #AKSWAVETrainings",
+    "post_type": "original",
+    "date_posted": "2026-12-15T12:16:54Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 16035950,
+      "linkedin_id": "99083466",
+      "professional_network_urn": "https://www.linkedin.com/company/99083466",
+      "name": "AKSWAVE Trainings & Solutions Pvt Ltd",
+      "headline": "2,153 followers",
+      "location": {
+        "country": "IND",
+        "raw": "Sanjeev Reddy Nagar, Telangana, India",
+        "state": "Telangana"
+      },
+      "company_name": "AKSWAVE Trainings & Solutions Pvt Ltd",
+      "industry": "Professional Training and Coaching",
+      "professional_network_url": "https://www.linkedin.com/company/akswave",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQEnhV-CqO_Vtw/company-logo_100_100/company-logo_100_100/0/1701781511073/akswave_logo?e=2147483647&v=beta&t=pzJ4Jna85YlGE0kFy1qVgh0TI2B5N6ETbTya7ad5nF0"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538577035598815232",
+    "share_url": "https://www.linkedin.com/posts/martech-pulse_ambr-expands-mia-into-enterprise-management-activity-7538577036911546368-HO4G",
+    "text": "AMBR (Nasdaq: AMBR) Launches Agentic AI Services for Enterprise Management and Security.\n\nRead more on our website: https://lnkd.in/dZmqcPiV\n\nAMBR has expanded its AI agent MIA beyond marketing with new enterprise services covering Growth, Management and Security. The offering combines AI agents with human expert guidance and review.\n\nThe services help businesses manage AI workflows, monitor tasks, strengthen security and maintain governance and audit trails.\n\nAMBR also reported an 85% reduction in average turnaround time through MIA in its own marketing operations.\n\nMichael W., Founder and CEO of AMBR, highlighted the company’s focus on applying AI to real business workflows through practical experience.\n\n#AMBR #AgenticAI #EnterpriseAI #AIAgents #AISecurity #MarTechPulse",
+    "post_type": "original",
+    "date_posted": "2026-12-15T12:13:45Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 4691601,
+      "linkedin_id": "99207008",
+      "professional_network_urn": "https://www.linkedin.com/company/99207008",
+      "name": "MarTech Pulse",
+      "headline": "2,687 followers",
+      "location": {
+        "country": "USA",
+        "raw": "New York, New York, United States",
+        "state": "New York"
+      },
+      "company_name": "MarTech Pulse",
+      "industry": "Book and Periodical Publishing",
+      "professional_network_url": "https://www.linkedin.com/company/martech-pulse",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQHfGV2Z8u27Pw/company-logo_100_100/B4DZhVw92WHYAQ-/0/1753785556856/martech_pulse_logo?e=2147483647&v=beta&t=3RMAZN2GMhuk_8Pquf-oenwPkJPdSHMpoB9IrzWZnnc"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538574941886156800",
+    "share_url": null,
+    "text": "🚀 𝗖𝗘𝗥𝗘𝗕𝗘𝗥𝗔® 𝗣𝗔𝗥𝗧𝗡𝗘𝗥𝗦 𝗪𝗜𝗧𝗛 𝗤𝗕𝗦 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘, 𝗘𝗫𝗧𝗘𝗡𝗗𝗜𝗡𝗚 𝗜𝗧𝗦 𝗥𝗘𝗔𝗖𝗛 𝗧𝗢 𝟲,𝟬𝟬𝟬+ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗥𝗘𝗦𝗘𝗟𝗟𝗘𝗥𝗦!\n\nWe’re delighted to announce our distribution partnership with QBS Software: UK & Ireland, making Cerebera® Advance, our powerful Agentic AI Business Operating System, available through its extensive network of over 6,000 software resellers 🤝\n\nThis strategic partnership marks another significant milestone in our growth journey and our mission to make world-class Agentic AI technology accessible to businesses of all sizes 💼\n\nTogether, we’re empowering businesses to:\n\n✔️ Automate everyday business operations.\n✔️ Reduce operating costs and administrative overheads.\n✔️ Improve workforce productivity and operational efficiency.\n✔️ Scale smarter with the power of Agentic AI.\n\nWe’re excited to work alongside QBS Software: UK & Ireland and its extensive reseller community to unlock new opportunities, expand our market reach and transform the way businesses operate.\n\n𝗣𝗼𝘄𝗲𝗿𝗳𝘂𝗹 𝘁𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆. 𝗦𝘁𝗿𝗼𝗻𝗴𝗲𝗿 𝗽𝗮𝗿𝘁𝗻𝗲𝗿𝘀𝗵𝗶𝗽𝘀. 𝗚𝗿𝗲𝗮𝘁𝗲𝗿 𝗽𝗼𝘀𝘀𝗶𝗯𝗶𝗹𝗶𝘁𝗶𝗲𝘀 🔥\n\n🔗 Read more about our partnership:\nhttps://lnkd.in/dTwGMbNa\n\n🌐 www.cerebera.com\n\n𝗖𝗲𝗿𝗲𝗯𝗲𝗿𝗮®. 𝗠𝗮𝗸𝗲 𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗠𝗼𝗿𝗲. 🧠\n\n#Cerebera #QBSSoftware #AgenticAI #BusinessAutomation #ChannelPartners #SoftwareDistribution\nRitchie Nanda, PhD Raneeta Nanda, Divya Veeraraghavan, Upasana Tiwari, Paul Andrews, Tom H., Md Jajakul Islam, Chris Fernandes, Shivansh Garg, Swagatam Roy,\n\n@",
+    "post_type": "repost_without_thoughts",
+    "date_posted": "2026-12-15T12:05:46Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 32607957,
+      "linkedin_id": "136024398",
+      "professional_network_urn": "https://www.linkedin.com/company/136024398",
+      "name": "Cerebera",
+      "headline": "702 followers",
+      "location": {
+        "country": "GBR",
+        "raw": "London, England, United Kingdom",
+        "state": "England"
+      },
+      "company_name": "Cerebera",
+      "industry": "Technology, Information and Internet",
+      "professional_network_url": "https://www.linkedin.com/company/cerebera-systems",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQHrRDMMcW6gCA/company-logo_100_100/B56aENBKhEHYAI-/0/1791219771749/cerebera_systems_logo?e=2147483647&v=beta&t=tTf2cR2_G1yD9sEO3gBHDO86Si8k5tXdfM1L8zXX-cM"
+    },
+    "engagement": {
+      "total_reactions": 10,
+      "total_comments": 3
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/vrigesh_ai-and-jobs-7-numbers-every-leader-should-activity-7538573238520541185-aP9U",
+    "text": "The World Economic Forum’s Future of Jobs Report 2027 is out.\n  \nIt draws on a survey of more than 1,500 employers, representing over 24 million workers across 28 industries and 55 economies. The findings reflect their expectations through to 2032.\n  \nAt 345 pages, there is quite a bit to go through. I’ve pulled together seven findings in the carousel, focusing on AI and what it means for people and organisations.\n  \nA few numbers deserve attention:\n  \n▪ 79% of reported job roles are expected to involve workplace AI by 2032.\n  \n▪ 38% of roles are associated with end-to-end automation: 22% under regular human oversight and 16% with limited human intervention.\n  \n▪ 82% of employers expect AI literacy to grow in importance.\n  \n▪ 44% identify building workforce AI skills as a strategy with the greatest potential to improve productivity. 26% identify redesigning structures, workflows and responsibilities.\n  \nGenerative and agentic AI is also expected to be the biggest driver of both job creation and job displacement. Its projected net contribution is relatively small: 400,000 additional jobs globally.\n  \nThat net number tells us very little about what individual workers will experience.\n  \nSomeone could retain their job title while much of their work changes. Tasks they spent years mastering may be automated. They may take on responsibilities they have never been trained for.\n  \nI am particularly concerned about skill erosion. 53% of employers expect to observe this risk without yet addressing it, while 29% expect to actively mitigate it.\n  \nWe need people who can use AI effectively and still recognise when its output is incomplete, misleading or wrong. That takes knowledge, experience and opportunities to exercise independent judgement.\n  \nFor businesses in Mauritius, I believe the practical work should start now: identify which tasks are changing, decide what people will be responsible for, and give them time to develop the capabilities those responsibilities require.\n  \nAn investment in AI should come with a clear plan for the people expected to work with it.\n\nAccess the full report here:\nhttps://lnkd.in/di9XQDFN\n#worldeconomicforum #AI #Futureofjobsreport2027 #mauritius #digitaltransformation",
+    "post_type": "original",
+    "date_posted": "2026-12-15T11:58:39Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 53543664,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAAMqKQYBYvPMxUgRbnCc7K6g4Wot1kNNr2M",
+      "name": "Vrigesh Futta",
+      "headline": "",
+      "location": {
+        "city": "Port Louis",
+        "continent": "Africa",
+        "country": "Mauritius",
+        "raw": "Port Louis, Mauritius",
+        "state": "Port Louis District"
+      },
+      "title": "Director - AI & Innovation",
+      "company_name": "BDO IT Consulting",
+      "professional_network_url": "https://www.linkedin.com/in/vrigesh",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQGlPyujbDDVGw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1681319984232?e=2147483647&v=beta&t=XSnrvBn2uG6jegXyUhFiL3qY6tM39Ai3p2IhjAcQ3Z0"
+    },
+    "engagement": {
+      "total_reactions": 21,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538162926554107904",
+    "share_url": "https://www.linkedin.com/posts/humancorps_e349-mike-pino-the-human-advantage-in-activity-7538566089912389632-xWie",
+    "text": "If we all have access to much of the same knowledge through AI, what will give one organisation an advantage over another?\n\nOur senior partner, Mike Pino, explores this in conversation with Leticia Latino-van Splunteren on the Back2Basics podcast.\n\nMuch of their discussion centres on the importance of human judgement – knowing when to question the information we're presented with, how to apply what we know and taking responsibility for the decisions we make.\n\nMike and Leticia also explore the value of curiosity and a healthy sense of doubt, how agentic AI is changing the way work gets done, and the opportunities this presents for organisations to develop greater human agency and collective intelligence.\n\nThank you to Leticia for such an interesting conversation.\n\nWatch 'The Human Advantage in the Age of AI' here: \nhttps://lnkd.in/ezGyRzHM",
+    "post_type": "original",
+    "date_posted": "2026-12-15T11:30:15Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 61761489,
+      "linkedin_id": "100305942",
+      "professional_network_urn": "https://www.linkedin.com/company/100305942",
+      "name": "HumanCorps",
+      "headline": "200 followers",
+      "location": {
+        "country": "GBR",
+        "raw": "London, England, United Kingdom",
+        "state": "England"
+      },
+      "company_name": "HumanCorps",
+      "industry": "Business Consulting and Services",
+      "professional_network_url": "https://www.linkedin.com/company/humancorps",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQGmfQxxP-7jFA/company-logo_100_100/B56Z_Eav.PGQAI-/0/1785706774612/humancorps_logo?e=2147483647&v=beta&t=w6nJMSdX8pbMm7HaTE9pROOi3DzHxFybKp5F5EYLTSM"
+    },
+    "engagement": {
+      "total_reactions": 1,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/geethika-thogati-3a66a1378_buildingaiagents-artificialintelligence-activity-7538565793874247681-j1nA",
+    "text": "🚀 Building AI Agents | CRT – Day 1 & Day 2\n\nI'm excited to share my learning experience from the Campus Recruitment Training (CRT) program on Building AI Agents, conducted by Codegnan CTO Office at DVR & Dr. HS MIC College of Technology.\n\n📌 Day 1 – AI Fundamentals\n\n- Traditional AI, Generative AI & Agentic AI.\n- Large Language Models (LLMs).\n- ChatGPT, Google Gemini and Prompt Engineering.\n- Zero-shot and Few-shot prompting.\n\n📌 Day 2 – n8n & Workflow Automation\n\n- Nodes, triggers and actions.\n- JSON, expressions and conditional logic.\n- API integration and workflow automation.\n\n💻 Hands-on Project: Automated Job & Internship Aggregator\n\nBuilt an automated workflow using n8n that fetches job opportunities through APIs, filters and organizes them, generates job cards with direct application links, and sends them through email.\n\nSuccessfully received an automated email digest containing 17 matched job opportunities.\n\nGrateful to DVR & Dr. HS MIC College of Technology and Codegnan for this learning opportunity.\n\nSpecial thanks to Eswar Kumar Konnipati sir for his guidance and practical teaching throughout the sessions.\n\nLooking forward to learning more and building more projects! 🚀\n\n#BuildingAIAgents #ArtificialIntelligence #n8n #WorkflowAutomation #PromptEngineering #Codegnan #CRT #LearningByDoing",
+    "post_type": "original",
+    "date_posted": "2026-12-15T11:29:05Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 560361977,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAF1cuu4BoxUjaWOVcPCQ5mOtO-L5Sy7_0z0",
+      "name": "Geethika Thogati",
+      "headline": "",
+      "location": {
+        "city": "Nandigama",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Nandigama, Andhra Pradesh, India",
+        "state": "Andhra Pradesh"
+      },
+      "professional_network_url": "https://www.linkedin.com/in/geethika-thogati-3a66a1378",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 12,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/shieldcommunicationcompliance_as-financial-institutions-look-to-scale-agentic-activity-7538560404730585088-C39N",
+    "text": "As financial institutions look to scale agentic AI, questions around governance, oversight and accountability are becoming increasingly important.\n\nIn a special episode of Following the Rules, recorded live at Shield’s Compliance After Dark in London, Lucy McNulty is joined by Rohit Dhawan PhD, Lloyds Banking Group, and Shiran Weitzman, Shield, to explore:\n\n• What’s holding financial institutions back from scaling AI\n• Why governance needs to shift from certifying models to certifying entire systems\n• Whether chatbot conversations could trigger the next wave of record-keeping fines\n• Where to draw the line between human and machine decision-making\n\nAs firms prepare for 2027, the question is not just how quickly they can scale agentic AI, but how they can do so without losing control.\n\n🎧 Listen to the full conversation: https://lnkd.in/e74dAqmH",
+    "post_type": "original",
+    "date_posted": "2026-12-15T11:07:40Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 663757,
+      "linkedin_id": "18055936",
+      "professional_network_urn": "https://www.linkedin.com/company/18055936",
+      "name": "Shield",
+      "headline": "",
+      "location": {
+        "country": "USA",
+        "raw": "New York, New York, United States",
+        "state": "New York"
+      },
+      "company_name": "Shield",
+      "industry": "Financial Services",
+      "professional_network_url": "https://www.linkedin.com/company/shieldcommunicationcompliance",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E0BAQFXf90C4lejxA/company-logo_100_100/B4EZ.OouItIgAQ-/0/1784804467672/shieldcommunicationcompliance_logo?e=2147483647&v=beta&t=71EcGaMkk2FTUdHMyVryZZsBOw6u4JxVDlrgY7BZHxA"
+    },
+    "engagement": {
+      "total_reactions": 7,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538559497670393856",
+    "share_url": "https://nl.linkedin.com/posts/lexgenai_flynth-ai-agenticai-activity-7538559499222171650-ywIX",
+    "text": "𝗙𝗹𝘆𝗻𝘁𝗵 𝗸𝗶𝗲𝘀𝘁 kantoorbreed 𝘃𝗼𝗼𝗿 𝗟𝗘𝗫𝗚𝗘𝗡 𝗔𝗜. 𝗗𝗼𝗲𝗹: 𝗔𝗜-𝗳𝗶𝗿𝘀𝘁 𝗶𝗻 𝟮𝟬𝟯𝟬.\n\nGeen pilot. Geen experiment. Een keuze voor alle diensten binnen #Flynth.\n\nDeze week tekenden David Versteeg (Management Board member - CTIO, Flynth) en Klaas Wagenaar (Chairman - CEO, LEXGEN AI) een 2-jarig contract. Daarmee zet de grootste adviseur en accountant voor het mkb, familiebedrijven en ondernemers in Nederland AI in de kern van het werk.\n\n𝗪𝗶𝗲 𝗶𝘀 𝗙𝗹𝘆𝗻𝘁𝗵?\n→ Al meer dan 100 jaar dicht bij ondernemers, met locaties door het hele land\n→ Accountancy, advies en audit onder één dak\n→ Diepe sectorkennis, van agro en food tot retail en de publieke sector\n\n𝗪𝗮𝘁 𝗹𝗲𝘃𝗲𝗿𝘁 𝗟𝗘𝗫𝗚𝗘𝗡 𝗔𝗜?\n→ Een compliance-first agentic-AI-platform voor tax, accountancy, legal, finance en HRS.\n→ AI-Research en Assistent: kantoorkennis plus wet- en regelgeving, altijd met bronvermelding en audit trail\n→ PowerFlows voor analyses en documentgeneratie\n→ 𝗖𝗢𝗦 𝟰𝟰𝟭𝟬: de samenstelopdracht stap voor stap in een agentic workflow\n→ 𝗕𝗿𝗮𝗶𝗻: één interface boven de bestaande kantoorsystemen\n→ Klantdata blijft van de klant: tenantgebonden, versleuteld en nooit gebruikt om modellen te trainen\n\n𝗛𝗲𝘁 𝗴𝗿𝗼𝘁𝗲𝗿𝗲 𝗽𝗹𝗮𝗮𝘁𝗷𝗲\nMet samenwerkingen met NLFiscaal, NBA, SRA, Fiscount, CAOnet en Brightmine is LEXGEN AI marktleider onder Nederlandse belasting- en accountantskantoren. Populair bij de grote kantoren, en steeds vaker bij kleinere accountants- en administratiekantoren.\n\nEén principe staat voorop: de accountant blijft Pilot in Command. AI doet het werk, de professional houdt de regie.\n\nFlynth, dank voor het vertrouwen. We maken AI-first in 2030 samen waar.\n\n𝗪𝗮𝗻𝗻𝗲𝗲𝗿 𝗶𝘀 𝗷𝗼𝘂𝘄 𝗸𝗮𝗻𝘁𝗼𝗼𝗿 𝗔𝗜-𝗳𝗶𝗿𝘀𝘁?\n\n#AI #AgenticAI #Accountancy #Belastingadvies #Flynth #LEXGENAI #AIFirst",
+    "post_type": "original",
+    "date_posted": "2026-12-15T11:04:04Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 3735554,
+      "linkedin_id": "98661703",
+      "professional_network_urn": "https://www.linkedin.com/company/98661703",
+      "name": "LEXGEN A.I.",
+      "headline": "717 followers",
+      "company_name": "LEXGEN A.I.",
+      "industry": "Information Services",
+      "professional_network_url": "https://www.linkedin.com/company/lexgenai",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E0BAQGL1NS51ixoyw/company-logo_100_100/B4EZ6Xl9ioIMAI-/0/1780659771954/lexgenai_logo?e=2147483647&v=beta&t=VoQwAWaD8xhuh1ENOG3gWwgKyQh75N7rbQVexWmVVc4"
+    },
+    "engagement": {
+      "total_reactions": 4,
+      "total_comments": 1
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/clementlimouzin_forwarddeployedengineer-agenticai-aiengineering-activity-7538555467845849089-xXFZ",
+    "text": "Je suis convaincu que le Forward Deployed Engineer sera l'un des recrutements les plus critiques de 2027 en France.\n\nEt les entreprises qui commencent à recruter aujourd'hui auront une longueur d'avance.\nPourquoi ?\n\nParce qu'entre une démonstration IA réussie et une solution réellement déployée chez un client, il existe encore un véritable défi humain et technique.\n\nIl faut trouver des ingénieurs capables de :\n\n→ Comprendre les enjeux métier d'un client.\n→ Challenger ses équipes techniques.\n→ Concevoir et développer des applications IA.\n→ Les intégrer dans un environnement existant.\n→ Accompagner leur déploiement et leur adoption.\n\nC'est précisément cette combinaison de compétences qui définit le Forward Deployed Engineer (FDE).\n\nChez Tenth Revolution Group, nous sommes actuellement très sollicités sur ces expertises.\n\nNous avons anticipé cette évolution du marché en développant un réseau de talents à l'intersection du Software Engineering, de l'IA et du conseil.\n\nAujourd'hui, je souhaite mettre en lumière deux profils que j'accompagne personnellement.\n\n🔹 01 — FDE | GenAI Architecture & Strategy\n13 ans de parcours en recherche, Data Science et R&D. Docteur scientifique, spécialisé en GenAI depuis 2024.\n• Conception d'architectures GenAI et multi-agents\n• Développement d'applications LLM, RAG et GraphRAG\n• Cadrage de problématiques métier en finance et gestion des risques\n• Architecture cloud, sécurité, observabilité et LLMOps\n• Accompagnement des directions métier et techniques\nPython · LangGraph · MCP · Kubernetes · Azure · AWS\n🎯 Pour structurer une offre IA, définir une architecture ou accompagner des clients stratégiques.\n🟢 Disponible immédiatement | France CDI ou freelance selon le projet | Paris\n\n🔹 02 — FDE | Agentic AI & Deployment\n5 ans de parcours en Machine Learning et IA, dont 3 ans en conseil.\n• Développement d'un copilote commercial connecté au CRM\n• Serveur MCP en production avec gestion des habilitations\n• Déploiement d'applications IA multitenant sur AWS\n• Agents IA, validation humaine et gestion des erreurs\n• Intervention du cadrage client au déploiement\nPython · TypeScript · LangGraph · FastAPI · MCP · Terraform\n🎯 Pour accélérer les déploiements clients et intégrer des agents IA aux applications métier.\n🟢 Disponible rapidement | Janvier privilégié | CDI ou freelance selon le projet | Paris\n\nMa conviction pour 2027 ?\n\nLes éditeurs IA, cabinets de conseil, ESN et grands groupes français vont se retrouver en concurrence directe sur ces talents.\n\nLa capacité à les identifier, les qualifier et les attirer deviendra un véritable avantage concurrentiel.\n\nVous préparez actuellement :\n\n→ Un projet IA à déployer au premier trimestre 2027 ?\n→ Une réponse à appel d'offres nécessitant une expertise IA ?\n→ Le lancement ou le renforcement d'une practice IA ?\n→ Un recrutement stratégique en CDI ou en freelance ?\n\nJe serais ravi d'échanger avec vous, même si votre besoin est encore en cours de définition.\n\n📩 c.limouzin@tenthrevolution.com\n\nQuelques lignes sur votre projet et votre calendrier suffisent. Je pourrai vous partager une première sélection de profils adaptée à vos enjeux.\n\n#ForwardDeployedEngineer #AgenticAI #AIEngineering #GenAI #RecrutementIA",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:48:03Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 147560852,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAC5lnrsB4JV-qdEG930PM-ju1_kQADaRoEc",
+      "name": "Clément Limouzin",
+      "headline": "",
+      "location": {
+        "continent": "Europe",
+        "country": "Spain",
+        "raw": "Greater Barcelona Metropolitan Area",
+        "state": "Catalonia"
+      },
+      "title": "Principal Recruitment Consultant",
+      "company_name": "Tenth Revolution Group",
+      "professional_network_url": "https://www.linkedin.com/in/clementlimouzin",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQGeiQlakCFdfQ/profile-displayphoto-scale_400_400/B56aHkefXUG4Ag-/0/1794834565588?e=2147483647&v=beta&t=FWdc1X9y9BV6VtKopE_zIG8dAMpiLP55roOw6keSULY"
+    },
+    "engagement": {
+      "total_reactions": 17,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/divyanshu-kumar-59a793264_researchinternship-generativeai-agenticai-activity-7538555185078566912-xJ9C",
+    "text": "Hello everyone!\nI am a second-year B.Tech student pursuing Computer Science and Engineering at NIT Srinagar, and I am currently looking for research internship opportunities under professors or research teams.\nMy areas of interest include:\nGenerative AI and Agentic AI\nLarge Language Models (LLMs)\nMachine Learning and Artificial Intelligence\nI have been working on GenAI-based projects, exploring LLM applications, and continuously improving my technical and problem-solving skills.\nI am particularly interested in getting an opportunity to work on ongoing research projects, contribute to a research team, and learn through practical experience.\nAvailability: Open to joining immediately. Available until 10 February 2027.\nI would be grateful for any leads, referrals, or connections with professors and researchers offering internship opportunities.\nIf you know of any relevant openings, please feel free to reach out or connect with me.\nThank you!\n#ResearchInternship #GenerativeAI #AgenticAI #MachineLearning #LLM #NITSrinagar #Internship",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:46:55Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 560277589,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAEDmRIYBkiJVy0KI6_x9ndjJR9TFgOTmkxE",
+      "name": "Divyanshu Kumar",
+      "headline": "",
+      "location": {
+        "city": "Banka",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Banka, Bihar, India",
+        "state": "Bihar"
+      },
+      "title": "Contributor",
+      "company_name": "GirlScript Summer of Code",
+      "professional_network_url": "https://www.linkedin.com/in/divyanshu-kumar-59a793264",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQHWRdg2VwTF3w/profile-displayphoto-scale_400_400/B56aHQ5AuOKMAg-/0/1794505970214?e=2147483647&v=beta&t=Xpg_6fefsApOpr7tDRRbA_mJhOnLODmQIJvByZLi9lo"
+    },
+    "engagement": {
+      "total_reactions": 192,
+      "total_comments": 9
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538554068189904896",
+    "share_url": "https://www.linkedin.com/posts/x-techwork_loading-job-details-activity-7538554069028773888-oQav",
+    "text": "🚀 We’re Hiring | Full Stack Engineer\n\nWe are looking for a skilled Full Stack Engineer to develop next-generation, GenAI-enabled enterprise applications. The ideal candidate should have strong expertise in Node.js, TypeScript, Python, and React/Angular, along with practical experience integrating AI capabilities and building scalable enterprise solutions.\n\n📍 Location: Chennai\n💼 Experience: 5+ Years\n⏳ Duration: 6 Months (Contract)\n🏢 Work Mode: Onsite\n🔹 Mandatory Skill: Node.js, TypeScript, Python, and React/Angular\n\n🔑 Key Responsibilities:\n·       Develop full-stack applications using React, TypeScript, and Node.js.\n·       Build REST APIs and scalable microservices using Node.js and Python.\n·       Integrate LLMs, RAG, and agentic AI capabilities into enterprise applications.\n·       Develop Golang-based services and implement Camunda BPMN workflows.\n·       Integrate databases, event-driven systems, and enterprise platforms.\n·       Implement security, automated testing, CI/CD, monitoring, and production support.\n\n🎯 Required Skills:\n·       Strong proficiency in TypeScript, Node.js, and Python.\n·       Experience with React or Angular.\n·       Hands-on experience with REST APIs, microservices, SQL, Git, and Docker.\n·       Practical experience with GenAI/LLM integration.\n·       Working knowledge of Golang and Camunda/BPMN.\n\n⭐ Good to Have:\n·       LangChain/LangGraph, Vector Databases, Kafka, Kubernetes, Cloud Platforms, and Responsible AI Guardrails.\n\n📩 Interested? Comment below or share your updated resume via DM/email it to career@xtechwork.com to learn more about this opportunity.\n\n👉 You can apply directly here: https://lnkd.in/dSked44y   \n\n🔁 Know someone who could be a great fit? Tag them in the comments or share this post with your network!\n\n#Hiring #XTechWork #X-TechWork #FullStackEngineer #NodeJS #TypeScript #Python #ReactJS #Angular #GenAI #LLM #Microservices #Golang #Camunda #ChennaiJobs #ContractJobs #IT #AI",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:42:29Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 28492393,
+      "linkedin_id": "98351847",
+      "professional_network_urn": "https://www.linkedin.com/company/98351847",
+      "name": "X-TechWork",
+      "headline": "90 followers",
+      "location": {
+        "country": "IND",
+        "raw": "Dundahera, Kaila, Roza Yakubpur, Chhipyana, Dasna Gate Ed, B.B.Nagar, Chhaprola, Ghaziabad City, Arya Nagar (Ghaziabad), Nasratpura ED, Vijai Nagar (Ghaziabad), Uttar Pradesh, India",
+        "state": "Uttar Pradesh"
+      },
+      "company_name": "X-TechWork",
+      "industry": "IT Services and IT Consulting",
+      "professional_network_url": "https://www.linkedin.com/company/x-techwork",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQHgJkf_bxQLJQ/company-logo_100_100/B56Z.V2pcnKMAM-/0/1784925558837/x_techwork_logo?e=2147483647&v=beta&t=Ow6cv9lrrreVRTznttK3BGoEtKsgBG2i2T1gKzS6jOU"
+    },
+    "engagement": {
+      "total_reactions": 1,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538553381573971969",
+    "share_url": "https://www.linkedin.com/posts/ittech-pulse_solodev-achieves-aws-ai-software-competency-activity-7538553382383378432-FS2Y",
+    "text": "Solodev Achieves Amazon Web Services (AWS) AI Software Competency.\n\nRead more on our website: https://lnkd.in/deirA4CE\n\nSolodev has earned the AWS AI Software Competency, recognizing its technical expertise and customer experience in delivering AI solutions on Amazon Web Services.\n\nThe company helps businesses and public sector organizations develop generative and agentic AI applications using AWS technologies.\n\nShawn Moore, CTO of Solodev, said the recognition reinforces the company’s commitment to helping organizations move beyond AI experimentation and implement real-world AI solutions.\n\n#Solodev #AWS #ArtificialIntelligence #GenerativeAI #AgenticAI #CloudComputing #ITTechPulse",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:39:45Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 2392189,
+      "linkedin_id": "99198504",
+      "professional_network_urn": "https://www.linkedin.com/company/99198504",
+      "name": "IT Tech Pulse",
+      "headline": "3,423 followers",
+      "location": {
+        "country": "USA",
+        "raw": "New York, New York, United States",
+        "state": "New York"
+      },
+      "company_name": "IT Tech Pulse",
+      "industry": "Book and Periodical Publishing",
+      "professional_network_url": "https://www.linkedin.com/company/ittech-pulse",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQFPyOqGCMac1A/company-logo_100_100/B4DZbJzafZGwAU-/0/1747142421158/ittech_pulse_logo?e=2147483647&v=beta&t=cTVnmSPKIUYtnptR_RuLYFOUun9CJA2CclcT2N5EMZA"
+    },
+    "engagement": {
+      "total_reactions": 3,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538551611896320000",
+    "share_url": "https://www.linkedin.com/posts/ewa-publishing_ewapublishing-confspml2027-atlas2026-activity-7538551615151128576-q2TA",
+    "text": "🌏 𝗦𝘆𝗺𝗽𝗼𝘀𝗶𝘂𝗺 𝗦𝗽𝗼𝘁𝗹𝗶𝗴𝗵𝘁 | 𝗖𝗢𝗡𝗙-𝗦𝗣𝗠𝗟 𝟮𝟬𝟮𝟳\nFrom trustworthy AI to autonomous systems, emerging advances in machine learning are opening new possibilities for both academic research and real-world applications.\nEWA Publishing is pleased to spotlight 𝗔𝗧𝗟𝗔𝗦 𝟮𝟬𝟮𝟲, a localised academic symposium at Sejong University, South Korea, held in conjunction with the 7th International Conference on Signal Processing and Machine Learning (CONF-SPML).\n\n📅 18 December 2026 | 16:00–18:30 (KST)\n📍 Daeyang AI Center, Sejong University, Seoul, South Korea\n🎓 Symposium Chair: Dr. Md. Jalil Piran\n\nFeaturing 13 presenters from academia and industry, the symposium will explore a diverse range of research topics, including:\n▪ Agentic AI and trustworthy machine learning\n▪ Autonomous systems and intelligent transportation\n▪ AI safety, governance and accountability\n▪ Multimodal learning and medical imaging\n▪ Machine learning methods and emerging applications\n\nThrough research presentations, interactive discussions and an open forum, ATLAS 2026 aims to foster interdisciplinary dialogue and create opportunities for future research collaboration.\n\nOur sincere appreciation goes to 𝗗𝗿. Md. Jalil Piran, Ph.D., SMIEEE for his academic leadership and commitment to organising this symposium, and to all presenters for sharing their research and perspectives.\n\nWe are delighted to share the symposium agenda and presentation programme with our wider academic community and look forward to a productive exchange of ideas in Seoul.\n\n𝗟𝗼𝗰𝗮𝗹 𝗗𝗶𝗮𝗹𝗼𝗴𝘂𝗲. 𝗚𝗹𝗼𝗯𝗮𝗹 𝗔𝗰𝗮𝗱𝗲𝗺𝗶𝗰 𝗖𝗼𝗻𝗻𝗲𝗰𝘁𝗶𝗼𝗻𝘀.\n\n#EWAPublishing #CONFSPML2027 #ATLAS2026 #SejongUniversity #AcademicSymposium #ArtificialIntelligence #MachineLearning #AutonomousSystems #AcademicExchange",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:32:44Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 26434955,
+      "linkedin_id": "101361399",
+      "professional_network_urn": "https://www.linkedin.com/company/101361399",
+      "name": "EWA Publishing",
+      "headline": "49 followers",
+      "location": {
+        "country": "CHN",
+        "raw": "北京, China"
+      },
+      "company_name": "EWA Publishing",
+      "industry": "Periodical Publishing",
+      "professional_network_url": "https://www.linkedin.com/company/ewa-publishing",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQH_j7CCmBwe0w/company-logo_100_100/company-logo_100_100/0/1702543383499?e=2147483647&v=beta&t=z14BPKlPplrp9TZG_ARXh_f1iJA74AfmrpMRsTE8MiQ"
+    },
+    "engagement": {
+      "total_reactions": 3,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/ukplab_ukplab-tudarmstadt-ellis-activity-7538549527067164672-YD2j",
+    "text": "✍️ 𝗨𝗞𝗣 𝗟𝗮𝗯 𝘄𝗲𝗹𝗰𝗼𝗺𝗲𝘀 𝗢𝗺𝗮𝗿 𝗘𝗹 𝗛𝗲𝗿𝗿𝗮𝗼𝘂𝗶!\nOmar El Herraoui joins us as an 𝗘𝗟𝗟𝗜𝗦 𝗣𝗵𝗗 𝘀𝘁𝘂𝗱𝗲𝗻𝘁, co-supervised by Prof. Dr. Iryna Gurevych and Dr. Zhijing Jin. His research tackles an increasingly pressing question: how can we improve the 𝗾𝘂𝗮𝗹𝗶𝘁𝘆 𝗮𝗻𝗱 𝗿𝗲𝗹𝗶𝗮𝗯𝗶𝗹𝗶𝘁𝘆 𝗼𝗳 agentic AI for 𝘄𝗿𝗶𝘁𝗶𝗻𝗴? Currently, Omar’s focus is on detecting and reducing 𝗔𝗜 𝘀𝗹𝗼𝗽 and on learning reusable writing skills from human edits at inference time.\n\nOmar’s previous research includes 𝗝𝗨𝗥𝗜, a framework for resolving disagreements between parametric Chain-of-Thought reasoning and contextual ReAct reasoning in LLM-based agents, as well as mixture-of-experts models, Arabic large language models, and the safety evaluation of language models. He holds a Master’s degree in Natural Language Processing from MBZUAI (Mohamed bin Zayed University of Artificial Intelligence) and a Bachelor’s degree in Computer Engineering from New York University Abu Dhabi.\n\nWelcome to the team, Omar, and all the best for the start of your PhD! 👋\n\n#UKPLab #TUDarmstadt #ELLIS #NLP #LLMs #AIWriting #TrustworthyAI #NLProc\nELLIS - European Laboratory for Learning and Intelligent Systems · Technische Universität Darmstadt · Computer Science, TU Darmstadt · LOEWE emergenCITY · LOEWE-Zentrum DYNAMIC · ProLOEWE.                                                      Netzwerk der LOEWE-Forschungsvorhaben · ATHENE Center",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:24:26Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 6392112,
+      "linkedin_id": "90349783",
+      "professional_network_urn": "https://www.linkedin.com/company/90349783",
+      "name": "Ubiquitous Knowledge Processing (UKP) Lab",
+      "headline": "",
+      "location": {
+        "country": "DEU",
+        "raw": "Darmstadt, Hessen, Germany",
+        "state": "Hessen"
+      },
+      "company_name": "Ubiquitous Knowledge Processing (UKP) Lab",
+      "industry": "Technology, Information and Internet",
+      "professional_network_url": "https://www.linkedin.com/company/ukplab",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/C4D0BAQGrzYbBtZzZPQ/company-logo_100_100/company-logo_100_100/0/1674122655491?e=2147483647&v=beta&t=x7dtSuEtEljDk2QdJFaMMMRkDLiyTifjFsjY_UWwgGg"
+    },
+    "engagement": {
+      "total_reactions": 57,
+      "total_comments": 4
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538546830511378432",
+    "share_url": null,
+    "text": "🚀 RAISING FUNDS IN THE UK? DON'T OVERLOOK ONE OF YOUR BIGGEST ADVANTAGES AS A FOUNDER!\n\nI'm often surprised by how many UK start-up founders approach angel investors without fully understanding the incredible benefits of SEIS and EIS.\n\n💰 SEIS (Seed Enterprise Investment Scheme): Investors can claim 50% income tax relief on qualifying investments of up to £200,000 annually.\n\n💰 EIS (Enterprise Investment Scheme): Investors can claim 30% income tax relief on qualifying investments of up to £1 million annually, with higher limits in certain circumstances.\n\nImagine an angel investor investing £100,000 in your SEIS-qualifying start-up and potentially receiving £50,000 in income tax relief. That's a powerful incentive 💪\n\nHaving used SEIS at Cerebera®, I firmly believe it's one of the most founder-friendly initiatives in the world. It can significantly strengthen your fundraising proposition and open doors to angel investors 🙌\n\nMY ADVICE TO FELLOW FOUNDERS:\n\n✅ Check your SEIS or EIS eligibility before approaching investors.\n✅ Apply for Advance Assurance from HMRC.\n✅ Highlight your Advance Assurance in your investor pitch deck.\n✅ Make sure your fundraising documentation is investor-ready.\n\nAnd this is precisely where BossBuddy can help 🚀\n\nAccess our SEIS guides and resources, use our Vestd integration to simplify your application, and let CAI, your Agentic AI Buddy, help prepare your fundraising documentation and identify potential investors 💸💸💸\n\nAs founders, raising capital is hard enough. Let's make the most of the advantages available to us! If you're a UK start-up founder exploring SEIS or EIS, feel free to reach out. I'm always happy to share my experiences and learnings ❤️ \n\nWanna be a Boss, Buddy? Download BossBuddy for FREE and let's get down to business! Available on iOS & Android, in English & Hindi.\n\n🍎 iOS: https://shorturl.at/sJ4xy \n🤖 Android: https://shorturl.at/Ek2kp \n🌐 www.bossbuddy.io\nBossBuddy - The FREE Agentic AI App for Start-Up Founders 🧠 | Powered by Cerebera®.\n\n#StartupFounders #SEIS #EIS #Fundraising #AngelInvesting #BossBuddy",
+    "post_type": "repost_without_thoughts",
+    "date_posted": "2026-12-15T10:15:08Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 174010345,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAACHtg0BVA0hrVWN-bnHLjMjvby7e-K1iV0",
+      "name": "Ritchie Nanda, PhD",
+      "headline": "",
+      "location": {
+        "city": "London",
+        "continent": "Europe",
+        "country": "United Kingdom",
+        "raw": "London, England, United Kingdom",
+        "state": "England"
+      },
+      "title": "Founder & CEO",
+      "company_name": "CEREBERA",
+      "professional_network_url": "https://www.linkedin.com/in/ritchienanda",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQGydmXnQFM3PQ/profile-displayphoto-scale_400_400/B4EaIXyIeRGwAo-/0/1795695349527?e=2147483647&v=beta&t=hB-H-Z7WI0EPk4ykDR2kieGxI-6FPZecNx20lRNISZs"
+    },
+    "engagement": {
+      "total_reactions": 9,
+      "total_comments": 3
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/venkata-naga-sai-gunturu-34ab1a358_crt-codegnan-miccollege-activity-7538545129796579328-U90R",
+    "text": "🚀 Campus Recruitment Training – Day 1 & Day 2 Learning Journey!\nHappy to share my learning experience at DVR Dr. H.S. MIC College of Technology, in collaboration with codegnan.\n\n📘 Day 1 – AI & Prompt Engineering\n- Artificial Intelligence & Generative AI\n- AI Agents & Agentic AI\n- Prompt Engineering\n- PTCR, STAR & CO-STAR Frameworks\n\n🤖 Day 2 – AI Automation with n8n\n- Workflow Automation\n- Telegram Bot Integration\n- API Integration (TMDB & JustWatch)\n- Movie & Web Series Finder Bot\n- Automated Weather Reports\n\n💡 My Learning: From understanding AI concepts to building real-world automation workflows, each day brings new opportunities to learn and grow!\n\nEswar Kumar Konnipati\nUppugundla Sairam\nMadhu Parvathaneni\nCodegnan\n#CRT #Codegnan #MICCollege #AI #GenerativeAI #PromptEngineering #AIAgents #n8n #Automation #LearningJourney",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:06:58Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 562495449,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAFknmmoBrqTfCSiMj8E_EpDJ4YPsbR7YF1M",
+      "name": "Venkata Naga sai gunturu",
+      "headline": "",
+      "location": {
+        "city": "Hyderabad",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Greater Hyderabad Area",
+        "state": "Telangana"
+      },
+      "title": "Frontend Web Developer",
+      "company_name": "Cognifyz Technologies",
+      "professional_network_url": "https://www.linkedin.com/in/venkata-naga-sai-gunturu-34ab1a358",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQGhV4-LRhRXlg/profile-displayphoto-scale_400_400/B4DZ.jqFWHGkAk-/0/1785157147816?e=2147483647&v=beta&t=P5ftgdegQ9ZZs7tXnSF7W_HAYlF3o2ci53d6V3Nhupk"
+    },
+    "engagement": {
+      "total_reactions": 15,
+      "total_comments": 4
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/martijn-van-der-velden-88547188_implementatie-consultant-kom-werken-bij-activity-7538544986481545216-hZVK",
+    "text": "Op zoek naar een nieuwe collega voor mijn team: Implementatie Consultant bij Byner 🚀\n \nWil jij klanten helpen slimmer te werken met het Byner platform en agentic AI? Dan zoeken we jou.\n \nAls Implementatie Consultant:\n✅ werk je aan uitdagende implementatieprojecten bij bedrijven in de staffingbranche\n✅ implementeer je Byner met workshops en configuratie\n✅ zorg je dat klanten het platform echt gaan gebruiken\n✅ deel je inzichten die direct terugkomen in ons product\n \nEn wat je ervoor terugkrijgt? Een fantastisch team, ruimte voor plezier naast het werk en alle kans om jezelf persoonlijk te ontwikkelen. 🙌\n \nAlle info en solliciteren 👉 https://lnkd.in/eb-jYX8W\n#vacature #implementatieconsultant #Byner #Salesforce #staffing",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:06:24Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 117664524,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAABKT8qUBUzDg9F0ITXD33Gl6GCnJ5T_ehyw",
+      "name": "Martijn van der Velden",
+      "headline": "",
+      "location": {
+        "city": "The Hague",
+        "continent": "Europe",
+        "country": "Netherlands",
+        "raw": "The Hague, South Holland, Netherlands",
+        "state": "South Holland"
+      },
+      "title": "Head of Customer & Operations",
+      "company_name": "Byner",
+      "professional_network_url": "https://www.linkedin.com/in/martijn-van-der-velden-88547188",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQFChvE_LHEv6w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1720521104783?e=2147483647&v=beta&t=5soTXAsKXZSx03KyKVi8_Yy9xHUJJ9LiyVMWbGz4FYg"
+    },
+    "engagement": {
+      "total_reactions": 18,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/habeeb-abdulsalam_deeptechready-3mtt-datasciencenigeria-activity-7538544556129087490-bmBM",
+    "text": "For the past few weeks, I've been explaining AI terms here in plain English.\n\nThis time, I was the one taking notes. 😊\n\nI just received my Certificate of Participation from the AI Builders Masterclass Series, part of the DeepTech_Ready upskilling programme under the Federal Government's 3MTT initiative, implemented by Data Science Nigeria with support from Google.org.\n\nSo, what am I taking away from this learning experience?\n\nQuite a lot, but here are some areas that stood out to me:\n\n1. AI Agents and Agentic AI: Understanding how AI can go beyond generating responses to performing tasks, interacting with tools, and carrying out workflows with some level of autonomy.\n\n2. AI Automation: Exploring how repetitive tasks and business processes can be automated to improve productivity and reduce manual work.\n\n3. Vibe Coding: Discovering new ways to turn ideas into functional applications using Generative AI.\n\n4. Prompt Engineering: Understanding how instructions, context and structured prompts influence the quality of AI outputs.\n\n5. Building and Deployment: Learning that building an application is only part of the journey. Testing, version control and deployment matter too.\n\nAlong the way, I explored tools and platforms such as n8n, Make, Zapier, Google AI Studio, Gemini, ChatGPT, Claude, Gemini Canvas, Antigravity, GitHub, Vercel, Excalidraw, and Google Workspace, among others.\n\nOne thing I keep realising is that teaching AI and learning AI go hand in hand.\n\nEvery time I explain something, I discover a gap in what I know. Every time I learn something new, I gain another perspective to share.\n\nI'm grateful to DSN - Data Science Nigeria, 3MTT Nigeria, Google.org, the Federal Ministry of Communications, Innovation & Digital Economy, Dr. ‘Bosun Tijani, Bayo (Olubayo) Adekanmbi PhD, the facilitators Ime Inyang Jr., and everyone who made these learning opportunities possible.\n\n16 days left in 2026, and I'm still learning.\n\nWhat's one thing you learned this year that changed how you think or work? 👇\n\n#DeepTechReady #3MTT #DataScienceNigeria #AIBuilders #ArtificialIntelligence #AIAutomation #VibeCoding #ContinuousLearning",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:04:41Z",
+    "actor": {
+      "name": "Abdulsalam Habeeb",
+      "headline": "",
+      "professional_network_url": "https://www.linkedin.com/in/habeeb-abdulsalam",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQE5CKGgMh9awA/profile-displayphoto-scale_400_400/B4DaHkNfEPJcAg-/0/1794830104273?e=2147483647&v=beta&t=G8r6aWeRB5GIbYdHD48ZuKjW5LhG03dwfdmT8MBRL1c"
+    },
+    "engagement": {
+      "total_reactions": 12,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/kothapalli-pavan-krishna-1aba84290_agentic-ai-fundamentals-certification-futureskills-activity-7538543922503954432-ekte",
+    "text": "🎓 Excited to share that I have successfully completed the **Agentic AI Fundamentals** course through FutureSkills Prime, issued by IT-ITeS SSC, NASSCOM.\n\nThrough this course, I gained foundational knowledge of Agentic AI concepts, intelligent AI agents, and emerging AI technologies.\n\nThis learning experience has strengthened my understanding of the evolving Artificial Intelligence landscape and motivated me to explore advanced technologies in AI and Machine Learning.\n\n🚀 Looking forward to continuously learning, upskilling, and exploring new opportunities in the field of AI.\n\n#AgenticAI #ArtificialIntelligence #MachineLearning #FutureSkillsPrime #NASSCOM #ContinuousLearning #Upskilling",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:02:10Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 563590269,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAEajXBMBSx3jELrFHUENF1tVMwTN1fMeie4",
+      "name": "Kothapalli Pavan krishna",
+      "headline": "",
+      "location": {
+        "city": "Guntur",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Guntur West, Andhra Pradesh, India",
+        "state": "Andhra Pradesh"
+      },
+      "professional_network_url": "https://www.linkedin.com/in/kothapalli-pavan-krishna-1aba84290",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 9,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/saifali41_nodejs-typescript-agenticai-activity-7538543399440920576-n1RZ",
+    "text": "Do we really need Python to build production-ready AI agents?\n\nPython dominates the AI research and model training ecosystem. But building AI-powered applications is a different engineering challenge.\n\nNode.js and TypeScript are compelling alternatives for Agentic AI application development.\n\nWhy?\n\n🔹 Asynchronous execution: Efficiently handle LLM requests, tool calls, external APIs and concurrent I/O operations.\n\n🔹 Streaming: Deliver real-time AI responses and agent execution updates.\n\n🔹 Type safety: Use TypeScript and runtime schema validation to build reliable tool interfaces and structured outputs.\n\n🔹 Enterprise integration: Connect AI agents with existing microservices, databases, authentication systems and business applications.\n\n🔹 Full-stack development: Build AI-powered applications using a consistent language across frontend and backend.\n\nThe JavaScript and TypeScript AI ecosystem is also evolving:\n\n→ LangGraph.js — Stateful agent orchestration.\n→ Vercel AI SDK — AI-powered applications and streaming.\n→ OpenAI Agents SDK — Agent workflows, tools and handoffs.\n→ MCP TypeScript SDK — Standardized tool and context integration.\n→ Mastra — TypeScript-based AI agent development.\n\nPython remains an excellent choice for model training, data science and ML-intensive workloads.\n\nBut for enterprises with existing Node.js infrastructure, introducing Python solely for agent orchestration may create unnecessary operational complexity.\n\nThe programming language should be selected based on workload, team expertise and business requirements — not industry popularity.\n\n💬 If you were building an enterprise AI agent today, would you choose Python, Node.js with TypeScript, or a hybrid approach?\n\nWhat would influence your decision?\n\n#NodeJS #TypeScript #AgenticAI #GenerativeAI #SoftwareEngineering",
+    "post_type": "original",
+    "date_posted": "2026-12-15T10:00:05Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 168430903,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAABQkxokBeX52feqTHr06Dpk8wkD5biwhz6Q",
+      "name": "Muhammad Saif",
+      "headline": "",
+      "location": {
+        "city": "Dubai",
+        "continent": "Asia",
+        "country": "United Arab Emirates",
+        "raw": "Dubai, Dubai, United Arab Emirates",
+        "state": "Dubai"
+      },
+      "title": "System Analyst",
+      "company_name": "Emirates NBD",
+      "professional_network_url": "https://www.linkedin.com/in/saifali41",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQE0vxR2nr_j2w/profile-displayphoto-scale_200_200/B4DaJkiGDzJAAc-/0/1796982990220?e=2147483647&v=beta&t=4l6YPEBPZfPbB2-CXh2mKhyX-GULfNgkofvabwGeDo0"
+    },
+    "engagement": {
+      "total_reactions": 2,
+      "total_comments": 1
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/cyber-threat-intel_cybersecurity-india-apac-activity-7538532451845906433-M5e8",
+    "text": "𝗙𝗿𝗲𝗲 𝗪𝗲𝗯𝗶𝗻𝗮𝗿! 𝗧𝗼𝗽 𝗖𝘆𝗯𝗲𝗿𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗧𝗿𝗲𝗻𝗱 𝗣𝗿𝗲𝗱𝗶𝗰𝘁𝗶𝗼𝗻𝘀 𝗳𝗼𝗿 𝟮𝟬𝟮𝟳 | 𝗔𝘁𝘁𝗲𝗻𝗱 𝗛𝗲𝗿𝗲 -> https://lnkd.in/gRC5-Pdu\n\nIndian organisations averaged 3,619 cyberattacks per week between May and November 2026, against a global average of 2,435 (Check Point Research). That is about 49% above the global average. \n\nBanking malware also hits harder in India: 5% of organisations are affected each week, against 1.7% globally.\n\nThe next shift is AI agents acting on behalf of users, at speeds humans can't oversee. The question is no longer just \"who has access?\" It is \"what can every human, machine and AI identity actually do with that access?\"\n\nBeyondTrust's experts have been right before. They called AI lowering the barrier for attackers, session tokens and API keys being used to bypass MFA, and agentic AI becoming an attack vector.\n\n🔮 Top Cybersecurity Trend Predictions for 2027+: BeyondTrust Edition\n\n📅 Thu 14 Jan 2027 | 7:30am IST | 10:00am SGT | 01:00pm AEDT\n\n👉 Register  here  : https://lnkd.in/gRC5-Pdu\n#CyberSecurity #India #APAC #AIAgents #IdentitySecurity #PrivilegedAccess",
+    "post_type": "original",
+    "date_posted": "2026-12-15T09:16:35Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 6657585,
+      "linkedin_id": "100487762",
+      "professional_network_urn": "https://www.linkedin.com/company/100487762",
+      "name": "Cyber Threat Intelligence ®",
+      "headline": "",
+      "location": {
+        "country": "IND",
+        "raw": "Chennai, Tamil Nadu, India",
+        "state": "Tamil Nadu"
+      },
+      "company_name": "Cyber Threat Intelligence ®",
+      "industry": "Security and Investigations",
+      "professional_network_url": "https://www.linkedin.com/company/cyber-threat-intel",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQG8zwiOp6v_UQ/company-logo_100_100/company-logo_100_100/0/1710564566819/the_cybersecurity_news_logo?e=2147483647&v=beta&t=nIDsDdIIF8qmuve5k5V6KfS-xrpUn0pB8nzOEjgiCD8"
+    },
+    "engagement": {
+      "total_reactions": 374,
+      "total_comments": 6
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/vydhik-karamsetty_ifoa-ifoaindiaconference2026-actuarialscience-activity-7538528474538471424-N4f7",
+    "text": "Some experiences leave you with more than just memories; they give you new perspectives and valuable lessons.\n\nBeing part of the IFoA Actuarial Innovation Challenge 3.0 Grand Finale and attending the IFoA India Conference 2026 in New Delhi was a truly memorable experience.\nLast year, despite giving the challenge my best, I couldn't make it to the Grand Finale. Coming back this year and finally getting the opportunity to present our work made the experience even more special, reminding me of the value of perseverance and continuous learning.\n\nAlong with my amazing teammates Eshwar Sai AK and Virat K, we developed Carbon Fidelity, an insurance solution exploring how carbon credit shortfalls could be insured in the Indian market. Turning this idea into a practical insurance framework and presenting it to industry experts was a great learning experience.\n\nA special thanks to our judges, Shamit Gupta and Neha Dewan, for their thoughtful questions and valuable suggestions, which encouraged us to look at our solution from different perspectives.\n\nThe IFoA India Conference 2026 was equally enriching, with insightful sessions on topics such as Agentic AI for Actuaries and the evolving actuarial landscape. Thanks to Satya Sai Mudigonda and Yonas O. for their engaging sessions.\nGrateful to my mentors, JAYASAGER KT, FIA, FIAI and Pallav Kumar Baruah, for their constant guidance and support, and to Sri Sathya Sai Institute of Higher Learningand Institute and Faculty of Actuaries for providing this wonderful platform.   \n\nAbove all, grateful to Swami for His constant guidance and blessings throughout this journey.\n\n#IFoA #IFoAIndiaConference2026 #ActuarialScience #AIC3",
+    "post_type": "original",
+    "date_posted": "2026-12-15T09:00:47Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 560734827,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAE8xgbEBz3m8Yhyo81h9mXAOKWLDHgbFF_I",
+      "name": "Vydhik Karamsetty",
+      "headline": "",
+      "location": {
+        "city": "Ongole",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Ongole, Andhra Pradesh, India",
+        "state": "Andhra Pradesh"
+      },
+      "professional_network_url": "https://www.linkedin.com/in/vydhik-karamsetty",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQFzAZxz6lZlrw/profile-displayphoto-scale_400_400/B4DZ8siDX.IIAg-/0/1783158554923?e=2147483647&v=beta&t=nq0qY4jNFtqXlC--G3oZGNgG3PyRJIEd6gaVtsleC3s"
+    },
+    "engagement": {
+      "total_reactions": 44,
+      "total_comments": 1
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7536672409580503040",
+    "share_url": "https://www.linkedin.com/posts/helixvisioncsp_who-signs-the-uae-sovereign-ai-contract-activity-7538528361032282113-PEDM",
+    "text": "WHO SIGNS THE UAE SOVEREIGN AI CONTRACT?\n\nIf you followed the AI news from GITEX last week, one theme kept coming up: keep the data and the compute in the UAE.\n\nMicrosoft confirmed a second UAE cloud region, in Abu Dhabi, for the second half of 2027. It's part of a $𝟏𝟓.𝟐 𝐛𝐢𝐥𝐥𝐢𝐨𝐧 commitment to the country. Microsoft is also working more closely with Inception42, G42's sovereign agentic AI company, so governments and businesses can use AI assistants without sensitive data leaving the UAE.\n\nOn top of that, the UAE government wants 𝟓𝟎 𝐩𝐞𝐫 𝐜𝐞𝐧𝐭 of its services and operations running on agentic AI within two years.\n\nFor foreign AI and cloud vendors, this changes the first question a buyer asks. It's less \"what does it do?\" and more \"who is responsible for it here?\"\n\nHere are five questions worth answering before that meeting. They're our practical view, not official requirements:\n\n🔸 Which legal entity signs the contract?\n🔸 Where does the data sit, and who can access it?\n🔸 Who is on the ground for support and delivery?\n🔸 Who owns the IP and the models built for UAE customers?\n🔸 Are your licence and bank account ready?\n\nIn our experience, 𝐭𝐡𝐞 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐟𝐨𝐥𝐥𝐨𝐰 𝐭𝐡𝐞 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫, not the other way round.\n\nWe've put together a guide for global companies looking at AI infrastructure in the UAE: https://lnkd.in/drdvcvgP\n\nSo if a UAE customer asked you tomorrow where your contract sits, how quickly could you answer?\n\nSources:\nThe National, 8 December 2026: https://lnkd.in/dZt8f9Vf\nGulf News, 8 December 2026, citing WAM: https://lnkd.in/dnP6Ycwg\n#GITEX2026 #SovereignAI #UAEMarketEntry #CloudComputing #HelixVision",
+    "post_type": "original",
+    "date_posted": "2026-12-15T09:00:20Z",
+    "actor": {
+      "name": "HelixVision CSP",
+      "headline": "850 followers",
+      "professional_network_url": "https://www.linkedin.com/company/helixvisioncsp",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQFPD_O13BMUnA/company-logo_100_100/B4DaI_gqkyH4AM-/0/1796361857683/helixvisioncsp_logo?e=2147483647&v=beta&t=2zlAlAbbMmqNz4f1WmHyB7Pb_LpMxbCV9WS90YM5X48"
+    },
+    "engagement": {
+      "total_reactions": 0,
+      "total_comments": 1
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538526725719363585",
+    "share_url": null,
+    "text": "Want to build AI agents that actually answer from your company's data on Oracle Cloud Infrastructure (OCI)? We've got you covered! 🤖\n\nAt Hypertool, our experts have just released a new episode of our FREE Oracle Cloud Infrastructure (OCI) learning series!\n\n🎓 A collection of short, practical video lessons designed to help you better understand Oracle Cloud, explore its key services, and discover the technologies powering today's cloud environments.\n\n📚 Agentic AI Explained: Build AI Agents That Talk to Your Data | Pillar 09 by Hypertool\n\nLearn how to bring AI and analytics to your business data, following a real-world scenario:\n🔷 The AI stack on OCI: GPUs, language models, agents and your data\n🔷 OCI Generative AI: chat, embeddings, rerank and dedicated clusters\n🔷 AI Agents with a SQL tool and a knowledge base (RAG)\n🔷 AI Vector Search: vectors right next to your business data\n🔷 Select AI: ask your database questions in plain English, no SQL needed\n🔷 Data Science, AI Services and Oracle Analytics Cloud\n🔷 Real-time data with GoldenGate, a typical agentic AI architecture, and the most common mistakes to avoid\n\n🧪 Plus a hands-on lab: create a knowledge base from your documents, build an AI agent with two tools and ask it real questions about returns and shipping.\n\nWhether you're an IT professional, developer, data analyst, AI enthusiast, or just getting started with OCI, this episode is for you!\n\n💡 Real expertise. Practical insights. Completely free.\n\n🎬 Watch the new episode here:\n👉 https://lnkd.in/eHT9rgQd\n\nMissed the previous episodes on Networking, Compute, Storage, Databases or Developer Services? They're all on our channel too.\n\nFollow Hypertool for upcoming video lessons!\n\n#AgenticAI #AIAgents #GenerativeAI #OracleCloud #OCI #Oracle #AI #Analytics #Hypertool #TechEducation",
+    "post_type": "repost_without_thoughts",
+    "date_posted": "2026-12-15T08:54:12Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 3339943,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAACr3dysBIQhw1BdVs7kmr5tnzwNCZnvgiTs",
+      "name": "Luca Giorlando",
+      "headline": "",
+      "location": {
+        "continent": "Europe",
+        "country": "Italy",
+        "raw": "Italy"
+      },
+      "title": "Head of Sales & Partnership",
+      "company_name": "Hypertool",
+      "professional_network_url": "https://www.linkedin.com/in/luca-giorlando",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQHe5xu8dbD-OA/profile-displayphoto-shrink_400_400/B4DZnfDz2FH4Ag-/0/1760383942642?e=2147483647&v=beta&t=mIm_PMFKid4_wvqPxku0QXyZjbi_INaaCxKWjo4f-m0"
+    },
+    "engagement": {
+      "total_reactions": 15,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": "urn:li:ugcPost:7538343922478178304",
+    "share_url": null,
+    "text": "We at International School of Business & Media - Executive Education successfully concluded the Day - 2 of the Management Development Programme on Achieving Excellence in Supply Chain & Operations, under the visionary leadership of Dr. Pramod Kumar and Dr. Arun Joshi helping professionals turn learning into practical, AI-enabled improvement action.\n\nThe day began with Prompt Engineering for Business Processes by Dr. Arshad Ahmed. Participants learned to build and test prompts with clear context, constraints and output formats, and applied them to MIS summaries, delay analysis, SOPs and supplier communication.\n\nA key highlight was Agentic AI in Supply Chain Management. Participants distinguished chat responses, fixed automation and tool-using agents, then worked through a guided prototype that reads a shipment tracker, flags exceptions and drafts follow-ups for human approval.\n\nThe programme also featured Operations Optimisation and AI with Prof. Navin V.. Participants framed decisions through objectives, variables and constraints, and worked through the Apex \"two-day promise\" case, comparing central stock, regional stock and postponed finishing. They used Excel Solver and linear programming to find the production mix that maximises profit.\n\nThe programme closed with Summary and Improvement Project Identification, led by Prof. Navin Verma, Dr. NITIN TUPE PhD and Dr. Arshad Ahmed. Participants connected their workplace challenges to strategy, improvement methods and measures, prioritised projects by impact, feasibility and effort, and left with a 30-day improvement charter.\n\nThrough hands-on exercises, case discussions and peer engagement, participants gained practical tools to apply AI and optimisation for stronger supply chain and operations performance.\n\n#ISBM #ExecutiveEducation #SupplyChainManagement #OperationsManagement #ManagementDevelopmentProgram #ArtificialIntelligence #AgenticAI #OperationalExcellence #LearningAndDevelopment #LifeAtISBM",
+    "post_type": "repost_without_thoughts",
+    "date_posted": "2026-12-15T08:53:42Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 559654892,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAFsESY4BT4Gv7WqIKDH4-VQH88sLMwDnzvE",
+      "name": "Executive Education Cell (EEC)",
+      "headline": "",
+      "location": {
+        "city": "Pune",
+        "continent": "Asia",
+        "country": "India",
+        "raw": "Pune District, Maharashtra, India",
+        "state": "Maharashtra"
+      },
+      "title": "Executive Education Cell",
+      "company_name": "International School of Business & Media",
+      "professional_network_url": "https://www.linkedin.com/in/executive-education-cell-eec",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQG6cdvQqe4p4A/profile-displayphoto-scale_400_400/B4DaIs.lt.IMAo-/0/1796050935414?e=2147483647&v=beta&t=ZBLeEh6n6kbgNxAPSXTBb4bfWuYPlv6kWWAiw8pxKqc"
+    },
+    "engagement": {
+      "total_reactions": 8,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/naymshahzad_ai-softwareengineering-agenticai-activity-7538526690873069568-4bHV",
+    "text": "I had a great conversation with Abdul Basit, Senior Software Engineer at HungerStation / Delivery Hero, AI Engineer, and Google Developer Expert.\n\nAbdul has worked across some of the most well-known tech companies and products, including HungerStation | هنقرستيشن, Delivery Hero, SadaPay, Swvl, Airlift Technologies, and VisionX, building products used by millions of users and contributing to high-impact engineering and AI initiatives.\n\nIn this vlog, we talk about the future of software engineering, how AI is changing developers' roles, Agentic AI, career growth, business impact, and what engineers need to focus on to stay relevant in the AI era.\n\nIf you work in tech, software engineering, AI, or you’re planning your career in Saudi Arabia, this conversation has a lot of practical value.\n\nThe vlog is now live — https://lnkd.in/exJawm-a\n#AI #SoftwareEngineering #AgenticAI #ArtificialIntelligence #SaudiArabia",
+    "post_type": "original",
+    "date_posted": "2026-12-15T08:53:42Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 172689165,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAEc4iEUBFZbla8k6bkfPXe3HMH-OW_JpWAk",
+      "name": "Naeem Shahzad",
+      "headline": "",
+      "location": {
+        "continent": "Asia",
+        "country": "Saudi Arabia",
+        "raw": "Riyadh Region",
+        "state": "Riyadh Province"
+      },
+      "title": "Artificial Intelligence Engineer",
+      "company_name": "Orhan AI",
+      "professional_network_url": "https://www.linkedin.com/in/naymshahzad",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQH6jQIr89z8wg/profile-displayphoto-scale_400_400/B4EZ_zRL8QHMAg-/0/1786492797399?e=2147483647&v=beta&t=XluSIcXuzV6QbpUCh_A2-7IS5AFgPTH-HIv1pdHJIBk"
+    },
+    "engagement": {
+      "total_reactions": 82,
+      "total_comments": 6
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/ashleykalex_sap-certified-joule-studio-developer-was-activity-7538518850934521856-t4rF",
+    "text": "Excited to share that I am now an SAP Certified – Joule Studio Developer! 🎉\n\nAs an SAP ABAP Consultant, I am keen to explore the evolving intersection of enterprise technology and artificial intelligence.\n\nThrough this certification journey, I gained insights into:\n\n🔹 SAP Joule Studio ecosystem\n🔹 Developing AI agents and agent extensions\n🔹 Leveraging Agentic AI for intelligent enterprise automation\n\nWith AI transforming the enterprise technology landscape, this certification marks another step in my continuous learning journey towards building intelligent, innovative and AI-driven SAP solutions.\n\nLooking forward to applying these learnings and exploring new possibilities within the SAP ecosystem!\n\n#SAP #SAPJoule #JouleStudio #SAPBusinessAI #AgenticAI #ArtificialIntelligence #SAPCertified #SAPABAP #ContinuousLearning #ProfessionalDevelopment\n#SAPLearning #SAPCertification",
+    "post_type": "original",
+    "date_posted": "2026-12-15T08:22:32Z",
+    "actor": {
+      "name": "Ashley K. Alex",
+      "headline": "",
+      "professional_network_url": "https://www.linkedin.com/in/ashleykalex",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQFgyVt1KgYZOw/profile-displayphoto-scale_400_400/B56ZfZBajMGQAg-/0/1751692719148?e=2147483647&v=beta&t=mCSnzZTM5yGd78_sbOh5_MPT5k2-teRpTQ-FC2yj_Ck"
+    },
+    "engagement": {
+      "total_reactions": 5,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/saifali41_agenticai-cybersecurity-aigovernance-activity-7538514439193378816-8kNo",
+    "text": "We have spent years managing employee identities.\n\nAre we ready to manage AI agent identities?\n\nAs organizations move from conversational AI to Agentic AI, a new enterprise security challenge is emerging.\n\nAI agents are no longer just generating responses. They can access databases, interact with APIs, modify applications, initiate transactions and execute business workflows.\n\nBut who authorizes these actions?\n\nIn October 2026, NIST published design principles for agent identity management. Meanwhile, OWASP's Top 10 for Agentic Applications 2026 identifies identity and privilege abuse as a significant security risk.\n\nConsider a hypothetical enterprise AI agent responsible for employee onboarding.\n\nIt may need access to HR systems, email services and identity management platforms.\n\nBut should it have unrestricted administrative access? Absolutely not.\n\nOrganizations should start considering:\n\n🔹 Unique identity for each AI agent.\n🔹 Role-based and task-specific permissions.\n🔹 Short-lived credentials and controlled delegation.\n🔹 Human approval for high-risk operations.\n🔹 Audit trails and clear accountability.\n🔹 Immediate access revocation when necessary.\n\nThe interesting challenge is not simply technical. It is organizational.\n\nWho should own AI agent governance — the CTO, CISO, business owner or a dedicated AI governance team?\n\nWe may soon need to manage AI agents with the same discipline we apply to our digital workforce.\n\nAutonomy should never mean unlimited authority.\n\n💬 What's your perspective? Should AI agents have their own digital identities, and who should be accountable when an autonomous agent makes an unauthorized decision?\n\n#AgenticAI #Cybersecurity #AIGovernance #TechnologyLeadership #EnterpriseAI",
+    "post_type": "original",
+    "date_posted": "2026-12-15T08:05:01Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 168430903,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAABQkxokBeX52feqTHr06Dpk8wkD5biwhz6Q",
+      "name": "Muhammad Saif",
+      "headline": "",
+      "location": {
+        "city": "Dubai",
+        "continent": "Asia",
+        "country": "United Arab Emirates",
+        "raw": "Dubai, Dubai, United Arab Emirates",
+        "state": "Dubai"
+      },
+      "title": "System Analyst",
+      "company_name": "Emirates NBD",
+      "professional_network_url": "https://www.linkedin.com/in/saifali41",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D03AQE0vxR2nr_j2w/profile-displayphoto-scale_200_200/B4DaJkiGDzJAAc-/0/1796982990220?e=2147483647&v=beta&t=4l6YPEBPZfPbB2-CXh2mKhyX-GULfNgkofvabwGeDo0"
+    },
+    "engagement": {
+      "total_reactions": 3,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/bryanjstone_builders-changeagents-ceo-activity-7538513805396529153--IDE",
+    "text": "Dr. Axel Schell presents Allianz Technology's comprehensive approach to enabling 155,000 employees across the world with agentic AI, in under four months. Security, guardrails, education, and rich functionality co-exist and create a flywheel of value for Allianz and its employees. Allianz could not compromise on any of these dimensions, and with Allianz GPT 2.0 on AWS Quick, they were able to move with confidence.\n\nI recommend this video (starts at 35 mins in) to #builders, #changeagents, #CEO, and #COOs who want to empower their teams with #AgenticAI.\n\nhttps://lnkd.in/gQGSEDhf\nBen Haller Jose Kunnackal Jigar Thakkar Luke Weston Danielle Eriksson Rianne van Veldhuizen",
+    "post_type": "original",
+    "date_posted": "2026-12-15T08:02:30Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 1274178,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAABGc_4BzvV7mW8bKx61Qt-jcDjbWbzFilw",
+      "name": "Bryan Stone",
+      "headline": "",
+      "location": {
+        "city": "Zürich",
+        "continent": "Europe",
+        "country": "Switzerland",
+        "raw": "Zurich, Zurich, Switzerland",
+        "state": "Zurich"
+      },
+      "title": "Senior Manager, GFS Europe Insurance",
+      "company_name": "Amazon Web Services (AWS)",
+      "professional_network_url": "https://www.linkedin.com/in/bryanjstone",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/C4D03AQFFQE8p9bUsXw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1620234657119?e=2147483647&v=beta&t=wmX8WEssuSHavvKXwGm8BUJX4DI93I5BkQtYQi-qZPk"
+    },
+    "engagement": {
+      "total_reactions": 33,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/vinny-alex_ciocom-the-voice-of-it-leadership-activity-7538510028119621632-3r1U",
+    "text": "Pausing modernization to fund AI doesn't save the money. It parks the problem.\nThe legacy system didn't go away when the project was paused. Only its owner did.\nCIO.com reported on Ensono research this fall:\n→ 61% of organizations had paused, delayed, scaled back or abandoned modernization initiatives in the past 24 months\n→ More than 7 in 10 said projects exceeded their budgets\nMeanwhile, McKinsey found AI is taking up to a third of some companies' change budgets. SAS found only 17.5% of organizations have data infrastructure fully optimized for agentic AI.\nPut those together. The money is moving to AI, while the foundation AI depends on is the thing being deferred.\nTwo moves that help:\nGive every paused program a restart condition: what has to be true, who decides, and by when. A pause with no restart condition is a cancellation nobody announced.\nRank modernization work by what it unlocks for AI: data access, integration, reliability. The projects that clear the way for AI get funded first.\nAI and modernization aren't competing budget lines. One is the foundation for the other.\n\nWhich modernization project at your company is paused, and what has to be true for it to restart?\n#LegacyModernization #TechDebt #SoftwareDevelopment #AIReadiness #CIO #TechnologyStrategy",
+    "post_type": "original",
+    "date_posted": "2026-12-15T07:47:29Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 492781,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAAAAQgOYB5Cw_5qGiHqIZhCx_KMnZzD8leDw",
+      "name": "Vinny Alex",
+      "headline": "",
+      "location": {
+        "city": "Fort Worth",
+        "continent": "North America",
+        "country": "United States",
+        "raw": "Fort Worth, Texas, United States",
+        "state": "Texas"
+      },
+      "title": "President",
+      "company_name": "Insight Consultants",
+      "professional_network_url": "https://www.linkedin.com/in/vinny-alex",
+      "profile_picture_url": ""
+    },
+    "engagement": {
+      "total_reactions": 1,
+      "total_comments": 2
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538508162807582720",
+    "share_url": "https://www.linkedin.com/posts/indus-community_sapgetsocial-activity-7538508163881541632-74CJ",
+    "text": "Here's a great opportunity to earn your SAP Joule Studio certification for free for a limited time! 🤩\n\nBuild real-world agentic AI skills and earn a recognized SAP credential through a hands-on, practical exam designed to validate your ability to build and extend AI agents using SAP Joule Studio.\n\nHere's what you need to know:\n🔹 One free certification voucher per learner through December 31, 2026.\n🔹 Certification is valid for 1 year.\n\nTake the next step in your agentic AI journey: https://bit.ly/4kglR5x #SAPGetSocial",
+    "post_type": "original",
+    "date_posted": "2026-12-15T07:40:04Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 1934973,
+      "linkedin_id": "101763258",
+      "professional_network_urn": "https://www.linkedin.com/company/101763258",
+      "name": "INDUS Community",
+      "headline": "1,610 followers",
+      "location": {
+        "country": "IND",
+        "raw": "Mumbai, Maharashtra, India",
+        "state": "Maharashtra"
+      },
+      "company_name": "INDUS Community",
+      "industry": "IT Services and IT Consulting",
+      "professional_network_url": "https://www.linkedin.com/company/indus-community",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D560BAQFxrHFu7DU3DA/company-logo_100_100/company-logo_100_100/0/1712913653612?e=2147483647&v=beta&t=1714GnZ5eZcW9jvKoA-UX5nfBjB6w6MfCGInE9ZuwvM"
+    },
+    "engagement": {
+      "total_reactions": 2,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": "urn:li:share:7538506052284080130",
+    "share_url": "https://de.linkedin.com/posts/internet-world-austria_internet-world-austria-adventkalender-gewinne-activity-7538506052846116864-CWe1",
+    "text": "Im INTERNET WORLD AUSTRIA Adventkalender gibt es heute ein Konferenzticket für die JETZT Agentic AI im Jänner 2027 in Wien zu gewinnen. Öffne jetzt das 15. Türchen und sichere dir die Chance auf den Tagespreis!",
+    "post_type": "original",
+    "date_posted": "2026-12-15T07:31:41Z",
+    "actor": {
+      "actor_type": "company",
+      "crustdata_entity_id": 16975021,
+      "linkedin_id": "101249781",
+      "professional_network_urn": "https://www.linkedin.com/company/101249781",
+      "name": "INTERNET WORLD Austria",
+      "headline": "1,679 followers",
+      "location": {
+        "country": "AUT",
+        "raw": "Wien, Austria"
+      },
+      "company_name": "INTERNET WORLD Austria",
+      "industry": "Technology, Information and Internet",
+      "professional_network_url": "https://www.linkedin.com/company/internet-world-austria",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4D0BAQEDbXByWLk4ug/company-logo_100_100/B4DZsI2AodJ8AQ-/0/1765379935103/internet_world_austria_logo?e=2147483647&v=beta&t=grBTBNnO-hGOIVHV7U26uu_urq-IjsVRmYQ8JSehU78"
+    },
+    "engagement": {
+      "total_reactions": 1,
+      "total_comments": 0
+    }
+  },
+  {
+    "share_urn": null,
+    "share_url": "https://www.linkedin.com/posts/pierre--moreau_onrecrute-ia-aiengineer-activity-7538501880126214144-KVvc",
+    "text": "🚀 On recrute : Senior AI Engineer – Pharma \n\n\nConstruire un assistant conversationnel qui aide les experts médicaux dans leurs recherches, en s'appuyant sur des sources scientifiques reconnues ? \nCe poste est pour vous.\n\n📍 Suresnes - 50% Remote\n💼 Mission longue \n🧠 +3/4 ans d'expérience en AI Engineering / Data\n🗓️ Démarrage janvier\n\n🎯 Vos missions\n\n🔹 Mettre en place les stratégies d'évaluation\n🔹 Améliorer le produit en continu, côté agentique comme côté software et UI/UX\n🔹 Assurer la veille et mener des expérimentations\n\n✅ Votre profil\n\n🔹 AI Engineer senior, à l'aise avec l'IA agentique et le RAG\n🔹 Solide en Python (FastAPI, Streamlit) et en data engineering (SQL, ElasticSearch, dbt)\n🔹 Autonome, force de proposition, avec le goût de l'initiative\n\n🛠️ Environnement : Python · FastAPI · Streamlit · Agentic AI · RAG · SQL · ElasticSearch · dbt · GCP · Terraform · Docker · GitLab CI\n\n📩 Intéressé(e) ? Écrivez-moi en message privé.\n\n🔁 Partagez ou identifiez la bonne personne !\n\n#OnRecrute #IA #AIEngineer #AgenticAI #RAG #Pharma #GenAI",
+    "post_type": "original",
+    "date_posted": "2026-12-15T07:15:06Z",
+    "actor": {
+      "actor_type": "person",
+      "crustdata_entity_id": 248345662,
+      "professional_network_urn": "https://www.linkedin.com/in/ACoAACxghqMBmZ7jDFlAW5HZLzHRr7RN9006F3s",
+      "name": "Pierre MOREAU",
+      "headline": "",
+      "location": {
+        "city": "Paris",
+        "continent": "Europe",
+        "country": "France",
+        "raw": "Paris, Île-de-France, France",
+        "state": "Île-de-France"
+      },
+      "title": "Business Manager",
+      "company_name": "Esmoz",
+      "professional_network_url": "https://www.linkedin.com/in/pierre--moreau",
+      "profile_picture_url": "https://media.licdn.com/dms/image/v2/D4E03AQHFZptSJyynlQ/profile-displayphoto-scale_400_400/B4EaJ0EhwwHEAg-/0/1797243678593?e=2147483647&v=beta&t=Kw0jYyUSf8DMRBu2MtnkX0qhVHfLiOJ4FF_uqS7eRac"
+    },
+    "engagement": {
+      "total_reactions": 27,
+      "total_comments": 7
+    }
+  }
+]

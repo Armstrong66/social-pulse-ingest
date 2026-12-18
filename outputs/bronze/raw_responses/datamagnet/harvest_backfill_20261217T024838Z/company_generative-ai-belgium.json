@@ -1,0 +1,2182 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E1FAQFfi9kW1uUXqw/feedshare-document-cover-images_1920/B4EaI3fC6SIgBU-/0/1796227217388?e=1798081200&v=beta&t=3v33-AGUlwssatrQ7y-5hiku56wJqEEnrJalqjrqkfM",
+          "page_count": 6,
+          "title": "AI As A Scientist · Meetup #17 line-up and practical",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D4E1FAQFfi9kW1uUXqw/feedshare-document-sanitized-pdf/B4EaI3fC6SIgBE-/0/1796227217388?e=1798081200&v=beta&t=Y3SBy-OBIMdYjfkANqow1pCUOnhnXR_LWqsxaWKP_hc"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Rémi Delanghe",
+        "public_identifier": "r%C3%A9mi-delanghe-b6a193161",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/r%C3%A9mi-delanghe-b6a193161",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-12-02T16:05:06.275Z",
+      "is_repost": true,
+      "likes": 18,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAbtTKMBTdKGcfL3ejkc6XuqWFVRNNQ2WsQ",
+          "name": "Nick, Vangheluwe, PhD",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAziDN4BojoYLymf-gEScXGyk-Du-mpq26s",
+          "name": "Andres Algaba",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADMxrbIBapebmqM9rGM7dJuRcjvkG3iSdQU",
+          "name": "Raman Talwar",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAC4Acs4BMCKVAzlSKnNvI1QkTMt-mJVFeM0",
+          "name": "Hendrik Vercammen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAESgyYBxv45q7RZ8P9fQjfI9a2ehSFddH8",
+          "name": "Kenny Helsens",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAEwdOIBQLS97HtwyIaACsbjs8hZsGX0sXs",
+          "name": "Pieter Coussement",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533924134985322496",
+      "original_post_urn": "urn:li:ugcPost:7533924134985322496",
+      "reactions": [
+        {
+          "count": 14,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 2,
+      "text": "Lab coat 🥼 ✅\nResearch question 🙋‍♂️ ✅\nGuidelines for responsible AI in research 🇪🇺 ✅\nFour speakers 🎤 ✅\n\nTonight it's edition 17 of Generative AI Belgium: AI as a Scientist 🧬\n👉 Wintercircus Ghent, doors at 18:30, or join online from 19:00: https://lnkd.in/e3Fk_Mgm\n\n🇪🇺 Nick, Vangheluwe, PhD (European Commission): Europe And The AI Scientist\n🔭 Andres Algaba (VUB): Will AI Broaden Or Narrow Science?\n🤖 Raman Talwar (Ghent University – imec): Where Is The Human Still Needed In Agentic Research?\n🧫 Hendrik Vercammen (Sightera Biosciences): When Your AI Co-Scientist Needs A Biology Lesson\n\nFour very different labs, one shared question: how much of science can we hand over to AI, and where do we still need the human?\n\nSwipe through for the speakers and the practicals 👉\n\nTogether with Bits in Bio Belgium (cc Kenny Helsens, Pieter Coussement), hosted by Wintercircus Ghent, and made possible by In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\nSee you tonight? 👀",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533924214479757312",
+      "urn": "urn:li:activity:7533924214479757312"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGe8V9aXdyD0g/feedshare-image-high-res/B4EaIxXvaAGoAQ-/0/1796124637132?e=1799280000&v=beta&t=jizQVPEHC3kJnbC5GwBvkJ5OcrVXExXsRoPCoADjn00",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-01T11:30:38.492Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAC4Acs4BMCKVAzlSKnNvI1QkTMt-mJVFeM0",
+          "name": "Hendrik Vercammen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAC4Acs4BMCKVAzlSKnNvI1QkTMt-mJVFeM0",
+          "name": "Hendrik Vercammen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105236891",
+          "name": "Sightera Biosciences",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🎤 Fourth speaker for AI as a Scientist: Hendrik Vercammen🧫\n👉 Join us tomorrow, Wednesday 2 December, in Ghent: https://lnkd.in/ed7h58Bw\n\nAI can design a truly novel molecule. But how does it learn which molecules are most likely to work in patients? 🤔\n\nHendrik Vercammen, co-founder and CEO of Sightera Biosciences, shows how data from patient-derived tissue gives an AI co-scientist the biology lesson it needs to design better drug candidates, faster.\n\n🗣️ When Your AI Co-Scientist Needs A Biology Lesson: Can The Right Context Layer Turn An AI Co-Scientist Into A Lead Scientist?\n\n📍 Wintercircus Ghent · ⏰ Doors open at 18:30 · Talks start at 19:00 · Networking and drinks from 20:30\n\n🙏 Co-organised with Bits in Bio Belgium and hosted by Wintercircus Ghent, with thanks to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIforScience #DrugDiscovery #Biotech #Ghent #Belgium #BitsInBio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533492755725991936",
+      "urn": "urn:li:activity:7533492755725991936"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEILJ8Dfy_HJw/feedshare-image-high-res/B4EaITGJ_CGsAQ-/0/1795616711015?e=1799280000&v=beta&t=x4ml_M7pbERDE1IYKTS7q0mNV8mEg7qyb4oMP4yZxFM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-25T14:25:12.115Z",
+      "is_repost": false,
+      "likes": 32,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADMxrbIBapebmqM9rGM7dJuRcjvkG3iSdQU",
+          "name": "Raman Talwar",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:4815",
+          "name": "Ghent University",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:6302",
+          "name": "imec",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:35436428",
+          "name": "IDLab (UGent - imec)",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 29,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🎤 Third speaker for AI as a Scientist: Raman Talwar 🤖\n👉 Join us on 2 December in Ghent: https://lnkd.in/ed7h58Bw\n\nAn AI agent that turns biology papers into robot fingers 🖖 \nWhere is the scientist in the loop? 🤔\n\nRaman Talwar (Ghent University – imec) shares what a long-running AI project at the intersection of biology and robotics teaches us about keeping humans in the loop.\n\n🗣️ Where Is The Human Still Needed In Agentic Research? AI As A Co-Scientist, In A Robotics Lab\n\nRaman is a PhD student at IDLab (UGent - imec)-AIRO, the AI and Robotics Lab of Ghent University and imec, where he works on robot learning, giving robots senses like touch, force and sound.\n\n📍 Wintercircus Ghent · ⏰ Doors open at 18:30 · Talks start at 19:00 · Networking and drinks from 20:30\n\n🙏 Co-organised with Bits in Bio Belgium and hosted by Wintercircus Ghent, with thanks to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIforScience #AgenticAI #Robotics #Ghent #Belgium #BitsInBio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531362358091517952",
+      "urn": "urn:li:activity:7531362358091517952"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQH4Y3wfnd5rgA/feedshare-image-high-res/B4DaIJJnAxJMAQ-/0/1795449844124?e=1799280000&v=beta&t=CSTgqEHROfiHVW0nzhepGWEy7fhmV6RoluXD0mW6W7c",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-23T16:04:05.585Z",
+      "is_repost": false,
+      "likes": 25,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAziDN4BojoYLymf-gEScXGyk-Du-mpq26s",
+          "name": "Andres Algaba",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAziDN4BojoYLymf-gEScXGyk-Du-mpq26s",
+          "name": "Andres Algaba",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5413",
+          "name": "Vrije Universiteit Brussel",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 20,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🎤 Second speaker for AI as a Scientist: Andres Algaba 🔭\n\nAI can now take a research question all the way to a paper. Will that open up science, or narrow it down? 🤔\n\nOn Wednesday 2 December at Wintercircus Ghent, Andres Algaba(Vrije Universiteit Brussel Vrije Universiteit Brussel looks at what happens to science when research runs with barely a human in the loop.\n\n👉 Join us: https://lnkd.in/ed7h58Bw\n\n🗣️ Will AI Broaden Or Narrow Science? Research With Barely A Human In The Loop\n\nAndres is an assistant professor at the VUB Data Analytics Lab and leads a project on automated science in OpenAI’s Economic Research Exchange.\nHe joins Nick Vangheluwe (European Commission), who brings the European view on responsible AI in research.\n\nTwo more speakers from the AI and biology communities follow this week 👀\n⏰ Doors open at 18:30 · Talks start at 19:00 · Networking and drinks from 20:30\n\n🙏 Co-organised with Bits in Bio Belgium and hosted by Wintercircus Ghent, with thanks to our partners and sponsors who make this possible: In The Pocket, BruCON Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIforScience #ScienceOfScience #LLM #Ghent #Belgium #BitsInBio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530662469137256448",
+      "urn": "urn:li:activity:7530662469137256448"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHR7_EUbE3V3A/feedshare-image-high-res/B4DaH5rgfPHYAQ-/0/1795190294938?e=1799280000&v=beta&t=bN0k0DXK1s-hd2rLz2kDCCOvBL1loha1O5XF7PnaeJI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-11-20T15:58:16.193Z",
+      "is_repost": false,
+      "likes": 78,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAbtTKMBTdKGcfL3ejkc6XuqWFVRNNQ2WsQ",
+          "name": "Nick, Vangheluwe, PhD",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:7930664",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 75,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🎤 First speaker for AI as a Scientist: Nick, Vangheluwe, PhD 🇪🇺\n👉 Join us on December 2nd in Wintercircus: https://lnkd.in/ed7h58Bw\n\nAs AI becomes part of how research gets done, how do we make sure it's used responsibly? 🧬\nOn Wednesday 2 December at Wintercircus Ghent, Nick Vangheluwe (European Commission) brings the European perspective on AI in science, biotech, policy and regulation.\n\n🗣️ Europe And The AI Scientist: Policy For Responsible AI In Research\nNick is policy officer at the European Commission's Directorate-General for Research and Innovation. He holds a PhD in biotechnology, is visiting professor at Ghent University, and coordinates European policy actions on the responsible use of AI in research.\n\n👉 Join us: https://lnkd.in/ed7h58Bw\nMore speakers from the AI and biology communities will follow soon 👀\n\n⏰ Doors open at 18:30 · Talks start at 19:00 · Networking and drinks from 20:30\n\n🙏 Co-organised with Bits in Bio Belgium and hosted by Wintercircus Ghent, with thanks to our partners and sponsors who make this possible: In The Pocket, BruCON Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIforScience #ResponsibleAI #Biotech #Ghent #Belgium #BitsInBio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529573840083902465",
+      "urn": "urn:li:activity:7529573840083902465"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEDZyXH5__Qzg/feedshare-image-high-res/B4EaHFrWffKgAQ-/0/1794317838589?e=1799280000&v=beta&t=9r8h73m7e2ZnrxQYYnLU4R04Qll_iGez0JqiE4sHVrU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-11-10T13:37:19.754Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88896503",
+          "name": "Bits in Bio",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAESgyYBxv45q7RZ8P9fQjfI9a2ehSFddH8",
+          "name": "Kenny Helsens",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAEwdOIBQLS97HtwyIaACsbjs8hZsGX0sXs",
+          "name": "Pieter Coussement",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABV90dYBZjb7PXD8WtHKgSDSaJxIluJ13Ic",
+          "name": "Volodimir Olexiouk",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:95948860",
+          "name": "Wintercircus Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "What should be the role of AI in scientific discovery? 🧬🧮\n\nOn Wednesday 2 December, Generative AI Belgium× Bits in Bio Belgium bring the AI and biology communities together at Wintercircus Ghent for The AI Scientist.\n\n👉 Join us: https://lnkd.in/ed7h58Bw\n\nFrom AlphaFold 2’s breakthrough in protein structure prediction in 2020 to AI systems tackling mathematical proofs today, AI keeps contributing to science in new ways.\n\nBut producing an answer, understanding it and proving it useful are different achievements. A mathematical proof can sometimes be checked by software. \n\nA biological hypothesis still has to survive the lab. As generating ideas becomes easier, deciding which ones deserve our time and experimental budget becomes more important.\n\nHow do we collaborate with AI as a scientist?\n🔬 Can it help us ask better questions?\n🔁 How do we connect literature, hypotheses, experiments and feedback?\n🧠 How do we gain understanding alongside faster results?\n🤝 Can it challenge our assumptions instead of simply agreeing?\nSpeaker announcements will follow soon 👀\n\n⏰ Doors open at 18:30 · Talks start at 19:00 · Networking and drinks from 20:30\n\n🙏 Big thanks to our friends from Bits in Bio Belgium (cc Kenny Helsens, Pieter Coussement, Volodimir Olexiouk) for co-organising this edition, to Wintercircus Ghent for having us again, and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIResearch #Ghent #AIcommunity #BitsInBio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525914492551995392",
+      "urn": "urn:li:activity:7525914492551995392"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 83400,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGmtPTG6Hb-yA/mp4-720p-30fp-crf28/B4EaFipnjCJ0B8-/0/1792656451977?e=1798081200&v=beta&t=Ufc-BK-hfIByAiRp_6wJeObY51JyYeCD8l8OUMlz3sc"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Jan Vanalphen",
+        "public_identifier": "janvanalphen",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/janvanalphen",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-10-22T15:12:27.765Z",
+      "is_repost": true,
+      "likes": 17,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAA4G8O8Bk2DVe6Ea-0cD4e5fmTYBUQRQWaQ",
+          "name": "Alexandre t'Kint",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACalz8IB0A1x_Q92lJze6CdQIMq3d-eP5UY",
+          "name": "Rémi Delanghe",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAC3RNdIB10N760lRrBipW2IjaKk1_fKdbB8",
+          "name": "Wouter Storme",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518946076285050880",
+      "original_post_urn": "urn:li:ugcPost:7518946076285050880",
+      "reactions": [
+        {
+          "count": 15,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 5,
+      "text": "Next Tuesday, Antwerp becomes a meeting point for people who believe AI is ready for the real world. And for those who know just how complicated that is.\n\nBig ideas and conversations worth having.\n\nGenerative AI Belgium is back. And we’ve just made room for a few more of you.\n\nCome join us at Faktion | AI Solutions & Advisory \n\nRegister here: https://l1nq.com/jnp6s5c\n\nAlexandre t'Kint \nRémi Delanghe \nWouter Storme",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7519053064239218688",
+      "urn": "urn:li:activity:7519053064239218688"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E1FAQHVxMz9WVWuYA/feedshare-document-cover-images_1920/B4EaFYh4sBGwBQ-/0/1792486645896?e=1798081200&v=beta&t=FcheInhrZmlPf3nM_C3ZOE3pdYQKrhGxkSjxYbU5C7g",
+          "page_count": 4,
+          "title": "MU16 - Speaker Overview",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D4E1FAQHVxMz9WVWuYA/feedshare-document-url-metadata-scrapper-pdf/B4EaFYh4sBGwA4-/0/1792486644977?e=1798081200&v=beta&t=SlLlpMxGqJ4Zyv72Ljn104oNZ1Yb0pgW7NxM81GWA8I"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-20T08:57:45.571Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAGWoQBKWkoAAIX0zaINfvzitodPI-WseA",
+          "name": "Boris Bogaert",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:19058183",
+          "name": "Pitchdrive",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAALc-S4ByQB6lZQWk512qTMii-8WOqQBdBw",
+          "name": "Bart 🍏 De Bodt",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:13756",
+          "name": "Argenta",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAEPGSIBrPAWaBFbA_g7bBrAP8yoYwtgTcc",
+          "name": "Jan Vanalphen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAPrOMBXC2SBb7zBUsBNqgo5rlFyv8AGqc",
+          "name": "Philippe Bogaerts",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 5,
+      "text": "One week from today, on Tuesday 27 October, Generative AI Belgium comes to #Antwerp for the first time, hosted by Faktion | AI Solutions & Advisory Join us: https://lnkd.in/eDX6W5ax\n\n🚀 Boris Bogaert (Pitchdrive): The Cost of Waiting\n A founder’s and investor’s view on the opportunity cost of playing it safe, while small AI-native teams with nothing to lose go all in.\n\n🏦 Bart 🍏 De Bodt (Argenta) & Jan Vanalphen (Faktion | AI Solutions & Advisory): The Cost of Control\n How much control can you hand an AI agent inside a bank? Guardrails on what goes in, what comes out and what an agent may act on, plus a feedback loop with domain experts that sharpens every next deployment.\n\n🛡️ Philippe Bogaerts (BruCON): You Are Absolutely Right\n How tool access, autonomy and agreeableness turn a reasoning error into a security incident, and how to limit the damage.\n\n⚖️ Wait too long and you fall behind. Let go too fast and you lose control. Trust an agent that agrees with everything and you have an incident. Three bets, one evening.\n\n⏰ \nDoors open at 18:00\nTalks start at 19:00\nNetworking and drinks from 20:30.\n\n👉 Register here: https://lnkd.in/eDX6W5ax\n\n🙏 Big thanks to Faktion | AI Solutions & Advisory for hosting this edition and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIAgents #Antwerp #Belgium #AIcommunity #ResponsibleAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518233991351533569",
+      "urn": "urn:li:activity:7518233991351533569"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF9FP1aFklLrQ/feedshare-shrink_1280/B4EaEzig.qIwAM-/0/1791866048756?e=1799280000&v=beta&t=k4jioxV1aYOdHIdlppja9WgNDL-KSZtSV-B0Ufu9_nc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-13T04:34:10.175Z",
+      "is_repost": false,
+      "likes": 75,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAPrOMBXC2SBb7zBUsBNqgo5rlFyv8AGqc",
+          "name": "Philippe Bogaerts",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAPrOMBXC2SBb7zBUsBNqgo5rlFyv8AGqc",
+          "name": "Philippe Bogaerts",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 63,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 6,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 5,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "🚨 Final speaker announcement 🚨: Philippe Bogaerts on the day your AI agent says \"You are absolutely right!\" and is dangerously wrong. Join us: https://lnkd.in/eZDtBCiZ\n\n🛡️ Very excited to welcome Philippe, co-founder of BruCON with over 20 years in security, on Tuesday 27 October in #Antwerp for edition #16 of the Generative AI Belgium meetup at Faktion | AI Solutions & Advisory!\n\n🎰 An AI that confidently agrees with you is reassuring, until it has access to your production environment, your identity platform or your bank account. Agents now use tools, decide and act.\n\n🎤 His talk, \"You Are Absolutely Right\", shows how tool access, autonomy and agreeableness turn a reasoning error into a security incident, and how to limit the damage.\n\n👋 Looking forward to having you, Philippe Bogaerts!\n\n👉 Register here: https://lnkd.in/eZDtBCiZ \n\n🙏 Big thanks to Faktion | AI Solutions & Advisory for hosting this edition and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIAgents #CyberSecurity #Antwerp #Belgium #AIcommunity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515630941713825792",
+      "urn": "urn:li:activity:7515630941713825792"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEq0uL4qpGvoA/feedshare-shrink_1280/B4EaEQA7ngGQAM-/0/1791270042704?e=1799280000&v=beta&t=1xq3aTXQP3C1kUNZmSd-xKYlBGQcAD-avsA_pWGaB34",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-06T07:00:43.656Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAALc-S4ByQB6lZQWk512qTMii-8WOqQBdBw",
+          "name": "Bart 🍏 De Bodt",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:13756",
+          "name": "Argenta",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAEPGSIBrPAWaBFbA_g7bBrAP8yoYwtgTcc",
+          "name": "Jan Vanalphen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAALc-S4ByQB6lZQWk512qTMii-8WOqQBdBw",
+          "name": "Bart 🍏",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:13756",
+          "name": "Argenta",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAEPGSIBrPAWaBFbA_g7bBrAP8yoYwtgTcc",
+          "name": "Jan",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 10,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 3,
+      "text": "🚨 Speaker Alert:  Bart 🍏 De Bodt from Argenta & Jan Vanalphen from Faktion | AI Solutions & Advisory will talk on October 27th in #Antwerp. Join us: https://lnkd.in/eDX6W5ax\n\nWould you give #Muse, #Dots or your #OpenClaw access to your bank account? Bart & Jan are getting to the heart of the theme of the evening: The Cost Of Being Wrong! \n\nThe moment an AI agent can act for a customer, giving the wrong information isn't the only risk anymore, letting it \"DO\" the wrong thing might be worse.\n\nBart and Jan take AI agents inside one of the least forgiving environments: a bank. 🏦 \nWhat may an agent know, decide and execute? Where do you put the guardrails without making it useless? And how much control are you willing to give up before AI becomes genuinely valuable?\n\nBart 🍏 is Director Digital Channels at Argenta. Jan is AI Advisory Lead at Faktion | AI Solutions & Advisory.\n\nLooking forward to having you, Bart and Jan!\n\n📆 Join us on Tuesday 27 October at Faktion | AI Solutions & Advisory in Antwerp. Register here: https://lnkd.in/eDX6W5ax\n\n🙏 Big thanks to Faktion | AI Solutions & Advisory for hosting this edition and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIAgents #Banking #FinTech #Antwerp #Belgium #AIcommunity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7513131109187108864",
+      "urn": "urn:li:activity:7513131109187108864"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEb9Y0n717nVA/feedshare-shrink_1280/B4EaDsNSQmGwAQ-/0/1790669301195?e=1799280000&v=beta&t=aqQagfJKxp06deJweGq-yZPj0YiYgbl3HcvRfeUzkPs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-29T08:08:23.153Z",
+      "is_repost": false,
+      "likes": 21,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAGWoQBKWkoAAIX0zaINfvzitodPI-WseA",
+          "name": "Boris Bogaert",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:19058183",
+          "name": "Pitchdrive",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:19058183",
+          "name": "Pitchdrive",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:107235339",
+          "name": "Ravical",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAGWoQBKWkoAAIX0zaINfvzitodPI-WseA",
+          "name": "Boris Bogaert",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 20,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Speaker Alert: Boris Bogaert from Pitchdrive is our first speaker on October 27th. Join us: https://lnkd.in/eDX6W5ax\n\n🎤 His talk, \"The Cost of Waiting\", is a founder's and investor's view on the opportunity cost of playing it safe: what startups see, how fast they move, and what is on the table for the companies that keep waiting.\nIf you're deciding how far to go with AI in your organisation, or you want to know what the startup scene is building right now, this is a talk you do not want to miss.\n\n🎰 The rest of the evening is about what it costs when your agent gets it wrong. Boris flips the question: what does it cost when you wait?\n\n⏳ While established players wait for a governance framework and keep their people away from AI, small teams with nothing to lose and no reputation to protect are building the future of your industry. And they go all in.\n\nAbout Boris:\n🚀 Boris co-founded Xpenditure (later Rydoo) and grew it to 10,000+ B2B customers worldwide before his exit. Today he is co-founder of Pitchdrive, the Antwerp VC that backed startups like Henchman and Ravical and just closed a €60M fund for AI-native founders worldwide.\n🎯 That puts him on the front line. Every week founders pitch him AI ideas, and he sees before anyone else which bets the market will reward.\n\n\nLooking forward to having you, Boris Bogaert!\n\n📆 Join us on 27 October at Faktion | AI Solutions & Advisory in #Antwerp. Register here: https://lnkd.in/eDX6W5ax\n\n🙏 Big thanks to Faktion | AI Solutions & Advisory for hosting this edition and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #AIAgents #Startups #VentureCapital #Antwerp #Belgium #AIcommunity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510611420892299264",
+      "urn": "urn:li:activity:7510611420892299264"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHtdkzNhCX0cA/feedshare-shrink_1280/B4EaDOUUhEIoAM-/0/1790167828893?e=1799280000&v=beta&t=lQsKQZXwP7_UWTnD6EHYPTRzInE6pu0MWkcsSTuq2mY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-09-23T12:50:30.332Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:10775142",
+          "name": "Faktion | AI Solutions & Advisory",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "😱 Agents enter the most sensitive parts of our lives. What happens when they get it wrong? Join our very first Antwerp-based meetup to find out! https://lnkd.in/eDX6W5ax\n\n🎉 For the first time, Generative AI Belgium comes to Antwerp. Faktion | AI Solutions & Advisory opens its doors for an evening about AI agents that have left the lab and started talking to customers.\n\n🦮 WOOF: For years, we kept AI on a short leash. Small tasks, tight loops, a human check at every step. Pilots that never touched the end user, where mistakes (mostly) stayed inside the building.\n\nIn just the last few months:\n🧮 Frontier models made real breakthroughs in math, cybersecurity and healthcare\n🏦 Agents moved into banking apps, support desks and healthcare services\n✨ Users started to expect intelligent experiences by default\n🎲 And the reliability problem stayed exactly where it was\nSo we let go of the leash anyway.\n⚖️ What are you willing to risk to reap the benefits of your AI agents? Some wasted tokens? A customer's savings? The trust of your user base? Someone's health?\n\n🛡️ Agentic systems are multi-step and non-deterministic by nature. Evaluation, guardrails and experience design are what stand between your users' trust and the cost of being wrong.\n\n📆 On October 27, we bring together practitioners who deal with that cost every day, with stories from banking, cybersecurity and more.\n\n➡️ Line-up coming soon\nSecure your spot: https://lnkd.in/eDX6W5ax\n🙏 Big thanks to Faktion | AI Solutions & Advisory for hosting this edition and to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n #TrustworthyAI #GenerativeAI #AIAgents #Antwerp #Belgium #AIcommunity #ResponsibleAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508508091433328640",
+      "urn": "urn:li:activity:7508508091433328640"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF7KyhZVdWaeg/feedshare-image-high-res/B4EZ6IVOR.K0AU-/0/1780403726233?e=1799280000&v=beta&t=yo5Bm9IDp6-7lw09ArWs8fpcCZ_WD-QbWD8aYtS_olA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGk1Cjb1JOqDg/feedshare-image-high-res/B4EZ6IVN95IUAY-/0/1780403724915?e=1799280000&v=beta&t=pQdjMGvqQRdb7phiJ8BrFtcIXedr1RwrCJsgWAiIqUk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHv3Xllsdt6NA/feedshare-image-high-res/B4EZ6IVOMPKIAU-/0/1780403725982?e=1799280000&v=beta&t=aUpiDhquuuSpPF6GTl3_PRqC5PRVWxJKrD4Qg2lzBKQ",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGWr7zXM1JEzg/feedshare-image-high-res/B4EZ6IVOFGHkAY-/0/1780403725416?e=1799280000&v=beta&t=iy9QNfydBncb9OqyUZW09ONTSFmlM2_byZU2K3PtoKA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFazDJekKOIcw/feedshare-image-high-res/B4EZ6IVN9IKAAU-/0/1780403725103?e=1799280000&v=beta&t=gAPsiVq3oU513d61lg0gK-m5a6OZZ8oj3QSyO_VKs-A",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF7CbWy4WmxdA/feedshare-image-high-res/B4EZ6IVOTrIIAU-/0/1780403726598?e=1799280000&v=beta&t=06GrHqG0srJk4HC5no4MoUhCenLmsOYcvp4GRgK_1nQ",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFaAopnfb_HSA/feedshare-image-high-res/B4EZ6IVOM9HsAU-/0/1780403725974?e=1799280000&v=beta&t=RynuJwOBIE8vr32Cxfq98Ta68ZZd4v9nZLJwKlbIoeo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFUGlO7UdyfSw/feedshare-image-high-res/B4EZ6IVOIqKsAU-/0/1780403725755?e=1799280000&v=beta&t=mFVAK8rx20olyej6I3cExNFcvFK0-wnL432H-18_A_w",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-06-03T07:15:05.336Z",
+      "is_repost": false,
+      "likes": 18,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:75060038",
+          "name": "Invest in Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABnMqhQB-_TlmR0qE7vqidNHhWw-UR4rPPE",
+          "name": "Jarno G.",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88890150",
+          "name": "Aikido Security",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABlFzjUB4Nc0ZP_4ByxkAOWm2myh6b1fJiE",
+          "name": "Ruben Janssens",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:4815",
+          "name": "Ghent University",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAB3OyEBa2Ci65PU5MzllZBNMiYi3uddn8U",
+          "name": "Tom Pluym",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:106168221",
+          "name": "Wonderful",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:75060038",
+          "name": "Invest in Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:18314055",
+          "name": "Museum of Industry Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 14,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 4,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "☀️ Over 220 members of the Belgian AI community gathered last week at the Museum of Industry Ghent for another edition of the Generative AI Belgium meetup.\n\nHosted by Invest in Ghent & Stad Gent, this edition explored a central question: \"how is Generative AI changing the way we work?\"\n\nThree talks offered three very different perspectives on that question:\n\n🥷 Jarno G. shared how AI is transforming the craft of cybersecurity. Through the story of Aikido Security, he demonstrated how AI-native products are reshaping security workflows and redefining what it means to be a security professional.\n\n🤖 Ruben Janssens from Ghent University took us into the world of social robotics. Beyond showcasing the latest developments in human-robot interaction, he challenged us to reflect on deeper questions around technology, society, and the role we want AI to play in our lives.\n\n🌟 Tom Pluym explored the changing role of the AI Engineer. Drawing on his experience at Wonderful, he discussed the opportunities and challenges of building enterprise-wide agent platforms and the organizational capabilities required to make them successful.\n\nSpecial thanks to Invest in Ghent & Stad Gent for hosting us at the Museum of Industry Ghent, and to our partners and sponsors: In The Pocket, BruCON, Red Hat, Collibra, Plainsight, and Volta Ventures.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467836240134963200",
+      "urn": "urn:li:activity:7467836240134963200"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF8sq-BktRMog/feedshare-image-high-res/B4EZ5ESbVcJAAU-/0/1779262142070?e=1799280000&v=beta&t=qtwbTfbzdPP1cpgahIHaIIBs8iroM75Q5DSLrGl4f-w",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-20T07:29:03.813Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAB3OyEBa2Ci65PU5MzllZBNMiYi3uddn8U",
+          "name": "Tom Pluym",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:106168221",
+          "name": "Wonderful",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAB3OyEBa2Ci65PU5MzllZBNMiYi3uddn8U",
+          "name": "Tom",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAB3OyEBa2Ci65PU5MzllZBNMiYi3uddn8U",
+          "name": "Tom Pluym",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:75060038",
+          "name": "Invest in Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAEiixIEBBvE3vOh3ouBOHzK6HwGV0tyG7Lc",
+          "name": "Industriemuseum Gent",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🚨 Final speaker announcement for our next Generative AI Belgium meetup in #Ghent on May 26th! Final spots available!\n\nVery excited to welcome Tom Pluym from Wonderful.\n\n👉 Join us: https://lnkd.in/eu6f7Bfz\n\nOn May 26th, Tom will take us inside the race to tackle how AI will be built in enterprises.\n\nHis talk, “Inside the race to crack enterprise AI: Why we need a new type of engineer”, explores why most enterprises are still stuck in endless experimentation, outdated architectures, and broken transformation playbooks, while others are starting to unlock real value at scale.\n\nTom will share what he’s seeing work in real European enterprise deployments, and why the engineers defining the next decade are no longer working the same way they did 12 months ago.\n\nLooking forward to your talk Tom Pluym\n\n🙏 Big thanks to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\nAnd thanks to Invest in Ghent & Stad Gent for hosting us at the Industriemuseum Gent.\n\n#GenerativeAI #EnterpriseAI #AIAgents #FutureOfWork #Belgium #AIcommunity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7462766326843928576",
+      "urn": "urn:li:activity:7462766326843928576"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGbyB5Df8I6JA/feedshare-shrink_1280/B4EZ4a4SIsJoAM-/0/1778567422903?e=1799280000&v=beta&t=FJfFPZ8JWpkoIvVSdpRTVsurI2V5ZT8VDUD05cnUwks",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-12T06:30:24.834Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABlFzjUB4Nc0ZP_4ByxkAOWm2myh6b1fJiE",
+          "name": "Ruben Janssens",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:4815",
+          "name": "Ghent University",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABlFzjUB4Nc0ZP_4ByxkAOWm2myh6b1fJiE",
+          "name": "Ruben Janssens",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:7930664",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:75060038",
+          "name": "Invest in Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🚨 Speaker announcement: Ruben Janssens  from Ghent University joins the line-up of our next Generative AI Belgium meetup in #Ghent to talk about social robotics.\n\nTime to give agents a face 🤖\n\nOn May 26th, Ruben will talk about socially interactive robots and what happens when AI leaves the browser and enters the physical world.\n\nHis talk, “Socially Interactive Robots: The Final Frontier for Collaboration”, explores how robotics may become one of the next major platforms for human-machine collaboration, and what unexpected challenges may pop up along the way.\n\nWe are very happy to have you Ruben Janssens!\n\n👉 Join us: https://lnkd.in/eu6f7Bfz\n\n🙏 Big thanks to our partners and sponsors who make this possible: In The Pocket, BruCON , Red Hat, Collibra , Plainsight  & Volta Ventures.\nAnd thanks to Invest in Ghent  & Stad Gent  for hosting us at the Industriemuseum.\n\n#GenerativeAI #Robotics #SocialRobotics #AIAgents #Belgium #AIcommunity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7459852464251592704",
+      "urn": "urn:li:activity:7459852464251592704"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFZoEWmq8KqHw/feedshare-image-high-res/B4EZ4EGf5GGkAU-/0/1778185273224?e=1799280000&v=beta&t=sohNbsmAa3CI44xJow2SnTx3y-ADa-8xmI7SEiuilvk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 3,
+      "created_at": "2026-05-08T17:45:01.432Z",
+      "is_repost": false,
+      "likes": 36,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABnMqhQB-_TlmR0qE7vqidNHhWw-UR4rPPE",
+          "name": "Jarno G.",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABnMqhQB-_TlmR0qE7vqidNHhWw-UR4rPPE",
+          "name": "Jarno G.",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:88890150",
+          "name": "Aikido Security",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAEiixIEBBvE3vOh3ouBOHzK6HwGV0tyG7Lc",
+          "name": "Industriemuseum Gent",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:75060038",
+          "name": "Invest in Ghent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 28,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 4,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Speaker Alert 🚨 Jarno G. joins us on May 26th in #Ghent for edition #15 of the Generative AI Belgium Meetups: \nJoin us: 👉 https://lnkd.in/eDMdYtME\n\nJarno G. is part of the Product & Engineering team at Aikido Security, Belgium’s youngest unicorn and fastest-growing cybersecurity company. \n\nAt our May 26 meetup at the Industriemuseum Gent, he’ll explore how AI agents are fundamentally changing penetration testing and cybersecurity workflows.\n\nHis talk, \"When Security Is The Default\", looks at how the last months have shifted security from a specialised manual activity to something increasingly autonomous, continuous, and embedded directly into software development itself.\n\nFrom the first successful autonomous hacks to self-securing systems and frontier models capable of offensive and defensive security tasks, we are entering a world where both attackers and defenders are augmented by AI agents.\n\nIf you are interested in AI agents, cybersecurity, developer tooling, or what happens when software starts securing itself, this is a talk you do not want to miss.\n\nLooking forward to having you Jarno!\n\n🙏 Big thanks to our partners and sponsors who make this possible: In The Pocket, BruCON Red Hat, Collibra, Plainsight & Volta Ventures. And thanks to Invest in Ghent & Stad Gent for hosting!\n\nJoin us on Tuesday, May 26th at the Industriemuseum. Register here: https://lnkd.in/eu6f7Bfz\n\n#GenerativeAI #CyberSecurity #AIAgents #Belgium #AIcommunity #LLMs #Security #FutureOfWork",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7458572683945922560",
+      "urn": "urn:li:activity:7458572683945922560"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6966,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQES00xxwCmXbA/mp4-720p-30fp-crf28/B4EZ3dMEqjHcB8-/0/1777532424975?e=1798081200&v=beta&t=BphGW1Goen84MAPHBdPpY5WIeDuVtcRJb9HKGhzB9Ws"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-30T07:00:30.044Z",
+      "is_repost": false,
+      "likes": 12,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAEiixIEBBvE3vOh3ouBOHzK6HwGV0tyG7Lc",
+          "name": "Industriemuseum Gent",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:166123",
+          "name": "Stad Gent",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🧵 The rules of work are being rewritten in real time.\nJoin us in Ghent on May 26 for a Generative AI Belgium meetup exploring A New Way of Working with AI as the driver:\nhttps://lnkd.in/eu6f7Bfz\n\n🏭 Hosted at the Industriemuseum Gent and co-organised with Stad Gent, this edition could not have a more fitting setting. A place that once showcased the transformation of physical labour now becomes the backdrop for a transformation in knowledge work.\n\nIn just the last few months:\n🥫The shelf-life of tools and workflows has dropped from years to weeks\n🛠️Anthropic and tools like Claude cowork and claude code are increasingly embedded in day-to-day knowledge work\n↩️ Early signs of an AI skill divide are emerging across roles and seniority\n🤖Robotics is approaching a “ChatGPT moment”, pushing AI into the physical world\n\nSomewhere between the headlines, 2 sides emerge:\n😱 One side quietly panics about a “permanent underclass”, and fears being left behind by an AI revolution.\n🧐The other side pragmatically realizes that the simple exchange of “time for money” is being challenged and we need to update what value creation means.\n\n⚖️ When execution, intelligence, and expertise become widely accessible, what actually remains scarce?\n\n📆 On May 26, we bring together speakers and practitioners navigating this shift, sharing concrete lessons, perspectives, and open questions.\n\n➡️ Line-up coming soon\nSecure your spot: https://lnkd.in/eu6f7Bfz\n\n🙏 Big thanks to our partners and sponsors who make this possible: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #Belgium #FutureOfWork #AIcommunity #AI #robotics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7455511381463842816",
+      "urn": "urn:li:activity:7455511381463842816"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFx-zKk2UzYPg/feedshare-image-high-res/B4EZyzNVrUIQAU-/0/1772533144651?e=1799280000&v=beta&t=kJcQcKC7HuY14V-TxaWMfMwr9ZsEgZhjEuc7zGFbmws",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-03-03T10:19:05.796Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAhfxtwBO1bih9eERx76UKjfNqZs_5zBUBI",
+          "name": "Maarten Vandeperre",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAhfxtwBO1bih9eERx76UKjfNqZs_5zBUBI",
+          "name": "Maarten Vandeperre",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 4,
+      "text": "🚨 Speaker Alert 🚨 – Maarten Vandeperre on Taming AI Sovereignty!\nJoin us: 👉https://lnkd.in/eJS-GYf7\n\nMaarten joins us on March 5th in #Leuven for our next Generative AI Belgium Meetup at dataroots, a Talan company! \n\nAI promises speed and intelligence by default. But how do you scale AI without losing control over your data, architecture, and strategy?\nIn this session, Maarten will explore how platform engineering enables sovereign, AI-ready foundations that balance acceleration with governance and autonomy. \n\nIf you’re building AI systems and want to ensure sovereignty without sacrificing innovation, this talk is for you.\n\nLooking forward to hearing from you Maarten Vandeperre! See you on Thursday!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434542863545466880",
+      "urn": "urn:li:activity:7434542863545466880"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFXfPYrWII_nA/feedshare-image-high-res/B4EZybkc.wIQAU-/0/1772136550637?e=1799280000&v=beta&t=SASjweKMRzkO0rFkYgKHS5Ne3JdhGTK8qU5QpreceXo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-26T20:09:12.222Z",
+      "is_repost": false,
+      "likes": 60,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAA3lKMBe7_2-txCi14VqO1Bmp4e5x8K83k",
+          "name": "Lode Nachtergaele",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAA3lKMBe7_2-txCi14VqO1Bmp4e5x8K83k",
+          "name": "Lode",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:94089262",
+          "name": "Generative AI Belgium",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAA3lKMBe7_2-txCi14VqO1Bmp4e5x8K83k",
+          "name": "Lode",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 46,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 5,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 9,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 4,
+      "text": "🚨 Speaker Alert 🚨 – Lode Nachtergaele on Taming RAG with Agents!\nJoin us: 👉 https://lnkd.in/eSxKR54K\n\nLode joins us on March 5th in\n#Leuven for our next Generative AI Belgium Meetup at dataroots, a Talan company!\n\nLode is a Machine Learning Engineer at dataroots, a Talan company. Semantic retrieval is fundamentally limited and often breaks down in multihop scenarios, so what happens when retrieval alone is not enough? \nLode will show why a thinking LLM combined with simple tools in a loop outperforms traditional RAG approaches with some numbers to proof it!\n\nIf you're building #RAG systems or curious how #agentic approaches beat classic retrieval, this is the talk for you. \n\nLooking forward to having you, Lode!\n\nJoin us on Thursday, March 5th at dataroots, a Talan company, in\n#Leuven or remotely by Register here: https://lnkd.in/eSxKR54K\n\nBig thanks to dataroots, a Talan company for hosting and to our sponsors: In In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432879429531369472",
+      "urn": "urn:li:activity:7432879429531369472"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGxRFpnbm-v9w/feedshare-shrink_1280/B4EZx21OsXGcAc-/0/1771520192010?e=1799280000&v=beta&t=o2gIv4gO5UcrDbj4n2OlfdQ8-JrKQGfEuvX_Y0lVAfk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-20T07:31:01.030Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADmuevQBreqidxcCZzH2e_ZT33d7_m79EZw",
+          "name": "Sohum Bhatt",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADmuevQBreqidxcCZzH2e_ZT33d7_m79EZw",
+          "name": "Sohum",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🚨 Speaker Alert 🚨 – Sohum Bhatt on Taming Local LLMs!\nJoin us: 👉 https://lnkd.in/e9fquyQX\n\nSohum joins us on March 5th in #Leuven for our next Generative AI Belgium Meetup at dataroots, a Talan company!\n\nSohum is an AI Engineer & Solutions Architect. He'll share his experiences building applications with local, open LLMs, when GPU resources are limited but engineering talent is rich. His talk will provide practical guidelines and recommendations for developing and running AI initiatives using local LLMs effectively.\n\nIf you're curious about running LLMs without depending on big cloud APIs, this is the talk for you. \n\nLooking forward to having you, Sohum!\n\nJoin us on Thursday, March 5th at dataroots, a Talan company, in #Leuven or remotely by Register here: https://lnkd.in/e9fquyQX\n\nBig thanks to dataroots, a Talan company for hosting and to our sponsors: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #Belgium #AIcommunity #LocalLLMs #OpenSource? -> #OpenWeights ;-)",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430514298449457153",
+      "urn": "urn:li:activity:7430514298449457153"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHQOKbr22z4gg/feedshare-image-high-res/B56ZxSmXu5JAEI-/0/1770912316640?e=1799280000&v=beta&t=lMkSX-ZuQeUFUdLZp4ghof1Xt7kHc6JHhhN3Xio93oE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-12T16:05:18.224Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAB9wD3EBm0qearT_M1mOV4oAHj8FhcIcMr8",
+          "name": "Niels Tack",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAB9wD3EBm0qearT_M1mOV4oAHj8FhcIcMr8",
+          "name": "Niels",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAB9wD3EBm0qearT_M1mOV4oAHj8FhcIcMr8",
+          "name": "Niels",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Speaker Alert 🚨- Niels Tack with Taming the EU AI Act!\nJoin us: 👉 https://lnkd.in/gsXFPzuf\n\nHe'll join us on March 5th in #Leuven for our next Generative AI Belgium Meetup at dataroots, a Talan company!\n\nNiels is a Machine Learning Engineer with a strong background in Law working at dataroots, a Talan company. He’ll share how to tame one of the trickiest dragons for AI teams: conforming to the EU AI Act.\n\nHis talk will go beyond the standard legal summaries and rather look under the hood of \"compliance-as-code\" to explore how to operationalise AI Act compliance, with a practical toolkit for real-time, early-stage assessment of AI initiatives so teams can move forward with greater confidence.\n\nIf you're building or shipping AI products and want to #ShiftLeft on regulation, this is the talk you have been waiting for! Looking forward to having you Niels!\n\nJoin us on Thursday, March 5th at dataroots, a Talan company, #Leuven. Register here: https://lnkd.in/gsXFPzuf\n\nBig thanks to dataroots, a Talan company for hosting and to our sponsors: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #GenAI #Belgium #AIcommunity #ResponsibleAI #AIRegulation #AIGovernance",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427744619976912896",
+      "urn": "urn:li:activity:7427744619976912896"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFFLdPUK0nF9Q/feedshare-shrink_1280/B4EZxB1PTTGcAc-/0/1770631001707?e=1799280000&v=beta&t=a6H1nvGOXdtPs59KGYe_6qSghgNLcXXw_ppqluISOGU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1716,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG1sqayOeX-SA/company-logo_400_400/company-logo_400_400/0/1682009598771?e=1799280000&v=beta&t=nHbmkxlV2XxHfGIlqU_mIyXY8lkuSL-mZ3wch0QnqRg",
+        "name": "Generative AI Belgium",
+        "public_identifier": "generative-ai-belgium",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-belgium",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-09T09:56:42.800Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:17908204",
+          "name": "dataroots, a Talan company",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:994635",
+          "name": "In The Pocket",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:735516",
+          "name": "BruCON",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3545",
+          "name": "Red Hat",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:288365",
+          "name": "Collibra",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98174659",
+          "name": "Plainsight",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:5040656",
+          "name": "Volta Ventures",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 3,
+      "text": "🐉 Are you ready to go on a quest?\nJoin us in Leuven on March 5th for a meetup by those willing to tame some dragons: https://lnkd.in/e9fquyQX\n\n🃏Many epics speak of the brave going on a quest to tame a dragon, not with brute force, but with creativity and wit. The last three years of Generative AI developments have their own stories of challenges that seemed too big to handle, tackled by exploring novel paths and digging a level deeper.\n\n📆 On March 5th at dataroots, a Talan company in #Leuven, we want to bring some of these stories, from people and teams who didn't choose the easiest path, but the most interesting one. Whether it's navigating the dragon that is the EU AI Act, training and running a custom language model, or building a system for which the current SOTA, wasn't quite ready for yet, every path has its fire-breathing challenges.\n\n➡️Line-up coming soon. \nJoin the quest: https://lnkd.in/ezd-tD8i\n\nBig thanks to dataroots, a Talan company for hosting and to our sponsors: In The Pocket, BruCON, Red Hat, Collibra, Plainsight & Volta Ventures.\n\n#GenerativeAI #Belgium #AIcommunity #LLMs #ResponsibleAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426564697568555008",
+      "urn": "urn:li:activity:7426564697568555008"
+    }
+  ],
+  "status": "success",
+  "total": 22
+}

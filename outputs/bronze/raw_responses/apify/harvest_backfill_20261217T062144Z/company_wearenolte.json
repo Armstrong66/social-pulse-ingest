@@ -1,0 +1,141 @@
+[
+  {
+    "type": "post",
+    "id": "7447244911537463296",
+    "linkedinUrl": "https://www.linkedin.com/posts/wearenolte_hiring-activity-7447244911537463296-2nb8",
+    "content": "We're #hiring a new Product Engineer in Mexico City. Apply today or share this post with your network.",
+    "contentAttributes": [],
+    "author": {
+      "id": "15177644",
+      "universalName": "wearenolte",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Nolte",
+      "linkedinUrl": "https://www.linkedin.com/company/wearenolte/posts",
+      "info": "3,539 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQGuRPttk2wrIw/company-logo_400_400/company-logo_400_400/0/1737664425830/wearenolte_logo?e=1799280000&v=beta&t=21IuRvc8d2228uo6XItyuqvTZRAsafzrjLBpdBFimyU",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "15177644",
+      "companyId": "15177644"
+    },
+    "postedAt": {
+      "timestamp": 1775561550030,
+      "date": "2026-04-07T11:32:30.030Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "job": {
+      "title": "Product Engineer",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4398073246/?refId=xNQMbXElBi2KRqfvm4socg%3D%3D&trackingId=xNQMbXElBi2KRqfvm4socg%3D%3D",
+      "location": "Mexico City, Mexico (Hybrid)",
+      "subtitle": "Job by Nolte",
+      "logoUrl": "https://media.licdn.com/dms/image/v2/D560BAQGuRPttk2wrIw/company-logo_400_400/company-logo_400_400/0/1737664425830/wearenolte_logo?e=1799280000&v=beta&t=21IuRvc8d2228uo6XItyuqvTZRAsafzrjLBpdBFimyU",
+      "buttonText": "View job",
+      "buttonTip": "View job"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/wearenolte_hiring-activity-7447244911537463296-2nb8?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7447244911537463296",
+    "shareUrn": "urn:li:share:7447244911088836610",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7447244911088836610",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7447244911537463296",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/wearenolte",
+      "sessionId": "13d99f13-b334-4891-a01b-f1bcc4cc5ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7447134757676601344",
+    "linkedinUrl": "https://www.linkedin.com/posts/wearenolte_were-hiring-a-sr-product-engineer-heres-activity-7447134757676601344-W-gJ",
+    "content": "We're hiring a Sr. Product Engineer.\n\nHere's what's on the table:\n\n- Build agentic AI products using the Anthropic API, Claude Code, and MCP integrations. We're an Anthropic partner. This is core to how we work.\n\n- Ship in healthcare, insurance, and fintech. Regulated industries where your work has real consequences.\n\n- Work cross-functionally with product and design to shape what gets built, then build it.\n\n- Move as fast as you want. Self-managed schedule, the latest tools, and a team that gets out of your way.\n\nThis isn't a role where someone else decides what you build and you execute. You're at the table shaping the product alongside PM and design, and you have the technical chops to ship it.",
+    "contentAttributes": [],
+    "author": {
+      "id": "15177644",
+      "universalName": "wearenolte",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Nolte",
+      "linkedinUrl": "https://www.linkedin.com/company/wearenolte/posts",
+      "info": "3,539 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQGuRPttk2wrIw/company-logo_400_400/company-logo_400_400/0/1737664425830/wearenolte_logo?e=1799280000&v=beta&t=21IuRvc8d2228uo6XItyuqvTZRAsafzrjLBpdBFimyU",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "15177644",
+      "companyId": "15177644"
+    },
+    "postedAt": {
+      "timestamp": 1775535287303,
+      "date": "2026-04-07T04:14:47.303Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/wearenolte_were-hiring-a-sr-product-engineer-heres-activity-7447134757676601344-W-gJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7447134757676601344",
+    "shareUrn": "urn:li:share:7447134756107870208",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7447134756107870208",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7447134757676601344",
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/wearenolte",
+      "sessionId": "13d99f13-b334-4891-a01b-f1bcc4cc5ab2"
+    }
+  }
+]

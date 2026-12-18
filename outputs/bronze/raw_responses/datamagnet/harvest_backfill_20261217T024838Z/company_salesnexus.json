@@ -1,0 +1,2161 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-02T22:58:09.154Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Ever wonder why customers stick with SalesNexus? 🤔\r\n\r\nWith 20+ years of experience and the industry's longest average customer lifetime, we’re more than just a CRM — we’re a partner in your success.\r\n\r\nDesigned by salespeople, for salespeople, SalesNexus combines CRM and Marketing Automation to help teams close deals faster and stay organized.\r\n\r\nWatch the short to see our secret sauce in action: https://linkfb.me/ldaad15\r\n\r\nLearn more: https://linkfb.me/la78e8f\r\n\r\n#SalesNexus #CRM #MarketingAutomation #SalesSuccess #CustomerRetention",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445605522201894912",
+      "urn": "urn:li:activity:7445605522201894912"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T22:21:39.281Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed today’s webinar, RevOps Isn’t a Team, It’s a System?\r\n\r\nNo worries, you can catch the replay here: https://linkfb.me/l0d6c56\r\n\r\nIn this session, we explored:\r\n\r\n• How to structure RevOps to support long term growth\r\n• Ways to align your systems with the buyer journey\r\n• What different stages of RevOps maturity look like\r\n• How information should move between your CRM, LMS, CMS, and AI tools\r\n• Which performance metrics actually drive decisions and which ones create noise\r\n\r\nIf you are looking to build a more efficient and connected revenue process, this replay is worth the watch.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445233949343162368",
+      "urn": "urn:li:activity:7445233949343162368"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 3444066,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5624AQGvPTCFjq4CDQ/live-mp4-inhouse-analysis/B56Z22Wf0OKUBA-/0/1776884342426?e=1798081200&v=beta&t=8RCWGEz6tPPpdtxQvawIm9INcQ4aZGpIR0bt_3U8tIU"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T19:12:43.212Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Continuous learning and contextual coaching - Why onboarding fails after Day 30 - Role-based, deal-based learning models - Measuring readiness, not completion\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://lnkd.in/gdRqdWTJ",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445186402423709696",
+      "urn": "urn:li:activity:7445186402423709696"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEqeaYiH7R5jA/articleshare-shrink_1280_800/B4DZ1ElL1hHMAQ-/0/1774972092593?e=1798081200&v=beta&t=74wYThQVcp3ZVsvASHusqIbCzOY06hH5AfeNBNzlp0I",
+          "title": "MCP Server & SalesNexus CLI: Infrastructure for Revenue-Generating AI Agents - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T16:31:49.446Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "The SalesNexus MCP Server and CLI provides infrastructure that powers AI agents inside your revenue engine.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445145911594385408",
+      "urn": "urn:li:activity:7445145911594385408"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T22:14:53.661Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Too many sales teams think the answer is more tools, more automation, or more volume.\r\n\r\nBut stalled deals usually come down to something much deeper: understanding where buyers are in their journey and what they actually need to move forward.\r\n\r\nIn this short clip, we break down what “readiness” really means, why deals get stuck, and the critical gap most teams overlook.\r\n\r\nWatch here: https://linkfb.me/l3b398b\r\n\r\nWant to go deeper? Join us tomorrow for our webinar:\r\n\r\nRevOps Isn't a Team - It's a System\r\nApril 1, 2026 at 2:00 PM ET\r\nhttps://linkfb.me/l1e5eb9\r\n\r\nWe’ll cover:\r\n• Designing RevOps as an operating model\r\n• Building systems that follow and accelerate the buying process\r\n• The RevOps maturity curve\r\n• Data flow between CRM, LMS, CMS, and AI\r\n• Metrics that matter vs vanity dashboards\r\n\r\n#Sales #RevOps #RevenueOperations #SalesStrategy #B2BMarketing #CRM #SalesEnablement",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444869860184059904",
+      "urn": "urn:li:activity:7444869860184059904"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-30T22:05:20.726Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Stop taking manual notes after every call.\r\n\r\nWith Nexi AI, you can get automated transcriptions for all of your calls, making it easier to keep track of conversations, follow ups, and important details without the extra work.\r\nhttps://linkfb.me/l4204b4\r\n\r\nLet AI handle the note taking so your team can stay focused on selling.\r\n\r\n#SalesNexus #NexiAI #SalesAutomation #CRM #SalesProductivity #CallTranscription #SalesEnablement",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444505069254893568",
+      "urn": "urn:li:activity:7444505069254893568"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-25T21:16:54.078Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Struggling to keep your sales process aligned with how buyers actually buy? You’re not alone.\r\n\r\nThis quick clip breaks down a key insight from our March 11th webinar and highlights a common disconnect that could be costing you deals.\r\n\r\n🎥 Watch the short: https://linkfb.me/l5d16c7\r\n\r\nJoin us for our next webinar on April 1st:\r\nAutomations to Keep Revenue Flowing\r\nRevOps isn’t a team! It’s a system!\r\nhttps://linkfb.me/l3dc0a4\r\n\r\n#SalesNexus #RevOps #SalesStrategy #B2BMarketing #SalesEnablement",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442680938561544194",
+      "urn": "urn:li:activity:7442680938561544194"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-24T20:02:49.077Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Still treating RevOps like a department?\r\n\r\nThat’s where most teams get it wrong.\r\n\r\nRevOps isn’t a team; it’s a system that connects your entire revenue engine. When your sales, marketing, and processes actually align, that’s when growth starts to scale.\r\n\r\n🎥 Watch this quick clip to see what we mean:\r\nhttps://linkfb.me/l0018c0\r\n\r\n📅 Want to go deeper? Join our next webinar:\r\nAutomations to Keep Revenue Flowing\r\nBecause RevOps done right keeps everything moving.\r\nhttps://linkfb.me/lc13799\r\n\r\n#SalesNexus #RevOps #SalesProcess #MarketingAutomation #B2B #RevenueGrowth #CRM",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442299907010543617",
+      "urn": "urn:li:activity:7442299907010543617"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQFXHsSDHr4bjw/articleshare-shrink_1280_800/B4DZ0biuW8HMAQ-/0/1774283581501?e=1798081200&v=beta&t=7bvkBb7nsHMHyJn-f3ZpK3lfC5v91pbGxwGg4FjzGVs",
+          "title": "Sales Process ≠ Buyer Journey: Translating buyer stages into seller actions - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-24T16:30:53.392Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Understand the buyer journey for effective selling. Translate each stage of the buyer’s journey into the right sales actions.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442246573561970688",
+      "urn": "urn:li:activity:7442246573561970688"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-23T21:13:59.141Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed our March 11th webinar, Aligning Sales Processes vs. Buyer’s Journey? No worries — here’s a quick highlight 🎥\r\nhttps://linkfb.me/lf914e1\r\n\r\nIf your sales process isn’t aligned with how your buyers actually buy, you’re leaving revenue on the table.\r\n\r\nReady to take it a step further?\r\n\r\nJoin us for our next webinar on April 1st:\r\nAutomations to Keep Revenue Flowing: RevOps Isn’t a Team — It’s a System\r\n\r\nLearn how to build smarter systems that keep deals moving and revenue growing without manual effort.\r\n\r\nRegister here: https://linkfb.me/lc63e74",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441955429091274752",
+      "urn": "urn:li:activity:7441955429091274752"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-20T21:31:39.135Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed this quick tip from our latest training? 👀\r\n\r\nCheck out this short to see how you can get more out of SalesNexus and streamline your workflow in seconds. 🚀\r\n\r\n🎥 Watch now: https://linkfb.me/ld8418e\r\n\r\nWant more insights like this? Join our upcoming training sessions and start maximizing your CRM today!\r\n\r\n#SalesNexus #CRM #SalesTips #Automation #BusinessGrowth",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440872711431540736",
+      "urn": "urn:li:activity:7440872711431540736"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-03-19T22:09:53.180Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Since the launch of our AI-driven CRM platform, B2B sales teams are already seeing the difference!\r\n\r\nOur platform helps you:\r\n✅ Prioritize the right opportunities\r\n✅ Automate follow-ups and workflows\r\n✅ Gain AI-powered insights to close more deals\r\n\r\nSpend less time on manual tasks and more time growing your business.\r\n\r\nLearn more here 👇\r\n🔗 https://linkfb.me/l45a4f8\r\n\r\n#SalesNexus #AI #CRM #SalesAutomation #B2BSales #RevOps #MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440519945488162816",
+      "urn": "urn:li:activity:7440519945488162816"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-18T22:27:34.329Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Missed yesterday’s SalesNexus training session? No worries!\r\n\r\nCatch up on everything we covered and see how to get the most out of the new SalesNexus here: https://www.rfr.bz/lde8e1d\r\n\r\nLearn how to:\r\n\r\n- Quickly create and manage contacts\r\n\r\n- Navigate the new interface with ease\r\n\r\n- Make the most of updated features\r\n\r\n- Create email templates\r\n\r\nAnd more! ✨\r\n\r\nDon’t fall behind; watch the recording now and stay ahead with SalesNexus!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440162008404238336",
+      "urn": "urn:li:activity:7440162008404238336"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-16T21:58:55.701Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed last week’s live training session? No problem. Here is a quick highlight from the training to help you get more out of SalesNexus 👇\r\n\r\nWatch the YouTube Short here: https://www.rfr.bz/lbc4ef9\r\n\r\nWant the full experience and the chance to ask questions live? Join us for our next Live Training Session tomorrow at 3 PM ET.\r\n\r\nLearn how to get set up faster, automate your process, and make the most of the system with real time guidance from our team.\r\n\r\nSave your spot and come ready with questions: https://www.rfr.bz/l4eb996\r\n\r\nWe look forward to seeing you there 🙂",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439430024224608256",
+      "urn": "urn:li:activity:7439430024224608256"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-13T22:14:52.821Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Exciting news! The new SalesNexus is about to go live!\r\n\r\nA huge thank you to everyone who tried out the beta; we’ve loved hearing your feedback. 🙌\r\n\r\nNext week, you’ll start seeing some changes as the new system rolls out. Don’t worry! Your beta experience won’t end immediately, and if you already have a paid account, you’ll have extra time to migrate your data from the old version.\r\n\r\nIf you’re not a subscriber yet, there’s a FREE account option available! And if you want help with subscriptions or setup, we’d be happy to chat. Just schedule a call!\r\n\r\n📌 https://www.rfr.bz/lf307c0\r\n📌 https://www.rfr.bz/l3cea4c",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438346875079929856",
+      "urn": "urn:li:activity:7438346875079929856"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-12T21:46:00.516Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed our last training session? No worries. \r\n\r\nWatch the recording of this week’s live training to learn how to set up SalesNexus CRM to automate your sales pipeline and close more deals.\r\n\r\nIn this session, you'll learn how to\r\n• Build stronger relationships with your customers\r\n• Automate emails and text messages so follow ups never slip through the cracks\r\n• Use AI tools to work faster and smarter\r\n\r\nWatch the full training here:\r\nhttps://www.rfr.bz/l0c5602 \r\n\r\nMake sure to tune in for next week's session! Sign up here: https://www.rfr.bz/lfb1705",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437977221400551424",
+      "urn": "urn:li:activity:7437977221400551424"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-03-11T23:11:35.113Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Thanks to everyone who joined “Sales Process ≠ Buyer Journey: Translating Buyer Stages into Seller Actions.” 🤗\r\n\r\nIf you couldn’t make it, you can watch the recording here:\r\nhttps://www.rfr.bz/lbaee43\r\n\r\nJoin us for our next webinar: “RevOps Isn’t a Team – It’s a System.”\r\n\r\nWe’ll cover:\r\n• Designing RevOps as an operating model\r\n• Building a system that follows and accelerates the buying process\r\n• The RevOps maturity curve\r\n• Data flow between CRM, LMS, CMS, and AI\r\n• Metrics that matter vs vanity dashboards\r\n\r\nDate: Wednesday, April 1\r\nTime: 2:00 PM EDT\r\n\r\nRegister now and reserve your spot. ✨",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437636369595895808",
+      "urn": "urn:li:activity:7437636369595895808"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 26200,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4D10AQFOi4cOaW0vkw/mp4-720p-30fp-crf28/B4DZzZRk7cHECA-/0/1773171793333?e=1798081200&v=beta&t=Kr-HRTfb5X8q8pdSqnT6LfoyPINfe6huv2nLnfaCUBU"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-10T19:43:22.346Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Remember this? ✨\r\n\r\nThis clip was taken directly from our Revenue Ops Webinar! \r\n\r\nJoin us tomorrow for another hands-on webinar; Sales Process ≠ Buyer Journey, at 2PM ET!\r\n\r\nWhat you’ll take away:\r\n\r\n• A practical framework for mapping buyer actions to seller actions\r\n• How to identify misalignment across people, process, content, and data\r\n• Real-world examples of content and coaching triggers that drive revenue\r\n\r\n🎯 Register now: https://www.rfr.bz/l33a78b",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437221583267725312",
+      "urn": "urn:li:activity:7437221583267725312"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-06T23:01:53.151Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "💸 B2B sales teams lose more revenue from cold quotes than anything else.\r\n\r\nWith SalesNexus, powered by Nexi, you can automate follow-ups after every quote—so even when prospects \"ghost\" you, they keep hearing from you automatically. No more missed opportunities.\r\n\r\nDesigned by salespeople, for salespeople.\r\n\r\nLearn more: https://www.rfr.bz/l61193b\r\n\r\nWatch it in action: https://www.rfr.bz/lea01e0\r\n\r\n#SalesAutomation #CRM #LeadFollowUp #SalesNexus #NexiAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435821989342253056",
+      "urn": "urn:li:activity:7435821989342253056"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-06T00:03:00.996Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Sales teams, stop wasting time on leads that go nowhere.\r\n\r\nSalesNexus, powered by Nexi AI, helps you qualify every lead before it hits your pipeline—and automatically nurtures the ones that aren’t ready yet. No more guessing, no more missed opportunities.\r\n\r\nDesigned by salespeople, for salespeople.\r\n\r\nLearn more: https://www.rfr.bz/l064fd9\r\n\r\nWatch how it works: https://www.rfr.bz/l03af72\r\n\r\n#SalesAutomation #CRM #LeadManagement #SalesNexus #NexiAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435474985533624320",
+      "urn": "urn:li:activity:7435474985533624320"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 97133,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQHhk55f3w839g/mp4-720p-30fp-crf28/B56Zy7MdFjHQCA-/0/1772667139323?e=1798081200&v=beta&t=tY_xNJgRDexFB5u50kkvU-unnfJrOfhhX-LlCKnckfw"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-04T23:32:23.178Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Creating marketing goals shouldn’t feel complicated. With SalesNexus powered by Nexi AI, your goals become smart funnels that move leads forward automatically.\r\n\r\nSet up triggers so every new contact receives the right follow-up at the right time. If they engage, they move to the next step. If they don’t, they’re routed into a cold lead path. And once they click through, they can be pushed straight into your sales pipeline without manual work.\r\n\r\nIt’s a simple way to turn marketing goals into an automated journey that responds to how your leads behave.\r\n\r\nLess guesswork. More momentum. Smarter marketing with SalesNexus powered by Nexi AI.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435104889300508672",
+      "urn": "urn:li:activity:7435104889300508672"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 3372533,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4D24AQG93gfka1G1zw/live-mp4-inhouse-analysis/B4DZzeDsDfIABA-/0/1773255516773?e=1798081200&v=beta&t=8num2rfN7pWa13GvBaPrA1HeEhTl2hCa2RG2A189CBU"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-04T02:48:20.439Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Mapping buyer behavior to sales execution - Aligning Seller Actions with Buyer Signals - MEDDICC/MEDDPICC alignment examples - Content + coaching triggers that actually work\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://lnkd.in/gdRqdWTJ",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434791814961905665",
+      "urn": "urn:li:activity:7434791814961905665"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 41800,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQHIPSC87utC-g/mp4-720p-30fp-crf28/B56Zy17nlZKcCA-/0/1772578834837?e=1798081200&v=beta&t=fBqsPSMQXqxjzY8ZzYWma3J0nVhUFoSqGVCsX4ZYQeg"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-03-03T23:00:43.579Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Unlock hidden revenue in your pipeline!\r\n\r\nEven when moving from a different system, sales reps using Nexi instantly see years of history, notes, proposals, and opportunities and the AI-driven recommendations are game-changing.\r\n\r\nWant to take it a step further? Join our next webinar: Sales Process ≠ Buyer Journey: Translating buyer stages into seller actions on March 11th.\r\n\r\nRegister here: https://www.rfr.bz/l417492",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434734533939183616",
+      "urn": "urn:li:activity:7434734533939183616"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-02T21:42:10.264Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "The sales teams we work with use Lookups + Bulk Send as mini campaigns. No full marketing team required!\r\n\r\nThey pick a segment of contacts, send a one-time email, then track opens, clicks, and replies. Engaged contacts are moved into follow-up lists for calls or personalized emails.\r\n\r\nIt’s simple, behavior-driven marketing automation that works for small teams.\r\n\r\nJoin our March 11 webinar: Sales Process ≠ Buyer Journey to learn how to turn buyer signals into action.\r\nRegister: https://www.rfr.bz/lad0018",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434352376997781504",
+      "urn": "urn:li:activity:7434352376997781504"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-27T22:08:39.588Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Sales Leaders and Revenue Teams! 🚨\r\n\r\nIt’s the last day of February! Are your leads moving based on behavior or just hope?\r\n\r\nWith SalesNexus, leads move automatically based on what they do. Opened but did not reply? They go to the call list. Replied? They are warm, the sequence stops, and a task is created to book the meeting. Ignored everything? They are parked for 90 days. No emotion, no dragging cards, just real signals driving the next step.\r\n\r\nJoin our March 11 webinar: Sales Process ≠ Buyer Journey to learn how to turn buyer signals into actionable seller strategies, map actions to outcomes, and spot misalignment before it costs revenue.\r\n\r\nStop guessing. Start aligning. Let your revenue flow. 💡\r\n\r\n🎯 Register now: https://www.rfr.bz/l766bce",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7433271879509098496",
+      "urn": "urn:li:activity:7433271879509098496"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-27T00:23:42.495Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Stop letting leads pile up in a giant “New” bucket.\r\n\r\nWe've worked with sales teams that used to dump every contact into one column and tell themselves they’d sort it later. Spoiler: it never worked.\r\n\r\nNow, every contact goes where it belongs the moment it’s created. Gmail, Outlook, demo requests, pricing page forms, CSV imports, and more. Inbound demos get tagged, assigned, and dropped straight into the right pipeline. Newsletter signups go into a slow educational drip. Cold imports wait quietly until they’re ready.\r\n\r\nAutomation handles the rest. Calendar links, FAQ emails, follow-ups; all managed automatically. AI suggestions help segment leads and surface the hottest opportunities.\r\n\r\nThe result? No more babysitting the CRM. Sources → views → pipelines, and the system basically runs itself.\r\n\r\n💡 Stop manually juggling leads. Let your CRM work for you. Let SalesNexus work for you. 😉",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432943477698600960",
+      "urn": "urn:li:activity:7432943477698600960"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-26T13:02:49.498Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Attention Sales Leaders & Revenue Teams! 🚨\r\n\r\nAre your sales process and your buyer journey truly in sync?\r\n\r\nJoin us March 11 for a hands-on webinar:\r\n\r\nSales Process ≠ Buyer Journey\r\nLearn how to turn buyer signals into actionable seller strategies\r\n\r\nWhat you’ll take away:\r\n✅ A framework to map buyer actions to seller actions\r\n✅ How to spot misalignment across people, process, content, and data\r\n✅ Real-world examples of content + coaching triggers that drive revenue\r\n\r\nStop guessing. Start aligning. Let your revenue flow. 💡\r\n\r\n🎯 Register now: https://www.rfr.bz/l54a3af",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432772127809843200",
+      "urn": "urn:li:activity:7432772127809843200"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-25T22:49:37.669Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Attention Sales Leaders & Revenue Teams! 🚨\r\n\r\nAre your sales process and your buyer journey truly in sync?\r\n\r\nJoin us March 11 for a hands-on webinar:\r\n\r\nSales Process ≠ Buyer Journey\r\nLearn how to turn buyer signals into actionable seller strategies\r\n\r\nWhat you’ll take away:\r\n✅ A framework to map buyer actions to seller actions\r\n✅ How to spot misalignment across people, process, content, and data\r\n✅ Real-world examples of content + coaching triggers that drive revenue\r\n\r\nStop guessing. Start aligning. Let your revenue flow. 💡\r\n\r\n🎯 Register now: https://www.rfr.bz/l152091",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432557413716729856",
+      "urn": "urn:li:activity:7432557413716729856"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHybq6E5nSMaQ/articleshare-shrink_1280_800/B4DZyQboq.HIAQ-/0/1771949690689?e=1798081200&v=beta&t=zPRLac_UYbS49KN-AaTihXeDjge9ACopkwbFnmy-72c",
+          "title": "Find the Revenue Hiding in Your Pipeline - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-25T20:44:42.218Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Marc McNamara and Craig Klein help you find the Revenue Hiding in Your Pipeline. Learn how deals get stuck or get lost and how to fix it.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432525975516626944",
+      "urn": "urn:li:activity:7432525975516626944"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHybq6E5nSMaQ/articleshare-shrink_1280_800/B4DZyQboq.HIAQ-/0/1771949690689?e=1798081200&v=beta&t=zPRLac_UYbS49KN-AaTihXeDjge9ACopkwbFnmy-72c",
+          "title": "Find the Revenue Hiding in Your Pipeline - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-25T17:29:58.551Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Marc McNamara and Craig Klein help you find the Revenue Hiding in Your Pipeline. Learn how deals get stuck or get lost and how to fix it.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432476970665365504",
+      "urn": "urn:li:activity:7432476970665365504"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQGEajSUsaSoNw/image-shrink_1280/B56ZyUhD8wHgAc-/0/1772018221468?e=1798081200&v=beta&t=dMqsC25VJgJiwViHHNCfYZ0WG8oD3ucWJ5xC51MMOao",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-25T15:33:56.200Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Get More Done with SalesNexus CRM Software\r\n\r\nEasily schedule and delegate tasks, assign owners, and set deadlines—right inside your CRM. ✅\r\nBest part? Every task (past or present) is logged automatically so you can track performance, keep full visibility, and follow up like a pro.\r\n\r\n💡 𝗪𝗵𝘆 𝗦𝗮𝗹𝗲𝘀𝗡𝗲𝘅𝘂𝘀 𝗦𝘁𝗮𝗻𝗱𝘀 𝗢𝘂𝘁\r\nOther CRMs give you software.\r\nSalesNexus gives you a powerful system—plus real support to help you get the most out of it.\r\n\r\nIt’s the only CRM for sales teams that includes:\r\n\r\n• Live onboarding + weekly training calls\r\n• Full automate emails, texts, tasks & follow-ups\r\n• Tools built for sales teams, not just marketing\r\n• Real-time dashboards with detailed reports\r\n• Contact enriching, scoring, and pipeline tracking in one place\r\n\r\nThat means less guesswork, less data entry, and more time focused on real selling.\r\n\r\n𝗧𝗔𝗥𝗚𝗘𝗧 🎯 𝗖𝗢𝗡𝗡𝗘𝗖𝗧 🤝 𝗖𝗢𝗡𝗩𝗘𝗥𝗧 💲   \r\nSmarter workflows. Faster results. \r\n\r\n𝗦𝗧𝗔𝗥𝗧 𝗬𝗢𝗨𝗥 𝗙𝗥𝗘𝗘 𝗧𝗥𝗔𝗜𝗟 \r\n(no credit card needed) 🔽\r\nhttps://www.rfr.bz/l7bdc02\r\n\r\n\r\n𝗛𝗶𝘁 𝘁𝗵𝗲 𝘁𝗵𝘂𝗺𝗯𝘀 𝘂𝗽 𝗶𝗳 𝘁𝗵𝗶𝘀 𝗮𝗱𝗱𝘀 𝘃𝗮𝗹𝘂𝗲! \r\n𝗦𝗵𝗮𝗿𝗲 𝘁𝗼 𝗵𝗲𝗹𝗽 𝘀𝗼𝗺𝗲𝗼𝗻𝗲 𝗶𝗻 𝘆𝗼𝘂𝗿 𝗻𝗲𝘁𝘄𝗼𝗿𝗸!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432447768448737280",
+      "urn": "urn:li:activity:7432447768448737280"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-24T15:40:10.938Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Did you miss it?\r\n\r\nNo worries. Your revenue is still hiding in plain sight 👀\r\n\r\nCatch the replay of our latest webinar and uncover where growth opportunities are slipping through the cracks:\r\n👉 Watch here: https://www.rfr.bz/la68428\r\n\r\nAnd don’t miss our next live webinar on March 11:\r\n\r\nSales Process ≠ Buyer Journey\r\nTranslating buyer stages into seller actions\r\n\r\nIn this session, we’ll show you how to\r\n• Map buyer behavior to seller execution\r\n• Align seller actions with real buyer signals\r\n• Use content and coaching triggers that actually work\r\n• Identify misalignment across people, process, content, and data\r\n\r\nYou’ll walk away with a practical diagnostic framework and a clear path to letting revenue flow 🚀\r\n\r\nRegister now for March 11:\r\n👉 https://www.rfr.bz/l68bab7",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432086952348389376",
+      "urn": "urn:li:activity:7432086952348389376"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-20T21:54:22.139Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 The CRM Salespeople Actually Love, Now Supercharged with AI\r\n\r\nAfter 20+ years of helping sales teams succeed, SalesNexus has been completely rebuilt with our own AI, Nexi.\r\n\r\nNexi doesn’t replace salespeople. It works for them, handling notes, follow-ups, calls, and pipeline updates so they can focus on what really matters, building trust and strong relationships.\r\n\r\nWe’re giving businesses AI they can control with privacy, guidance, and embedded world-class sales expertise. Even new reps can operate like top performers instantly.\r\n\r\nThis is CRM reimagined for the human side of sales. Curious how AI can make your team more effective?\r\n\r\n👉 Read the full post: https://www.rfr.bz/l3905f5",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430731568048156673",
+      "urn": "urn:li:activity:7430731568048156673"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-18T22:16:23.841Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Missed today’s Revenue Ops webinar? No worries; we’ve got you covered! 👀\r\n\r\nYou can now watch the full session on demand and catch all the insights on where revenue gets lost, how your sales process should align with the buyer journey, and what’s next for data and AI in revenue teams.\r\n\r\nIf you couldn’t join us live, this is your chance to catch up and stay in the loop.\r\n\r\n👉 Watch the webinar here:\r\nhttps://www.rfr.bz/l32892f\r\n\r\nMore sessions are coming soon, so stay tuned!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430012335936761856",
+      "urn": "urn:li:activity:7430012335936761856"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 3596000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5624AQEvk71apQ958Q/live-mp4-inhouse-analysis/B56ZxyIT5HJ4A8-/0/1771444996274?e=1798081200&v=beta&t=T6XMt-Y8heJ2BC6LwQ7Bvo9S70m-trUUBaLGXGLcXLw"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-02-18T21:57:16.491Z",
+      "is_repost": true,
+      "likes": 4,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7429962228658896897",
+      "original_post_urn": "urn:li:ugcPost:7429962228658896897",
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Diagnose the gaps quietly killing your pipeline\n\nMost revenue problems aren’t caused by poor selling—they’re caused by broken systems. This webinar helps leaders uncover the hiding places of lost revenue in your sales process, buyer behavior, enablement, and CRM data that stall deals and erode confidence.\n\nWho Should Attend:\nCROs, Sales Enablement, RevOps, Sales Leader\n\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://lnkd.in/gdRqdWTJ",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430007523602202624",
+      "urn": "urn:li:activity:7430007523602202624"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 3596000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5624AQEvk71apQ958Q/live-mp4-inhouse-analysis/B56ZxyIT5HJ4A8-/0/1771444996274?e=1798081200&v=beta&t=T6XMt-Y8heJ2BC6LwQ7Bvo9S70m-trUUBaLGXGLcXLw"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-02-18T18:57:18.027Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Diagnose the gaps quietly killing your pipeline\n\nMost revenue problems aren’t caused by poor selling—they’re caused by broken systems. This webinar helps leaders uncover the hiding places of lost revenue in your sales process, buyer behavior, enablement, and CRM data that stall deals and erode confidence.\n\nWho Should Attend:\nCROs, Sales Enablement, RevOps, Sales Leader\n\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://lnkd.in/gdRqdWTJ",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429962231561302016",
+      "urn": "urn:li:activity:7429962231561302016"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-17T22:50:56.370Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "It’s happening tomorrow! ⏰\r\n\r\nRemember that Revenue Ops webinar we had to reschedule? We’re finally going live tomorrow, February 18th at 2:00 PM ET!\r\n\r\nThis session kicks off our 12-part series focused on helping you uncover where revenue is slipping through the cracks, from your pipeline to your process to how buyers actually move through their journey.\r\n\r\nWe’ll cover what’s slowing deals down, how data and AI are reshaping revenue work, and smarter ways to scale and improve retention.\r\n\r\nCan’t make it live? No worries; register anyway and you’ll get the recording straight to your inbox.\r\n\r\nJoin Marc McNamara and Craig Klein for real-world insights from 50+ years of sales and enablement experience.\r\n\r\nGrab your spot now and join us tomorrow at 2:00 PM ET! 👇\r\nhttps://www.rfr.bz/lbdba50",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429658640888008704",
+      "urn": "urn:li:activity:7429658640888008704"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-16T21:46:44.077Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Big news 🎉 The migration feature is officially live today in SalesNexus!\r\n\r\nYou can now migrate your data from the old system into the new SalesNexus platform with improved reliability and fewer issues along the way. If you have any questions or need a step-by-step walkthrough, be sure to watch our migration webinar here:\r\n👉 https://www.rfr.bz/l4d8057\r\n\r\nAnd there’s more happening this week…\r\n📅 This Wednesday, join us for our live webinar all about accelerating revenue growth and learning how to get more out of your CRM and sales process.\r\nhttps://www.rfr.bz/lfc6f55\r\n\r\nIt’s a great week to make the move and keep growing. See you there! 🚀",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429280095334309890",
+      "urn": "urn:li:activity:7429280095334309890"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEess8yStK47A/articleshare-shrink_1280_800/B4DZxnCngNJkAc-/0/1771255265938?e=1798081200&v=beta&t=O0LxaNkovgem9PDWP738nZavx3wVMnR187Hru0e6nXU",
+          "title": "Dream Big, Steal Customers - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-16T17:37:32.157Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "SalesNexus CEO Craig Klein joins the Dopamine Digital Podcast to discuss the evolution of CRM in AI integration and marketing automation.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429217382436610048",
+      "urn": "urn:li:activity:7429217382436610048"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-13T23:51:20.570Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "We’ve got an exciting update coming to the new SalesNexus app 🚀 Coming to you, Monday!\r\n\r\nOur next release focuses on making customer migrations from the old system smoother and more reliable than ever. That means better data quality, cleaner imports, and fewer hiccups when moving into the new experience.\r\n\r\nIf you missed our migration webinar, you can watch it here to see what the process looks like:\r\n👉 https://www.rfr.bz/lbf2bda\r\n\r\nAlong with migration improvements, this beta update also brings some powerful upgrades, including:\r\n✨ Custom fields now keep their original types (dates, checkboxes, dropdowns, and more)\r\n📧 Email templates and campaigns behaving more consistently, with scheduled sends saving correctly in your local timezone\r\n📋 Migrated notes now display as clean text without HTML clutter\r\n\r\nThese updates are all about making your transition easier and your day-to-day workflows faster and more dependable.\r\n\r\nThe new SalesNexus just keeps getting better!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7428224290421968896",
+      "urn": "urn:li:activity:7428224290421968896"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-12T22:01:01.754Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Ever miss a webinar and wish you could catch the replay later? 👀\r\n\r\nGood news! Our SalesNexus Powered by Nexi YouTube playlist has you covered! 🎥\r\n\r\nIt’s packed with:\r\n✔️ Recordings of past webinars\r\n✔️ Tips and tricks to get more out of Nexi\r\n✔️ Walkthroughs, training, and all things SalesNexus\r\n\r\nWhether you’re just getting started or looking to sharpen your skills, it’s all in one place and available anytime.\r\n\r\nCheck it out and start binge-watching smarter sales. 😎\r\n👉 Subscribe to our YouTube channel and explore the playlist today!\r\nhttps://www.rfr.bz/l1fe041",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427834141229879296",
+      "urn": "urn:li:activity:7427834141229879296"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-10T22:12:33.831Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Tuesday! 👋\r\n\r\nA Reminder...\r\n\r\nWe’re kicking things off Wednesday, February 18 with the first session in a 12-part series focused on helping you find and fix the revenue that slips through the cracks.\r\n\r\nWe’ll be talking about how deals get stuck, how sales and the buyer journey should work together, and what data and AI mean for the future of revenue teams. Plus, we’ll dig into ways to scale smarter and improve retention.\r\n\r\nCan’t make it live? No stress! You’ll get access to the recording when you register.\r\n\r\nJoin Marc McNamara and Craig Klein as they share insights from 50+ years of real-world sales and enablement experience.\r\n\r\nGrab your spot and come hang out with us! 👇 Register now\r\nhttps://www.rfr.bz/l8c8eb3",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427112268280221696",
+      "urn": "urn:li:activity:7427112268280221696"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-09T21:02:15.010Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Monday, everyone!\r\n\r\nJust a reminder… we host Weekly Live Training Sessions every Tuesday at 3 PM ET / 12 PM PT and we’d love for you to join us! 😊\r\n\r\nThese sessions are designed to help you feel confident using SalesNexus and get the most out of the platform.\r\n\r\nWe’ll walk through:\r\n✨ Setting up SalesNexus\r\n✨ Importing contacts\r\n✨ Creating pipelines & campaigns\r\n✨ Creating web forms\r\n✨ Automating everything\r\n\r\nBring your questions and learn alongside other users. See you Tuesday! 👋\r\nhttps://www.rfr.bz/l78b607",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426732185396834304",
+      "urn": "urn:li:activity:7426732185396834304"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-07T13:06:17.935Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚨 Remember when we had to reschedule the Revenue Ops webinar? Well, we have an update for you!\r\n\r\nJoin us Wednesday, February 18 for the first of 12 webinars designed to help you stop missing revenue. 💰\r\n\r\nEvery three weeks, we’ll dive into:\r\n✨ How Revenue Gets Lost in Your Pipeline\r\n✨ Sales Processes vs. Buyer’s Journey\r\n✨ Data, AI & the Future of Revenue Work\r\n✨ Scaling, Retention & Revenue Efficiency\r\n\r\n🎥 Can’t make it live? Every registrant gets access to the recordings.\r\n\r\nHosted by Marc McNamara (Enablement expert, 30+ years) & Craig Klein (SalesNexus CEO, 25+ years building and scaling sales teams).\r\n\r\nDon’t miss out, register now!👇\r\nhttps://www.rfr.bz/ld87851",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425887632611561472",
+      "urn": "urn:li:activity:7425887632611561472"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-05T23:16:06.679Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 From sales rookie to CRM innovator\r\n\r\nSalesNexus founder & CEO Craig Klein joined Alex Guz on the Revenue Engine Podcast to share his journey through the highs and lows of sales and entrepreneurship.\r\n\r\n✅ Early missteps that shaped his leadership style\r\n✅ Hard lessons learned as a sales manager\r\n✅ The vision behind launching SalesNexus CRM & Marketing Automation\r\n✅ Why he now mentors aspiring entrepreneurs at the University of Houston\r\n\r\nCraig’s story is a reminder that setbacks can fuel innovation—and that building a business often starts with building yourself.\r\n\r\n🔗 [Listen to the episode here] 🔻",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425316321195913216",
+      "urn": "urn:li:activity:7425316321195913216"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-05T21:14:34.046Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Thank you to everyone who joined us for today’s SalesNexus webinar! 🙌\r\n\r\nWe loved sharing what’s new and walking through how to make your transition to the new SalesNexus as smooth as possible.\r\n\r\nIf you weren’t able to attend live (or want to rewatch), keep an eye out for the recording coming your way soon. 👀\r\n\r\nThanks again for spending part of your day with us. We’re excited to keep the conversation going!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425285733676003328",
+      "urn": "urn:li:activity:7425285733676003328"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-04T20:14:30.073Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Making the move to the new SalesNexus? Don’t do it alone.\r\n\r\nJoin us 𝘁𝗼𝗺𝗼𝗿𝗿𝗼𝘄 at 2:00 PM ET for our SalesNexus Migration Webinar and get a step by step walkthrough of everything you need to know to transition your account smoothly. \r\n\r\nWhat we’ll cover:\r\n✔ What’s new in SalesNexus\r\n✔ How your data migration will work\r\n✔ Features and tools you can start using immediately\r\n✔ Customization and training for your team\r\n\r\nThis webinar is perfect for anyone who wants clarity, confidence, and a stress free migration experience.\r\n\r\nRegister now to save your spot:\r\n👉 https://www.rfr.bz/lea9736\r\n\r\nDon't miss out!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424908229652123648",
+      "urn": "urn:li:activity:7424908229652123648"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D5627AQH1xL6tGKDx9g/articleshare-shrink_1280_800/B56ZwFqHIIIoAU-/0/1769621453297?e=1798081200&v=beta&t=TN_HXOSiVaAw_m9JvDg0PZgw7KOOiu5lFFfhiuL5twg",
+          "title": "Dream Big Steal Customers (Craig Klein)",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-02T22:54:00.873Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:104923202",
+          "name": "Dopamine Digital",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🎙️ New Podcast Feature: Craig Klein, CEO of SalesNexus\n\nOur CEO, Craig Klein, recently joined the Dopamine Digital Podcast to discuss the evolution of CRM and marketing automation and how AI is transforming the way B2B sales teams build stronger customer relationships.\n\nWith over 20 years of experience, Craig shares insights on improving communication, identifying new opportunities, and what’s ahead with the upcoming launch of our revamped SalesNexus platform, designed to seamlessly integrate AI into everyday sales strategies.\n\n🎧 Watch the full episode here: https://lnkd.in/eUi2tSdB\n\n#B2BSales #CRM #MarketingAutomation #AIinSales #SalesLeadership #SalesNexus",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424223596765417472",
+      "urn": "urn:li:activity:7424223596765417472"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-02T22:21:55.219Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Ready to make the move to the new SalesNexus with Nexi AI? 🚀\r\n\r\nJoin us for our SalesNexus Migration Webinar on February 5th at 2:00 PM ET and get a clear walkthrough of how to transition your account with confidence.\r\n\r\nDuring this session, we will cover\r\n✅ What’s new in SalesNexus\r\n✅ How your data migration will work\r\n✅ Key features and tools you can start using right away\r\n✅ Customization and training options for your team\r\n\r\nThis webinar is perfect for anyone who wants a smooth transition and a better understanding of how to get the most out of the new SalesNexus experience.\r\n\r\nRegister here to save your seat:\r\nhttps://www.rfr.bz/ld06d51\r\n\r\nWe can’t wait to see you there!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424215519987240960",
+      "urn": "urn:li:activity:7424215519987240960"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-30T21:58:12.372Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Have you started exploring the new SalesNexus with Nexi AI yet? 👀\r\n\r\nWe are hosting a SalesNexus Migration Webinar to help you understand what’s changed and how to smoothly transition your current account into the new system.\r\n\r\nWhat we will walk through\r\n✨ How data migration works\r\n✨ New tools and features\r\n✨ Ways to customize your setup\r\n✨ Training options for your team\r\n\r\nThis webinar is a great fit for anyone who wants to feel confident moving into the new SalesNexus and making the most of it.\r\n\r\nSave your spot here:\r\nhttps://www.rfr.bz/le3e6ed \r\n\r\nWe would love to have you join us!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7423122388537761792",
+      "urn": "urn:li:activity:7423122388537761792"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-29T21:52:28.533Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "For those of you who have been trying out the new SalesNexus powered by Nexi AI, this one is for you!\r\n\r\nJoin us for our SalesNexus Migration Webinar where we will walk through what’s new and how to move your existing account over with confidence.\r\n\r\nWe will cover\r\n• Data migration\r\n• New features\r\n• Customization options\r\n• Team training\r\n\r\nIf you are curious about what the new SalesNexus can do for your team, this is a great place to start.\r\n\r\nRegister here: https://www.rfr.bz/l22a93b\r\n\r\nHope to see you there!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422758558506749952",
+      "urn": "urn:li:activity:7422758558506749952"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-28T16:44:00.166Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Wednesday, everyone!\r\n\r\nWe wanted to share a quick update. One of our webinar hosts was injured during the recent winter storm, so we’ve decided to reschedule today’s Revenue Enablement & RevOps webinar for next week. We don’t have the new date just yet, but we’ll be sharing that with you soon—so please stay tuned to our posts for an update.\r\n\r\nWe’ll still be diving into where revenue really leaks, why misalignment between sales, enablement, and RevOps creates unnecessary friction, and what you can do to fix it without adding more tools to your stack.\r\n\r\nThank you so much for your understanding, and we hope you’ll be able to join us next week!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422318540923363328",
+      "urn": "urn:li:activity:7422318540923363328"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-27T20:56:38.713Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If you’ve ever looked at your pipeline and thought, “Something feels off, but I can’t put my finger on it,” this is for you.\r\n\r\nMost revenue issues come down to misalignment across sales, enablement, and RevOps—not effort.\r\n\r\nWe’re breaking it all down in our Revenue Enablement & RevOps webinar and showing where revenue actually leaks and how to fix it.\r\n\r\nJoin us live 👉 https://www.rfr.bz/l6253a7\r\n\r\nStay safe and warm! ❄️",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422019732612235264",
+      "urn": "urn:li:activity:7422019732612235264"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-23T22:21:05.354Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Friday! 🌟\r\n\r\nRevenue doesn’t usually disappear overnight.\r\nIt leaks slowly through misalignment; process, training, content, and CRM all telling different stories.\r\n\r\nThat’s what we’re tackling in our Revenue Enablement & RevOps webinar, and it’s happening soon.\r\n\r\nIf you’re responsible for revenue and want clarity instead of more tools, now’s the time to join us.\r\n👉 Save your spot: https://www.rfr.bz/lec47a8",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420591432182337537",
+      "urn": "urn:li:activity:7420591432182337537"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-22T21:52:47.504Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Revenue rarely leaks because teams aren’t working hard.\r\nIt leaks because teams aren’t working together.\r\n\r\nSales, enablement, RevOps, and the CRM all pull in different directions, and the gaps quietly cost you deals.\r\n\r\nIn our Revenue Enablement & RevOps webinar, we’re breaking down where those gaps actually happen and how to fix them without adding more tools or complexity.\r\n\r\nIf revenue feels harder than it should, this session will click.\r\n👉 Register here: https://www.rfr.bz/l2e54ed",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420221923017646081",
+      "urn": "urn:li:activity:7420221923017646081"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-21T22:14:00.866Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Quick question.\r\nDoes your CRM reflect how your team actually sells?\r\n\r\nIf the answer is “kind of” or “not really,” you’re not alone; and it’s probably costing you revenue.\r\n\r\nWe’re diving into this in our upcoming Revenue Enablement & RevOps webinar, where we talk about misalignment, revenue leaks, and what actually fixes them.\r\n\r\nJoin us live and save yourself some guesswork.\r\n👉 https://www.rfr.bz/la2bfde",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419864876019425280",
+      "urn": "urn:li:activity:7419864876019425280"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-20T22:31:25.319Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Just 8 days to go 🚨\r\n\r\nStill missing revenue even with all the right tools in place? You’re not alone and it’s not an effort problem. It’s a readiness problem.\r\n\r\nJoin us Wednesday, January 28 for Why Revenue Still Leaks and learn where deals actually fall apart across the buyer journey and how to fix it.\r\n\r\nWhat you’ll walk away with\r\n• Where enablement really breaks down\r\n• Why more tools don’t change behavior\r\n• A practical framework to diagnose and fix revenue leakage\r\n\r\nRegister now and stop leaving revenue on the table.\r\nhttps://www.rfr.bz/laa9f4c",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419506868907241472",
+      "urn": "urn:li:activity:7419506868907241472"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-19T21:08:02.235Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Revenue leaking out of your pipeline? You are not alone.\r\n\r\nWe are kicking off a 12 month Revenue Enablement and RevOps webinar series designed for CROs, VPs of Sales, RevOps, Enablement, Marketing Ops, Finance, and Customer leaders who are tired of guessing where revenue is being lost and ready to fix it.\r\n\r\nThis live series runs every 3 weeks at 2pm ET / 11am PT and focuses on\r\n• Fixing revenue leakage\r\n• Turning buyer signals into seller actions\r\n• Using AI to scale execution without distracting your team\r\n\r\n🎯 First session\r\n📅 January 28\r\n⏰ 2pm ET / 11am PT\r\n\r\nWhy Revenue Still Leaks: Fixing the Leaks and Where to Find Them\r\n\r\nWe will cover\r\n• Where enablement actually breaks down\r\n• Why more tools do not fix readiness\r\n• A practical diagnostic framework for identifying revenue leakage\r\n\r\nIf you are serious about tightening execution and stopping revenue from slipping through the cracks, this series is for you.\r\n\r\nRegister now and save your spot!: https://www.rfr.bz/la04f59",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419123496586383361",
+      "urn": "urn:li:activity:7419123496586383361"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-16T21:27:26.075Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Friday! 👋\r\n\r\nMost CRMs are great at telling you what’s in the pipeline.\r\n\r\nThey’re not great at making sure deals are actually worked the right way.\r\n\r\nThat gap is where revenue quietly leaks.\r\n\r\nFollow ups drift\r\nDeals go dark\r\nManagers find out too late\r\n\r\nHere’s the truth I keep seeing in complex B2B teams:\r\n\r\nDeals don’t fail because of bad strategy.\r\nThey fail because follow up relies on rep memory.\r\n\r\nI put together a short, practical playbook on how sales leaders are using AI as a true sales manager layer. Not hype. Not more dashboards. Just enforcement where it matters.\r\n\r\nInside the playbook:\r\n• The deal risk signals that actually predict slippage\r\n• How AI enforces next steps automatically\r\n• How leaders regain control without micromanaging or adding meetings\r\n\r\nThis is built for real world sales environments like manufacturing, medical devices, industrial supply, financial services, and long, document driven cycles where consistency beats cleverness every time.\r\n\r\nIf you own a revenue number, this is worth 10 minutes.\r\n\r\nNo fluff.\r\nNo jargon.\r\nJust a framework you can apply immediately.\r\n\r\n👉 Get the AI Sales Manager Playbook free: https://www.rfr.bz/l62c799\r\n\r\nHave a great weekend!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7418041214488424448",
+      "urn": "urn:li:activity:7418041214488424448"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-14T20:59:03.390Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If you’re responsible for a revenue number, this is worth putting on your calendar.\r\n\r\nOn Wednesday, January 28, we’re kicking off the first of 12 webinars focused on accelerating Revenue Operations and closing the gaps where revenue quietly slips through.\r\n\r\nEvery three weeks, we’ll dig into topics like:\r\n• Foundations and alignment across teams\r\n• Enablement that actually changes behavior\r\n• Data, AI, and where revenue work is headed\r\n• Scaling, retention, and revenue efficiency\r\n\r\nThe best part?\r\nIf you register, you’ll get access to all recorded sessions as they’re completed, so even if life gets busy, you won’t miss out.\r\n\r\nJoin us on January 28 and start the year with clearer systems, tighter alignment, and fewer revenue leaks.\r\n\r\n👉 Register now and save your seat: https://www.rfr.bz/l56e86c",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7417309297178480640",
+      "urn": "urn:li:activity:7417309297178480640"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-13T22:00:31.838Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Revenue doesn’t usually disappear overnight.\r\nIt leaks. Quietly. Deal by deal.\r\n\r\nIf you’ve ever wondered why strong reps still struggle, why great content goes unused, or why your CRM doesn’t reflect reality, this session is for you.\r\n\r\nJoin us Wednesday, January 28 for a practical webinar on why revenue still leaks and where to actually find the holes.\r\n\r\nWe’ll dig into the real issue most teams face\r\nmisalignment between your sales process, enablement content, training, and CRM.\r\n\r\nWhat you’ll walk away with\r\nwhere enablement really breaks down\r\nwhy adding more tools rarely fixes readiness\r\na clear diagnostic framework to spot and fix revenue leakage\r\n\r\nYou’ll hear from\r\nMarc McNamara, Founder and Principal Consultant of The Enablement Group, with 30+ years helping B2B teams close the sales knowledge gap\r\nCraig Klein, Founder and CEO of SalesNexus, who has built and scaled sales teams for 25+ years by using technology to strengthen human relationships\r\n\r\nThis is a no fluff conversation built on 50+ years of real world experience.\r\n\r\nIf you own a revenue number, this one’s worth your time.\r\n\r\n👉 Register now and stop letting revenue slip through the cracks: https://www.rfr.bz/l4a5ed6",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416962379785072640",
+      "urn": "urn:li:activity:7416962379785072640"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-12T21:49:46.030Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "You haven’t signed up for the AI Sales Manager Playbook yet?\r\n\r\nNot judging. Just checking. 😉\r\n\r\nIf you’re managing deals that involve quotes, docs, approvals, and follow up that actually matters, this was built for your world. Not SaaS speed runs. Real sales.\r\n\r\nIt’s free. Worth the skim.\r\n\r\n👉 Grab the AI Sales Manager Playbook:\r\nhttps://www.rfr.bz/l1b9e2f",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416597283204521984",
+      "urn": "urn:li:activity:7416597283204521984"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-01-12T00:17:20.819Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Misalignment between sales process, content, training, and CRM\nKey Takeaways:\nWhere enablement actually breaks down\nWhy more tools don’t fix readiness\nA diagnostic framework for revenue leakage\n\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://lnkd.in/gdRqdWTJ",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416272035015766016",
+      "urn": "urn:li:activity:7416272035015766016"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D5627AQEOrJDlufBKvw/articleshare-shrink_1280_800/B56ZuZBlgcHYAQ-/0/1767798889696?e=1798081200&v=beta&t=V7MfrDGArBPcLq1GiII0Gzgeg9SNoBCMDt8KWvqH2Hk",
+          "title": "AI Playbook - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-09T21:44:08.685Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If you’re responsible for a revenue number, take 10 minutes for this.\n\nHere’s the idea in plain terms: the fastest way to stabilize revenue is to remove the guesswork from follow-up and deal management.\n\nThat’s exactly what an AI Sales Manager does; when it’s done right.\n\nNo fluff. No jargon. Just a framework you can start using immediately.\n\n👉 Grab the AI Sales Manager Playbook for free and see how it works in real life.\nhttps://lnkd.in/edjpMjpk",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7415508704680468480",
+      "urn": "urn:li:activity:7415508704680468480"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-08T21:46:09.240Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most sales playbooks assume deals move fast.\r\n\r\nReality check. Most don’t.\r\n\r\nIf your team sells complex stuff with quotes, docs, approvals, and follow-ups that actually matter, you know consistency is the hard part.\r\n\r\nThat’s who this playbook is for.\r\n\r\nNo SaaS fantasy land.\r\nJust real world sales leadership.\r\n\r\nFree if you want it.\r\n\r\n👉 AI Sales Manager Playbook - https://www.rfr.bz/l9166de",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7415146822459068416",
+      "urn": "urn:li:activity:7415146822459068416"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-07T21:50:46.832Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "A lot of sales leaders are understandably skeptical of “AI for sales.”\r\n\r\nAnd honestly, that makes sense.\r\n\r\nMost tools promise intelligence but deliver more noise.\r\nMore dashboards to check.\r\nMore clicks for reps.\r\nMore reasons for deals to slip.\r\n\r\nThis playbook takes a different position.\r\n\r\nAI shouldn’t create more options.\r\nIt should remove them.\r\n\r\nWhen used correctly, AI narrows rep focus, reinforces the right behaviors automatically, and gives managers clarity before forecast calls, not during the scramble.\r\n\r\nInside the AI Sales Manager Playbook, I break down:\r\n\r\nhow effective AI sharpens rep priorities\r\n\r\nhow it replaces nagging with built in discipline\r\n\r\nhow leaders regain control without micromanaging\r\n\r\nIf you care more about control and consistency than buzzwords, you’ll find it worth the read.\r\n\r\n👉 Download the AI Sales Manager Playbook (free):\r\nhttps://www.rfr.bz/l0e6d3f",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414785598898655233",
+      "urn": "urn:li:activity:7414785598898655233"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQFo-NfGEP2HKQ/image-shrink_1280/B56ZuVVjkpHgAc-/0/1767737014891?e=1798081200&v=beta&t=KoUVKsykWC0iuN7QPh46sPr02D80nXpBG63TkWcak1Y",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-06T22:03:40.194Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "It doesn’t matter if you’re 90 days into the role or 9 years deep. The pressure feels the same. Pipeline keeps moving, execution quietly slips, and forecast conversations happen after the damage is already done.\r\n\r\nMost deals don’t fall apart because the strategy was wrong. They fall apart because follow up depends on someone remembering what to do next.\r\n\r\nThe AI Sales Manager Playbook walks through the deal risk signals that actually matter, how AI can automatically keep next steps from being missed, and how leaders can regain control without piling on more meetings or dashboards.\r\n\r\nGet the AI Sales Manager Playbook free👇\r\nhttps://www.rfr.bz/l9c0397",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414426454748479488",
+      "urn": "urn:li:activity:7414426454748479488"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQFZ0STSaYp-OA/image-shrink_1280/B56ZuQDAjYJMAk-/0/1767648266768?e=1798081200&v=beta&t=LldutbrE3nBRDUZRJDqpBx-BVw_U_zIFJ2gslK7z9Sc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-05T21:24:32.192Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Happy New Year 🎉\r\n\r\nOne thing we see over and over again: most CRMs are great at showing what’s in the pipeline, but they fall short when it comes to enforcing how deals are actually worked.\r\n\r\nThat’s usually where revenue slips through the cracks. Follow ups drift, deals go quiet, and managers don’t realize there’s a problem until it’s too late.\r\n\r\nWe put together a short, practical playbook for sales leaders on how AI is being used as a sales manager layer. It helps enforce follow up, flag stalled deals early, and keep reps focused without micromanaging.\r\n\r\nIf you’re managing complex B2B sales cycles, this was written for you.\r\n\r\nGrab your free copy below 👇\r\nhttps://www.rfr.bz/la2925b",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414054218648596480",
+      "urn": "urn:li:activity:7414054218648596480"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQE-FT0NRb3rPA/articleshare-shrink_800/B4DZtdUyl1K0AI-/0/1766797290385?e=1798081200&v=beta&t=Eq9HJxPbuj1hQ8nSqDnu1lncVtE6BMYFf5NIhVRNv2E",
+          "title": "SalesNexus November 2025 Release - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-27T17:43:50.965Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "The SalesNexus November release delivers new features, key improvements, and critical bug fixes to enhance the SalesNexus CRM experience.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7410737190126800896",
+      "urn": "urn:li:activity:7410737190126800896"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-26T16:09:23.659Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Move beyond chatbot AI to true AI powered sales processes.\r\n\r\n👉Watch this video to see the difference: https://www.rfr.bz/lbe8a7d\r\n\r\nHas your CRM added an AI chatbot? What if your AI didn’t wait for you to ask a question?\r\n\r\nWhat if every interaction with every customer was automatically improved by AI?\r\n\r\nSalesNexus, powered by Nexi AI, is the only CRM with AI built directly into selling processes not just chat.\r\n\r\nAI your sales process today.\r\n🌟Try SalesNexus, the AI for Sales: https://www.rfr.bz/l57371a",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7410351031857029120",
+      "urn": "urn:li:activity:7410351031857029120"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQEr4kMUJId6xA/image-shrink_1280/B56ZtU8Oa6JEAM-/0/1766656633263?e=1798081200&v=beta&t=30numuHw-S7i5yTSowskdRCLXaSF6DDYapNl2mHAjWA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-25T14:19:54.064Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Sharing Joy And Spreading Love—Merry Christmas To All! #Christmas2025 #HolidaySpirit",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409961089112825856",
+      "urn": "urn:li:activity:7409961089112825856"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-24T21:17:03.384Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🎄 Christmas Eve 🎄\r\n\r\nAs the year comes to a close, we want to take a moment to thank our customers, partners, and community for an incredible year of growth and collaboration.\r\n\r\nWishing you a Christmas Eve filled with peace, reflection, and well deserved rest before the new year ahead.\r\n\r\nHappy Holidays from all of us at SalesNexus ✨",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409703681824198656",
+      "urn": "urn:li:activity:7409703681824198656"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQFDi_FGQ2f3bg/image-shrink_1280/B56ZtRSamSHYAM-/0/1766595341498?e=1798081200&v=beta&t=5x9WpAvSQg-PhyOma4BP4OYpbAziTMk0M_yH9c52o6U",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-24T16:55:47.007Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Are deals stuck in your pipeline?\r\n\r\n👉Watch this quick 3 minute video to see how to easily get them moving again:\r\nhttps://www.rfr.bz/l380cc8\r\n\r\nNo more stalled deals. No more guesswork.\r\n\r\nIs everyone in your pipeline getting the attention they need? Now it’s easy and automatic.\r\n\r\nClose more deals with AI powered suggestions that ensure every influencer in every deal is engaged at the right time. Stalled deals start moving again.\r\n\r\nDeal org charts, influence maps, and smart outreach suggestions are built directly into the pipeline.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409637930333442049",
+      "urn": "urn:li:activity:7409637930333442049"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-23T16:52:33.072Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "The hundreds of prospects that need your solution are already out there\r\n\r\nWatch this 4 minute video to see how AI finds them automatically:\r\nhttps://www.rfr.bz/lad1159\r\n\r\nHundreds or even thousands of past customers and leads are making purchases every day but you are not at the table\r\n\r\nWhat if they showed up on your call list every day automatically\r\n\r\nBuild pipelines effortlessly\r\nNexi AI uncovers overlooked prospects and adds them directly to your pipeline triggering automated outreach\r\n\r\nAI suggested prospects. Real opportunities\r\n\r\nTry the new SalesNexus powered by Nexi AI today for free\r\n\r\nLearn more about SalesNexus here 🚀:\r\nhttps://www.rfr.bz/l2a2616",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409274729045454848",
+      "urn": "urn:li:activity:7409274729045454848"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-22T18:35:06.409Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "You’ll never let another customer slip through the cracks.\r\n\r\nWatch this 3 minute video and see how easy it is.\r\n\r\nPowerful sales teams build strong relationships.\r\nThe hard part is knowing who needs your attention most.\r\n\r\nWhat if AI automatically told you exactly which customers to focus on?\r\n\r\nMaster your tasks with AI suggested follow ups that keep every opportunity moving forward.\r\n\r\nNo missed calls.\r\nNo forgotten follow ups.\r\nJust smarter selling.\r\n\r\n🎯 Watch now and see it in action:\r\nhttps://www.rfr.bz/leb8f40",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408938150146019328",
+      "urn": "urn:li:activity:7408938150146019328"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQFPIctCeHKRsg/image-shrink_1280/B56ZtFwodPGgAM-/0/1766401935576?e=1798081200&v=beta&t=0mW9LfH3yTB6eE1Wia2WHIn62faxBQ7jhwXGXSBmZDI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2025-12-22T15:30:19.239Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Get More Done with SalesNexus CRM Software\r\n\r\nEasily schedule and delegate tasks, assign owners, and set deadlines—right inside your CRM. ✅\r\nBest part? Every task (past or present) is logged automatically so you can track performance, keep full visibility, and follow up like a pro.\r\n\r\n💡 𝗪𝗵𝘆 𝗦𝗮𝗹𝗲𝘀𝗡𝗲𝘅𝘂𝘀 𝗦𝘁𝗮𝗻𝗱𝘀 𝗢𝘂𝘁\r\nOther CRMs give you software.\r\nSalesNexus gives you a powerful system—plus real support to help you get the most out of it.\r\n\r\nIt’s the only CRM for sales teams that includes:\r\n\r\n• Live onboarding + weekly training calls\r\n• Full automate emails, texts, tasks & follow-ups\r\n• Tools built for sales teams, not just marketing\r\n• Real-time dashboards with detailed reports\r\n• Contact enriching, scoring, and pipeline tracking in one place\r\n\r\nThat means less guesswork, less data entry, and more time focused on real selling.\r\n\r\n𝗧𝗔𝗥𝗚𝗘𝗧 🎯 𝗖𝗢𝗡𝗡𝗘𝗖𝗧 🤝 𝗖𝗢𝗡𝗩𝗘𝗥𝗧 💲   \r\nSmarter workflows. Faster results. \r\n\r\n𝗦𝗧𝗔𝗥𝗧 𝗬𝗢𝗨𝗥 𝗙𝗥𝗘𝗘 𝗧𝗥𝗔𝗜𝗟 \r\n(no credit card needed) 🔽\r\nhttps://www.rfr.bz/l488321\r\n\r\n\r\n𝗛𝗶𝘁 𝘁𝗵𝗲 𝘁𝗵𝘂𝗺𝗯𝘀 𝘂𝗽 𝗶𝗳 𝘁𝗵𝗶𝘀 𝗮𝗱𝗱𝘀 𝘃𝗮𝗹𝘂𝗲! \r\n𝗦𝗵𝗮𝗿𝗲 𝘁𝗼 𝗵𝗲𝗹𝗽 𝘀𝗼𝗺𝗲𝗼𝗻𝗲 𝗶𝗻 𝘆𝗼𝘂𝗿 𝗻𝗲𝘁𝘄𝗼𝗿𝗸!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408891647184424960",
+      "urn": "urn:li:activity:7408891647184424960"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5610AQGsUtuJOBvS1A/image-shrink_800/B56Zs4gTwWIkAc-/0/1766179552976?e=1798081200&v=beta&t=_4wjq5ZMb1mp2LFSyDp3Eq6Tx7uKbDxgKhAH-HrePcI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-19T21:25:53.796Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "AI that knows exactly what was said on your sales calls 🤯\r\n\r\nWhat if every customer call was automatically transcribed and added to your CRM\r\nAnd what if AI could use those conversations to draft emails and recommend your next best move\r\n\r\nWith Nexi AI, every call turns into insights, notes, and smarter follow ups\r\nWatch the short video to see how:\r\nhttps://www.rfr.bz/la19878",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407893967205437440",
+      "urn": "urn:li:activity:7407893967205437440"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-17T19:42:49.029Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 Stop letting your inbox slow you down!\r\n\r\nMeet Nexi, the AI for Sales – your new email sidekick. 💌\r\n\r\n✅ Automatically drafts smart, personalized replies to every customer email\r\n✅ Works with Gmail or Outlook\r\n✅ Saves you hours of busy work so you can focus on closing deals\r\n\r\nWatch this short video to see Nexi in action and say goodbye to blank-page syndrome! 🎥\r\nhttps://www.rfr.bz/l9fada1",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407143250681069570",
+      "urn": "urn:li:activity:7407143250681069570"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQFtYyWhuN3aLg/articleshare-shrink_1280_800/B4DZr.bDgiG4AQ-/0/1765205097050?e=1798081200&v=beta&t=2-vTap5QwD2tXBfKSEyB45ZvjjMfeFKXvp8ESz39wl0",
+          "title": "Accurate B2B Contacts for Strong Relationships - SalesNexus",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 598,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQG1_guNd2DU7g/company-logo_400_400/B56ZuO3nCtJcAY-/0/1767628501481/salesnexus_logo?e=1799280000&v=beta&t=KGJlXkHQygso5ZoPF59gUZQiKzD8EYeA6PbzCgo9ubs",
+        "name": "SalesNexus CRM and Marketing Automation",
+        "public_identifier": "salesnexus",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/salesnexus",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-17T17:23:26.710Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Learn to build stronger, more profitable relationships with customers by building accurate b2b contact lists in our recent webinar.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407108176573116416",
+      "urn": "urn:li:activity:7407108176573116416"
+    }
+  ],
+  "status": "success",
+  "total": 179
+}

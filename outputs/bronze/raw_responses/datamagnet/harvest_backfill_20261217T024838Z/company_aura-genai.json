@@ -1,0 +1,246 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGQRv3SXFkKkg/feedshare-image-high-res/B4EaFdyqKCJsAU-/0/1792574923715?e=1799280000&v=beta&t=LmtFxI6VeMK3Hpb26gznVe6vUPfEx4yOyxlTrrcYMzs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-21T09:28:45.254Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "📄 𝗗𝗼 𝘆𝗼𝘂 𝗻𝗲𝗲𝗱 𝗮𝗻 𝗮𝗴𝗲𝗻𝘁 𝘁𝗼 𝘁𝘂𝗿𝗻 𝘀𝘂𝗽𝗽𝗹𝗶𝗲𝗿 𝗾𝘂𝗼𝘁𝗲𝘀 𝗶𝗻𝘁𝗼 𝗮 𝗰𝗹𝗲𝗮𝗿 𝗰𝗼𝗺𝗽𝗮𝗿𝗶𝘀𝗼𝗻?\n\nThree suppliers. Different document formats. One quote includes delivery, another leaves it unclear. Your team spends time finding the differences before it can discuss the decision.\n\nConsider this fictional procurement scenario.\n\nAn agent could prepare a comparison of scope, delivery dates, payment terms and exclusions, with a source reference for each extracted detail. Missing information would be marked \"not stated\", with clarification questions drafted for the buyer.\n\n🔎 𝗔 𝗺𝗶𝘀𝘀𝗶𝗻𝗴 𝗱𝗲𝘁𝗮𝗶𝗹 𝘀𝗵𝗼𝘂𝗹𝗱 𝘀𝘁𝗮𝘆 𝘃𝗶𝘀𝗶𝗯𝗹𝗲.\n\nMicrosoft now lists expanded conversation attachments for the GitHub Copilot harness in Copilot Studio as generally available, including Word, Excel and PowerPoint alongside PDFs. That provides a building block for this use case, not a finished procurement solution.\n\nOne practical catch: an attachment that cannot be processed may be skipped. We would design a document-completeness check before presenting the comparison as ready for review.\n\nStart with approved documents, agreed comparison criteria, appropriate access controls and tests using real document layouts. Validate file limits, channel support, licensing and data handling in your environment.\n\nKeep totals and currency conversions in validated calculations. A buyer checks the extracted details and approves supplier selection, commitments and any outgoing messages.\n\nThe aim is less document preparation and a clearer basis for the purchasing discussion.\n\nAura Generative AI helps organisations build agents around their processes, with governance, security assessment and team adoption included.\n\n💬 Want a quote-comparison agent for your team? Contact Aura Generative AI.\n\n#AIAgents #AgenticAI #CopilotStudio #GenerativeAI #EnterpriseAI #Procurement #AIGovernance #ResponsibleAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518604179293270016",
+      "urn": "urn:li:activity:7518604179293270016"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHM149mh0eNsQ/feedshare-image-high-res/B4EaE2ODm7GoAU-/0/1791911017200?e=1799280000&v=beta&t=vtS6KnArcWihOaL1SWcRFgYmFSZua_v4KwTZbK7t_4w",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-13T17:03:38.839Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🤖 𝗗𝗼 𝘆𝗼𝘂 𝗻𝗲𝗲𝗱 𝗮𝗻 𝗮𝗴𝗲𝗻𝘁 𝘁𝗼 𝗽𝗿𝗲𝗽𝗮𝗿𝗲 𝗰𝘂𝘀𝘁𝗼𝗺𝗲𝗿 𝗿𝗲𝗽𝗹𝗶𝗲𝘀, 𝘄𝗵𝗶𝗹𝗲 𝘆𝗼𝘂𝗿 𝘁𝗲𝗮𝗺 𝘀𝘁𝗮𝘆𝘀 𝗶𝗻 𝗰𝗼𝗻𝘁𝗿𝗼𝗹 𝗼𝗳 𝘄𝗵𝗮𝘁 𝗴𝗲𝘁𝘀 𝘀𝗲𝗻𝘁?\n\nConsider this fictional example: a service team receives a customer email asking about a delayed order.\n\nThe agent could gather the relevant case history, check the latest authorised order information, flag anything missing and draft a reply with evidence for the reviewer. A person checks the facts, recipient and wording before approving the exact message.\n\nThe goal is less time collecting context and more time resolving the customer's problem.\n\n🔎 𝗪𝗵𝗮𝘁'𝘀 𝗻𝗲𝘄 𝗶𝗻 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗦𝘁𝘂𝗱𝗶𝗼?\n\nMicrosoft's 7 October Copilot Studio update highlights hooks, currently in preview for agents powered by the GitHub Copilot harness. These can check a tool call before it runs and block it when a business rule is broken.\n\nOne detail matters: Microsoft documents that a failed hook does not stop the agent. For this use case, we would enforce approval in the sending service itself and give the agent no separate route to send.\n\n🔐 𝗡𝗼 𝘃𝗮𝗹𝗶𝗱 𝗮𝗽𝗽𝗿𝗼𝘃𝗮𝗹, 𝗻𝗼 𝗺𝗲𝘀𝘀𝗮𝗴𝗲.\n\nStart with a narrow queue, permission-controlled data, a named reviewer and tests for wrong recipients, missing facts and approval failures. Confirm tenant availability, data location and licensing before choosing the preview.\n\nAura Generative AI helps organisations design and build agents, assess security and governance risks, and prepare teams to use them.\n\n💬 Want to explore this for your customer-service team? Contact 𝗔𝘂𝗿𝗮 𝗚𝗲𝗻𝗲𝗿𝗮𝘁𝗶𝘃𝗲 𝗔𝗜.\n\n#AI #AIAgents #AgenticAI #GenerativeAI #CopilotStudio #MicrosoftCopilot #ResponsibleAI #AIGovernance #EnterpriseAI #CustomerExperience",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515819553960910848",
+      "urn": "urn:li:activity:7515819553960910848"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQG0mk3VYvg_wQ/feedshare-shrink_1280/B4EaD0KZwOGQAU-/0/1790802763120?e=1799280000&v=beta&t=MAVQ3BloEaKzs1e20FXKbkY73TSbeELkQmlqO0dl56k",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGeie0gWNXqWg/feedshare-image-high-res/B4EaD0KZnyIsAU-/0/1790802762497?e=1799280000&v=beta&t=MVdDQk0Uu2Yb50nYG6PsQsxGRsQ17rtUTYaafTDe6Hk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEXDI8OtNwVRw/feedshare-shrink_1280/B4EaD0KZoHIUAM-/0/1790802762566?e=1799280000&v=beta&t=kJJDDxA3ciMO4VExb0APVj0BCLr0DUgUp4IhRlq9hIE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-01T17:00:26.690Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Microsoft just introduced the new Copilot experience around:\n𝗛𝗼𝗺𝗲. 𝗖𝗼𝗱𝗲. 𝗔𝘂𝘁𝗼𝗽𝗶𝗹𝗼𝘁.\n\nAt the same time, we already have:\n𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝟯𝟲𝟱 𝗖𝗼𝗽𝗶𝗹𝗼𝘁\n𝗔𝗴𝗲𝗻𝘁 𝗕𝘂𝗶𝗹𝗱𝗲𝗿\n𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗦𝘁𝘂𝗱𝗶𝗼\n\nSo what is actually what⁉️\n\nHere is my simple mental model:\n𝗛𝗼𝗺𝗲 = where I work\n(Prepare me for my next meeting)\n𝗖𝗼𝗱𝗲 = build something for me\n(Create an app)\n𝗔𝘂𝘁𝗼𝗽𝗶𝗹𝗼𝘁 = keep working for me\n(Track unresolved cases, follow up when something is missing, and keep me updated)\n𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝟯𝟲𝟱 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 = AI grounded in my work\n(Office apps + my work context)\n𝗔𝗴𝗲𝗻𝘁 𝗕𝘂𝗶𝗹𝗱𝗲𝗿 = build a simple specialist agent\n𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗦𝘁𝘂𝗱𝗶𝗼 = build an enterprise agent + workflow\n\n⭐ But for organizations, the more important question is no longer:\n𝗦𝗵𝗼𝘂𝗹𝗱 𝘄𝗲 𝘂𝘀𝗲 𝗖𝗼𝗽𝗶𝗹𝗼𝘁?\nIt is:\n𝗪𝗵𝗮𝘁 𝗸𝗶𝗻𝗱 𝗼𝗳 𝘄𝗼𝗿𝗸 𝗮𝗿𝗲 𝘄𝗲 𝘁𝗿𝘆𝗶𝗻𝗴 𝘁𝗼 𝗰𝗵𝗮𝗻𝗴𝗲?\nAssistance?\nAutomation?\nDelegation?\nA specialist agent?\nAn enterprise process?\n\nBecause those are very different architecture decisions.\n\nI’ve broken down the differences in the carousel 👇\n\n𝗛𝗼𝘄 𝗮𝗿𝗲 𝘆𝗼𝘂 𝗰𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝘂𝘀𝗶𝗻𝗴 𝗖𝗼𝗽𝗶𝗹𝗼𝘁 𝗶𝗻 𝘆𝗼𝘂𝗿 𝗼𝗿𝗴𝗮𝗻𝗶𝘇𝗮𝘁𝗶𝗼𝗻, 𝗺𝗼𝘀𝘁𝗹𝘆 𝗮𝘀𝘀𝗶𝘀𝘁𝗮𝗻𝗰𝗲, 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 𝗼𝗿 𝗮𝗴𝗲𝗻𝘁𝘀?\n\n💬 𝗖𝗼𝗺𝗺𝗲𝗻𝘁 with how you are using it today.\n👍 𝗟𝗶𝗸𝗲 if this simplified the terminology.\n🔁 𝗥𝗲𝗽𝗼𝘀𝘁 if someone in your network is also trying to make sense of the new Copilot landscape.\n\n#MicrosoftCopilot #Microsoft365Copilot #CopilotStudio #AIAgents #EnterpriseAI #AITransformation #Copilot #Microsoft #PowerPlatform",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7511470093642694657",
+      "urn": "urn:li:activity:7511470093642694657"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEyfmjLvYbkvQ/feedshare-image-high-res/B4EaDUYmEkKsAc-/0/1790269612584?e=1799280000&v=beta&t=5efWpHv7cuxUjEXWdFkaWS091LkYmW2DI8JP5vaZcok",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-24T17:06:53.826Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Are you being asked to build an AI agent before anyone has agreed what problem it should solve?\n\nStart with the task.\n\nIf the team needs to track agreed metrics, a dashboard may be enough. If people need to explore questions across approved information, an AI agent may help. If a process follows defined steps and approvals, a workflow may be the better starting point.\n\nConsider a fictional delayed order. A dashboard shows the backlog. An agent helps explain the available evidence. A workflow routes a follow-up for approval. A useful solution may combine all three.\n\nKeep authoritative calculations and business rules in the systems that own them. Check source permissions and decide where human review belongs before adding AI.\n\nAura Generative AI helps organisations connect these choices with their data, governance and adoption needs, including work with Microsoft Fabric, Power BI, Copilot Studio and Azure AI Foundry.\n\nStruggling to choose the right approach for your business? Contact Aura Generative AI here on LinkedIn.\n\n#AIAdoption #BusinessAutomation #EnterpriseAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508935002349416448",
+      "urn": "urn:li:activity:7508935002349416448"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHLYs2O90WOMw/feedshare-image-high-res/B4EaDUYS0HHcAU-/0/1790269533757?e=1799280000&v=beta&t=6usZ9R-KhcsFl9JiLkOjPxPS31owrIYLdINSH4iQ3dY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-24T17:05:35.679Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Is your team building an AI agent but unsure what needs to be checked before launch?\n\nStart by testing the situations that a successful demo may never show.\n\nCan someone retrieve information they should not see? What happens when a source is outdated, two documents disagree, or the answer simply is not available? If the agent can take action, who approves it and who can stop it?\n\nThe six questions in this checklist can help structure that conversation. The testing and controls you need will depend on the use case, the data and the consequences of getting it wrong.\n\nFor example, use fictional test accounts with different permissions and check that each receives only the information it is allowed to access. A correct answer still fails the test if it reveals restricted information.\n\nAt Aura Generative AI, we bring together AI development, governance and risk assessment to help organisations work through these questions.\n\nNeed help assessing your agent and deciding what to test next? Contact Aura Generative AI here on LinkedIn.\n\n#AIAgents #AIGovernance #EnterpriseAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508934674577190912",
+      "urn": "urn:li:activity:7508934674577190912"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFsTSPVZDmdWQ/feedshare-shrink_1280/B4EaCbkWv3JQAM-/0/1789316394437?e=1799280000&v=beta&t=Vkc5tkA6Z3MNI4yeqHDSaQntvxuuHXZCwvJPZciwrA4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHVMZFsRkVvCw/feedshare-image-high-res/B4EaCbkWy_IQAU-/0/1789316394483?e=1799280000&v=beta&t=5Q_Ty0uh0jlaX65i02S1iif52j60muyEk05mf4RzPPs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Pouneh Samavatian",
+        "public_identifier": "pouneh-samavatian-93948aa7",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/pouneh-samavatian-93948aa7",
+        "urn": ""
+      },
+      "comments": 6,
+      "created_at": "2026-09-24T16:42:58.379Z",
+      "is_repost": true,
+      "likes": 11,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7504936916077936640",
+      "original_post_urn": "urn:li:ugcPost:7504936916077936640",
+      "reactions": [
+        {
+          "count": 10,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "𝗬𝗼𝘂 𝗯𝗼𝘂𝗴𝗵𝘁 𝘁𝗵𝗲 𝗔𝗜 𝗹𝗶𝗰𝗲𝗻𝗰𝗲𝘀. 𝗬𝗼𝘂 𝗱𝗲𝗹𝗶𝘃𝗲𝗿𝗲𝗱 𝘁𝗵𝗲 𝘁𝗿𝗮𝗶𝗻𝗶𝗻𝗴. 𝗗𝗶𝗱 𝘁𝗵𝗲 𝘄𝗼𝗿𝗸 𝗰𝗵𝗮𝗻𝗴𝗲?\nTraining matters. But when people cannot connect it to their everyday responsibilities, learning fades and tools risk going unused.\n\nWhen enterprises ask me how to enable AI across their organisation, this is the strategy I recommend.\n𝗣𝗲𝗼𝗽𝗹𝗲 → 𝗣𝗿𝗼𝗰𝗲𝘀𝘀 → 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆.\n\n𝟭. 𝗦𝘁𝗮𝗿𝘁 𝘄𝗶𝘁𝗵 𝗯𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗼𝘂𝘁𝗰𝗼𝗺𝗲𝘀.\nAgree with leaders what needs to improve: service quality, decision speed, cost or capacity. Use those outcomes to guide priorities.\n\n𝟮. 𝗨𝗻𝗱𝗲𝗿𝘀𝘁𝗮𝗻𝗱 𝗵𝗼𝘄 𝗲𝗮𝗰𝗵 𝘁𝗲𝗮𝗺 𝘄𝗼𝗿𝗸𝘀.\nWork with managers and employees to identify bottlenecks, recurring decisions and capability gaps. Different functions need different approaches.\n\n𝟯. 𝗖𝗵𝗼𝗼𝘀𝗲 𝗿𝗲𝗹𝗲𝘃𝗮𝗻𝘁 𝘂𝘀𝗲 𝗰𝗮𝘀𝗲𝘀 𝗮𝗻𝗱 𝘁𝗼𝗼𝗹𝘀.\nFor finance, that might mean resolving invoice exceptions faster. For operations, helping planners assess disruption. Assess data, skills, cost and risk before selecting the technology.\n\n𝟰. 𝗜𝗺𝗽𝗿𝗼𝘃𝗲 𝘁𝗵𝗲 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄 𝗮𝗻𝗱 𝘀𝗲𝘁 𝘀𝗮𝗳𝗲𝗴𝘂𝗮𝗿𝗱𝘀.\nDefine how AI fits into the task, what people remain responsible for, and where human review is required. Managers remain accountable for business outcomes.\n\n𝟱. 𝗚𝗶𝘃𝗲 𝗰𝗵𝗮𝗺𝗽𝗶𝗼𝗻𝘀 𝘁𝗶𝗺𝗲 𝗮𝗻𝗱 𝘀𝘂𝗽𝗽𝗼𝗿𝘁.\nDevelop champions within teams. HR and L&D support learning, technology teams provide approved tools and access, and governance establishes clear rules for use.\n\n𝟲. 𝗕𝘂𝗶𝗹𝗱 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗶𝗻𝘁𝗼 𝗿𝗲𝗮𝗹 𝘄𝗼𝗿𝗸.\nStart with a few priority teams. Practise on actual tasks, give people support and time to learn, and refine the workflow together. Connect training directly to their responsibilities.\n\n𝟳. 𝗠𝗲𝗮𝘀𝘂𝗿𝗲, 𝗮𝗱𝗮𝗽𝘁 𝗮𝗻𝗱 𝘀𝗰𝗮𝗹𝗲.\nTrack fewer errors, less rework and better decisions. Share working methods and practical lessons, adapting them to each function’s needs.\nAI becomes embedded in the culture when employees experience its value in everyday work and learning continues as that work evolves.\n\n👍 Like or repost to help more leaders put AI into practice.\n\n#AIEnablement #AIStrategy #EnterpriseAI #AITransformation #HumanResources #LearningAndDevelopment #OrganisationalDevelopment #ChangeManagement #ResponsibleAI #CHRO #HR",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508928981648379904",
+      "urn": "urn:li:activity:7508928981648379904"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 25,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQENbVAQJSHFQQ/company-logo_400_400/B4EaDUbuTBG8AY-/0/1790270432762/aura_genai_logo?e=1799280000&v=beta&t=bltE70jzFb-VHLoN0F5y1kqe7j-ZAf68DhLvz1zKlsM",
+        "name": "Aura Generative AI - AB",
+        "public_identifier": "aura-genai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/aura-genai",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-24T16:38:06.913Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "An AI agent can give the right answer to the wrong person.\nA team can finish its AI training and still work exactly as before.\nBoth are reasons to look beyond the demo.\nAt Aura Generative AI AB, our work brings together AI development, governance and enterprise adoption. Our consulting experience includes banking AI governance, security and risk assessment, Microsoft AI and data platforms, and helping organisations put AI into everyday work.\nThis page is where we will share the practical questions behind that work:\n• How do you test an agent before real users depend on it?\n• When is a dashboard or a workflow a better choice?\n• What needs to change after the training session ends?\n• Who owns the solution when something goes wrong?\nExpect checklists, worked examples and clear explanations of the choices involved. Any demonstration using fictional data will be labelled.\nIf you are responsible for making AI useful in your organisation, follow along. We would also like to hear which problem you are trying to solve.\nAura Generative AI AB | AI solutions, governance and enterprise adoption in Sweden.\n#EnterpriseAI #AIGovernance #AIAdoption",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508927759151210496",
+      "urn": "urn:li:activity:7508927759151210496"
+    }
+  ],
+  "status": "success",
+  "total": 7
+}

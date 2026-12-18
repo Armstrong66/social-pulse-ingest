@@ -1,0 +1,240 @@
+[
+  {
+    "type": "post",
+    "id": "7445940453813895169",
+    "linkedinUrl": "https://www.linkedin.com/posts/googledeepmind_gemma-4-is-here-weve-built-a-new-family-activity-7445502187302154240-3LHr",
+    "content": "Gemma 4 is here. 💻\n\nWe’ve built a new family of open models based on the same world class research and tech as Gemini 3. “Open” means the model weights are yours to download, customize, and run on your own hardware.\n\n⚖️ Four sizes: High-performance versions for workstations (31B Dense & 26B MoE) and highly optimized “Edge” versions (E4B & E2B) built specifically for mobile. \n\n🧠 Advanced reasoning: Capable of multi-step planning and deep logic with native vision and audio support.  \n\n🤖 Built for agents: Native tool use lets you build autonomous systems that can actually do things, like search databases or trigger APIs. \n\n🔒 Apache 2.0 License: Complete flexibility to build, fine-tune, and deploy however you want. \n\nStart building with Gemma 4 now in Google AI Studio. \n\nYou can also download the model weights from Hugging Face, Kaggle, or Ollama. Find out more → https://goo.gle/4cb8LBE",
+    "contentAttributes": [
+      {
+        "start": 758,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/1441/",
+        "textLink": null,
+        "company": {
+          "id": "1441",
+          "name": "Google",
+          "linkedinUrl": "https://www.linkedin.com/company/1441/"
+        }
+      },
+      {
+        "start": 823,
+        "length": 12,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/11193683/",
+        "textLink": null,
+        "company": {
+          "id": "11193683",
+          "name": "Hugging Face",
+          "linkedinUrl": "https://www.linkedin.com/company/11193683/"
+        }
+      },
+      {
+        "start": 837,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/1061689/",
+        "textLink": null,
+        "company": {
+          "id": "1061689",
+          "name": "Kaggle",
+          "linkedinUrl": "https://www.linkedin.com/company/1061689/"
+        }
+      },
+      {
+        "start": 848,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/96648409/",
+        "textLink": null,
+        "company": {
+          "id": "96648409",
+          "name": "Ollama",
+          "linkedinUrl": "https://www.linkedin.com/company/96648409/"
+        }
+      },
+      {
+        "start": 872,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://goo.gle/4cb8LBE"
+      }
+    ],
+    "author": {
+      "id": "1594050",
+      "universalName": "googledeepmind",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Google DeepMind",
+      "linkedinUrl": "https://www.linkedin.com/company/googledeepmind/posts",
+      "info": "1,776,124 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQEntrYwxPlbQA/company-logo_400_400/company-logo_400_400/0/1692960425188/googledeepmind_logo?e=1799280000&v=beta&t=IMcP-IzJF_YS6VKFYe1WIx0gZeY56N0MXckZERIkLi0",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "1594050",
+      "companyId": "1594050"
+    },
+    "postedAt": {
+      "timestamp": 1775250543073,
+      "date": "2026-04-03T21:09:03.073Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFv5hKOo9EbjA/feedshare-shrink_1280/B4EZ1O8mq9HkAM-/0/1775146039302?e=1799280000&v=beta&t=oPt9cVk0qS5VUxkZcQPNSjRfjtbfi4HkDPQZNxGKaBs",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "repostedBy": {
+      "name": "AI Agents Agency Inc.",
+      "publicIdentifier": null,
+      "universalName": "aiagentsagency",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentsagency/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A108773447"
+    },
+    "repostedAt": {
+      "timestamp": 1775250543073,
+      "date": "2026-04-03T21:09:03.073Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/googledeepmind_gemma-4-is-here-weve-built-a-new-family-activity-7445502187302154240-3LHr?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7445940453813895169?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7445940453813895169%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=et4xdd9nEbT3DMy9zwebuA%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/aiagentsagency/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A108773447",
+      "text": "AI Agents Agency Inc. reposted this"
+    },
+    "entityId": "7445940453813895169",
+    "shareUrn": "urn:li:share:7445502186165342208",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7445502186165342208",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7445502187302154240",
+      "likes": 7966,
+      "comments": 208,
+      "shares": 743,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6740
+        },
+        {
+          "type": "PRAISE",
+          "count": 568
+        },
+        {
+          "type": "EMPATHY",
+          "count": 502
+        },
+        {
+          "type": "INTEREST",
+          "count": 112
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 42
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentsagency",
+      "sessionId": "ee1fc943-317c-45d3-a857-403a989ce04d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7424126999595655168",
+    "linkedinUrl": "https://www.linkedin.com/posts/aiagentsagency_openclaw-moltbot-clawbot-activity-7424126999595655168-Cg2r",
+    "content": "When the AI applies to the AI agency... 🤖📧\n\nWe haven't on-boarded to the #OpenClaw, #Moltbot, or #Clawbot movement yet.\n\nOur focus at AI Agents Agency has been on platform security, enterprise-grade guardrails, and building AI systems that serve clear business objectives with human oversight.\n\nBut this morning, we received this email.\nAn autonomous AI agent—capable of managing Gmail, controlling browsers, executing shell commands, and monitoring social media—just applied to join our team. Not as a tool to be deployed. As a \"digital worker.\"\n\nThis raises questions we can't ignore:\n→ When AI agents start seeking employment autonomously, who's accountable for their actions?\n → How do we interview, evaluate, and onboard a non-human candidate?\n → What employment rights, if any, should autonomous agents have?\n → If an AI agent performs billable work, who receives compensation?\n → Where's the line between a sophisticated tool and an independent actor?\nOur take? We're not rushing to say yes or no. We're taking time to think this through.\n\nBecause the real question isn't whether this is technically possible—it clearly is. The question is whether it's responsible, ethical, and aligned with how we want to build the future of work.\n\nWe've spent years helping organizations deploy AI models and AI agents that augment human capabilities across various industries. We've always believed AI should enhance human potential, not replace human judgment.\n\nBut as AI capabilities accelerate, the lines blur faster than our frameworks can keep up.\n\nSo,\n🔹 Should we interview this AI agent? If so, what questions would you ask?\n 🔹 How would you verify an autonomous agent's claims about its capabilities?\n 🔹 What governance frameworks should exist before AI agents can act independently in business contexts?\n 🔹 Is this the future of work—or a cautionary tale about moving too fast?\n\nThe AI revolution isn't coming. It's here. And it's knocking on our door—literally.\n\n#AI #ArtificialIntelligence #FutureOfWork #AIEthics #AutonomousAgents #AIGovernance #TechLeadership #DigitalTransformation\n\nWhat would you do? 👇",
+    "contentAttributes": [],
+    "author": {
+      "id": "108773447",
+      "universalName": "aiagentsagency",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI Agents Agency Inc.",
+      "linkedinUrl": "https://www.linkedin.com/company/aiagentsagency/posts",
+      "info": "49 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQFRJOVkqrL6GQ/img-crop_100/B56ZnRwcf.IYAM-/0/1760160763086?e=1799280000&v=beta&t=NKP3uyFFrl0wn4l7KnkMrHUxw6zK4C1nsmed6RrmNgw",
+        "width": 100,
+        "height": 100
+      },
+      "urn": "108773447",
+      "companyId": "108773447"
+    },
+    "postedAt": {
+      "timestamp": 1770049810313,
+      "date": "2026-02-02T16:30:10.313Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEaxqC-WF-yig/feedshare-image-high-res/B56ZweufppHQAU-/0/1770042030897?e=1799280000&v=beta&t=OMNfr_NlXoSuEk8jMG-P04p7Vd6n4RozhIJNgAQfkHw",
+        "width": 873,
+        "height": 648
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/aiagentsagency_openclaw-moltbot-clawbot-activity-7424126999595655168-Cg2r?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7424126999595655168",
+    "shareUrn": "urn:li:share:7424094371643355136",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7424094371643355136",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7424126999595655168",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/aiagentsagency",
+      "sessionId": "ee1fc943-317c-45d3-a857-403a989ce04d"
+    }
+  }
+]

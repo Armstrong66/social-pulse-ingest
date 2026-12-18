@@ -1,0 +1,818 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGUNhVznyuiTA/feedshare-image-high-res/B4EZuPO.DIKUAo-/0/1767634625653?e=1799280000&v=beta&t=Q8UPjY3X5qAt0APCt63BEN3YRBtF1x51UuD7pAa_CEI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Judah Phillips",
+        "public_identifier": "judahphillips",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/judahphillips",
+        "urn": ""
+      },
+      "comments": 7,
+      "created_at": "2026-01-05T17:37:21.280Z",
+      "is_repost": true,
+      "likes": 43,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAILuFUBpVepO1agUHrFqNa_Uyw_wooDLoE",
+          "name": "Shankar Krishnan",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAILuFUBpVepO1agUHrFqNa_Uyw_wooDLoE",
+          "name": "Shankar Krishnan",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:2382910",
+          "name": "Amazon Web Services (AWS)",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7413996987148050432",
+      "original_post_urn": "urn:li:activity:7413996987148050432",
+      "reactions": [
+        {
+          "count": 33,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 5,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 4,
+      "text": "🔊Speaker Announcement: Shankar Krishnan joins the Boston Generative AI Meetup\n\nOn Tuesday, January 20, 2026, I’m excited to welcome Shankar Krishnan as panelist at the Boston Generative AI Meetup. \n \nShankar is a Product Management Leader at Amazon Web Services (AWS), where he and his teams make AWS Bedrock. Shankar’s work ladders us all up, leading GenAI-powered conversational and automation products globally at hyperscale. He’s spent years building 0→1 enterprise AI platforms, and I’ve had the opportunity to work with the Bedrock product he’s leading. His work reflects the kind of product rigor, customer empathy, and execution discipline that actually scales AI in the real world.\n\nOur January theme is:\n\n🎙️ Voice AI in Business & Life\n\nThis conversation will go beyond buzzwords - into how voice, real-time AI, and foundation models are being designed, deployed, and operated in reality in production environments by the world’s leading experts.\n\n📍 Event details\n\nBoston Generative AI Meetup — January 2026\n📅 Tuesday, January 20, 2026\n📍 Microsoft New England Research & Development Center (NERD)\n\n🕰️ Agenda\n\n⏱️6:00–7:00 PM — Networking, food & beverages\n⏰7:10–8:55 PM — Panel discussion + continued networking\n\nGrateful to have Shankar joining the conversation! \n\nIf you’re building with AI, deploying it at scale, or trying to understand where this is all heading -this will be a super awesome room to be in.\n\nRSVP in the comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413997046459691008",
+      "urn": "urn:li:activity:7413997046459691008"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHR7zz_kvtZ2g/feedshare-image-high-res/B4EZuEwVbAGYAo-/0/1767458822556?e=1799280000&v=beta&t=stoMJbDq71KmXDxfkYnc1Q2mJXgUvwFObgAND55BE30",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 2960,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQH46a_4wrzUqw/company-logo_400_400/B56aGRRk2JLIAU-/0/1793438666347?e=1799280000&v=beta&t=d4klyiVh3clVorqTdz6N4q9wVEnm0CRWF2vRbbvCzds",
+        "name": "Boston AI Week",
+        "public_identifier": "bostonaiweek",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/bostonaiweek",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-01-03T16:47:23.437Z",
+      "is_repost": true,
+      "likes": 49,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:108363927",
+          "name": "Boston AI Week",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7413259615590617088",
+      "original_post_urn": "urn:li:activity:7413259615590617088",
+      "reactions": [
+        {
+          "count": 37,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 7,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "A new year and a bigger canvas ahead for 2026. Boston AI Week exists to bring together builders, investors, researchers, entrepreneurs, engineers, operators, academics, government, investors, and institutions who care about turning AI ambition into real-world progress, here in Boston and Massachusetts USA. The past year proved what’s possible when community, craft, and responsibility align - the first and largest citywide AI event on planet earth that served more than 15,000 people. \n\nWe’re grateful to everyone who helped shape this movement and AI. The next chapter is about deeper collaboration, broader participation, and impact at a largerscale.\n\nHere’s to building together business and life in Boston and Massachusetts in 2026. \n\nHappy New Year!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413259696863756288",
+      "urn": "urn:li:activity:7413259696863756288"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Kara Peterson",
+        "public_identifier": "kj-peterson",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/kj-peterson",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2025-12-30T20:32:48.097Z",
+      "is_repost": true,
+      "likes": 49,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAKjtABPcZITeyj6KTGUEkeGHH1RuiS3lo",
+          "name": "Judah Phillips",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7411086471069286400",
+      "original_post_urn": "urn:li:activity:7411086471069286400",
+      "reactions": [
+        {
+          "count": 38,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 7,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQHRLu-vr-8Xzg/feedshare-image-high-res/B4EZtl332MJwAo-/0/1766940705217?e=1799280000&v=beta&t=aKVoJpnrZe5ZpPG-Pn0ZyxOBNKMoHFhrZz-MJFHgm48",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 2960,
+          "logo": "https://media.licdn.com/dms/image/v2/D560BAQH46a_4wrzUqw/company-logo_400_400/B56aGRRk2JLIAU-/0/1793438666347?e=1799280000&v=beta&t=d4klyiVh3clVorqTdz6N4q9wVEnm0CRWF2vRbbvCzds",
+          "name": "Boston AI Week",
+          "public_identifier": "bostonaiweek",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/bostonaiweek",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2025-12-28T16:51:46.031Z",
+        "is_repost": false,
+        "likes": 38,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:108363927",
+            "name": "Boston AI Week",
+            "type": "companyMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 32,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "APPRECIATION"
+          },
+          {
+            "count": 2,
+            "reaction_type": "EMPATHY"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          },
+          {
+            "count": 2,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 5,
+        "text": "Boston AI Week 2026 theme is centered on the idea of “AI in Business and Life.”\n\nIn business, AI is reshaping decision-making, productivity, operations, and creativity. It’s changing how teams work, how leaders lead, and how value is created at scale.\n\nIn life, AI is just as present—supporting how we learn, communicate, create, and navigate the world. As these systems become more embedded, the questions matter as much as the technology: trust, responsibility, access, and impact.\n\nFor one week+, Boston will bring together founders, operators, researchers, artists, students, policymakers, and community leaders to explore how AI is actually being used—and how it should be built and governed going forward.\n\n📍 Boston AI Week 2026\n🗓 September 24 – October 1, 2026\n👥 30,000+ people | 300+ events\n🌍 One city. One week. The largest citywide AI festival on Earth.\n\nThe future of AI won’t be shaped in isolation.\nIt will be shaped by community, here in Boston. \n\n#BostonAIWeek #AIinBusiness #AIinLife #Innovation #BostonTech #AI2026",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7411086471069286400",
+        "urn": "urn:li:activity:7411086471069286400"
+      },
+      "shares": 6,
+      "text": "Save the date for Boston AI Week 2026! September 24 - October 1 \n\nBigger, better, and even more Boston epic!\n\nJudah Phillips",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7411866871936819202",
+      "urn": "urn:li:activity:7411866871936819202"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGNcn8wQTJhzA/feedshare-shrink_1280/B4EZtW0ChKHoAw-/0/1766688042131?e=1799280000&v=beta&t=0gT3cYLWb_7FR8GkYiXGcQKa_Ai71LDfONbQAPl7UW8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 2580,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3qq6hPe0HvQ/company-logo_400_400/B4EZ6GImvBK8AY-/0/1780366863625/boston_generative_ai_meetup_logo?e=1799280000&v=beta&t=hsW1OK99kXFwm3KAuVkxVBHTNKkSWilChn6wXxUOSvA",
+        "name": "Boston Generative AI Meetup",
+        "public_identifier": "boston-generative-ai-meetup",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/boston-generative-ai-meetup",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-25T18:40:43.849Z",
+      "is_repost": false,
+      "likes": 25,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 16,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 3,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 4,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Wishing everyone in the Boston Generative AI Meetup a wonderful holiday season.\n\n2025 was an incredible year. Full rooms, smart ideas, honest conversations, and a real community that continues to show up with curiosity, generosity, and ambition. Thank you to everyone who spoke, attended, hosted, shared, debated, and helped make this meetup such a special place to learn and build together.\n\nWe’re heading into 2026 with real momentum. More meetups, more voices, more collaboration, and more ways to bring the Boston AI community together. We can’t wait to see what we build next, together.\n\nEnjoy the holidays, recharge, and we’ll see you soon.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7410026729068576768",
+      "urn": "urn:li:activity:7410026729068576768"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHU4G-16Ujw9Q/feedshare-image-high-res/B4EZs8aGIrHUAo-/0/1766245034049?e=1799280000&v=beta&t=H2VsDAOHvmgF-dZyrmpoJPjG2veJWx7KtN7cW_a-1sM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Judah Phillips",
+        "public_identifier": "judahphillips",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/judahphillips",
+        "urn": ""
+      },
+      "comments": 15,
+      "created_at": "2025-12-20T15:37:48.559Z",
+      "is_repost": true,
+      "likes": 117,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:1035",
+          "name": "Microsoft",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAQSdlQBJSvCfkIrLBqcccwqdE1TFmnKTCk",
+          "name": "Nicholas Leonard",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:104562934",
+          "name": "VoiceRun",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAK_nQMBD8P6bLurXTDt617twgQI2hogzHU",
+          "name": "Brad Matthiesen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:81884275",
+          "name": "Suno",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAn2LB8BHY8XcC4IMdf1dZqdTGcPrFL7e-A",
+          "name": "Joyce W. Phan",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:98155350",
+          "name": "Maven AGI",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7408168618045116416",
+      "original_post_urn": "urn:li:activity:7408168618045116416",
+      "reactions": [
+        {
+          "count": 95,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 10,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 9,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 6,
+      "text": "Over the past few years, something special has taken shape in Boston. What started as an experiment of curiosity around AI has become the world’s largest, continuously active, in-person AI meetup - built around one simple idea: real people, real conversations, no hype.\n\nOn Tuesday, January 20, 2026, we’re back at Microsoft NERD for the Boston Generative AI Meetup, January Edition, focused on Voice and Audio AI in Business & Life.\n\nI run these meetups like a talk show.\nInstead of grilling panelists with questions, I set the story arc, and let the audience drive the conversation.\n\nThink Phil Donahue’s curiosity, Johnny Carson’s timing, Carson Daly’s ease, and a bit of David Letterman’s irreverence. It’s not a lecture. It’s a live, unscripted conversation - comments, nerd jokes, interruptions, digressions, and all.\n\nAfter 2.5 years and 19 of these events, this format has evolved into a 4.6-star local meetup that’s served nearly 6,000 people. Not another boring event, something people actually look forward to: I know I do. \n\nFeatured panelists (so far)\n\n🧠Nicholas Leonard. Founder & CEO, VoiceRun  \n🧠Brad Matthiesen. Head of Engineering, Suno  \n🧠Joyce W. Phan, Head of Product, Maven AGI  \n• More voices coming soon\n\nAgenda\n\n🕕 6:00–7:00 PM — Networking, food & beverages\n🕖 7:10–8:30 PM+— Panel discussion + more networking\n\nFounders, investors, engineers, designers, operators, researchers, and students all show up for the same reason: being in the room matters.\n\nIf you’re building with AI, deploying it, or just trying to understand where this is all heading, this is the room in which to be.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408168756037828608",
+      "urn": "urn:li:activity:7408168756037828608"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFUKGmoQrwgLw/feedshare-image-high-res/B4EZs8XCpHIwAo-/0/1766244234005?e=1799280000&v=beta&t=siUbK06tAQgUV55p7zSvsSjIEMk3IOC-ZlbYbkgp0is",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 2580,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQG3qq6hPe0HvQ/company-logo_400_400/B4EZ6GImvBK8AY-/0/1780366863625/boston_generative_ai_meetup_logo?e=1799280000&v=beta&t=hsW1OK99kXFwm3KAuVkxVBHTNKkSWilChn6wXxUOSvA",
+        "name": "Boston Generative AI Meetup",
+        "public_identifier": "boston-generative-ai-meetup",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/boston-generative-ai-meetup",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2025-12-20T15:23:55.371Z",
+      "is_repost": false,
+      "likes": 30,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:1035",
+          "name": "Microsoft",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAQSdlQBJSvCfkIrLBqcccwqdE1TFmnKTCk",
+          "name": "Nicholas Leonard",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:104562934",
+          "name": "VoiceRun",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAK_nQMBD8P6bLurXTDt617twgQI2hogzHU",
+          "name": "Brad Matthiesen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:81884275",
+          "name": "Suno",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 25,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 6,
+      "text": "The Boston Generative AI Meetup returns on Tue, Jan 20, 2026, at Microsoft NERD. The theme is Voice and Audio AI in Business & Life🎙️\n\nThis month’s meetup explores how voice-first AI is reshaping products, workflows, creativity, and human-computer interaction - from real-world deployments to what’s coming next.\n\nSpecial Guest Panelists\n\n🧠Nicholas Leonard, Founder & CEO, VoiceRun  \n🧠Brad Matthiesen, Head of Engineering, Suno  \n👋Additional expert voices to be announced\n\nEvent Schedule\n\n🕕 6:00–7:00 PM. Open networking, food & beverages\n🕖 7:10–8:30 PM+. Panel discussion + continued networking\n\nThe Boston Generative AI Meetup community brings together founders, investors, engineers, designers, researchers, operators, students, and curious minds who are actively building and shaping AI.\n\nJoin us for thoughtful conversation, real insight, and meaningful connection.\n\n👉 RSVP in the comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408165261393956864",
+      "urn": "urn:li:activity:7408165261393956864"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEnzm54BcOYCQ/feedshare-image-high-res/B4EZs8UYuKK0Ao-/0/1766243537418?e=1799280000&v=beta&t=gddUAhN919aS6tZyVXiePxn_fme_1xnoQyzcG7RhG6I",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 2960,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQH46a_4wrzUqw/company-logo_400_400/B56aGRRk2JLIAU-/0/1793438666347?e=1799280000&v=beta&t=d4klyiVh3clVorqTdz6N4q9wVEnm0CRWF2vRbbvCzds",
+        "name": "Boston AI Week",
+        "public_identifier": "bostonaiweek",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/bostonaiweek",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2025-12-20T15:12:32.746Z",
+      "is_repost": true,
+      "likes": 21,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:1035",
+          "name": "Microsoft",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAQSdlQBJSvCfkIrLBqcccwqdE1TFmnKTCk",
+          "name": "Nicholas Leonard",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:104562934",
+          "name": "VoiceRun",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAK_nQMBD8P6bLurXTDt617twgQI2hogzHU",
+          "name": "Brad Matthiesen",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:81884275",
+          "name": "Suno",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7408162338060607488",
+      "original_post_urn": "urn:li:activity:7408162338060607488",
+      "reactions": [
+        {
+          "count": 17,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "Boston’s AI ecosystem doesn’t stop, join us on Tues, Jan 20, 2026, at the Boston Generative AI Meetup at Microsoft NERD with a focused discussion on:\n\n🎙️ Voice and Audio AI in Business & Life\n\nAs the anchor community that inspired Boston AI Week, the Boston Generative AI Meetup continues to bring together builders, leaders, researchers, and operators for in-person conversations that go beyond slides and soundbites.\n\nJanuary Panelists include:\n\n🧠Nicholas Leonard. Founder & CEO, VoiceRun  \n🧠Brad Matthiesen. Head of Engineering, Suno  \n• More speakers coming soon\n\nAgenda\n\n🕕 6:00–7:10PM is Networking, food & beverages\n🕖 7:10–8:30 PM+ is the Panel discussion + networking\n\nCome and learn about how AI is actually being built, deployed, and experienced - this is always one of the best rooms in Boston to be in.\n\n👉 RSVP in the comments.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408162398257332225",
+      "urn": "urn:li:activity:7408162398257332225"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEiEJ0Fem4MSw/feedshare-image-high-res/B4EZsopOSmHoAo-/0/1765913454914?e=1799280000&v=beta&t=yuKrWnhlXI43Xjo2B6Vl3A73znyB4JXsPc0Sml6oYWo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Sid Probstein",
+        "public_identifier": "sidprobstein",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/sidprobstein",
+        "urn": ""
+      },
+      "comments": 10,
+      "created_at": "2025-12-20T14:16:34.322Z",
+      "is_repost": true,
+      "likes": 38,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7406777873472258048",
+      "original_post_urn": "urn:li:activity:7406777873472258048",
+      "reactions": [
+        {
+          "count": 29,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 4,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "Last night at the GAI Meetup, one theme kept popping up: AI isn’t just “work tech” anymore... it’s turning into Friday-night entertainment.\n\nFor a decade, Netflix grew faster than the studios that owned the stories. That flywheel is closing: they’re not just distributing and recommending anymore... they’re owning and composing.\n\nAnd the most valuable raw material isn’t “shows.” It’s characters, worlds, and moments you want to live in. We’re already seeing the edges of a new market: rights holders experimenting with licensing characters to AI content tools.\n\nYouTube proved the appetite: audiences will happily spend hours with content made by… not the original studio. The demand curve is bottomless when creation costs approach zero.\n\nI made a probably impolite point about those recent Star Wars sequels. They worked commercially because people adore the characters and the setting, even when the scripts wobble. \n\nBut: the lesson isn’t “write sloppier.” It’s that the IP gravity well is character-first, world-second, plot-third. Meanwhile, Netflix has spent years tinkering with interactive formats (“choose your path,” non-linear timelines). \n\nAt the time it felt niche. Today it looks like training wheels for something bigger: dynamic stories assembled on the fly from a massive back catalog.\n\nWhere this goes next is hyper-personal entertainment. If you want 500 more Doctor Who episodes set in late-’90s Bristol with your favorite companion and a tone somewhere between “Blink” and “The Empty Child,” you won’t have to beg a writer’s room. \n\nYou’ll just… make it happen. \n\nEthically, with licensed characters and revenue flows that make the content owners smile.\n\nA few telltales:\n* Distribution → Ownership → Orchestration of story assets.\n* Passive viewing → Branching → Generative story engines.\n* Studio slates → Platform catalogs → Personal story graphs.\n\nThe “show” isn’t a file anymore. It’s a space you can keep revisiting... same world, your version.\n\nWhen stories become yours by default, what keeps a shared cultural moment alive? Do we still get the Monday-morning “did you see it?”... or do we trade that for something more intimate and replayable?\n\n---------- >8\n\nHi, I’m Sid, a 10x CTO, wannabe Time Lord and CEO of Swirl. I think the future of entertainment is character-native, world-driven, and personalized ... on demand.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408148312006041600",
+      "urn": "urn:li:activity:7408148312006041600"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQG7Ae6krzvCfQ/feedshare-shrink_1280/B4EZsp0R1lIwAs-/0/1765933131217?e=1799280000&v=beta&t=KHJGUy0uCiyKMrKqlDFBHICfYSx6D_7XqnPhaqlqWMc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFBWJB7bBvg3w/feedshare-shrink_1280/B4EZsp0R4OIwAs-/0/1765933131656?e=1799280000&v=beta&t=-w_0v_mtzjjk6g0khDOT_0ewlXVBdBrEfic5PJQjKhY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF9U7wYy-s2jQ/feedshare-image-high-res/B4EZsp0R2BKUAo-/0/1765933129683?e=1799280000&v=beta&t=csj9LmwIBfpMgqas1MRM-lG9DFYx80PP_LOLs7qOFbc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Hannah Josovitz, MBA",
+        "public_identifier": "hannah-josovitz",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/hannah-josovitz",
+        "urn": ""
+      },
+      "comments": 7,
+      "created_at": "2025-12-20T14:09:53.751Z",
+      "is_repost": true,
+      "likes": 45,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAKjtABPcZITeyj6KTGUEkeGHH1RuiS3lo",
+          "name": "Judah Phillips",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAAyboB5a0bqCY9MnkZmWaVeYPY2LDcoeI",
+          "name": "Mike Grandinetti",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAGLZ8B7noAPKTgXRC6jfZB27EJClF9rrc",
+          "name": "Sid Probstein",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAG7_n8BTBkhhivH0XzliZQaTrpstXz9LH4",
+          "name": "Thomas Hazel",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7406860401998725120",
+      "original_post_urn": "urn:li:ugcPost:7406860401998725120",
+      "reactions": [
+        {
+          "count": 36,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 4,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 5,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "Last night I had the opportunity to attend The Boston Generative AI Meetup hosted by Judah Phillips with speakers Mike Grandinetti, Sid Probstein, and Thomas Hazel. During the panel I had the opportunity to ask a question about the implications of AI usage in creative spaces such as advertisement and Hollywood productions. The theme of this meetup was AI in Business and Life leading to conversations on how to address fear among the general public, how AI tools unlock talent and creativity, the impact of AI in the ad industry, and how quickly the AI landscape is changing. It was incredible to be surrounded by industry leaders and fellow AI enthusiasts. I am looking forward to the next meetup!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408146631889465344",
+      "urn": "urn:li:activity:7408146631889465344"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 9033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEENk_2Nr0-2A/mp4-720p-30fp-crf28/B4EZsoDak7GQCI-/0/1765903544357?e=1798081200&v=beta&t=bz8I_vpVtPjFW0VfI3qTGGPyRGDKmPUGKpRCCEXurtw"
+        }
+      ],
+      "author": {
+        "followers": 4371,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGz206j5HjctQ/company-logo_400_400/B4EZtggN2kIwAY-/0/1766850617481/boston_new_tech_logo?e=1799280000&v=beta&t=0Kw3lk7kYFrjlSvGWnlj05mRxbo0qeviVJLE0cVN28w",
+        "name": "Boston New Technology (BNT)",
+        "public_identifier": "boston-new-tech",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/boston-new-tech",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2025-12-19T16:10:29.195Z",
+      "is_repost": true,
+      "likes": 11,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAvaKY0Bov_wVikMdWOd2ifLkptrmeAbqY0",
+          "name": "Steve Vilkas",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAOvOuIBwMkfAFu_Wu-RRzQhL8qaTbL1oBo",
+          "name": "Shweta A.",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:107439573",
+          "name": "Women Applying AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAABg84BKsJIQArKmim9Q6ylxjGSynP-i24",
+          "name": "Paul Baier",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAAKjtABPcZITeyj6KTGUEkeGHH1RuiS3lo",
+          "name": "Judah Phillips",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAABRn3YBd0xBoeKFm9O8jbt2t74jFqCxdwY",
+          "name": "Beth Porter",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7406736286465703936",
+      "original_post_urn": "urn:li:ugcPost:7406736286465703936",
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 4,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 6,
+      "text": "From the desk of Steve Vilkas....\n\n\"Just like a good doctor who diagnoses and treats patients, I do it with empathy, understanding people’s pain points, diagnosing what’s not working, and designing solutions that bring real relief” --- Shweta A.\n\nAI doesn’t need more noise.\n It needs more intention.\n\nI recently read a piece of thought leadership that beautifully captures this idea, which I've linked to in the comments: \n “Shweta Agrawal: Healing Through Code | Building with Heart in the Age of AI.”\n\nWhat stood out to me wasn’t just Shweta’s technical depth as an AI product leader — it was her framing of AI as a tool for amplifying care, clarity, and human impact. \n\nFrom designing ethical guardrails for sensitive AI systems to helping founders navigate an increasingly crowded landscape, her work reflects a principle I strongly believe in:\n\nAI should give people their time back — and return humanity to systems that often forget it.\n\nAs Boston New Technology looks ahead to 2026, this philosophy is shaping our direction. We’re expanding our AI programming to focus on:\n\n---Human-centered AI and responsible design\n---Applied AI for founders, operators, and product leaders\n---Stronger partnerships with organizations advancing inclusive leadership in AI\n\nWe’re excited to collaborate with communities like Women Applying AI, Boston Generative AI Meetup,  and people like Paul Baier, Judah Phillips, Beth Porter, and many more who are helping define what good AI looks like — not just what’s possible. \n\nIf you’re building, teaching, or exploring AI with purpose, we’re building this next chapter with you.\n\nMore to come.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407814591675527168",
+      "urn": "urn:li:activity:7407814591675527168"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Vinny Deboasse",
+        "public_identifier": "deboasse",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/deboasse",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2025-12-19T15:51:49.429Z",
+      "is_repost": true,
+      "likes": 8,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:105840794",
+          "name": "Boston Generative AI Meetup",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7406567869464907776",
+      "original_post_urn": "urn:li:activity:7406567869464907776",
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "Just got home from the Boston Generative AI Meetup, and once again I met some incredibly talented people. \n\nNot only are they forward-thinking, but they’re also highly motivated. \n\nHow could one not feel energized after this?\n\nPeople genuinely want to make the world a better place. \n\nSome are targeting globally, others are focused on niche problems. \n\nBut the best part? \n\nThey’re taking action. \n\nLearning, sharing, and daring.\n\nAmazing 👏🏼👏🏼👏🏼",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407809895036735488",
+      "urn": "urn:li:activity:7407809895036735488"
+    }
+  ],
+  "status": "success",
+  "total": 111
+}

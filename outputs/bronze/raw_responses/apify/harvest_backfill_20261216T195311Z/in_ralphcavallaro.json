@@ -1,0 +1,168 @@
+[
+  {
+    "type": "post",
+    "id": "7432941884379103233",
+    "linkedinUrl": "https://www.linkedin.com/posts/ralphcavallaro_mit-applied-agentic-ai-for-organizational-activity-7432941884379103233-of7a",
+    "content": "I recently earned a credential I'm genuinely proud of. MIT Professional Education's Applied Agentic AI for Organizational Transformation. Eight weeks, 70 hours, taught by Dr. Abel Sanchez and Professor John Williams of MIT, with Lee Bogner as the weekly learning facilitator.\n\nI've been in technology and consulting long enough to recognize when something is genuinely different. AI isn't a wave to ride. It's a fundamental shift in how organizations operate. I didn't want to observe it from the outside. I wanted to understand it deeply enough to build something real with it.\n\nThe MIT program delivered exactly that. It covered how agentic AI systems actually work, how to connect them to enterprise infrastructure, and how to govern them responsibly. Governance, compliance, audit readiness, and the tension between agent autonomy and appropriate oversight. Not as theory. As operational reality.\n\nOne module in particular stopped me cold. It covers AI governance frameworks, regulatory compliance, audit readiness, and the challenge of balancing agent autonomy with oversight. Rigorous, necessary material. And it surfaces a question the industry hasn't fully answered: how do you actually enforce governance on an AI agent that can simply ignore what you tell it?\n\nMost governance approaches today are advisory. You write rules. You hope the agent follows them. No structural enforcement. No independently verifiable record of what the agent actually did. And when something goes wrong, the audit trail is controlled by the party being audited.\n\nThat observation didn't come from outside the program. It came directly from engaging with it seriously.\n\nWhat made this experience particularly meaningful is that I wasn't just studying these concepts. I was simultaneously building a production system that attempts to answer exactly that question. One I'll be introducing properly very soon.\n\nMIT certificate in hand. The hard question identified. The work already done.\n\n#AgenticAI #AIGovernance #MITProfessionalEducation #NewReachAI #EnterpriseAI #ArtificialIntelligence",
+    "contentAttributes": [
+      {
+        "start": 55,
+        "length": 26,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/481634/",
+        "textLink": null,
+        "company": {
+          "id": "481634",
+          "name": "MIT Professional Education",
+          "linkedinUrl": "https://www.linkedin.com/company/481634/"
+        }
+      },
+      {
+        "start": 175,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABqDEEB6BUKs7DznjLsSSlO0ZvmkyD_kts",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABqDEEB6BUKs7DznjLsSSlO0ZvmkyD_kts",
+          "firstName": "Abel",
+          "lastName": "Sanchez",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABqDEEB6BUKs7DznjLsSSlO0ZvmkyD_kts",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 229,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABOu7oB462AKTftcRuJq20QSjHvGaMGpPs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABOu7oB462AKTftcRuJq20QSjHvGaMGpPs",
+          "firstName": "Lee",
+          "lastName": "Bogner",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABOu7oB462AKTftcRuJq20QSjHvGaMGpPs",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAArZMBosvwZ2IZIM49GZFKCcniMiC6W3k",
+      "universalName": null,
+      "publicIdentifier": "ralphcavallaro",
+      "type": "profile",
+      "name": "Ralph Cavallaro",
+      "linkedinUrl": "https://www.linkedin.com/in/ralphcavallaro?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAArZMBosvwZ2IZIM49GZFKCcniMiC6W3k",
+      "info": "Agentic AI Consultant & Digital Product Developer | MIT Certified | Founder: New Reach Consulting & CountABILITY AI | Former VP Universal Music Group · COO Music.com | IT Staffing",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHJ2siSYqeeWg/profile-displayphoto-crop_800_800/B56aF7bm4EIsAI-/0/1793072197487?e=1799280000&v=beta&t=UxHeNPOe68piR64G55TQ_k-PkyEed-6Gjv6mqjshhFA",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "44435",
+      "profileId": "ACoAAAAArZMBosvwZ2IZIM49GZFKCcniMiC6W3k"
+    },
+    "postedAt": {
+      "timestamp": 1772151442618,
+      "date": "2026-02-27T00:17:22.618Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "MIT - Applied Agentic AI for Organizational Transformation",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-url-metadata-scrapper-pdf/B56ZycIhZrKMA4-/0/1772146006764?e=1798056000&v=beta&t=1zsruZ6TtZkwNRnis-k6pKhjRZp5VLkfiuU0VtEuW1A",
+      "coverPages": [
+        {
+          "width": 1929,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-cover-images_1920/B56ZycIhZrKMBQ-/0/1772146007108?e=1798056000&v=beta&t=1v-RwWkfmFTTqDaMlJt_CeLDHCrAyIwUKy19dt2UcBw"
+          ],
+          "height": 1364
+        }
+      ],
+      "totalPageCount": 1,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-master-manifest/B56ZycIhZrKMBY-/0/1772146007166?e=1798056000&v=beta&t=NbgbbXAoMTeLeVCCUAN_PNUmBaBIsHsZ5EfcaMEMCIc",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D561FAQH0gwFUH5nSZQ",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-transcript/B56ZycIhZrKMA0-/0/1772146007166?e=1798070400&v=beta&t=-pchjRwTRfXQJdZKtM5JY8kz2gjrL_69fEIEQ-6Xbl0",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-pdf-analyzed/B56ZycIhZrKMAY-/0/1772146007166?e=1798070400&v=beta&t=ajtRf5ABFd50bdZ4ZJUyKLE1gLEe0bx5mTpSqdUK1ws",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 1929,
+            "height": 1364,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-images_1920/B56ZycIhZrKMAo-/0/1772146007166?e=1798070400&v=beta&t=DMlH6cGzRoLI7bl7OPmrHZsIolz1kY7fixw7sE02Ltg"
+          },
+          {
+            "width": 806,
+            "height": 570,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-images_800/B56ZycIhZrKMAk-/0/1772146007166?e=1798070400&v=beta&t=46Y15mLmZavk46lANFWBN8ATqaVEb4EqfW7hyE3GBFc"
+          },
+          {
+            "width": 1286,
+            "height": 909,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-images_1280/B56ZycIhZrKMAQ-/0/1772146007166?e=1798070400&v=beta&t=72jKicqx3UCIKnYUbscjqPeZR8dkHtrphQMEljnyq5k"
+          },
+          {
+            "width": 163,
+            "height": 115,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-images_160/B56ZycIhZrKMAc-/0/1772146007166?e=1798070400&v=beta&t=Dbe3PrhVI_8Nu4pzAxT0o20ajDRooxkJR2jg81SnZPA"
+          },
+          {
+            "width": 491,
+            "height": 347,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQH0gwFUH5nSZQ/feedshare-document-images_480/B56ZycIhZrKMAg-/0/1772146007166?e=1798070400&v=beta&t=bE7f74q9R_WR9wJx5XcjUp3kytNO2adHAdkgDPw0Reo"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ralphcavallaro_mit-applied-agentic-ai-for-organizational-activity-7432941884379103233-of7a?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7432941884379103233",
+    "shareUrn": "urn:li:ugcPost:7432941881006710785",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7432941881006710785",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7432941881006710785",
+      "likes": 43,
+      "comments": 14,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 31
+        },
+        {
+          "type": "EMPATHY",
+          "count": 6
+        },
+        {
+          "type": "PRAISE",
+          "count": 5
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/ralphcavallaro",
+      "sessionId": "ce2a1332-5d2c-4406-a815-4715e82dadca"
+    }
+  }
+]

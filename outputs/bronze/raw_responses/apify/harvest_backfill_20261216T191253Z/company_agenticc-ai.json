@@ -1,0 +1,938 @@
+[
+  {
+    "type": "post",
+    "id": "7538545937120399361",
+    "linkedinUrl": "https://www.linkedin.com/posts/activity-7538545725652062208-44Li",
+    "content": "OpenAI Skydive demo...",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M",
+      "universalName": null,
+      "publicIdentifier": "suresh-ratlavath",
+      "type": "profile",
+      "name": "Suresh Rathod",
+      "linkedinUrl": "https://www.linkedin.com/in/suresh-ratlavath?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M",
+      "info": "AI Product Manager @AutoScreen | Agentic AI | Certified ScrumMaster® | AI Tools Expert | Business Strategist and Developer| Generative AI Leader | Prompt Engineer | Leveraging AI in Daily Life",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQG21z29viKFCg/profile-displayphoto-shrink_800_800/B56ZWpgJe7GsAg-/0/1742305533465?e=1799280000&v=beta&t=iZ1hztdjRWLuhtDDvwXw6dO5iB2HRJlvVLPgioMAzuo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "889159205",
+      "profileId": "ACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M"
+    },
+    "postedAt": {
+      "timestamp": 1797329410820,
+      "date": "2026-12-15T10:10:10.820Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQE8gJB5CtHthA/videocover-low/B4EaJ5LWpZLABI-/0/1797329351024?e=1798056000&v=beta&t=ltfQml7fBlvfeVkEq8c63w-sBK0bdo7b9tiOF9lHv3I",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQE8gJB5CtHthA/CeJxzMnFN9DL1CS-I8nF0CdXVcULmB6LxI9H42Wj8Yl0Ag_IWrA?e=1798056000&v=beta&t=e5WMR-2b1OUCp3mnYHQvaNyuHoZcfxque8_SxzJH0Rg"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/activity-7538545725652062208-44Li?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/posts/activity-7538545937120399361-YYYd?openCollaboratorList=false",
+      "imageLink": "https://www.linkedin.com/company/agenticc-ai/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A104105030",
+      "text": "Agentic AI collaborated on this"
+    },
+    "entityId": "7538545937120399361",
+    "shareUrn": "urn:li:ugcPost:7538545680596877312",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538545680596877312",
+    "isCollaborative": true,
+    "collaborators": [
+      {
+        "id": "104105030",
+        "urn": "104105030",
+        "type": "company",
+        "name": "Agentic AI",
+        "publicIdentifier": null,
+        "universalName": "agenticc-ai",
+        "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+        "info": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+          "width": 400,
+          "height": 400
+        }
+      }
+    ],
+    "engagement": {
+      "id": "7538545680596877312",
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7422824719663464448",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_ai-opensource-kimi-activity-7422824719663464448-Zl_4",
+    "content": "🚨 Big AI News from China !\n\nChina just launched a new open-source AI model, and it’s crushing every benchmark.\n\nMeet Kimi K2.5 — one of the most powerful open-source models right now.\nYes, it’s outperforming OpenAI, Claude, and Gemini 👀\n\nHere’s why everyone is talking about it 👇\n\n🔹 Super Affordable\nCosts just 1/8th of Claude Opus 4.5\n\n🔹 100% Open Source\nNo black box. Full freedom.\n\n🔹 Native Multimodal\nHandles 50 images/videos at once.\n\n\n🔥 Key Features\n\n1️⃣ Visual Coding (What You See = What You Get)\nUpload any website screenshot (up to 100MB).\nKimi clones it pixel-perfect and gives you ready-to-deploy code.\nNo hassle. It just works.\n\n2️⃣ Agent Swarm – AI Army Mode\nNot one AI… but multiple agents working in parallel.\n• Search 100 companies at once\n• Download 100 research papers\n• Generate 100 images with the same style\n\n3️⃣ Office Agent – Work Made Easy\nChat to create professional files:\n• Excel analysis with 450M+ rows\n• Business-ready Word reports\n• Investor-level PPTs in minutes\n\n4️⃣ Kimi Code CLI (Open Source)\n• Python-based & transparent\n• Runs locally or on cloud\n• Even accepts video input for coding\n\n\nOpen-source AI is no longer “catching up”.\nIt’s leading 🚀\n\nWorth trying if you’re into AI, coding, or productivity.\n\nhttps://www.kimi.com/\n\n\n#AI #OpenSource #Kimi #ArtificialIntelligence #TechTrends #FutureOfWork",
+    "contentAttributes": [
+      {
+        "start": 1242,
+        "length": 21,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://www.kimi.com/"
+      }
+    ],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1769739322582,
+      "date": "2026-01-30T02:15:22.582Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQE_1oGjZRiSuw/feedshare-shrink_1280/B4DZwMrwBxGUAc-/0/1769739321656?e=1799280000&v=beta&t=Bf3flkzjS4tOL9ZIUqppBM6L3kUiSKr5BQPyfrTWdJA",
+        "width": 1080,
+        "height": 678
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_ai-opensource-kimi-activity-7422824719663464448-Zl_4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7422824719663464448",
+    "shareUrn": "urn:li:share:7422824718128283648",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7422824718128283648",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7422824719663464448",
+      "likes": 21,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        },
+        {
+          "type": "INTEREST",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538340993042124800",
+    "linkedinUrl": "https://www.linkedin.com/posts/suresh-ratlavath_skydive-chatgpt-ugcPost-7538340614858248192-UmK-",
+    "content": "this is a bigger release than GPT-6.3 Astra imo...\n\nwe're approaching a point where you can do virtually anything on a computer by simply talking to it\n\nit honestly doesn't even seem real lol\n\n#skydive #chatgpt",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M",
+      "universalName": null,
+      "publicIdentifier": "suresh-ratlavath",
+      "type": "profile",
+      "name": "Suresh Rathod",
+      "linkedinUrl": "https://www.linkedin.com/in/suresh-ratlavath?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M",
+      "info": "AI Product Manager @AutoScreen | Agentic AI | Certified ScrumMaster® | AI Tools Expert | Business Strategist and Developer| Generative AI Leader | Prompt Engineer | Leveraging AI in Daily Life",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQG21z29viKFCg/profile-displayphoto-shrink_800_800/B56ZWpgJe7GsAg-/0/1742305533465?e=1799280000&v=beta&t=iZ1hztdjRWLuhtDDvwXw6dO5iB2HRJlvVLPgioMAzuo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "889159205",
+      "profileId": "ACoAADT_fiUBUkUcjs90xpKa3BjibD9Y5Qk-V2M"
+    },
+    "postedAt": {
+      "timestamp": 1797280548344,
+      "date": "2026-12-14T20:35:48.344Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQHKjK8jvpSAoQ/videocover-high/B4EaJ2Q2PbHUBU-/0/1797280462290?e=1798056000&v=beta&t=lB0aJNitk_0an4baCi5TlIKhofpwpyzjXBZj7AsGcZs",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQHKjK8jvpSAoQ/CeJxzMnFN9DIKNApI8gh1ttDVcULiuySj8l0dYfywTB8DT0dHVzT16Wj8bFS-s4kuAJOWHhw?e=1798056000&v=beta&t=RQ3pPbxeGOucyxZTEQFw0cHiKjgaRkLdsrP8U39yhhk"
+    },
+    "repostedBy": {
+      "name": "Agentic AI",
+      "publicIdentifier": null,
+      "universalName": "agenticc-ai",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A104105030"
+    },
+    "repostedAt": {
+      "timestamp": 1797280548344,
+      "date": "2026-12-14T20:35:48.344Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/suresh-ratlavath_skydive-chatgpt-ugcPost-7538340614858248192-UmK-?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538340993042124800?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7538340993042124800%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=yU2MuP2%2FfbgUSuAimaVYHw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agenticc-ai/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A104105030",
+      "text": "Agentic AI reposted this"
+    },
+    "entityId": "7538340993042124800",
+    "shareUrn": "urn:li:ugcPost:7538340614858248192",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538340614858248192",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538340614858248192",
+      "likes": 10,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 9
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7422494828103426048",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_agenticai-aiengineering-autonomousagents-activity-7422494828103426048-5Mm1",
+    "content": "🚀 Codex CLI: A Glimpse into the Future of Agentic AI\n\nOpenAI recently demonstrated how Codex CLI, a coding helper agent, actually thinks and works on a developer’s machine—and it reveals where agentic systems are headed.\nUnlike a normal chatbot that may hallucinate, Codex operates inside a real execution loop. It repeatedly reasons, calls tools, executes actions (often via the local shell), and only stops when it produces a final, reliable result. This makes engineering discipline far more important than just model capability.\n\n🔁 Key takeaways from the Codex agent loop:\nAgent Loop: The model iterates through tool calls until a final assistant message ends the turn.\nFlexible Endpoints: Works with ChatGPT backend, public Responses API, or even a local server with pinned software versions.\nSpeed & Caching: Uses a precise initial prompt to improve cache efficiency and avoid unnecessary recomputation.\nContext Management: As context grows, Codex compresses history using /responses/compact, retaining encrypted content instead of dragging the full past forward.\n⚖️ Why this matters\n✅ Faster, portable, long-running agents\n✅ Better continuity for complex tasks\n⚠️ But also real risks: tool surfaces evolve, caches can fail, and a single permission slip could affect your repo\nThis shift clearly shows that agentic AI is no longer about demos—it’s about robust engineering, safety, and reliability.\nAgents aren’t just thinking anymore.\n They’re acting. And that changes everything.\n\n#AgenticAI #AIEngineering #AutonomousAgents #Codex #DeveloperTools #FutureOfAI #LLMs",
+    "contentAttributes": [],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1769660670305,
+      "date": "2026-01-29T04:24:30.305Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQEQUaK9tP4b6g/feedshare-image-high-res/B4DZwH_tYgJYAU-/0/1769660667857?e=1799280000&v=beta&t=c_GeOAS80M5w0JGqlCyKasY4fZ8susbd2SqDLnmvOEY",
+        "width": 1536,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_agenticai-aiengineering-autonomousagents-activity-7422494828103426048-5Mm1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7422494828103426048",
+    "shareUrn": "urn:li:share:7422494824890585088",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7422494824890585088",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7422494828103426048",
+      "likes": 12,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7423055500583411712",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_artificialintelligence-genomics-alphagenome-activity-7423055500583411712-c7kF",
+    "content": "🧬 AI Is Finally Decoding the 98% of DNA We Ignored\n\nOnly 2% of human DNA codes for proteins.\nThe remaining 98% — often called “dark DNA” — holds many disease-linked variants, yet has been incredibly hard to interpret.\n\n🔍 Google DeepMind’s AlphaGenome is built to change that.\n\nWhat makes it powerful:\nAnalyzes up to 1 million DNA base pairs\nRanks which single-letter mutations actually matter\n\nPredicts effects on gene regulation, expression, and splicing\nSaves researchers months of experimental trial-and-error\n\nDeepMind has opened non-commercial API access, giving researchers a faster way to identify which genetic changes may drive disease.\n\n⚠️ One thing to remember:\nA confident AI score is not a biological conclusion — it’s a prediction that still needs real-world validation.\n\nThis is not AI replacing biology.\n\nThis is AI accelerating discovery.\n\n#ArtificialIntelligence #Genomics #AlphaGenome #DeepMind #Biotech #HealthcareInnovation #MachineLearning",
+    "contentAttributes": [],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1769794345041,
+      "date": "2026-01-30T17:32:25.041Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFepP4enl2-2A/feedshare-image-high-res/B56ZwP9pLhHwAU-/0/1769794343845?e=1799280000&v=beta&t=pov9UFhcN5TgchXlJGw8ZeZFaUiR_EvpzWQOKS-qAcQ",
+        "width": 1280,
+        "height": 718
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_artificialintelligence-genomics-alphagenome-activity-7423055500583411712-c7kF?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7423055500583411712",
+    "shareUrn": "urn:li:share:7423055499434307584",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7423055499434307584",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7423055500583411712",
+      "likes": 14,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7529016924824055808",
+    "linkedinUrl": "https://www.linkedin.com/posts/activity-7528877226537283584-HJTZ",
+    "content": "His AI agent kept failing, so he switched to a smarter model.\nIt didn't help. What fixed it had nothing to do with the model.\nA developer friend told me this last week.\nHis agent was brilliant in the demo. In production, it lost track of tasks, said \"done\" while tests were failing, and almost ran a command it shouldn't have.\nWhat finally worked was everything around the model. He gave it memory. He made it ask before risky steps. He made it check its own work before finishing, and loop back when something failed.\nSame model. Completely different agent.\nThat's harness engineering. Agent = Model + Harness. The model thinks. The harness remembers, acts and checks.\nWe spend a lot of time debating which model is best, and not enough on what we build around it.\nWhat's been the hardest part of getting your agents to work?\nNextLeap\nArindam Mukherjee\nAgentic AI\nHelloPM\nProduct Management\n#HarnessEngineering #AIAgents #AI",
+    "contentAttributes": [
+      {
+        "start": 827,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/77176669/",
+        "textLink": null,
+        "company": {
+          "id": "77176669",
+          "name": "NextLeap",
+          "linkedinUrl": "https://www.linkedin.com/company/77176669/"
+        }
+      },
+      {
+        "start": 836,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAGUnN4BP8G-ZHCCMcKnk0wOKnm1BHfE2tc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAGUnN4BP8G-ZHCCMcKnk0wOKnm1BHfE2tc",
+          "firstName": "Arindam",
+          "lastName": "Mukherjee",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAGUnN4BP8G-ZHCCMcKnk0wOKnm1BHfE2tc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 854,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/104105030/",
+        "textLink": null,
+        "company": {
+          "id": "104105030",
+          "name": "Agentic AI",
+          "linkedinUrl": "https://www.linkedin.com/company/104105030/"
+        }
+      },
+      {
+        "start": 865,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/71927345/",
+        "textLink": null,
+        "company": {
+          "id": "71927345",
+          "name": "HelloPM",
+          "linkedinUrl": "https://www.linkedin.com/company/71927345/"
+        }
+      },
+      {
+        "start": 873,
+        "length": 18,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/89227397/",
+        "textLink": null,
+        "company": {
+          "id": "89227397",
+          "name": "Product Management",
+          "linkedinUrl": "https://www.linkedin.com/company/89227397/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE",
+      "universalName": null,
+      "publicIdentifier": "mamatha-tejavathu-419861166",
+      "type": "profile",
+      "name": "Mamatha Tejavathu",
+      "linkedinUrl": "https://www.linkedin.com/in/mamatha-tejavathu-419861166?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE",
+      "info": "Brand partnership • Aspiring Product Manager | PM Fellow @ NextLeap | SQL | Python | AI/ML | Ex-Amazon | Ex-TCS | Ex-Tech Mahindra",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D35AQGxayNvnOboLQ/profile-framedphoto-shrink_800_800/B4DaFd9dSYIoAY-/0/1792577754690?e=1798056000&v=beta&t=8GykEQVTYZ4ZLeySXOcDkzHn4KzNTPIQkJ06IVG_5MQ",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "665005845",
+      "profileId": "ACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE"
+    },
+    "postedAt": {
+      "timestamp": 1795057517248,
+      "date": "2026-11-19T03:05:17.248Z",
+      "postedAgoShort": "4w",
+      "postedAgoText": "0 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHAVUTjbo-vhw/feedshare-image-high-res/B4DaHvx7.AI4AQ-/0/1795024208003?e=1799280000&v=beta&t=ZtwSJGtsuV8ArlJwBCHThYWnIy3Gk1EnD2s3Sy6X3Rw",
+        "width": 1024,
+        "height": 1280
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFu64-xPEk37A/feedshare-shrink_1280/B4DaHvx78hHkAI-/0/1795024207899?e=1799280000&v=beta&t=U5YYVqijRubP-TrTZiFzlfXvOZyVRO2PKIOxoRGvXZo",
+        "width": 1024,
+        "height": 1280
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/activity-7528877226537283584-HJTZ?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/posts/activity-7529016924824055808-x8bd?openCollaboratorList=false",
+      "imageLink": "https://www.linkedin.com/company/agenticc-ai/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A104105030",
+      "text": "Agentic AI collaborated on this"
+    },
+    "entityId": "7529016924824055808",
+    "shareUrn": "urn:li:ugcPost:7528877223219453952",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528877223219453952",
+    "isCollaborative": true,
+    "collaborators": [
+      {
+        "id": "104105030",
+        "urn": "104105030",
+        "type": "company",
+        "name": "Agentic AI",
+        "publicIdentifier": null,
+        "universalName": "agenticc-ai",
+        "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+        "info": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+          "width": 400,
+          "height": 400
+        }
+      }
+    ],
+    "engagement": {
+      "id": "7528877223219453952",
+      "likes": 5,
+      "comments": 6,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7423995394927308800",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_aiinhealthcare-sleeptech-stanfordmedicine-activity-7423995394927308800-fIfz",
+    "content": "🧠💤 Stanford’s AI Can Map Disease From Just One Night of Sleep\n\nWhat if a single night of sleep could reveal early signs of cancer, Parkinson’s, or dementia—before symptoms even appear?\n\nStanford Medicine has built SleepFM, an AI system that analyzes one night of sleep data to predict the risk of 100+ health conditions across oncology and neurology.\n\nInstead of looking at sleep as rest, the AI treats it like a language—reading subtle misalignments between the brain, heart, and breathing that humans can’t detect.\n\n✨ Why this is a big deal:\n\n🔹 Hidden Data, Finally Used\nEight hours of rich biological signals that usually go unused after sleep tests are now turned into actionable insights.\n\n🔹 Beyond Human Vision\nSleepFM detects early markers of Parkinson’s and dementia long before clinical symptoms show up.\n\n🔹 Patient-Friendly Diagnostics\nNo invasive or intimidating tests—just passive monitoring while you sleep. Future versions could even run on smartwatches.\n\n🔹 Easy to Scale\nIt works with existing sleep-lab equipment, meaning hospitals don’t need expensive new infrastructure.\n\nThis is part of a larger shift toward passive health testing—where your body is continuously monitored without extra effort from you.\n\n⚠️ The real challenge ahead:\nAI is now detecting disease earlier than medicine knows how to respond. The technology is moving faster than clinical guidelines for what to do when the alarm rings.\n\nThe question is no longer “Can AI predict disease early?”\nIt’s “How ready is healthcare to act on it?”\n\nresearch link : \nhttps://lnkd.in/dzJajXnW\n\n#AIinHealthcare #SleepTech #StanfordMedicine #DigitalHealth #PreventiveCare #FutureOfMedicine",
+    "contentAttributes": [
+      {
+        "start": 1542,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dzJajXnW"
+      }
+    ],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1770018433315,
+      "date": "2026-02-02T07:47:13.315Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFYi4KQYLq2mQ/feedshare-image-high-res/B4DZwdUeSQIYAY-/0/1770018432367?e=1799280000&v=beta&t=NIy-iN0Nk1eOwEpnGnoDNHcP0jb4P43woyKPMxIGnxQ",
+        "width": 683,
+        "height": 383
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_aiinhealthcare-sleeptech-stanfordmedicine-activity-7423995394927308800-fIfz?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7423995394927308800",
+    "shareUrn": "urn:li:share:7423995393761230848",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7423995393761230848",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7423995394927308800",
+      "likes": 15,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 14
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7528448231077208065",
+    "linkedinUrl": "https://www.linkedin.com/posts/activity-7528445927410552834-68XG",
+    "content": "What is MCP, and how is it different from an API? A simple breakdown. 👇\n🔹 RESTful APIs\nAn API is how software talks to software. A RESTful API works over the web:\n→ Send an HTTP request to an endpoint\n→ GET to read, POST to create, PUT to update, DELETE to remove\n→ Get a JSON response back\nEvery service has its own API, with different endpoints, logins and formats.\n🔹 The problem\nConnecting AI apps to tools meant custom code for every API.\n3 AI apps × 4 tools = 12 custom integrations.\n🔹 What is MCP?\nThe Model Context Protocol is an open standard created by Anthropic in Nov 2024.\nThink of it as USB-C for AI: one plug for every tool.\n🔹 How it works\n1️⃣ Host: the AI app you use (Claude, Cursor…)\n2️⃣ Client: inside the host, one per server\n3️⃣ Server: wraps a tool and speaks MCP\n4️⃣ Service: the real system, reached through its API\nBuild a server once, and every MCP app can use it.\n12 integrations become 7. ✅\n🔹 What a server can offer\n🛠️ Tools: actions the AI takes\n📚 Resources: data the AI reads\n📝 Prompts: ready-made templates\n🔹 API vs MCP\nAPIs are built for developers. MCP is built for AI.\nAPIs need docs. MCP servers tell the AI what they can do.\nEvery API is different. Every MCP server works the same way.\nMCP doesn't replace APIs. It sits on top of them.\nAPIs connect software. MCP connects AI. 🌉\n💬 Have you used MCP yet? What would you connect first?\n♻️ Repost if this helped you understand MCP.\nHelloPM\nAgentic AI\n#MCP #RESTAPI #API #AI #AIAgents #Anthropic #GenerativeAI",
+    "contentAttributes": [
+      {
+        "start": 1414,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/71927345/",
+        "textLink": null,
+        "company": {
+          "id": "71927345",
+          "name": "HelloPM",
+          "linkedinUrl": "https://www.linkedin.com/company/71927345/"
+        }
+      },
+      {
+        "start": 1422,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/104105030/",
+        "textLink": null,
+        "company": {
+          "id": "104105030",
+          "name": "Agentic AI",
+          "linkedinUrl": "https://www.linkedin.com/company/104105030/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE",
+      "universalName": null,
+      "publicIdentifier": "mamatha-tejavathu-419861166",
+      "type": "profile",
+      "name": "Mamatha Tejavathu",
+      "linkedinUrl": "https://www.linkedin.com/in/mamatha-tejavathu-419861166?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE",
+      "info": "Aspiring Product Manager | PM Fellow @ NextLeap | SQL | Python | AI/ML | Ex-Amazon | Ex-TCS | Ex-Tech Mahindra",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D35AQGxayNvnOboLQ/profile-framedphoto-shrink_800_800/B4DaFd9dSYIoAY-/0/1792577754690?e=1798056000&v=beta&t=8GykEQVTYZ4ZLeySXOcDkzHn4KzNTPIQkJ06IVG_5MQ",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "665005845",
+      "profileId": "ACoAACejLxUBep4zoBGhHZ_YU0d4OlU-z32oabE"
+    },
+    "postedAt": {
+      "timestamp": 1794921930093,
+      "date": "2026-11-17T13:25:30.093Z",
+      "postedAgoShort": "4w",
+      "postedAgoText": "0 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQEDhkmgDKzCSw/feedshare-shrink_1280/B4DaHppq94KIAI-/0/1794921378059?e=1799280000&v=beta&t=YPSj4wmKNmWCapSnqSjqytXcyp8Mt1cof3DuDq3DjZ4",
+        "width": 1280,
+        "height": 1600
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQG2bKLe2AYzTw/feedshare-shrink_1280/B4DaHppq.qJcAM-/0/1794921378021?e=1799280000&v=beta&t=ncGrunVMWNuqCQFQFDkgAnI227De78onhwmEHEMlYqA",
+        "width": 1280,
+        "height": 1600
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGsyiKS7jQUQQ/feedshare-shrink_1280/B4DaHppq7XJYAI-/0/1794921378004?e=1799280000&v=beta&t=97iMgsSAxqr9Zsh8MpoJ7U9A3BgLRykSKQpd9SfcTQA",
+        "width": 1280,
+        "height": 1600
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/activity-7528445927410552834-68XG?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/posts/activity-7528448231077208065-L1T-?openCollaboratorList=false",
+      "imageLink": "https://www.linkedin.com/company/agenticc-ai/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A104105030",
+      "text": "Agentic AI collaborated on this"
+    },
+    "entityId": "7528448231077208065",
+    "shareUrn": "urn:li:ugcPost:7528445926470938624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528445926470938624",
+    "isCollaborative": true,
+    "collaborators": [
+      {
+        "id": "104105030",
+        "urn": "104105030",
+        "type": "company",
+        "name": "Agentic AI",
+        "publicIdentifier": null,
+        "universalName": "agenticc-ai",
+        "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+        "info": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+          "width": 400,
+          "height": 400
+        }
+      }
+    ],
+    "engagement": {
+      "id": "7528445926470938624",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7423145500398489600",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_googledeepmind-projectgenie-generativeai-activity-7423145500398489600-WTav",
+    "content": "🚨 𝙂𝙤𝙤𝙜𝙡𝙚 𝘿𝙚𝙚𝙥𝙈𝙞𝙣𝙙 𝙪𝙣𝙫𝙚𝙞𝙡𝙨 𝙋𝙧𝙤𝙟𝙚𝙘𝙩 𝙂𝙚𝙣𝙞𝙚\n\nGoogle DeepMind has introduced Project Genie, an experimental AI system that can generate interactive, explorable worlds in real time — not just images or short videos.\n\nPowered by the Genie world model, this project allows users to move through AI-generated environments while the world is created dynamically as they explore.\n\n🔹 𝙒𝙝𝙮 𝙩𝙝𝙞𝙨 𝙢𝙖𝙩𝙩𝙚𝙧𝙨:\n• Worlds are generated on the fly — no pre-built assets\n• Environments respond to user actions\n• Early step toward AI systems that can model space, physics, and interaction\n\n🔹 𝘼𝙫𝙖𝙞𝙡𝙖𝙗𝙞𝙡𝙞𝙩𝙮:\nProject Genie is currently research-only and accessible through Google DeepMind, with limited early access.\n\nThis marks a shift from generative media to generative, navigable reality — where AI doesn’t just create content, but simulates worlds.\n\n𝙘𝙝𝙚𝙘𝙠 𝙤𝙪𝙩:\n🔗https://lnkd.in/gP64jRv3\n\n#GoogleDeepMind #ProjectGenie #GenerativeAI #WorldModels #AIResearch #TechNews",
+    "contentAttributes": [
+      {
+        "start": 838,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gP64jRv3"
+      }
+    ],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1769815802669,
+      "date": "2026-01-30T23:30:02.669Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQG21ZA4bRREQQ/videocover-low/B56ZwP6j2gHQBU-/0/1769793537212?e=1798056000&v=beta&t=rMjFlxa2TLtJ8po06zS98iZkNLWKIf4cAJSqZ3rp_VU",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQG21ZA4bRREQQ/CeJxzMjWLKg8wyzJK9wh0MdHVcULiuwai8l0s0OQd0fieugB9tRZQ?e=1798056000&v=beta&t=aH4YYuXYi6hDQ4VJYvq1rCZD_Bw7t-eW_ZFL-MYKSJI"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_googledeepmind-projectgenie-generativeai-activity-7423145500398489600-WTav?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7423145500398489600",
+    "shareUrn": "urn:li:ugcPost:7423052106724569089",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7423052106724569089",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7423052106724569089",
+      "likes": 21,
+      "comments": 3,
+      "shares": 4,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 21
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538000584503832576",
+    "linkedinUrl": "https://www.linkedin.com/posts/agenticc-ai_somewhere-in-bengaluru-a-barista-just-hit-activity-7538000584503832576-jBAt",
+    "content": "Somewhere in Bengaluru, a barista just hit the quarterly target.\n\nThe café got the order. The AI agent never got the confirmation. So it tried again. And again.\n\nHere’s a test worth running before you let an agent place orders. In a sandbox, accept the order, then drop the reply. How many coffees get made?\n\nIf the service supports idempotency keys, give that order one key and reuse it on every retry. Otherwise, check the order history before trying again. If the result is still unclear, stop and ask.\n\nA second coffee should require a second decision. ☕",
+    "contentAttributes": [],
+    "author": {
+      "id": "104105030",
+      "universalName": "agenticc-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agenticc-ai/posts",
+      "info": "6,399 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEsi2bpzXjVEw/company-logo_400_400/company-logo_400_400/0/1739178073072/agenticc_ai_logo?e=1799280000&v=beta&t=WxE8L9v51tzGDBoIJUKTqTjzEnf0dOYu26oJIVLSZMQ",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "104105030",
+      "companyId": "104105030"
+    },
+    "postedAt": {
+      "timestamp": 1797199388624,
+      "date": "2026-12-13T22:03:08.624Z",
+      "postedAgoShort": "2d",
+      "postedAgoText": "2 days ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQFceJH1TJlwLA/feedshare-image-high-res/B4EaJxblfbI0Ac-/0/1797199386960?e=1799280000&v=beta&t=2_GURbArbqIgLy4ld4eef7xjLFJHjtUItp3afZWeppE",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agenticc-ai_somewhere-in-bengaluru-a-barista-just-hit-activity-7538000584503832576-jBAt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538000584503832576",
+    "shareUrn": "urn:li:share:7538000583505616896",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538000583505616896",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538000584503832576",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agenticc-ai",
+      "sessionId": "ade47f89-a939-4410-ad21-10a72e48aa9d"
+    }
+  }
+]

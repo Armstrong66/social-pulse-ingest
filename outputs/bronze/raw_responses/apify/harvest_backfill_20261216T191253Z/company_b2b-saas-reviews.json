@@ -1,0 +1,1771 @@
+[
+  {
+    "type": "post",
+    "id": "7538374788264804352",
+    "linkedinUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_if-i-was-vp-marketing-at-a-series-b-saas-activity-7538374788264804352-jL9u",
+    "content": "See points 5 and 6 on reviews and third-party content related to them",
+    "contentAttributes": [],
+    "author": {
+      "id": "80476634",
+      "universalName": "b2b-saas-reviews",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "B2B SaaS Reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/posts",
+      "info": "312 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D0BAQHrjY-YvmDSyQ/company-logo_400_400/company-logo_400_400/0/1648241143669/b2b_saas_reviews_logo?e=1799280000&v=beta&t=pM3ck5B4J5O5v5dSjZSRmNwr8tumJ2_s4MP2h6Fo3DA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "80476634",
+      "companyId": "80476634"
+    },
+    "postedAt": {
+      "timestamp": 1797288605753,
+      "date": "2026-12-14T22:50:05.753Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7537956028991098880",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_if-i-was-vp-marketing-at-a-series-b-saas-activity-7538374788264804352-jL9u?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538374788264804352",
+    "shareUrn": "urn:li:share:7538374787799076864",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538374787799076864",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7537956028991098880",
+      "linkedinUrl": "https://www.linkedin.com/posts/samdunning_if-i-was-vp-marketing-at-a-series-b-saas-activity-7537956028991098880-iixj",
+      "content": "If I was VP marketing at a series B SaaS needing pipeline from AI search by Q1 2027 I’d drop everything and triple down on this:\n\nNot relying on an AEO tools or agents to do everything for me or copying random hacks from X.\n\nI'd craft pages specifically for buyers actively looking for new software, comparing vendors, frustrated with their current provider, or trying to solve a problem right now.\n\nSounds difficult, but it's not.\n\nThis is how I'd do it (and how we've done it for 50+ B2B SaaS' in the last 3 years)\n\n1. Use Claude to go through your last 90 days of sales calls and pull out the exact problems, competitor names, use cases and language prospects use.\n\n2. Find the searches ICPs make when they’re ready to buy. Things like “[competitor] alternatives”, “[competitor] pricing”, “best [category] software”, “[tool] for [use case]” and integration searches.\n\n3. Build actually useful pages around those searches (not something that clearly hypes your product). Explain the problem, show how the product works, include proof, pricing, who it’s for and make it dead easy to book a demo.\n\n4. Upgrade the pages I already have sitting close to page 1 before getting carried away publishing endless new blogs.\n\n5. Cold email and linkedin outreach + looms to websites ranking and cited for my money terms to get my product on their pages for the brand mention and backlink (offering a value exchange to them).\n\n6. Ensure our review sites are regularly collecting testimonials and up to date\n\n7. Make sure our positioning, who we do and don’t serve, pricing, ICP and features are crystal clear on all our own pages, external sources and channel so LLMs know when and how to recommend us to buyers \n\nThat’s it.\n\nNo obsession with thousands of visitors.\n\nI’m not bothered if a page gets just 20 searches a month when the people making those 20 searches are worth $50k, $100k+ ARR to the business.\n\nWe’ve seen this play work repeatedly for clients at Breaking B2B without having to wait 12 months for pipeline to flow.\n\nVerifyTreatment went from relying fully on outbound to 35+ demos a month from AI SEO, with impact inside 30 days.\n\nWe helped RB2B hit $10M ARR from buyers finding them on Claude, Google and ChatGPT\n\nFibbler went from relying on LinkedIn, to SEO now driving over 15% of inbound \n\nPaid, social, content and Reddit can all support the engine.\n\nBut AI SEO is the foundation to nail.\n\nJust get in front of buyers when they’re actively trying to choose and make it painfully easy for them to choose you.\n\nPS. grab my 90 days to revenue AI SEO blueprint & video: breakingb2b.com/playbook",
+      "contentAttributes": [
+        {
+          "start": 1952,
+          "length": 12,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/37435965/",
+          "textLink": null,
+          "company": {
+            "id": "37435965",
+            "name": "Breaking B2B",
+            "linkedinUrl": "https://www.linkedin.com/company/37435965/"
+          }
+        },
+        {
+          "start": 2577,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "http://breakingb2b.com/playbook"
+        }
+      ],
+      "author": {
+        "id": "ACoAAAy0or4BVNkrUSJSMBNMdIloOfBoOvZ93Uo",
+        "universalName": null,
+        "publicIdentifier": "samdunning",
+        "type": "profile",
+        "name": "Sam Dunning",
+        "linkedinUrl": "https://www.linkedin.com/in/samdunning?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAy0or4BVNkrUSJSMBNMdIloOfBoOvZ93Uo",
+        "info": "Founder @ Breaking B2B | SaaS SEO For Revenue NOT Vanity | SaaS & B2B Teams Hire Us To Scale Organic Pipeline From Google & AI Search | DM To Discuss | Host @ Breaking B2B (Top 2.5% B2B Marketing Podcast)",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQHLD1_eKemcyA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1706726839116?e=1799280000&v=beta&t=O_1w8Ysm6z60B1Xnj3ZTMae3b5gGJqfj-bApg-FY2Ko",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "213164734",
+        "profileId": "ACoAAAy0or4BVNkrUSJSMBNMdIloOfBoOvZ93Uo"
+      },
+      "postedAt": {
+        "timestamp": 1797188765762,
+        "date": "2026-12-13T19:06:05.762Z",
+        "postedAgoShort": "3d",
+        "postedAgoText": "3 days ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/samdunning_if-i-was-vp-marketing-at-a-series-b-saas-activity-7537956028991098880-iixj?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7537956028991098880",
+      "shareUrn": "urn:li:share:7537956027598716928",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537956027598716928",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7537956028991098880",
+        "likes": 170,
+        "comments": 41,
+        "shares": 5,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 157
+          },
+          {
+            "type": "INTEREST",
+            "count": 6
+          },
+          {
+            "type": "PRAISE",
+            "count": 4
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 2
+          },
+          {
+            "type": "EMPATHY",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7538374788264804352",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7485810769591312384",
+    "linkedinUrl": "https://www.linkedin.com/posts/godardabel_excited-to-share-new-g2-research-82-of-activity-7485697162425589760-FOX7",
+    "content": "Excited to share new G2 research: 82% of B2B decision makers sourced software recommendations from an AI chatbot in the past 2 years & 61% currently use or plan to use AI agents as part of the buying process.\n\nThese are just two findings from our 2026 Buyer Behavior Report, which explores how AI is rapidly changing the way software is bought and sold — based on a June 2026 survey of 1,000+ B2B software buyers globally. Using G2’s AI Custom Research offering, we also surveyed 50+ B2B software marketers & GTM leaders to hear what changes they’re seeing. \n\nA few more findings that stood out to me:\n▪️70% of software buyers say the pace of tech innovation is pushing them toward shorter contracts\n▪️80% say their organization provides developers/technical teams with a dedicated token or LLM usage budget\n▪️47% would allow an agent to conduct research and make recommendations while humans retain all final decision-making authority\n▪️9% are comfortable letting AI agents execute purchases within approved guardrails, and just 2% would allow purchases without pre-approval\n\nThe opportunity for software brands is clear, and it requires adapting to both humans and machines simultaneously.\n\nThat means being recommended by AI answer engines (AEO is no longer optional), making it easy for agents to evaluate you, and arming human buyers with everything they need to clear security reviews, justify costs, and get internal sign-off.\n\nIn the age of AI, whether you're selling to a human or an agent, the thing that closes the deal is trust.\n\nFull report linked below. Would love to hear how your GTM motion is evolving for the AI buying era. ⬇️",
+    "contentAttributes": [
+      {
+        "start": 21,
+        "length": 2,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2641084/",
+        "textLink": null,
+        "company": {
+          "id": "2641084",
+          "name": "G2",
+          "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "universalName": null,
+      "publicIdentifier": "godardabel",
+      "type": "profile",
+      "name": "Godard Abel",
+      "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "info": "CEO @ G2 | PEAK Entrepreneur",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+        "width": 450,
+        "height": 450
+      },
+      "urn": "73475",
+      "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+    },
+    "postedAt": {
+      "timestamp": 1784756367109,
+      "date": "2026-07-22T21:39:27.109Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEe8eSusm1SUQ/feedshare-shrink_1280/B56Z.J._UfJoAM-/0/1784726418977?e=1799280000&v=beta&t=h5RzrVgCuUa53C_Z0B24ADKVmUQvAov1HeCH3UqF9xE",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1784756367109,
+      "date": "2026-07-22T21:39:27.109Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/godardabel_excited-to-share-new-g2-research-82-of-activity-7485697162425589760-FOX7?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7485810769591312384?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7485810769591312384%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=ZYNcvWQZqNSuM74v9BKOdA%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7485810769591312384",
+    "shareUrn": "urn:li:share:7485685161662050305",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7485685161662050305",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7485697162425589760",
+      "likes": 180,
+      "comments": 16,
+      "shares": 12,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 156
+        },
+        {
+          "type": "PRAISE",
+          "count": 11
+        },
+        {
+          "type": "INTEREST",
+          "count": 9
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486824406506434561",
+    "linkedinUrl": "https://www.linkedin.com/posts/adamschoenfeld_gartner-is-smart-but-slow-g2-reviews-are-activity-7483894540169334784-YB2f",
+    "content": "Gartner is smart, but slow. G2 reviews are a little sus. ChatGPT/Claude hand you the diluted consensus.\n\nI'm building a different kind of \"analyst firm\" (just me) for GTM tech.\n\nToday I shipped GTM Tech Rankings. \n\n~700 products, researched, ranked, and mapped. Free to explore (and download).\n\nIt doesn't try to say what's \"best.\"\n\nI rank on \"Panel Mindshare.\" It tracks which products are gaining attention among the people who get it. Under the hood, it's 3,500+ sources I hand-picked for trust and relevance. Operators, builders, execs, the most thoughtful creators. Vendors' own promos don't count.\n\nWhile the ranking is data-driven, my judgement is baked in. I'm the chief curator. I choose the panel and the frameworks, then the system cooks (I can't put a thumb on the scale).\n\nSo can you trust it?\n\nThat cuts both ways. If you think I'm a clown, don't trust it. Go ask Claude for the consensus.\n\nIf you think I've got a decent read on this space, take a look.\n\nI've spent two decades as a founder and operator in GTM. My curiosity is the sole driver of this work.\n\nThat's the pitch.\n\nHere's the URL --> adamgtm.com\n\n\np.s. Tell me what you hate about my frameworks. I love finding the gaps.",
+    "contentAttributes": [
+      {
+        "start": 1112,
+        "length": 11,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://adamgtm.com"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAFN5mkBZru-muBwcqewU0A-LjzvsJJ2bds",
+      "universalName": null,
+      "publicIdentifier": "adamschoenfeld",
+      "type": "profile",
+      "name": "Adam Schoenfeld",
+      "linkedinUrl": "https://www.linkedin.com/in/adamschoenfeld?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAFN5mkBZru-muBwcqewU0A-LjzvsJJ2bds",
+      "info": "Founder | AdamGTM.com",
+      "website": "https://adamgtm.com/hair/?utm_source=linkedin",
+      "websiteLabel": "View my newsletter",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGn9iyLPL9jKA/profile-displayphoto-crop_800_800/B56aGtPrf5IwAM-/0/1793907933627?e=1799280000&v=beta&t=JklnXSJ_sKJjrf2BTYBfRv85vNFqtVPk-QkYmNur_iM",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "21882473",
+      "profileId": "ACoAAAFN5mkBZru-muBwcqewU0A-LjzvsJJ2bds"
+    },
+    "postedAt": {
+      "timestamp": 1784998036982,
+      "date": "2026-07-25T16:47:16.982Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHZdsWI9y_DuA/feedshare-image-high-res/B56Z9ujBCHGcAU-/0/1784266105165?e=1799280000&v=beta&t=ZhNAspe1wDANQfETh4_bGL1aZnYMMSnOH3AFpctDQFE",
+        "width": 800,
+        "height": 713
+      }
+    ],
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1784998036982,
+      "date": "2026-07-25T16:47:16.982Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/adamschoenfeld_gartner-is-smart-but-slow-g2-reviews-are-activity-7483894540169334784-YB2f?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7486824406506434561?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7486824406506434561%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=a9ol7ZQnEF4SupVuzjJVhw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7486824406506434561",
+    "shareUrn": "urn:li:share:7483754466224066561",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7483754466224066561",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7483894540169334784",
+      "likes": 84,
+      "comments": 44,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 69
+        },
+        {
+          "type": "INTEREST",
+          "count": 7
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7475926023822274560",
+    "linkedinUrl": "https://www.linkedin.com/posts/godardabel_a-review-you-collect-today-can-shape-an-ai-activity-7475567164591218689-_Vpo",
+    "content": "A review you collect today can shape an AI answer as soon as next week, and this new data proves it.\n\nG2 growth advisor Kevin Indig tracked 2,514 products on G2 against AI citations from ChatGPT, Perplexity, Apple, and Google. The median time from a review burst to first citation lift was only four days. That's faster than most companies can publish a blog post. A quarter of products moved within a single day.\n\nAI systems are built to pull from structured, trusted review data — and they pull it often. This speed isn't a fluke. It's a structural advantage that most software companies haven't woken up to yet.\n\nThe companies that start compounding reviews now will build an AI visibility advantage that's going to be very hard to close later. This isn't about gaming the system — it's about showing up where buyers are already looking for answers.\n\nHelping software companies reach their next PEAK means being visible where buyers are already looking. The review velocity data makes the path pretty clear.\n\nTo dig into the full data on how review velocity drives AI citations, read Kevin Indig's analysis, linked in the comments.",
+    "contentAttributes": [
+      {
+        "start": 120,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABIhMjcBq8NMgIfgfa69D2M0o-aAH9WT6ZQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABIhMjcBq8NMgIfgfa69D2M0o-aAH9WT6ZQ",
+          "firstName": "Kevin",
+          "lastName": "Indig",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABIhMjcBq8NMgIfgfa69D2M0o-aAH9WT6ZQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 158,
+        "length": 2,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2641084/",
+        "textLink": null,
+        "company": {
+          "id": "2641084",
+          "name": "G2",
+          "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "universalName": null,
+      "publicIdentifier": "godardabel",
+      "type": "profile",
+      "name": "Godard Abel",
+      "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "info": "CEO @ G2 | PEAK Entrepreneur",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+        "width": 450,
+        "height": 450
+      },
+      "urn": "73475",
+      "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+    },
+    "postedAt": {
+      "timestamp": 1782399660068,
+      "date": "2026-06-25T15:01:00.068Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGkyY7AxZn3rg/feedshare-shrink_1280/B56Z75z0QIGcAM-/0/1782307570979?e=1799280000&v=beta&t=gka-lS0dt7P1Pw4G_BFTnqhgQAMQWQigXkGw9LsbJZk",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1782399660068,
+      "date": "2026-06-25T15:01:00.068Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/godardabel_a-review-you-collect-today-can-shape-an-ai-activity-7475567164591218689-_Vpo?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7475926023822274560?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7475926023822274560%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=MPiM%2Bux3PbsOG6QnKR4ewQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7475926023822274560",
+    "shareUrn": "urn:li:share:7475539778818449408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7475539778818449408",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7475567164591218689",
+      "likes": 394,
+      "comments": 27,
+      "shares": 14,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 360
+        },
+        {
+          "type": "INTEREST",
+          "count": 19
+        },
+        {
+          "type": "PRAISE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7535739086725234688",
+    "linkedinUrl": "https://www.linkedin.com/posts/godardabel_g2-in-rankspot-ugcPost-7535734256342380544-vdZ4",
+    "content": "Software companies are paying close attention to whether they show up in AI answers. They should also look at the sources those answers cite.\n\nRankSpot.ai's AI Citation Index ranks g2.com 13th out of more than 11,000 domains, including our four marketplaces—G2, Capterra, Software Advice, and GetApp. G2 is also the most-cited software review platform in RankSpot's study.\n\nFor software vendors, this underscores the importance of having an AEO strategy. It's about more than just the content you can control on your website.\n\nLook at the sources AI tools cite when buyers ask about your category, and make sure your product profile and customer reviews give buyers useful, current information. A strong presence on sources like G2 can help AI trust your brand and allow buyers to find and understand your product.\n\n𝘚𝘰𝘶𝘳𝘤𝘦: RankSpot AI Citation Index, Sep 1–Dec 3, 2026. Combined G2 figure is G2's sum of RankSpot's per-domain shares.",
+    "contentAttributes": [
+      {
+        "start": 143,
+        "length": 11,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/147004233/",
+        "textLink": null,
+        "company": {
+          "id": "147004233",
+          "name": "RankSpot.ai",
+          "linkedinUrl": "https://www.linkedin.com/company/147004233/"
+        }
+      },
+      {
+        "start": 181,
+        "length": 6,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://g2.com"
+      },
+      {
+        "start": 258,
+        "length": 2,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2641084/",
+        "textLink": null,
+        "company": {
+          "id": "2641084",
+          "name": "G2",
+          "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+        }
+      },
+      {
+        "start": 262,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99431/",
+        "textLink": null,
+        "company": {
+          "id": "99431",
+          "name": "Capterra",
+          "linkedinUrl": "https://www.linkedin.com/company/99431/"
+        }
+      },
+      {
+        "start": 272,
+        "length": 15,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/519777/",
+        "textLink": null,
+        "company": {
+          "id": "519777",
+          "name": "Software Advice",
+          "linkedinUrl": "https://www.linkedin.com/company/519777/"
+        }
+      },
+      {
+        "start": 293,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/526765/",
+        "textLink": null,
+        "company": {
+          "id": "526765",
+          "name": "GetApp",
+          "linkedinUrl": "https://www.linkedin.com/company/526765/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "universalName": null,
+      "publicIdentifier": "godardabel",
+      "type": "profile",
+      "name": "Godard Abel",
+      "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "info": "CEO @ G2 | PEAK Entrepreneur",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+        "width": 450,
+        "height": 450
+      },
+      "urn": "73475",
+      "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+    },
+    "postedAt": {
+      "timestamp": 1796660205537,
+      "date": "2026-12-07T16:16:45.537Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "G2 in RankSpot",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQGRFNyPVXgnZw/feedshare-document-sanitized-pdf/B56aJQ1kOQGUA8-/0/1796652550457?e=1798056000&v=beta&t=LiY3-U3C-cEkY_qVq1Tz9K2pJW1lFg97erf4T8Qr6TI",
+      "coverPages": [
+        {
+          "width": 1560,
+          "height": 1950,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D561FAQGRFNyPVXgnZw/feedshare-document-cover-images_1920/B56aJQ1kOQGUBM-/0/1796652551208?e=1798056000&v=beta&t=xTZGxqpyX4x6QP3JYt9e_aLV9mzidDR6ddgC_agq7tE",
+            "https://media.licdn.com/dms/image/v2/D561FAQGRFNyPVXgnZw/feedshare-document-cover-images_1920/B56aJQ1kOQGUBM-/1/1796652551208?e=1798056000&v=beta&t=A5GWsfXlJr6ZtJ5cjyG2Mm8PO4ejSAkGvkpjx--PmRs"
+          ]
+        }
+      ],
+      "totalPageCount": 2,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-master-manifest/B56aJQ1kOQGUBU-/0/1796652551266?e=1798056000&v=beta&t=LBvnWJWvVI6cmPtd9mCAm9JXR8Iy_o-G_RRhCvjwzMA",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D561FAQGRFNyPVXgnZw",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQGRFNyPVXgnZw/feedshare-document-transcript/B56aJQ1kOQGUA0-/0/1796652551266?e=1798070400&v=beta&t=Fael_7XFfTiqxJToYzHRXNoLlzCpTol9NkP1obXr0z4",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D561FAQGRFNyPVXgnZw/feedshare-document-pdf-analyzed/B56aJQ1kOQGUAY-/0/1796652551266?e=1798070400&v=beta&t=a5o8kwed6c9_1Bygs-KXIr7gaHt7VbAL0m9uYOgQb1s",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 150,
+            "height": 187,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-images_160/B56aJQ1kOQGUAc-/0/1796652551266?e=1798070400&v=beta&t=9pu0VvZiYRMurGEsOS8s-Dkiw-t_Cm7iJ3R-NC0aER8"
+          },
+          {
+            "width": 1050,
+            "height": 1312,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-images_1280/B56aJQ1kOQGUAQ-/0/1796652551266?e=1798070400&v=beta&t=zIuQSuTuvuJCsqVtz_6HiYK-PoTmOyZCo839fUVlSrM"
+          },
+          {
+            "width": 1560,
+            "height": 1950,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-images_1920/B56aJQ1kOQGUAo-/0/1796652551266?e=1798070400&v=beta&t=fAnff6E0IgRLlr3mAnEWaMQR38CePX7oEKDq2zefZq4"
+          },
+          {
+            "width": 660,
+            "height": 825,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-images_800/B56aJQ1kOQGUAk-/0/1796652551266?e=1798070400&v=beta&t=OQmWZSNpT4R9KMV2XheUEwj5Y1XXD_pgOG1uc7gPkBQ"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D561FAQGRFNyPVXgnZw/feedshare-document-images_480/B56aJQ1kOQGUAg-/0/1796652551266?e=1798070400&v=beta&t=Fo-cMVBGNLbceWpwFWS81nqHQ7BmA7YvbAgJqn2XhF8"
+          }
+        ]
+      }
+    },
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1796660205537,
+      "date": "2026-12-07T16:16:45.537Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/godardabel_g2-in-rankspot-ugcPost-7535734256342380544-vdZ4?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535739086725234688?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7535739086725234688%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=2zU09raGswKxr1Bz0TW%2Fxw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7535739086725234688",
+    "shareUrn": "urn:li:ugcPost:7535734256342380544",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535734256342380544",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7535734256342380544",
+      "likes": 124,
+      "comments": 14,
+      "shares": 14,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 106
+        },
+        {
+          "type": "PRAISE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        },
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7524127742402166784",
+    "linkedinUrl": "https://www.linkedin.com/posts/peeplaja_vendor-research-in-ai-chat-ends-on-your-homepage-activity-7524078426694057984-MQNh",
+    "content": "Vendor research in AI chat ends on your homepage.\n\nWe asked 200 B2B buyers what they did right after researching a vendor with AI.\n\n72% went to vendor websites.\n\nSo the AI builds the shortlist. Your website is where you get kept or cut.\n\nBuyers don’t show up cold anymore. The AI already walked them through your pricing, your integrations, your pros and cons. They’re there to check if it’s true.\n\nThe less sure the AI made them, the more they checked. \n\nYour website, especially the home page, is still your most important marketing asset. Focus accordingly.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4",
+      "universalName": null,
+      "publicIdentifier": "peeplaja",
+      "type": "profile",
+      "name": "Peep Laja",
+      "linkedinUrl": "https://www.linkedin.com/in/peeplaja?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4",
+      "info": "CEO @ Wynter. 3x Founder.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQHrU5v_-EuHwQ/profile-displayphoto-crop_800_800/B4EZjs2Y0eGwAI-/0/1756320339088?e=1799280000&v=beta&t=77hKwRWGke56WCsrTFHiEAK3wLNrOvMNQuqN6Yy_dXI",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "7776384",
+      "profileId": "ACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4"
+    },
+    "postedAt": {
+      "timestamp": 1793891845322,
+      "date": "2026-11-05T15:17:25.322Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFD0Tv7Co0pOQ/feedshare-image-high-res/B56aGnKnYKGgAU-/0/1793805940582?e=1799280000&v=beta&t=9xQHwvOcanDE4ZE0e3s0xEJBkwBSo7NPeaWe-1K-eQI",
+        "width": 1536,
+        "height": 1536
+      }
+    ],
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1793891845322,
+      "date": "2026-11-05T15:17:25.322Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/peeplaja_vendor-research-in-ai-chat-ends-on-your-homepage-activity-7524078426694057984-MQNh?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7524127742402166784?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7524127742402166784%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=eHxXV6a17PF8ET4eOPIDJA%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7524127742402166784",
+    "shareUrn": "urn:li:share:7523767435997667328",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7523767435997667328",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7524078426694057984",
+      "likes": 220,
+      "comments": 94,
+      "shares": 28,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 170
+        },
+        {
+          "type": "INTEREST",
+          "count": 36
+        },
+        {
+          "type": "PRAISE",
+          "count": 6
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7425197046682251264",
+    "linkedinUrl": "https://www.linkedin.com/posts/peeplaja_we-asked-101-b2b-saas-cmos-where-do-you-activity-7424783986301943808-2m1T",
+    "content": "We asked 101 B2B SaaS CMOs: \"Where do you start when searching for new software?\"\n\nThe results prove that most marketing teams are optimizing for a world that no longer exists.\n\nHere's what they turn to:\n\n∙ Google Search: 72% \n∙ AI/LLMs (ChatGPT, Claude, Gemini, Perplexity) 68% \n∙ Peer communities: 65% \n∙ G2/Review sites: 52% \n∙ Vendor websites directly: 38% \n∙ Analyst reports: 28% \n∙ LinkedIn: 24% \n∙ Reddit: 12%\n\nThe headline looks normal. Google still on top. Nothing to see here.\n\nBut dig into the data and the story changes completely.\n\nOnly 9% *start* by googling a software category.\n\nThe other 63%? They use Google after they already have a shortlist. Google has become the verification layer, not the discovery engine.\n\nMeanwhile, 68% now start with AI tools before traditional search.\n\nOne CMO told us: \"I use Perplexity so I can do a natural language search to find software types. I use Google only if I have certainty about which specific products I want.\"\n\nAnother: \"ChatGPT gives me a shortlist in 30 seconds that would have taken me hours of Googling.\"\n\nHere's what this means for you:\n\nIf you're not showing up in ChatGPT's recommendations, you're not showing up.\n\n84% of CMOs use AI for vendor discovery now. 68% start there. Before Google. Before your website. Before your content.\n\nThe battle for initial consideration has moved. Most vendors haven't noticed yet. They're still optimizing for a Google-first world that ended sometime in 2025.\n\nThe CMOs who buy your software? They're asking Claude \"what are the best tools for X\" while you're publishing another SEO blog post nobody will read.\n\nAlso buried in the data: Reddit at 12%.\n\nWhy? One CMO explained it perfectly: \"Real users complaining about real problems, that tells me more than any marketing site.\"\n\nYour unhappy customers on Reddit are now part of the buying process. Fun.\n\nThe new discovery stack:\n\n∙ Ask AI for landscape view\n∙ Cross-reference with peer community\n∙ Check G2 for social proof\n∙ Google for red flags\n∙ Then visit your website\n\nIf you're invisible in steps one and two, they don't get to step 5.\n\n(This is a finding from Wynter's 2026 CMO Software Buying Survey. Link to full report in comments and Wynter website).",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4",
+      "universalName": null,
+      "publicIdentifier": "peeplaja",
+      "type": "profile",
+      "name": "Peep Laja",
+      "linkedinUrl": "https://www.linkedin.com/in/peeplaja?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4",
+      "info": "CEO @ Wynter. 3x Founder.",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQHrU5v_-EuHwQ/profile-displayphoto-crop_800_800/B4EZjs2Y0eGwAI-/0/1756320339088?e=1799280000&v=beta&t=77hKwRWGke56WCsrTFHiEAK3wLNrOvMNQuqN6Yy_dXI",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "7776384",
+      "profileId": "ACoAAAB2qIABcUMQEj5T3qfoUtZPpifwaTvsHx4"
+    },
+    "postedAt": {
+      "timestamp": 1770304929419,
+      "date": "2026-02-05T15:22:09.419Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFuMt5MuCvMGw/feedshare-image-high-res/B4DZwgIiM7IgAU-/0/1770065634456?e=1799280000&v=beta&t=WWyrEaENluoETMmUYFkOVpwU44YourLC9Bk77X_ULD0",
+        "width": 1545,
+        "height": 1210
+      }
+    ],
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1770304929419,
+      "date": "2026-02-05T15:22:09.419Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/peeplaja_we-asked-101-b2b-saas-cmos-where-do-you-activity-7424783986301943808-2m1T?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7425197046682251264?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7425197046682251264%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=a%2FIOWI974iD7k6zr4y%2FbHg%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7425197046682251264",
+    "shareUrn": "urn:li:share:7424193375576457216",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7424193375576457216",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7424783986301943808",
+      "likes": 198,
+      "comments": 61,
+      "shares": 18,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 141
+        },
+        {
+          "type": "INTEREST",
+          "count": 47
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7462541666911064064",
+    "linkedinUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_the-answer-engine-optimization-aeo-category-activity-7462541666911064064-NFbD",
+    "content": "\"Our latest research found that 51% of software buyers now start their research with AI chatbots instead of Google. And, AI chatbots are the top source influencing which vendors make buyer shortlists!\" Not to mention that AI chatbots cite trusted third-party sources like G2 and other review sites for software buying prompts.",
+    "contentAttributes": [],
+    "author": {
+      "id": "80476634",
+      "universalName": "b2b-saas-reviews",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "B2B SaaS Reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/posts",
+      "info": "312 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D0BAQHrjY-YvmDSyQ/company-logo_400_400/company-logo_400_400/0/1648241143669/b2b_saas_reviews_logo?e=1799280000&v=beta&t=pM3ck5B4J5O5v5dSjZSRmNwr8tumJ2_s4MP2h6Fo3DA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "80476634",
+      "companyId": "80476634"
+    },
+    "postedAt": {
+      "timestamp": 1779208580711,
+      "date": "2026-05-19T16:36:20.711Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7462529257672638464",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_the-answer-engine-optimization-aeo-category-activity-7462541666911064064-NFbD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7462541666911064064",
+    "shareUrn": "urn:li:share:7462541666197958656",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462541666197958656",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7462529257672638464",
+      "linkedinUrl": "https://www.linkedin.com/posts/godardabel_the-answer-engine-optimization-aeo-category-activity-7462529257672638464-19nt",
+      "content": "The Answer Engine Optimization (AEO) category on G2 is trending! 🔥\n\n📈 Page views to this G2 category page increased 62% over a 90-day window ending in March.  \n📈 A year ago, shortly after the category launched on G2, there were just a handful of products featured. Today, there are over 300 (over 4,000% growth)!\n\nClearly, AEO solutions are in demand, as GTM teams shift their strategies to keep pace with the age of AI-first search. Our latest research found that 51% of software buyers now start their research with AI chatbots instead of Google. And, AI chatbots are the top source influencing which vendors make buyer shortlists!  \n\nCompanies used to ask: How do we rank on page one in Google? Now, to adapt to this shift, it’s: When a buyer asks an AI engine what tool they should use, does our product get recommended in the answer? \n\nOur ‘Market Movers’ spotlight identifies the top 3 products in the AEO category based on a set of criteria which identifies the emerging and trending solutions. (Methodology = products with the greatest YoY growth for reviews, G2 Profile views, and unique buyer intent visits from companies with less than 2.5k employees).\n\nCongrats to Profound, Yext, & Conductor for being our AEO Market Movers and standing out in this fast-growing category! 👏🏼",
+      "contentAttributes": [
+        {
+          "start": 49,
+          "length": 2,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/2641084/",
+          "textLink": null,
+          "company": {
+            "id": "2641084",
+            "name": "G2",
+            "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+          }
+        },
+        {
+          "start": 1177,
+          "length": 8,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/104065246/",
+          "textLink": null,
+          "company": {
+            "id": "104065246",
+            "name": "Profound",
+            "linkedinUrl": "https://www.linkedin.com/company/104065246/"
+          }
+        },
+        {
+          "start": 1187,
+          "length": 4,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/515401/",
+          "textLink": null,
+          "company": {
+            "id": "515401",
+            "name": "Yext",
+            "linkedinUrl": "https://www.linkedin.com/company/515401/"
+          }
+        },
+        {
+          "start": 1195,
+          "length": 9,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/76031/",
+          "textLink": null,
+          "company": {
+            "id": "76031",
+            "name": "Conductor",
+            "linkedinUrl": "https://www.linkedin.com/company/76031/"
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+        "universalName": null,
+        "publicIdentifier": "godardabel",
+        "type": "profile",
+        "name": "Godard Abel",
+        "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+        "info": "CEO @ G2 | PEAK Entrepreneur",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+          "width": 450,
+          "height": 450
+        },
+        "urn": "73475",
+        "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+      },
+      "postedAt": {
+        "timestamp": 1779205622118,
+        "date": "2026-05-19T15:47:02.118Z",
+        "postedAgoShort": "6mo",
+        "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQGD2b6wdU5gxQ/feedshare-shrink_1280/B56Z5A60KaHkAM-/0/1779205620695?e=1799280000&v=beta&t=Gokpwo5oOLRttlaWH4mU2Tq6GOUTkZdtiEzKO5Pn-xw",
+          "width": 1280,
+          "height": 1600
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/godardabel_the-answer-engine-optimization-aeo-category-activity-7462529257672638464-19nt?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7462529257672638464",
+      "shareUrn": "urn:li:share:7462529256539979777",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462529256539979777",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7462529257672638464",
+        "likes": 210,
+        "comments": 25,
+        "shares": 12,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 167
+          },
+          {
+            "type": "PRAISE",
+            "count": 24
+          },
+          {
+            "type": "INTEREST",
+            "count": 14
+          },
+          {
+            "type": "EMPATHY",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7462541666911064064",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7422670247612092416",
+    "linkedinUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_its-an-exciting-day-at-g2-weve-formally-activity-7422670247612092416-oeZ1",
+    "content": "What you need to know about G2 acquiring Gartner Digital Markets 👇\n\nThis is a big shift in the B2B software reviews landscape.\n\nG2 is acquiring Gartner Digital Markets (Capterra, Software Advice, GetApp).\nTranslation: G2 now has a near-monopoly on SMB and Mid-Market software reviews.\n\nGartner Digital Markets already ran a quiet “3-for-1”: one review leads to Capterra, GetApp, and Software Advice.\nThis likely becomes a “4-for-1” once G2 is folded in. A major leverage shift for vendors.\n\nCategory integration matters.\nG2 and Gartner Digital Markets categories overlap, but they are not identical. How and when G2 reconciles those taxonomies will reshuffle visibility, rankings, and intent signals. Vendors should watch this closely.\n\nThe Gartner Digital Markets pay-per-click auction may be dead.\nG2 monetizes more on Buyer Intent and has historically drawn a line between paying and ranking. It is unclear how clean that line stays post-acquisition.\n\nAI and AEO implication:\nThis consolidation strengthens G2’s position as a core dataset for AI answers to “what software should I buy?” Reviews are no longer just social proof. They are model input. One major question looms: for enterprise software, will LLMs prefer G2’s expanded review data set or Gartner’s enterprise-focused Gartner Peer Reviews data set?\n\nSEO wrinkle:\nIn recent times, Gartner Peer Insights has seen a boost in its results vs G2 in many Google results, benefiting from Gartner’s long-term domain authority. How search visibility shifts after the deal is an open and important question.\n\nGartner Peer Insights stays with Gartner.\nThat is the enterprise line in the sand. Peer Insights feeds analyst research and Magic Quadrants. G2 and Gartner remain direct competitors upmarket.\nBottom line:\n\nSMB and Mid-Market reviews are consolidating fast. Enterprise reviews remain a different game entirely. If reviews are part of your GTM motion, this acquisition materially changes the power dynamics.\n\nMore to come.",
+    "contentAttributes": [],
+    "author": {
+      "id": "80476634",
+      "universalName": "b2b-saas-reviews",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "B2B SaaS Reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/posts",
+      "info": "312 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D0BAQHrjY-YvmDSyQ/company-logo_400_400/company-logo_400_400/0/1648241143669/b2b_saas_reviews_logo?e=1799280000&v=beta&t=pM3ck5B4J5O5v5dSjZSRmNwr8tumJ2_s4MP2h6Fo3DA",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "80476634",
+      "companyId": "80476634"
+    },
+    "postedAt": {
+      "timestamp": 1769702493575,
+      "date": "2026-01-29T16:01:33.575Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7422657315839000576",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/b2b-saas-reviews_its-an-exciting-day-at-g2-weve-formally-activity-7422670247612092416-oeZ1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7422670247612092416",
+    "shareUrn": "urn:li:share:7422670246811197440",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7422670246811197440",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7422657315839000576",
+      "linkedinUrl": "https://www.linkedin.com/posts/godardabel_its-an-exciting-day-at-g2-weve-formally-activity-7422657315839000576-UWVa",
+      "content": "It’s an exciting day at G2: we’ve formally agreed to acquire Capterra, Software Advice, and GetApp from Gartner! \n\nThis is a landmark moment for the software industry. Today’s software buying experience is fragmented, time-consuming, and confusing. By bringing together four of the leading B2B software review sites, we are simplifying the process for both buyers and sellers while setting a new standard for how software is discovered, evaluated, purchased, and sold in the age of AI.\n\nThis deal is a major win for the entire software industry:\n\n👨🏼‍💻 𝗙𝗼𝗿 𝗯𝘂𝘆𝗲𝗿𝘀: Access to 6 million verified reviews in one place, making it easier to find the perfect solution without the noise.\n📈 𝗙𝗼𝗿 𝘀𝗲𝗹𝗹𝗲𝗿𝘀: Reach an unprecedented 200+ million annual buyers through a single, market-leading taxonomy, and leverage full-funnel GTM capabilities (brand discovery, high-intent lead generation, etc.) to accelerate growth, retention and expansion.\n📊 𝗙𝗼𝗿 𝗣𝗮𝗿𝘁𝗻𝗲𝗿𝘀: Richer datasets, including buyer intent, taxonomy, and buying trends to power their applications and AI agents.\n\nI’m truly excited for all the ways this acquisition will help G2 better serve the global software industry. More trusted data means we can provide much better buying recommendations, richer buyer intent signals and insights than ever before, and more AI visibility (AEO) to efficiently connect software buyers and sellers. \n\nThe software industry is moving at the speed of AI, and we’re excited to fuel that AI-powered growth with verified data.",
+      "contentAttributes": [
+        {
+          "start": 24,
+          "length": 2,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/2641084/",
+          "textLink": null,
+          "company": {
+            "id": "2641084",
+            "name": "G2",
+            "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+          }
+        },
+        {
+          "start": 61,
+          "length": 8,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/99431/",
+          "textLink": null,
+          "company": {
+            "id": "99431",
+            "name": "Capterra",
+            "linkedinUrl": "https://www.linkedin.com/company/99431/"
+          }
+        },
+        {
+          "start": 71,
+          "length": 15,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/519777/",
+          "textLink": null,
+          "company": {
+            "id": "519777",
+            "name": "Software Advice",
+            "linkedinUrl": "https://www.linkedin.com/company/519777/"
+          }
+        },
+        {
+          "start": 92,
+          "length": 6,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/526765/",
+          "textLink": null,
+          "company": {
+            "id": "526765",
+            "name": "GetApp",
+            "linkedinUrl": "https://www.linkedin.com/company/526765/"
+          }
+        },
+        {
+          "start": 104,
+          "length": 7,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/2078/",
+          "textLink": null,
+          "company": {
+            "id": "2078",
+            "name": "Gartner",
+            "linkedinUrl": "https://www.linkedin.com/company/2078/"
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+        "universalName": null,
+        "publicIdentifier": "godardabel",
+        "type": "profile",
+        "name": "Godard Abel",
+        "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+        "info": "CEO @ G2 | PEAK Entrepreneur",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+          "width": 450,
+          "height": 450
+        },
+        "urn": "73475",
+        "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+      },
+      "postedAt": {
+        "timestamp": 1769699410400,
+        "date": "2026-01-29T15:10:10.400Z",
+        "postedAgoShort": "10mo",
+        "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQFV-oSRkwPyTg/feedshare-image-high-res/B56ZwKTfn_JMAU-/0/1769699409485?e=1799280000&v=beta&t=cugTk_plgTgmZFFMsSvpVZiuhH67foxTp0Hhuk2OXhE",
+          "width": 2048,
+          "height": 1152
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/godardabel_its-an-exciting-day-at-g2-weve-formally-activity-7422657315839000576-UWVa?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7422657315839000576",
+      "shareUrn": "urn:li:share:7422657314526175232",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7422657314526175232",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7422657315839000576",
+        "likes": 2219,
+        "comments": 362,
+        "shares": 250,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 1521
+          },
+          {
+            "type": "PRAISE",
+            "count": 524
+          },
+          {
+            "type": "EMPATHY",
+            "count": 138
+          },
+          {
+            "type": "INTEREST",
+            "count": 29
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 7
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7422670247612092416",
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7525981997056561152",
+    "linkedinUrl": "https://www.linkedin.com/posts/godardabel_when-we-closed-on-capterra-software-advice-ugcPost-7525723343954595840-byOl",
+    "content": "When we closed on Capterra, Software Advice, and GetApp earlier this year, we had four review sites with separate listings, category taxonomy, reviews, and tools. And, software vendors had to work with each one on its own.\n\nToday at G2 Reach, we're excited to officially launch the unified my.G2 platform, which lets software brands manage reviews, profiles, and ads across all four marketplaces from a single login.\n\nHere’s why I think that matters. Buyers now ask AI for software recommendations before going anywhere else, and when they’re building a shortlist, they trust what LLMs find on review sites like G2. Models used to have to piece those signals together and decide which ones to trust. Now, vendors can keep their reviews and profiles current and consistent everywhere buyers and LLMs look, which means better answers and more confidence. \n\nTogether, these four brands form the most trusted dataset in B2B software with more than 6 million reviews across over 2,000 categories, reaching 200 million buyers a year. Vendors can now run a single campaign across all of them, backed by leads, intent data, and badges.\n\nBringing two teams together and shipping this in under a year took the best of our PEAK values, Performance to build it and Kindness to do it as one team. Thank you to everyone at G2, Capterra, Software Advice, and GetApp who worked tirelessly on this integration over the last 9 months.",
+    "contentAttributes": [
+      {
+        "start": 18,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/99431/",
+        "textLink": null,
+        "company": {
+          "id": "99431",
+          "name": "Capterra",
+          "linkedinUrl": "https://www.linkedin.com/company/99431/"
+        }
+      },
+      {
+        "start": 28,
+        "length": 15,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/519777/",
+        "textLink": null,
+        "company": {
+          "id": "519777",
+          "name": "Software Advice",
+          "linkedinUrl": "https://www.linkedin.com/company/519777/"
+        }
+      },
+      {
+        "start": 49,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/526765/",
+        "textLink": null,
+        "company": {
+          "id": "526765",
+          "name": "GetApp",
+          "linkedinUrl": "https://www.linkedin.com/company/526765/"
+        }
+      },
+      {
+        "start": 612,
+        "length": 2,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2641084/",
+        "textLink": null,
+        "company": {
+          "id": "2641084",
+          "name": "G2",
+          "linkedinUrl": "https://www.linkedin.com/company/2641084/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "universalName": null,
+      "publicIdentifier": "godardabel",
+      "type": "profile",
+      "name": "Godard Abel",
+      "linkedinUrl": "https://www.linkedin.com/in/godardabel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g",
+      "info": "CEO @ G2 | PEAK Entrepreneur",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C5603AQF2xPA_A5YPIg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1653323249034?e=1799280000&v=beta&t=IoYH511T_Bp5xhfr0-6xRZxTqx8dp2MOyxBzkNMqgU4",
+        "width": 450,
+        "height": 450
+      },
+      "urn": "73475",
+      "profileId": "ACoAAAABHwMBpbcY7pw4SRYTrbQjboxhDlSEq7g"
+    },
+    "postedAt": {
+      "timestamp": 1794333934082,
+      "date": "2026-11-10T18:05:34.082Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQEja1NwFj9pEw/videocover-high/B56aHC9ghuJUBM-/0/1794323557721?e=1798056000&v=beta&t=bUgiKk8s8CvbUllUuMp2xfp7Rr6z7atyRpp5mERnaA0",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQEja1NwFj9pEw/CeJxzMjVL9HC2TM8o9Qp1KdfVcULmh0L5bvGmRWkeBo6OaPKRaPxkJPXJnhaOrmjy-boAB8UgJg?e=1798056000&v=beta&t=6tg2BFrsoODeNVcUcyyBXhCL_e6tAGkULkeXtg6tKs8"
+    },
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1794333934082,
+      "date": "2026-11-10T18:05:34.082Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/godardabel_when-we-closed-on-capterra-software-advice-ugcPost-7525723343954595840-byOl?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7525981997056561152?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7525981997056561152%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=srPYfmgZnJe2A2ShSGcLkg%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7525981997056561152",
+    "shareUrn": "urn:li:ugcPost:7525723343954595840",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525723343954595840",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7525723343954595840",
+      "likes": 333,
+      "comments": 32,
+      "shares": 51,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 232
+        },
+        {
+          "type": "PRAISE",
+          "count": 71
+        },
+        {
+          "type": "EMPATHY",
+          "count": 25
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 3
+        },
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488696551872307200",
+    "linkedinUrl": "https://www.linkedin.com/posts/linkedin-for-mktg_want-to-get-cited-in-ai-search-activity-7471143405738209280-baZ-",
+    "content": "Structure is key. Our latest research shows that listicles ranking tools or vendors make up 54% of the most cited content. https://lnkd.in/dAwwZv9q",
+    "contentAttributes": [
+      {
+        "start": 123,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dAwwZv9q"
+      }
+    ],
+    "author": {
+      "id": "4973896",
+      "universalName": "linkedin-for-mktg",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "LinkedIn for Marketing",
+      "linkedinUrl": "https://www.linkedin.com/showcase/linkedin-for-mktg/posts",
+      "info": "5,717,894 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEJizgp-XVuMg/company-logo_400_400/company-logo_400_400/0/1719419346821/linkedin_ads_logo?e=1799280000&v=beta&t=aXSdaGmYS-egZDkqGHQaMHcuesrCkcq2idaiU9OwWak",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "4973896",
+      "companyId": "4973896"
+    },
+    "postedAt": {
+      "timestamp": 1785444391220,
+      "date": "2026-07-30T20:46:31.220Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Want to get cited in AI Search?",
+      "subtitle": "linkedin.com",
+      "link": "https://www.linkedin.com/business/marketing/blog/ai-search/new-meltwater-research-shares-5-insights-from-9-million-citations?mcid=7470814392020877312&src=li-scin",
+      "linkLabel": "Open article: Want to get cited in AI Search? by linkedin.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D10AQHUZoeheyMGgA/image-shrink_1280/B4DZ6yJ_w_JcAg-/0/1781105425732/v1png?e=1798056000&v=beta&t=sOxvR7pbZj_XQV2VqqwgfTVUdlns9mlblUoOB384I2g",
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1785444391220,
+      "date": "2026-07-30T20:46:31.220Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/linkedin-for-mktg_want-to-get-cited-in-ai-search-activity-7471143405738209280-baZ-?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7488696551872307200?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7488696551872307200%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=9ECMnGTRTfxcIT1JrsFG7g%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7488696551872307200",
+    "shareUrn": "urn:li:share:7471143405138579457",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7471143405138579457",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7471143405738209280",
+      "likes": 370,
+      "comments": 46,
+      "shares": 30,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 304
+        },
+        {
+          "type": "INTEREST",
+          "count": 52
+        },
+        {
+          "type": "PRAISE",
+          "count": 8
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7519042367140610048",
+    "linkedinUrl": "https://www.linkedin.com/posts/lavergneaxel_gone-in-7-days-why-google-reviews-disappear-ugcPost-7519018490310209537-FM8F",
+    "content": "Have you ever noticed that Google randomly removes some of your reviews? \n\nAs with all things Google, there have been many theories as to what signals they look at, and how they determine that some reviews should be removed, and others shouldn't. \n\nAnd we've been increasingly asked about this at reviewflowz, understandably. \n\nIt's incredibly painful to see your work go up in smoke randomly after you've overcome the awkwardness of asking for public feedback. With no explanation whatsoever. \n\nSo we worked with the Cartelis team to figure out what was causing Google to remove those seemingly legitimate reviews.\n\nWe picked 9,048 Google Maps profiles at random in the US & the EU, from 7 different industries, and monitored all of their reviews for 2 weeks. We ended up with right under 5 million reviews, and 5000 deleted reviews to analyse.\n\nWe compiled our findings into a full report, which is now available for download. Some of our findings are listed below, and there are many more on the reviewflowz website (link in first comment).\n\nHuge thanks to Romain Raffegeau, Matthieu Giraud-Sauveur, and Quentin Sureau for working with me on this research.\n\nThe full report is free. Link in the comments.",
+    "contentAttributes": [
+      {
+        "start": 297,
+        "length": 11,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/74474533/",
+        "textLink": null,
+        "company": {
+          "id": "74474533",
+          "name": "Reviewflowz",
+          "linkedinUrl": "https://www.linkedin.com/company/74474533/"
+        }
+      },
+      {
+        "start": 518,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/15085181/",
+        "textLink": null,
+        "company": {
+          "id": "15085181",
+          "name": "Cartelis",
+          "linkedinUrl": "https://www.linkedin.com/company/15085181/"
+        }
+      },
+      {
+        "start": 999,
+        "length": 11,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/74474533/",
+        "textLink": null,
+        "company": {
+          "id": "74474533",
+          "name": "Reviewflowz",
+          "linkedinUrl": "https://www.linkedin.com/company/74474533/"
+        }
+      },
+      {
+        "start": 1060,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAJWCoABDE_M6mPAmq3qp69xmcjcYyB6zSs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAJWCoABDE_M6mPAmq3qp69xmcjcYyB6zSs",
+          "firstName": "Romain",
+          "lastName": "Raffegeau",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAJWCoABDE_M6mPAmq3qp69xmcjcYyB6zSs",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1078,
+        "length": 23,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADaHdy8BI1IeBmGzent2RbTvEKKOLEyddrM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADaHdy8BI1IeBmGzent2RbTvEKKOLEyddrM",
+          "firstName": "Matthieu",
+          "lastName": "Giraud-Sauveur",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADaHdy8BI1IeBmGzent2RbTvEKKOLEyddrM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1107,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABJOYrUBDRBG6bJxBBrJx-92_Y2mrGPK5J8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABJOYrUBDRBG6bJxBBrJx-92_Y2mrGPK5J8",
+          "firstName": "Quentin",
+          "lastName": "Sureau",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABJOYrUBDRBG6bJxBBrJx-92_Y2mrGPK5J8",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAABTCagIB3NVaMTRxrOUh5pJIklA-buPNLws",
+      "universalName": null,
+      "publicIdentifier": "lavergneaxel",
+      "type": "profile",
+      "name": "Axel Lavergne",
+      "linkedinUrl": "https://www.linkedin.com/in/lavergneaxel?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABTCagIB3NVaMTRxrOUh5pJIklA-buPNLws",
+      "info": "Founder @ Reviewflowz - We help customer obsessed companies improve their review game",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQH2Yb4rV1ToPA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1726473118969?e=1799280000&v=beta&t=vfESauvCfxQ-wseD2TDRjKuQmcdUHB_Y7C7RkgJHvvA",
+        "width": 550,
+        "height": 550
+      },
+      "urn": "348285442",
+      "profileId": "ACoAABTCagIB3NVaMTRxrOUh5pJIklA-buPNLws"
+    },
+    "postedAt": {
+      "timestamp": 1792679397378,
+      "date": "2026-10-22T14:29:57.378Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Gone in 7 days: Why google reviews disappear. ",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-sanitized-pdf/B4EaFjrKGxIgA8-/0/1792673621909?e=1798056000&v=beta&t=cDmh2Hrn4PkaQ6Xahe4fKL_yhh1SYN5HVH_high4n8I",
+      "coverPages": [
+        {
+          "width": 1541,
+          "height": 1927,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-cover-images_1920/B4EaFjrKGxIgBM-/0/1792673655979?e=1798056000&v=beta&t=hf-dbIv22kdxZDT3Njvn8RMhXlju7Xri-4lWlxGXYCM",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-cover-images_1920/B4EaFjrKGxIgBM-/1/1792673655979?e=1798056000&v=beta&t=Mt-QsptlsRAeAn7h_6CKvKCffFNIuePwNQywS4dEG5I",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-cover-images_1920/B4EaFjrKGxIgBM-/2/1792673655979?e=1798056000&v=beta&t=vrNwtES1PllPIVf6ZWZM7OeUjLRZiGGdRJrTbTvyrD0"
+          ]
+        }
+      ],
+      "totalPageCount": 12,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-master-manifest/B4EaFjrKGxIgBU-/0/1792673655978?e=1798056000&v=beta&t=Vjgtyw8ymusDUg-vPWPZNCI4CsDRvp4tg5D5kcw38k4",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4E1FAQH_RNB0zQVh3Q",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-transcript/B4EaFjrKGxIgA0-/0/1792673655978?e=1798070400&v=beta&t=7OE_qfnVP7af9Y8XAdT2feIG_gCO-i8WauWoocLWWak",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-pdf-analyzed/B4EaFjrKGxIgAY-/0/1792673655978?e=1798070400&v=beta&t=TaxHJP01ihCIlq8F0ywu7J4cPK1DvpLveRIoJQxliHw",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 1023,
+            "height": 1280,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-images_1280/B4EaFjrKGxIgAQ-/0/1792673655978?e=1798070400&v=beta&t=1X8DEy5ZA5TzFmx8YwD65VPpVQyR5OHWltl_U4W_DBg"
+          },
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-images_160/B4EaFjrKGxIgAc-/0/1792673655978?e=1798070400&v=beta&t=94JWV7IGdzDzpfhdVxpvEuyFQpoKZmXJB5n9CuJQVbU"
+          },
+          {
+            "width": 641,
+            "height": 801,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-images_800/B4EaFjrKGxIgAk-/0/1792673655978?e=1798070400&v=beta&t=PPOIN1q1e5VSILo05ghwXa0UOSSPFeI4LMD_EGMkkZk"
+          },
+          {
+            "width": 393,
+            "height": 492,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-images_480/B4EaFjrKGxIgAg-/0/1792673655978?e=1798070400&v=beta&t=2KgHvCRDtQSQOTMGif7Shkve_cs3UHsFZ5-u6ukZS9M"
+          },
+          {
+            "width": 1541,
+            "height": 1927,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQH_RNB0zQVh3Q/feedshare-document-images_1920/B4EaFjrKGxIgAo-/0/1792673655978?e=1798070400&v=beta&t=BZonqdKOBORbgJrEleAUwf3hmbXBouI9EYr0mfcLRWI"
+          }
+        ]
+      }
+    },
+    "repostedBy": {
+      "name": "B2B SaaS Reviews",
+      "publicIdentifier": null,
+      "universalName": "b2b-saas-reviews",
+      "linkedinUrl": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634"
+    },
+    "repostedAt": {
+      "timestamp": 1792679397378,
+      "date": "2026-10-22T14:29:57.378Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/lavergneaxel_gone-in-7-days-why-google-reviews-disappear-ugcPost-7519018490310209537-FM8F?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7519042367140610048?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7519042367140610048%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=10w6mpHpk2BzMYVQ%2FnMXkA%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/b2b-saas-reviews/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A80476634",
+      "text": "B2B SaaS Reviews reposted this"
+    },
+    "entityId": "7519042367140610048",
+    "shareUrn": "urn:li:ugcPost:7519018490310209537",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519018490310209537",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7519018490310209537",
+      "likes": 46,
+      "comments": 4,
+      "shares": 9,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 34
+        },
+        {
+          "type": "PRAISE",
+          "count": 6
+        },
+        {
+          "type": "INTEREST",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/b2b-saas-reviews",
+      "sessionId": "36f596e6-109d-424b-9dad-cd750a825489"
+    }
+  }
+]

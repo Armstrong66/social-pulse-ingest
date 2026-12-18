@@ -1,0 +1,76 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGgq2PB4oXHuA/feedshare-shrink_1280/B4DaBhpqiYIQAM-/0/1788344707476?e=1799280000&v=beta&t=KCb1EToeXB7MyMnoYCFvqhUwSxNRAq-wAqnZbZrUbZY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1463,
+        "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQHJsbMd0r0svQ/company-logo_400_400/company-logo_400_400/0/1630630448083?e=1799280000&v=beta&t=-KvaBkY5uigEsih_M5J6mZu8VKvSG6BVJzJsjpOwahc",
+        "name": "Enalito - AI Based Marketing Automation App for online D2C Brands",
+        "public_identifier": "enalito",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/enalito",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-02T10:25:08.701Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Every shopper is different. Your marketing should be too. \n\nPersonalization is no longer just about recommending a product. It’s about understanding what each shopper wants, when they want it, and how they prefer to engage.\n\nWith Enalito, eCommerce brands can use customer behavior and data to create personalized shopping experiences that feel more relevant at every stage of the customer journey.\n\nFrom smarter segmentation to personalized campaigns and targeted engagement, give every shopper a reason to connect, click, and convert.\n\nRight customer. Right experience. Right time.\n\nWant to see how personalization can improve your eCommerce conversions?\n\n👉 Explore Enalito and discover smarter ways to engage your shoppers.\n\n#Enalito #Ecommerce #EcommerceMarketing #Personalization #CustomerExperience #CustomerEngagement #MarketingAutomation #DigitalMarketing #EcommerceGrowth #ConversionOptimization #ShopperExperience #SmartMarketing #RetailTech #D2C",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7500861365084110849",
+      "urn": "urn:li:activity:7500861365084110849"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHu1S-g1f1l7w/feedshare-shrink_1280/B4DaApFawQHcAM-/0/1787395681542?e=1799280000&v=beta&t=9ymXLqqLkcKMOO3_YutzTnrB6cBKwj4HoNRfSpmONZ8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1463,
+        "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQHJsbMd0r0svQ/company-logo_400_400/company-logo_400_400/0/1630630448083?e=1799280000&v=beta&t=-KvaBkY5uigEsih_M5J6mZu8VKvSG6BVJzJsjpOwahc",
+        "name": "Enalito - AI Based Marketing Automation App for online D2C Brands",
+        "public_identifier": "enalito",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/enalito",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-22T10:48:02.710Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Personalization isn’t just a feature \nit’s a better way to grow. 🚀\n\nWith Enalito, eCommerce brands can understand their customers, deliver more relevant experiences, and automate engagement across the customer journey.\n\nSmarter insights. \nBetter experiences. \nStronger growth.\n\n#Enalito #eCommerce #Personalization #eCommerceMarketing #MarketingAutomation #CustomerExperience #AIinMarketing #eCommerceGrowth",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7496880861573865472",
+      "urn": "urn:li:activity:7496880861573865472"
+    }
+  ],
+  "status": "success",
+  "total": 2
+}

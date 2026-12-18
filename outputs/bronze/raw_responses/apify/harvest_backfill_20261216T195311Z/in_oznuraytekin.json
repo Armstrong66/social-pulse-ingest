@@ -1,0 +1,1964 @@
+[
+  {
+    "type": "post",
+    "id": "7452043249843666945",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_adobesummit-agenticai-adobeworkfront-activity-7452043249843666945-b8nj",
+    "content": "🏎️ In Formula 1, the difference between winning and losing isn't just speed — it's knowing exactly when to trust the system and when to take control.\nTrust is earned lap by lap — not granted all at once. Earn the trust, expand the autonomy, unlock human capacity for what truly matters. That's what we have been obsessing over with AI in enterprise work — and I get to share it live at Adobe Summit this week.\n🎯 S802 — Reimagining Enterprise Workflows with Agentic AI with amazing Steve Wirig. What does Formula 1 have in common with Agentic AI? More than you'd think.  Come find out how we're bringing that same thinking to enterprise workflows — where marketing teams are buried in operational complexity and AI is changing everything: setup, approvals, insights, all in plain language. See you there. 🏁\n🔧 L823 — Tips & Tricks to Maximize Agentic Capabilities in Adobe Workfront 📅 Mon Apr 20 | 4:30–6:00 PM PDT & Wed Apr 22 | 11:00 AM–12:30 PM PDT with Erika O'Neal, Sargis Markosyan and Jeremy Flores. If S802 shows you the vision, L823 puts it in your hands. No slides. No watching. You build it yourself — convert a brief, create planning workspaces, run AI-powered approvals, surface insights instantly. Walk out with skills you can use. 🔩\nNone of this happened without great LT and an extraordinary pit crew 🙏 . Brent Rudewick, Bryan Pino, Erika O'Neal, Steve Wirig, Paul Vaughn, Daniel Sheinberg, Thomas Valletta, Jeff Brown, Warren Serenbetz,  Julie Johnson, @Brooke Holman, Dan Vineyard, Dustin Ground,  Sargis Markosyan, Jamie Wahlin, Craig Mathis, Matt Mitchell, Brett Rees,  Robert Elibekyan, Travis Jordan, Khachatur Sedrakyan, Horia Galatanu — and countless PMs and engineers who made it real. So incredibly proud of what we built together.\nIf you're at Summit — find me. I love connecting with people who care about where work is going. 🚀\n👉 https://lnkd.in/g5DW6MJS\n#AdobeSummit #AgenticAI #AdobeWorkfront #ProductManagement #EnterpriseAI #FutureOfWork #AIStrategy",
+    "contentAttributes": [
+      {
+        "start": 481,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+          "firstName": "Steve",
+          "lastName": "Wirig",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 955,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+          "firstName": "Erika",
+          "lastName": "O'Neal",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 969,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+          "firstName": "Sargis",
+          "lastName": "Markosyan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 990,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAxeRNYB_JyIgv3EHuzAwhT_NN7QQV4DZZo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAxeRNYB_JyIgv3EHuzAwhT_NN7QQV4DZZo",
+          "firstName": "Jeremy",
+          "lastName": "Flores",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAxeRNYB_JyIgv3EHuzAwhT_NN7QQV4DZZo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1319,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAFJNYUBlG6p2bWZX2GbWlKENJY5_LGk50U",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAFJNYUBlG6p2bWZX2GbWlKENJY5_LGk50U",
+          "firstName": "Brent",
+          "lastName": "Rudewick",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAFJNYUBlG6p2bWZX2GbWlKENJY5_LGk50U",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1335,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAsm1QBdQGMg4BvjIkg6N5NNiItzKOH-W8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAsm1QBdQGMg4BvjIkg6N5NNiItzKOH-W8",
+          "firstName": "Bryan",
+          "lastName": "Pino",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAsm1QBdQGMg4BvjIkg6N5NNiItzKOH-W8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1347,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+          "firstName": "Erika",
+          "lastName": "O'Neal",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAB2BTTUBZoBqQjLI7O_oTvLZn2BNeooPlEQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1361,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+          "firstName": "Steve",
+          "lastName": "Wirig",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA0AoIB_fTe52lx3vPIjRJk31tsCHxGUPE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1374,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABoXG8B0_9Y5maaauWCMqLBFvywdTp4YFc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABoXG8B0_9Y5maaauWCMqLBFvywdTp4YFc",
+          "firstName": "Paul",
+          "lastName": "Vaughn",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABoXG8B0_9Y5maaauWCMqLBFvywdTp4YFc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1387,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAmkncBU1jW3P7uKeyuOWrNjvXjEyRlN8M",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAmkncBU1jW3P7uKeyuOWrNjvXjEyRlN8M",
+          "firstName": "Daniel",
+          "lastName": "Sheinberg",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAmkncBU1jW3P7uKeyuOWrNjvXjEyRlN8M",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1405,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAhdk8BlZVskrv_YnNnxScJsG3su8fB9q0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAhdk8BlZVskrv_YnNnxScJsG3su8fB9q0",
+          "firstName": "Thomas",
+          "lastName": "Valletta",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAhdk8BlZVskrv_YnNnxScJsG3su8fB9q0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1422,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADQYswBbORFpCgM5XFQvLSly4t5ahhelJc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADQYswBbORFpCgM5XFQvLSly4t5ahhelJc",
+          "firstName": "Jeff",
+          "lastName": "Brown",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADQYswBbORFpCgM5XFQvLSly4t5ahhelJc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1434,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAM96tAB8I8gX4vZ9KFk1GQik9pvHGPjRso",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAM96tAB8I8gX4vZ9KFk1GQik9pvHGPjRso",
+          "firstName": "Warren",
+          "lastName": "Serenbetz",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAM96tAB8I8gX4vZ9KFk1GQik9pvHGPjRso",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1453,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA1Td_sBRXCDelcs7h37Rk-5KQfCf_pd09c",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA1Td_sBRXCDelcs7h37Rk-5KQfCf_pd09c",
+          "firstName": "Julie",
+          "lastName": "Johnson",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAA1Td_sBRXCDelcs7h37Rk-5KQfCf_pd09c",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1484,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACEA2p0Bc0y-ADStavORakRXGzraHyk_OzM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACEA2p0Bc0y-ADStavORakRXGzraHyk_OzM",
+          "firstName": "Dan",
+          "lastName": "Vineyard",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACEA2p0Bc0y-ADStavORakRXGzraHyk_OzM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1498,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABUracBssXo0grLwZDrnp5AcJb3SFYOou8",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABUracBssXo0grLwZDrnp5AcJb3SFYOou8",
+          "firstName": "Dustin",
+          "lastName": "Ground",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABUracBssXo0grLwZDrnp5AcJb3SFYOou8",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1514,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+          "firstName": "Sargis",
+          "lastName": "Markosyan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAfmY70BJwNluUufHn5etbt_nT_cVeDcvtA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1532,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABTcZxsB2sDLf0NNQ90C53oymbhlkFNeFzQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABTcZxsB2sDLf0NNQ90C53oymbhlkFNeFzQ",
+          "firstName": "Jamie",
+          "lastName": "Wahlin",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABTcZxsB2sDLf0NNQ90C53oymbhlkFNeFzQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1546,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADw5_4BVFO7zJOIIsH1daAfaAZlNz8uLoA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADw5_4BVFO7zJOIIsH1daAfaAZlNz8uLoA",
+          "firstName": "Craig",
+          "lastName": "Mathis",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADw5_4BVFO7zJOIIsH1daAfaAZlNz8uLoA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1560,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAACs3ZwBAuq55308CmOm8soO3SMeKiIwPRs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAACs3ZwBAuq55308CmOm8soO3SMeKiIwPRs",
+          "firstName": "Matt",
+          "lastName": "Mitchell",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAACs3ZwBAuq55308CmOm8soO3SMeKiIwPRs",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1575,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAALDVKMB_340J4AWinu8dxRgMRp9UeFIkYo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAALDVKMB_340J4AWinu8dxRgMRp9UeFIkYo",
+          "firstName": "Brett",
+          "lastName": "Rees",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAALDVKMB_340J4AWinu8dxRgMRp9UeFIkYo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1588,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACnA-eMBTGNwa6lBURhI3JT_S79Pmbe_dUg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACnA-eMBTGNwa6lBURhI3JT_S79Pmbe_dUg",
+          "firstName": "Robert",
+          "lastName": "Elibekyan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACnA-eMBTGNwa6lBURhI3JT_S79Pmbe_dUg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1606,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADKLJgB7plifszOG7F3GNDMhsde-6MVPjo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADKLJgB7plifszOG7F3GNDMhsde-6MVPjo",
+          "firstName": "Travis",
+          "lastName": "Jordan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADKLJgB7plifszOG7F3GNDMhsde-6MVPjo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1621,
+        "length": 19,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABnNIqMBSZ_zCwGBlEGfZAhcbk3yYqx0M4E",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABnNIqMBSZ_zCwGBlEGfZAhcbk3yYqx0M4E",
+          "firstName": "Khachatur",
+          "lastName": "Sedrakyan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABnNIqMBSZ_zCwGBlEGfZAhcbk3yYqx0M4E",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1642,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADl7aIBnrLaWeHDrjnSCSSAL10AWeflfPc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADl7aIBnrLaWeHDrjnSCSSAL10AWeflfPc",
+          "firstName": "Horia",
+          "lastName": "Galatanu",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADl7aIBnrLaWeHDrjnSCSSAL10AWeflfPc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1857,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g5DW6MJS"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1776705563031,
+      "date": "2026-04-20T17:19:23.031Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQEncj2Rzl2z-w/feedshare-image-high-res/B56Z2r52OnHkAU-/0/1776705561907?e=1799280000&v=beta&t=K6wP5nF2zKv7-w88pQQuODXp-fH0d_kCHFrVLlZBZ_M",
+        "width": 1420,
+        "height": 829
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_adobesummit-agenticai-adobeworkfront-activity-7452043249843666945-b8nj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452043249843666945",
+    "shareUrn": "urn:li:share:7452043248258170880",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452043248258170880",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452043249843666945",
+      "likes": 106,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 81
+        },
+        {
+          "type": "PRAISE",
+          "count": 18
+        },
+        {
+          "type": "EMPATHY",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6669702907656597504",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_was-on-ac360-last-night-talking-about-higher-activity-6669702907656597504-HvIA",
+    "content": "Interested in the future of higher education? If so, highly recommend watching this video from Scott Galloway.\nYou have got to love Anderson Cooper's reaction at the end. Funny enough I felt the same way too :-)",
+    "contentAttributes": [
+      {
+        "start": 95,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE",
+          "firstName": "Scott",
+          "lastName": "Galloway",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1590181090273,
+      "date": "2020-05-22T20:58:10.273Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6669632152386203648",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_was-on-ac360-last-night-talking-about-higher-activity-6669702907656597504-HvIA?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6669702907656597504",
+    "shareUrn": "urn:li:ugcPost:6669702906985488384",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6669702906985488384",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6669632152386203648",
+      "linkedinUrl": "https://www.linkedin.com/posts/profgalloway_was-on-ac360-last-night-talking-about-higher-activity-6669632152386203648--WfK",
+      "content": "Was on AC360 last night talking about higher education. Anderson wants to take my class. He'll have to do it on zoom. (Video)\n\nhttps://lnkd.in/ddT79Kp",
+      "contentAttributes": [
+        {
+          "start": 127,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/ddT79Kp"
+        }
+      ],
+      "author": {
+        "id": "ACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE",
+        "universalName": null,
+        "publicIdentifier": "profgalloway",
+        "type": "profile",
+        "name": "Scott Galloway",
+        "linkedinUrl": "https://www.linkedin.com/in/profgalloway?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE",
+        "info": "Professor of Marketing, NYU | Bestselling Author | Founder, Prof G Media | Host #ProfGPod, #PivotPodcast, #ProfGMarkets, #RagingModerates",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4E03AQFDCAzTECuIiQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1614739906857?e=1799280000&v=beta&t=IHdVbBRJKzUBb3nXFHKLRshhzJtNVeIbcXsCZ5x6G40",
+          "width": 632,
+          "height": 632
+        },
+        "urn": "10327824",
+        "profileId": "ACoAAACdlxABjU5S5BXZoEThBko-HdXidpl42zE"
+      },
+      "postedAt": {
+        "timestamp": 1590164220902,
+        "date": "2020-05-22T16:17:00.902Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "postVideo": {
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/C4D05AQHkOl1tf1sszQ/feedshare-video-captions-thumbnails-ambry-videocover_low/feedshare-video-captions-thumbnails-ambry-videocover_low/0/1590163896657?e=1798056000&v=beta&t=416CIMGZApaeGbcWwH9f2TJ845UPCABq6Hpkdk_LrWU",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/C4D05AQHkOl1tf1sszQ/CeJyly20KgCAMANALNTALryNTJ5P8CLWg20dXaO__i0RhMHaCOwVq4PGcqdUBk6_iKqY8AIvrD3AelrXZLaK3Rqljif_uqgVZdCV5k9wvv9OwhKE?e=1798056000&v=beta&t=r4PQ5OGh60e-AKPbr38lBQYTLZrmLv5Y-juO8g_dd2k"
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/profgalloway_was-on-ac360-last-night-talking-about-higher-activity-6669632152386203648--WfK?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6669632152386203648",
+      "shareUrn": "urn:li:ugcPost:6669630056165335040",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6669630056165335040",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6669630056165335040",
+        "likes": 3247,
+        "comments": 344,
+        "shares": 838,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 2822
+          },
+          {
+            "type": "INTEREST",
+            "count": 211
+          },
+          {
+            "type": "PRAISE",
+            "count": 157
+          },
+          {
+            "type": "EMPATHY",
+            "count": 36
+          },
+          {
+            "type": "MAYBE",
+            "count": 21
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6669702906985488384",
+      "likes": 13,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6543884465880477696",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_can-a-book-inspire-children-to-follow-their-activity-6543884465880477696-932D",
+    "content": "Crazy things do happen! After connecting with Arianna Huffington over email (awesome, right? ), finally decided to share the story on why would a woman in tech, take the time to write a book to inspire children. The article just came out on ThriveGlobal (Arianna's new platform)\n\n#inspireachild #kidsdreamsmatter #littlebunnymay",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1560183636160,
+      "date": "2019-06-10T16:20:36.160Z",
+      "postedAgoShort": "7yr",
+      "postedAgoText": "7 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Can a book inspire children to follow their dreams? - Thrive Global",
+      "subtitle": "thriveglobal.com  ",
+      "link": "https://thriveglobal.com/stories/can-a-book-inspire-children-to-follow-their-dreams/amp/",
+      "linkLabel": "Open article: Can a book inspire children to follow their dreams? - Thrive Global by thriveglobal.com",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_can-a-book-inspire-children-to-follow-their-activity-6543884465880477696-932D?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6543884465880477696",
+    "shareUrn": "urn:li:share:6543884465372975104",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6543884465372975104",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6543884465880477696",
+      "likes": 60,
+      "comments": 6,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 56
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7251644773025906688",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_genstudio-for-performance-marketing-adobe-activity-7251644773025906688-yQlM",
+    "content": "Exciting news!\nToday marks the official launch of Adobe GenStudio for Performance Marketing. 🌟 Sometimes, the sun, the stars, and the moon align just right. After a year filled with countless iterations, numerous codenames, and incredible teamwork, we've brought Adobe GenStudio to life.\nA huge thank you to everyone who contributed to this journey. Your dedication and collaboration made this possible.\nLooking forward to seeing how our customers will use GenStudio for Performance Marketing and transform the future . 🚀\n\nCheck it out at https://lnkd.in/gH2kJhhZ\n\n#AdobeGenStudio, #PerformanceMarketing, #GenAI",
+    "contentAttributes": [
+      {
+        "start": 539,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gH2kJhhZ"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1728926842934,
+      "date": "2024-10-14T17:27:22.934Z",
+      "postedAgoShort": "2yr",
+      "postedAgoText": "2 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "GenStudio for Performance Marketing | Adobe Experience Cloud",
+      "subtitle": "business.adobe.com",
+      "link": "https://business.adobe.com/products/genstudio-for-performance-marketing.html",
+      "linkLabel": "Open article: GenStudio for Performance Marketing | Adobe Experience Cloud by business.adobe.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQFDOQrsDDGxkw/articleshare-shrink_800/articleshare-shrink_800/0/1728916882157?e=1798056000&v=beta&t=SPWHCA_9RgGTo-aHqkYW6JvJGldQSDqFzCTyfDXebGU",
+        "width": 757,
+        "height": 426
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_genstudio-for-performance-marketing-adobe-activity-7251644773025906688-yQlM?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7251644773025906688",
+    "shareUrn": "urn:li:share:7251644772166090752",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7251644772166090752",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7251644773025906688",
+      "likes": 70,
+      "comments": 7,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 52
+        },
+        {
+          "type": "PRAISE",
+          "count": 15
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6652989072899887104",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_how-best-to-answer-what-is-your-greatest-activity-6652989072899887104-E9ol",
+    "content": "\"What is your greatest accomplishment?\" This is by far my favorite interview question.  Here is a view on how it can be best answered by yours truly. Thanks UpJourney and Carmen Jacob for the opportunity!",
+    "contentAttributes": [
+      {
+        "start": 157,
+        "length": 9,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/18400955/",
+        "textLink": null,
+        "company": {
+          "id": "18400955",
+          "name": "UpJourney",
+          "linkedinUrl": "https://www.linkedin.com/company/18400955/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1586196201539,
+      "date": "2020-04-06T18:03:21.539Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6652985544764608512",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_how-best-to-answer-what-is-your-greatest-activity-6652989072899887104-E9ol?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6652989072899887104",
+    "shareUrn": "urn:li:share:6652989072241369089",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6652989072241369089",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6652985544764608512",
+      "linkedinUrl": "https://www.linkedin.com/posts/edhabit_how-best-to-answer-what-is-your-greatest-activity-6652985544764608512-tSfz",
+      "content": "Would you like to know how to best answer \"What Is Your Greatest Accomplishment?” question in interviews.  Our CEO Oznur Aytekin answered it alongside incredible professionals. Check this amazing article out by Carmen Jacob and UpJourney.\n\nhttps://lnkd.in/ddJvDVb\n\n#leadership  #interviewprep  #edhabit",
+      "contentAttributes": [
+        {
+          "start": 115,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+            "firstName": "Oznur",
+            "lastName": "Aytekin",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 228,
+          "length": 9,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/18400955/",
+          "textLink": null,
+          "company": {
+            "id": "18400955",
+            "name": "UpJourney",
+            "linkedinUrl": "https://www.linkedin.com/company/18400955/"
+          }
+        },
+        {
+          "start": 240,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/ddJvDVb"
+        }
+      ],
+      "author": {
+        "id": "12591996",
+        "universalName": "edhabit",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Edhabit",
+        "linkedinUrl": "https://www.linkedin.com/company/edhabit/posts",
+        "info": "66 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4D0BAQGJkm_zLQIZhg/company-logo_400_400/company-logo_400_400/0/1630516256331/edhabit_logo?e=1799280000&v=beta&t=h1yTi4-M1MON61AJfHu7lGTDzNGCYNmD1sHtZYlLI0o",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "12591996",
+        "companyId": "12591996"
+      },
+      "postedAt": {
+        "timestamp": 1586195360366,
+        "date": "2020-04-06T17:49:20.366Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "How Best To Answer: “What Is Your Greatest Accomplishment?”",
+        "subtitle": "upjourney.com",
+        "link": "https://upjourney.com/how-to-answer-what-is-your-greatest-accomplishment",
+        "linkLabel": "Open article: How Best To Answer: “What Is Your Greatest Accomplishment?” by upjourney.com",
+        "description": null,
+        "image": {
+          "url": "https://media.licdn.com/dms/image/sync/v2/C4D27AQEUUaAJdWMt6w/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1771907488023?e=1798056000&v=beta&t=Z_KmfDerRfcCzHPJq9andvi1sT7ximHctX63dZjVWnA",
+          "width": 1200,
+          "height": 800
+        }
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/edhabit_how-best-to-answer-what-is-your-greatest-activity-6652985544764608512-tSfz?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6652985544764608512",
+      "shareUrn": "urn:li:share:6652985544156422144",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6652985544156422144",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6652985544764608512",
+        "likes": 1,
+        "comments": 0,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6652989072899887104",
+      "likes": 19,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6671949583347654656",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_oznur-aytekin-founder-of-edhabit-activity-6671949583347654656-7sJs",
+    "content": "Do you have any productivity tips? What is your favorite? \nEven without the commute, it's hard(!) to do all the things we want to do. I shared my favorite - Pomodoro technique in this article.  I certainly don't do it as often as I would like to. Even doing it occasionally is helpful though – it reminds me that time is precious and that we should focus on making an impact.  Well, occasionally getting up from my desk does not hurt either! :-)",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1590716739499,
+      "date": "2020-05-29T01:45:39.499Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6671813575306166272",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_oznur-aytekin-founder-of-edhabit-activity-6671949583347654656-7sJs?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6671949583347654656",
+    "shareUrn": "urn:li:share:6671949582680788992",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6671949582680788992",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6671813575306166272",
+      "linkedinUrl": "https://www.linkedin.com/posts/edhabit_oznur-aytekin-founder-of-edhabit-activity-6671813575306166272-KO8Y",
+      "content": "Check out our CEO's new interview on Ideamensch about productivity tips and the pomodoro technique! Thank you ideamensch! \nhttps://lnkd.in/dWtyu6U \n#edhabit #productivity #pomodoro #careertips #career #careeradvice #success #interview #careerstrategy",
+      "contentAttributes": [
+        {
+          "start": 110,
+          "length": 10,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/951473/",
+          "textLink": null,
+          "company": {
+            "id": "951473",
+            "name": "ideamensch",
+            "linkedinUrl": "https://www.linkedin.com/company/951473/"
+          }
+        },
+        {
+          "start": 123,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/dWtyu6U"
+        }
+      ],
+      "author": {
+        "id": "12591996",
+        "universalName": "edhabit",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Edhabit",
+        "linkedinUrl": "https://www.linkedin.com/company/edhabit/posts",
+        "info": "66 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4D0BAQGJkm_zLQIZhg/company-logo_400_400/company-logo_400_400/0/1630516256331/edhabit_logo?e=1799280000&v=beta&t=h1yTi4-M1MON61AJfHu7lGTDzNGCYNmD1sHtZYlLI0o",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "12591996",
+        "companyId": "12591996"
+      },
+      "postedAt": {
+        "timestamp": 1590684312655,
+        "date": "2020-05-28T16:45:12.655Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "Oznur Aytekin - Founder of Edhabit",
+        "subtitle": "ideamensch.com",
+        "link": "https://ideamensch.com/oznur-aytekin/",
+        "linkLabel": "Open article: Oznur Aytekin - Founder of Edhabit by ideamensch.com",
+        "description": null,
+        "image": {
+          "url": "https://media.licdn.com/dms/image/sync/v2/C4E27AQH3U7PJkhTXaQ/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1777128049112?e=1798056000&v=beta&t=UoQtX6Z8jcBcak4gbFZRE1l1qYR4iEwLLij_mi26_Lk",
+          "width": 973,
+          "height": 800
+        }
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/edhabit_oznur-aytekin-founder-of-edhabit-activity-6671813575306166272-KO8Y?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6671813575306166272",
+      "shareUrn": "urn:li:share:6671813574496673792",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6671813574496673792",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6671813575306166272",
+        "likes": 14,
+        "comments": 0,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 10
+          },
+          {
+            "type": "PRAISE",
+            "count": 4
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6671949583347654656",
+      "likes": 49,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 43
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6006470573834645504",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_ranked-the-hottest-pre-ipo-ad-tech-startups-activity-6006470573834645504-PP-q",
+    "content": "xAd: One of the hottest pre-IPO ad tech startups, for the 3rd year in a row.   \nhttps://lnkd.in/b79cUzD",
+    "contentAttributes": [
+      {
+        "start": 80,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/b79cUzD"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1432054179629,
+      "date": "2015-05-19T16:49:39.629Z",
+      "postedAgoShort": "11yr",
+      "postedAgoText": "11 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "RANKED: The hottest pre-IPO ad tech startups of 2015",
+      "subtitle": "businessinsider.com",
+      "link": "http://www.businessinsider.com/ranked-the-hottest-pre-ipo-ad-tech-startups-of-2015-2015-5",
+      "linkLabel": "Open article: RANKED: The hottest pre-IPO ad tech startups of 2015 by businessinsider.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D34AQGri74hkW20Lw/ugc-proxy-shrink_1280_800/ugc-proxy-shrink_1280_800/0/1604928053727?e=1798056000&v=beta&t=3yPkhpokOxUMEOF1aRSxulYfOS17WD4CGGlT7nh7Yak",
+        "width": 1280,
+        "height": 640
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_ranked-the-hottest-pre-ipo-ad-tech-startups-activity-6006470573834645504-PP-q?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6006470573834645504",
+    "shareUrn": "urn:li:share:6006470573922725888",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6006470573922725888",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6006470573834645504",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6672715194323619840",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_how-to-increase-your-attention-span-edhabit-activity-6672715194323619840-2Mpq",
+    "content": "Looking for the best ways to procrastinate? I discovered that reading articles on productivity really does it :-)  \n\nIf you feel like procrastinating and don’t know what to do, you might want to read this article on how to increase your attention span -which is exactly what I did when I sat down to work on Saturday evening.  I read all ~8000 words, I even tried to read some parts backwards!  \n\nTo procrastinate a little, check out my summary of the article on Edhabit.  You can also read the full article by clicking on the article’s picture.  \n\nhttps://lnkd.in/gemYNsp\n\n#productivity #productivityimprovement #procrastination #learningdevelopment #elearning",
+    "contentAttributes": [
+      {
+        "start": 549,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gemYNsp"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1590899275380,
+      "date": "2020-05-31T04:27:55.380Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "How to Increase Your Attention Span | Edhabit",
+      "subtitle": "edhabit.com",
+      "link": "https://www.edhabit.com/content/detail/how-to-increase-your-attention-span,5jq4ar4kau8tsdj",
+      "linkLabel": "Open article: How to Increase Your Attention Span | Edhabit by edhabit.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/C5627AQFS2CMyToPLbA/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1775905165623?e=1798056000&v=beta&t=YeAky37ejqXHXPEdq9xdr6ZB-XShx6Zctsyh45VKp9Y",
+        "width": 1200,
+        "height": 632
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_how-to-increase-your-attention-span-edhabit-activity-6672715194323619840-2Mpq?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6672715194323619840",
+    "shareUrn": "urn:li:share:6672715193627344896",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6672715193627344896",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6672715194323619840",
+      "likes": 16,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 15
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6070948445122748416",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_welcome-to-xad-from-xad-design-on-vimeo-activity-6070948445122748416-2uEk",
+    "content": null,
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1447426902085,
+      "date": "2015-11-13T15:01:42.085Z",
+      "postedAgoShort": "11yr",
+      "postedAgoText": "11 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6070722631689138176",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_welcome-to-xad-from-xad-design-on-vimeo-activity-6070948445122748416-2uEk?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6070948445122748416",
+    "shareUrn": "urn:li:share:6070948445223399424",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6070948445223399424",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6070722631689138176",
+      "linkedinUrl": "https://www.linkedin.com/posts/dsharmamiami_welcome-to-xad-from-xad-design-on-vimeo-activity-6070722631689138176-hNYF",
+      "content": "welcome to xAd https://lnkd.in/eDenZ8d",
+      "contentAttributes": [
+        {
+          "start": 15,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/eDenZ8d"
+        }
+      ],
+      "author": {
+        "id": "ACoAAAAD2Q4Bm_cBnM0q0UWtMOV0xrQvlHBG424",
+        "universalName": null,
+        "publicIdentifier": "dsharmamiami",
+        "type": "profile",
+        "name": "D Sharma",
+        "linkedinUrl": "https://www.linkedin.com/in/dsharmamiami?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAD2Q4Bm_cBnM0q0UWtMOV0xrQvlHBG424",
+        "info": "Co-Founder & CEO @ WellnessCoach | Founder of GroundTruth (Acq. by Zerotoone.ai) | Investor & M&A Strategist",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5635AQELmomK3uAt5Q/profile-framedphoto-shrink_800_800/B56aFlHepjKoAc-/0/1792697822386?e=1798056000&v=beta&t=RNkcJAU93Oi5S6d3r9Gf-Zd6e5ugontYf0CzOA2iRMc",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "252174",
+        "profileId": "ACoAAAAD2Q4Bm_cBnM0q0UWtMOV0xrQvlHBG424"
+      },
+      "postedAt": {
+        "timestamp": 1447373063967,
+        "date": "2015-11-13T00:04:23.967Z",
+        "postedAgoShort": "11yr",
+        "postedAgoText": "11 years ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "Welcome to xAd from xAd Design on Vimeo",
+        "subtitle": "vimeo.com",
+        "link": "https://vimeo.com/145439620",
+        "linkLabel": "Open video: Welcome to xAd from xAd Design on Vimeo on vimeo.com",
+        "description": null,
+        "image": null
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/dsharmamiami_welcome-to-xad-from-xad-design-on-vimeo-activity-6070722631689138176-hNYF?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6070722631689138176",
+      "shareUrn": "urn:li:share:6070722631777206272",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6070722631777206272",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6070722631689138176",
+        "likes": 8,
+        "comments": 1,
+        "shares": 3,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 8
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6070948445122748416",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "5747084360528457728",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_gezi-parki-final-activity-5747084360528457728-bOxB",
+    "content": "I just uploaded \"Gezi parki final\" on SlideShare",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1370211687214,
+      "date": "2013-06-02T22:21:27.214Z",
+      "postedAgoShort": "13yr",
+      "postedAgoText": "13 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Gezi parki final",
+      "subtitle": "slideshare.net",
+      "link": "https://www.slideshare.net/oznuryucelen/gezi-parki-final",
+      "linkLabel": "Open article: Gezi parki final by slideshare.net",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_gezi-parki-final-activity-5747084360528457728-bOxB?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "5747084360528457728",
+    "shareUrn": "urn:li:share:1450437409",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:1450437409",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "5747084360528457728",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6646147004374282240",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_elearning-education-highereducation-activity-6646147004374282240-5A9u",
+    "content": "Very excited - Let's go places!",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1584564925283,
+      "date": "2020-03-18T20:55:25.283Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6646140519535689732",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_elearning-education-highereducation-activity-6646147004374282240-5A9u?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6646147004374282240",
+    "shareUrn": "urn:li:share:6646147003816435712",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6646147003816435712",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6646140519535689732",
+      "linkedinUrl": "https://www.linkedin.com/posts/edhabit_elearning-education-highereducation-activity-6646140519535689732-iG0z",
+      "content": "The next month could be pivotal in the future of education and learning. To help with the transition, we have launched Edhabit, a learning resource discovery & sharing platform. Think Pinterest for Learning. www.edhabit.com\n#elearning #education #highereducation  #coronavirus #edhabit",
+      "contentAttributes": [
+        {
+          "start": 208,
+          "length": 15,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "http://www.edhabit.com"
+        }
+      ],
+      "author": {
+        "id": "12591996",
+        "universalName": "edhabit",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Edhabit",
+        "linkedinUrl": "https://www.linkedin.com/company/edhabit/posts",
+        "info": "66 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4D0BAQGJkm_zLQIZhg/company-logo_400_400/company-logo_400_400/0/1630516256331/edhabit_logo?e=1799280000&v=beta&t=h1yTi4-M1MON61AJfHu7lGTDzNGCYNmD1sHtZYlLI0o",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "12591996",
+        "companyId": "12591996"
+      },
+      "postedAt": {
+        "timestamp": 1584563379177,
+        "date": "2020-03-18T20:29:39.177Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/C4E22AQGAnve_daIJyQ/feedshare-shrink_1280/feedshare-shrink_1280/0/1584563378285?e=1799280000&v=beta&t=qeIwDGpdF5JnqVOfSqWgstWB7AH9slZQIIeUt5VeivU",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/edhabit_elearning-education-highereducation-activity-6646140519535689732-iG0z?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6646140519535689732",
+      "shareUrn": "urn:li:share:6646140518927519747",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6646140518927519747",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6646140519535689732",
+        "likes": 6,
+        "comments": 1,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 6
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6646147004374282240",
+      "likes": 21,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6539609677397803008",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_7-ya%C5%9F%C4%B1ndaki-yetenekli-t%C3%BCrk-k%C4%B1z%C4%B1n-ba%C5%9Far%C4%B1s%C4%B1-activity-6539609677397803008-P5OW",
+    "content": "A Bunny Named May raises 30% of its goal in one day and becomes a source of inspiration to bunnies all over the world!  Thank you so much for believing in us. We are doing this together!  Below is the press coverage from Turkish media.   To support the campaign, please go to https://lnkd.in/drBiBPA\n #inspireachild #kidsdreamsmatter #littlebunnymay",
+    "contentAttributes": [
+      {
+        "start": 276,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/drBiBPA"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1559164447164,
+      "date": "2019-05-29T21:14:07.164Z",
+      "postedAgoShort": "7yr",
+      "postedAgoText": "7 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "7 yaşındaki yetenekli Türk kızın başarısı",
+      "subtitle": "haberler.com  ",
+      "link": "https://m.haberler.com/amp/7-yasindaki-yetenekli-turk-kizin-basarisi-12095603-haberi/",
+      "linkLabel": "Open article: 7 yaşındaki yetenekli Türk kızın başarısı by m.haberler.com",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_7-ya%C5%9F%C4%B1ndaki-yetenekli-t%C3%BCrk-k%C4%B1z%C4%B1n-ba%C5%9Far%C4%B1s%C4%B1-activity-6539609677397803008-P5OW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6539609677397803008",
+    "shareUrn": "urn:li:share:6539609676546351104",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6539609676546351104",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6539609677397803008",
+      "likes": 55,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 46
+        },
+        {
+          "type": "PRAISE",
+          "count": 5
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6539118498247909376",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_inspire-a-child-a-bunny-named-may-activity-6539118498247909376-50uI",
+    "content": "Kids’ dreams matter; our dreams matter. Announcing our first book with my daughter Selin: A Bunny Named May. The message is clear:  If a bunny can achieve her dreams and a seven-year-old can illustrate a book, you too can achieve anything!  Please support our campaign on Indiegogo if you can!\n#Inspireachild #kidsdreamsmatter #littlebunnymay",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1559047340929,
+      "date": "2019-05-28T12:42:20.929Z",
+      "postedAgoShort": "7yr",
+      "postedAgoText": "7 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Inspire a child: A Bunny Named May",
+      "subtitle": "indiegogo.com",
+      "link": "https://www.indiegogo.com/projects/inspire-a-child-a-bunny-named-may",
+      "linkLabel": "Open video: Inspire a child: A Bunny Named May on indiegogo.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQFPtYn5XIhX6A/articleshare-shrink_1280_800/B56Zg.njDpHUAQ-/0/1753397211918?e=1798056000&v=beta&t=QAkBCpuT6VPp4fpWQzLrZrWHeIn5Sap24wFaASPNOh0",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_inspire-a-child-a-bunny-named-may-activity-6539118498247909376-50uI?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6539118498247909376",
+    "shareUrn": "urn:li:share:6539118497794936832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6539118497794936832",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6539118498247909376",
+      "likes": 74,
+      "comments": 4,
+      "shares": 7,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 69
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6317994750309990400",
+    "linkedinUrl": "https://www.linkedin.com/posts/oznuraytekin_it-was-super-fun-to-do-the-fireside-chat-activity-6317994750309990400-ytlX",
+    "content": "It was super fun to do the fireside chat with Robbie Kearns at #Salesforce Conference in Istanbul and talk #Hepsiburada, #MarketingCloud, and more. Apparently neither of us like the spotlight :-)",
+    "contentAttributes": [
+      {
+        "start": 46,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAmcHZUBaZoOH0DiiJ6W6fpJLz8HAtFcNNY",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAmcHZUBaZoOH0DiiJ6W6fpJLz8HAtFcNNY",
+          "firstName": "Robbie",
+          "lastName": "Kearns",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAmcHZUBaZoOH0DiiJ6W6fpJLz8HAtFcNNY",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "universalName": null,
+      "publicIdentifier": "oznuraytekin",
+      "type": "profile",
+      "name": "Oznur Aytekin",
+      "linkedinUrl": "https://www.linkedin.com/in/oznuraytekin?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0",
+      "info": "Product Leader Building Agentic AI for Enterprise Work | Former Founder & CEO | Ex-Microsoft | Stanford | Children’s Book Author",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQHmvSL6Ksg-CQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516239929719?e=1799280000&v=beta&t=hb21by14nLx3JLbhlFzag5xYS9ZGYnP8DKJ1O1V4tIo",
+        "width": 440,
+        "height": 440
+      },
+      "urn": "1346217",
+      "profileId": "ACoAAAAUiqkBuZO0-8e-5uHXGL9fg7Zgl1xDqw0"
+    },
+    "postedAt": {
+      "timestamp": 1506327331140,
+      "date": "2017-09-25T08:15:31.140Z",
+      "postedAgoShort": "9yr",
+      "postedAgoText": "9 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/C4D22AQEMK6zoofgbTA/feedshare-shrink_800/feedshare-shrink_800/0/1577614338525?e=1799280000&v=beta&t=6r0P_bnoeFvz51jTPP5xhtfv-asm9YscHpabeyS0rNk",
+        "width": 697,
+        "height": 614
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/oznuraytekin_it-was-super-fun-to-do-the-fireside-chat-activity-6317994750309990400-ytlX?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6317994750309990400",
+    "shareUrn": "urn:li:share:6317994750372913152",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6317994750372913152",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6317994750309990400",
+      "likes": 95,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 95
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/oznuraytekin",
+      "sessionId": "765e439e-0065-4405-9a6b-f1f83c08eb70"
+    }
+  }
+]

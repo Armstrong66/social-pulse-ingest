@@ -1,0 +1,359 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFlDAOoNWmbsA/feedshare-shrink_1280/B4DaFfGJ3wHkAM-/0/1792596811792?e=1799280000&v=beta&t=iSRXvgYzlm0ZczqyShyQr9KMuTr43a5bZFhyWc595HY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGslEoFi82KgA/feedshare-shrink_1280/B4DaFfGNfYJIAQ-/0/1792596826598?e=1799280000&v=beta&t=MYIpt1dWFh2mVr1M6ssOECr7UhL6OksWkP-Ta6ZCBG0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGKz7QdF6FLSA/feedshare-image-high-res/B4DaFfGNeOJUAU-/0/1792596826617?e=1799280000&v=beta&t=KUk8SLOcNomEcdgxWCrkJkcph3kQt-JxVkCCoO-LPKs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFaxVpb9Xo6EQ/feedshare-image-high-res/B4DaFfGLgnK0AY-/0/1792596818529?e=1799280000&v=beta&t=rUA-aRhMdACzZLQPAbP2G0dHDc5JukADFHAQDSpDRWk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGXfigNzMenBw/feedshare-image-high-res/B4DaFfGIWkIoAU-/0/1792596805527?e=1799280000&v=beta&t=GlZ0VCVEaSJxv7wsEK2QzOZlTQ1h-EghlRjUq-pwHH8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQH4BqBtvb_yzQ/feedshare-image-high-res/B4DaFfGIojIkAg-/0/1792596806622?e=1799280000&v=beta&t=twVUjur6-r-LAAayDpIh_S3Tr6bp0zNNzrdYtleWr7w",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQH1cqFQFB-maA/feedshare-image-high-res/B4DaFfGPvrGYAU-/0/1792596836171?e=1799280000&v=beta&t=VCGGaqvQbg-xPmcnA76cEwLvVdBKmCnXohnp_QMLyr0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGuNimnVMEa2A/feedshare-image-high-res/B4DaFfGQT1IwAU-/0/1792596838242?e=1799280000&v=beta&t=PwTJO4lSCENRdnDcE-V4qgh5mlRTMO_4wHPzN0CXuPE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQGc__prZm8xSw/feedshare-image-high-res/B4DaFfGQCjHkAY-/0/1792596837178?e=1799280000&v=beta&t=1oqg1zGwTPPYuOyq7GaNqnxTDyIbPNuA9DHFiHfC2wk",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        },
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHqaIXelqaLZQ/feedshare-shrink_1280/B4DaFfGJzeJUAM-/0/1792596811491?e=1799280000&v=beta&t=l8ZoWJFKfqjyad33jUZTPQp9D1x8tbNS-JvaC26VFf0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Ankur Yadav",
+        "public_identifier": "ankur-yadav-8167b536a",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/ankur-yadav-8167b536a",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-22T05:36:42.751Z",
+      "is_repost": false,
+      "likes": 15,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90850885",
+          "name": "Generative AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:90850885",
+          "name": "Generative AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:105483748",
+          "name": "Agentic Systems",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 15,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Deep dive into Generative AI at the AWS Explorer Zone! 🌐🚀\n\nThe energy on the event floor was incredible, but my biggest highlight was exploring the cutting-edge setups around Generative AI 𝗮𝗻𝗱 Agentic Systems. Witnessing how intelligent workflows are being built and deployed at scale was purely inspiring.\n\n𝗠𝘆 𝗞𝗲𝘆 𝗧𝗮𝗸𝗲𝗮𝘄𝗮𝘆 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗙𝗹𝗼𝗼𝗿:\n\n• 🤖 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀 𝗶𝗻 𝗔𝗰𝘁𝗶𝗼𝗻: Saw live demonstrations of autonomous agents managing complex data workflows and tasks seamlessly.\n\n• 🧠 𝗔𝗺𝗮𝘇𝗼𝗻 𝗕𝗲𝗱𝗿𝗼𝗰𝗸 𝗘𝗰𝗼𝘀𝘆𝘀𝘁𝗲𝗺: Got a closer look at how foundation models are being customized securely for enterprise applications.\n\n• 🖥️ 𝗦𝗺𝗮𝗿𝘁 𝗜𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲: Learned about the specialized cloud architectures that make running large-scale language models efficient.\n\nStepping through these booths gave me a crystal-clear roadmap of where cloud-driven intelligence is heading. Check out these glimpses from today's exploration! 👇\n\n#AWSEvent #GenerativeAI #AIAgents #AmazonBedrock #CloudComputing #TechInnovation #SystemDesign #ExplorerZone",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518908171948695552",
+      "urn": "urn:li:activity:7518908171948695552"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D561FAQEAs0aCtA0zbQ/feedshare-document-cover-images_1920/B56aAGcqZxGQBU-/0/1786814573080?e=1798081200&v=beta&t=TOWAFFhq-A-Y7QrMUJflGscorvcsVw56Ee0F8jWXC_o",
+          "page_count": 1,
+          "title": "One million prompters - Certificate of Completion",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D561FAQEAs0aCtA0zbQ/feedshare-document-url-metadata-scrapper-pdf/B56aAGcqZxGQA8-/0/1786814573020?e=1798081200&v=beta&t=KQXLC3oKb91PT0UgwD0nU2ojVXoT1P3k1EWrYXlaJtQ"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Fathima R",
+        "public_identifier": "fathima-r-7a57b5274",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/fathima-r-7a57b5274",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-15T18:03:55.306Z",
+      "is_repost": true,
+      "likes": 24,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90850885",
+          "name": "Generative AI",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7494444158217084928",
+      "original_post_urn": "urn:li:ugcPost:7494444158217084928",
+      "reactions": [
+        {
+          "count": 24,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "I'm happy to share that I've successfully completed the One Million Prompters initiative by the Dubai Future Foundation.\n\nThis program helped me strengthen my understanding of Prompt Engineering and Generative AI , including how to write effective prompts, interact with AI systems, and apply AI to real-world problem-solving. It has given me valuable skills that complement my interests in software development and data analytics.\n\nI'm grateful to the Dubai Future Foundation for this opportunity and look forward to continuing my learning journey in AI and emerging technologies.\n\n#oneMillionPromters #DubaiFutureFoundation #GenerativeAI #PromptEngineering #ArtificialIntelligence #ContinuousLearning #SoftwareDevelopment #DataAnalytics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7494453838452527104",
+      "urn": "urn:li:activity:7494453838452527104"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEyAaLnlqO1Fw/feedshare-image-high-res/B4DZ_ISBAoJ4AU-/0/1785771594049?e=1799280000&v=beta&t=j2vWia4VOqce_MygxXWDIunFio-xFJ5cRHSqmV6YtYE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5434,
+        "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQH0UWfkggvK6Q/company-logo_400_400/company-logo_400_400/0/1679324660130/generative_ai_chatgpt_ai_logo?e=1799280000&v=beta&t=UpFaa8VdfayczfI4qy19ySff3ZxD2RK0Ysu0zm6xSwk",
+        "name": "Generative AI",
+        "public_identifier": "generative-ai-chatgpt-ai",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-chatgpt-ai",
+        "urn": ""
+      },
+      "comments": 3,
+      "created_at": "2026-08-03T15:39:55.768Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAB43t6oBG8ml55iWaR90WNZnbGGLoGcW56k",
+          "name": "Muhammad Saqib Javed",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:90850885",
+          "name": "Generative AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAB43t6oBG8ml55iWaR90WNZnbGGLoGcW56k",
+          "name": "Muhammad Saqib Javed",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "What happens when Quality Engineering meets Generative AI?\n\nOur team recently had the opportunity to connect with Muhammad Saqib Javed discuss the future of AI in software testing, automation, and quality engineering.\n\nWith 8 years of experience in Software Quality Assurance, Muhammad shared valuable insights into how modern QA is evolving beyond traditional automation. From building scalable automation frameworks to improving release confidence, his experience reflects the growing role of Quality Engineering in today's software landscape.\n\nOne topic that stood out during our discussion was the impact of Generative AI. Muhammad believes AI is not here to replace QA engineers—it is here to make them more effective. By leveraging AI for intelligent test case generation, automation scripting, bug analysis, test data creation, documentation, and faster debugging, teams can focus more on solving complex problems and delivering greater business value.\nHis passion for continuous learning and his vision for AI-driven quality engineering are exactly the kind of conversations that inspire innovation within the tech community.\n\nThank you, Muhammad Saqib Javed, for sharing your perspective with us. We look forward to seeing your continued impact in the fields of Quality Engineering, Test Automation, and Generative AI.\n\n\n#GenerativeAI #ArtificialIntelligence #QualityEngineering #SoftwareTesting #TestAutomation #AIInnovation #Selenium #Playwright #TechLeadership #FutureOfTesting #SoftwareQuality",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490068947216793600",
+      "urn": "urn:li:activity:7490068947216793600"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQE6lbQVUNN4GQ/feedshare-shrink_1280/B4DZ1OiQ4uGgAM-/0/1775139099608?e=1799280000&v=beta&t=1NGhYv2KNIzUUY0mEp7VRbGplFFQ_Ir34lT5VVZrino",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 79530,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQF3lbe0vId8wg/company-logo_400_400/B56Z0RgF.lKkAc-/0/1774115119751?e=1799280000&v=beta&t=yjkT3mqbZw0k68RqB1HqIbsb9GQmWxdWHXkemES-13A",
+        "name": "Artificial intelligence",
+        "public_identifier": "artificial-intelligence2026",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/artificial-intelligence2026",
+        "urn": ""
+      },
+      "comments": 38,
+      "created_at": "2026-04-02T14:45:15.378Z",
+      "is_repost": true,
+      "likes": 129,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:90850885",
+          "name": "Generative AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADjnhyQBSzBom8O1SMAHZO1_mgnoZ0KPyfc",
+          "name": "Harish kumar",
+          "type": "profileMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445473034603433984",
+      "original_post_urn": "urn:li:activity:7445473034603433984",
+      "reactions": [
+        {
+          "count": 119,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 4,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 5,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 13,
+      "text": "You’re not behind in AI…\nYou’re just missing the foundations. ⚠️\n\nMost people use AI every day.\nBut very few understand what’s happening behind it.\n\nThat’s the real gap in 2026. 🚀\n\nSo here’s something different—\n90 AI terms explained in plain English.\n\nNo jargon. No confusion. Just clarity.\n\n---\n\nTHE FOUNDATIONS:\n\nAI — Systems performing human-like thinking\nMachine Learning — Learning patterns from data\nDeep Learning — ML with layered neural networks\nNeural Network — Interconnected nodes processing information\n\n---\n\nHOW AI LEARNS:\n\nSupervised Learning — Training with labeled answers\nUnsupervised — Finding patterns without labels\nReinforcement Learning — Learning through rewards\nSelf-Supervised — Model creates its own labels\nTransfer Learning — Reusing knowledge across tasks\nFine-Tuning — Adapting pre-trained models\n\n---\n\nMODEL ARCHITECTURE & TRAINING:\n\nTransformer — Architecture powering modern LLMs\nLLM — Large model trained on massive text\nFoundation Model — Adaptable to many tasks\nParameters — Learnable weights\nTraining Data — Dataset teaching the model\nBatch Size — Samples processed together\n\n---\n\nGenerative AI : \n\nGenerative AI — Creates new content\nPrompt — Your instruction to the model\nToken — Basic processing unit\nContext Window — Model's memory limit\nInference — Generating predictions\n\n---\n\nAI AGENTS & SYSTEMS:\n\nAI Agent — Perceives, reasons, acts toward goals\nAgentic AI — Multi-step planning, independent execution\nTool Use — Calling external APIs/services\nChain-of-Thought — Step-by-step reasoning\nRAG — Retrieves knowledge before generating\nMCP — Standard connecting AI to external tools\n\n---\n\nLANGUAGE UNDERSTANDING:\n\nNLP — Understanding human language\nEmbedding — Vector capturing meaning\nTokenization — Splitting text into units\nAttention — Focusing on relevant input\n\n---\n\nVISION & MULTIMODAL:\n\nComputer Vision — Interpreting images/video\nMultimodal AI — Handles text, image, audio together\nOCR — Extracts text from pictures\n\n---\n\nWHEN THINGS GO WRONG:\n\nHallucination — Confident but false output\nOverfitting — Memorizes, can't generalize\nUnderfitting — Too simple to learn patterns\nBias — Unfair outcomes from flawed data\nAlignment — AI matching human values\n\n---\n\nMEASURING PERFORMANCE:\n\nBenchmark — Standardized model comparison\nAccuracy — Correct predictions overall\nPrecision — Positive predictions that were right\nRecall — Actual positives identified\n\n---\n\nTHE FRONTIER:\n\nAGI — Human-level AI (hypothetical)\nASI — Beyond human intelligence (theoretical)\n\n\nKnowing these terms gives you clarity.\n\nBut real transformation happens when you start applying them.\n\nBecause AI isn’t just about tools anymore—\nIt’s about understanding systems, thinking, and workflows.\n\n\n📌 Save this to build your AI foundation\n\n💬 Comment: Which one will you try?\n\n👥 Tag your AI pro friend\n\n🔁 Repost to your network to learn AI\n\n➕ Follow Harish kumar  for no-fluff AI insights",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445481480794820608",
+      "urn": "urn:li:activity:7445481480794820608"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D561FAQEJ4yBynSjcqg/feedshare-document-cover-images_1920/B56Zt7k28vJoBQ-/0/1767304821272?e=1798081200&v=beta&t=JjuphVmQiO5Xi8PMWN6451N6WnFAIFIPB1fyJyIGYh4",
+          "page_count": 52,
+          "title": "Generative AI and LLMs | Wiley | Snowflake Special Edition",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D561FAQEJ4yBynSjcqg/feedshare-document-sanitized-pdf/B56Zt7k28vJoA8-/0/1767304819917?e=1798081200&v=beta&t=uivIia_R-UHak1BhYhWO_oKv6s8BzoOnP25nib0w7Ek"
+        }
+      ],
+      "author": {
+        "followers": 0,
+        "logo": "",
+        "name": "Denisson C.",
+        "public_identifier": "denisson-c",
+        "type": "Person",
+        "url": "https://www.linkedin.com/in/denisson-c",
+        "urn": ""
+      },
+      "comments": 4,
+      "created_at": "2026-01-03T06:32:45.123Z",
+      "is_repost": true,
+      "likes": 20,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:100690220",
+          "name": "Generative AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAABZjA4B4hlC7smjjatV5mM4lOr5Ia1mLNk",
+          "name": "David Baum",
+          "type": "profileMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:1441",
+          "name": "Google",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:11338586",
+          "name": "GPU",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:106574",
+          "name": "Semantic AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:93256363",
+          "name": "Gen AI",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:3653845",
+          "name": "Snowflake",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:63560131",
+          "name": "John Wiley & Sons International Rights, Inc.",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:1337",
+          "name": "LinkedIn",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7412614818857201664",
+      "original_post_urn": "urn:li:ugcPost:7412614818857201664",
+      "reactions": [
+        {
+          "count": 18,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 3,
+      "text": "🔬 Deep Dive: Generative AI & LLMs — A Technical Perspective. Just finished reading David Baum's guide on Generative AI. Here's a technical breakdown of the key architectural and implementation insights:\n\n🏗️ The Transformer Architecture Revolution\nThe 2017 Google Brain paper \"Attention Is All You Need\" fundamentally changed NLP. The transformer's self-attention mechanism enables parallel processing of entire sequences—a massive improvement over sequential RNN/LSTM architectures. Combined with GPU acceleration, this enabled scaling from GPT-2's 117M parameters to GPT-3's 175B parameters.\n\n📐 Model Selection Framework\nNot all parameters are created equal: → General-purpose LLMs (GPT-4, Llama 2): Broad token training, high flexibility, higher inference costs → Task-specific models (Code Llama): Optimized tokenization, reduced hallucination in constrained domains → Domain-specific models (BioBERT, FinBERT): Pre-trained on specialized corpora for industry terminology\n\n⚙️ Adaptation Techniques (By Computational Cost)\n-Prompt Engineering: Zero-shot, one-shot, few-shot learning via context window manipulation—no model modification required\n-RAG (Retrieval-Augmented Generation): Vector embeddings + similarity search to inject external knowledge; addresses knowledge cutoff and reduces hallucinations\n-Fine-Tuning: Gradient descent on domain-specific datasets; modifies model weights; requires GPU compute\n-RLHF: Reward model training + PPO optimization; critical for alignment and safety\n\n🔄 Production Pipeline Architecture\nKey components for enterprise deployment: → Semantic AI Caching: Pre-computed embeddings reduce redundant inference calls → Vector Databases: Enable efficient k-NN search for RAG implementations → Latency Optimization: Co-locate inference with data; quantization (INT8/FP16) for reduced memory footprint → Containerization: Model serving via Kubernetes for horizontal scaling\n\n⚠️ Technical Challenges\n-Hallucinations: Probabilistic token generation produces syntactically correct but factually wrong outputs\n-Context Window Limitations: Long-document processing requires chunking strategies\n-Inference Costs: Per-token pricing scales with model size; caching strategies essential\n\n💡 Key Technical Insight\nThe book emphasizes that 80-90% of enterprise data remains unstructured. The real technical challenge isn't model selection—it's building robust ETL pipelines that transform unstructured data into clean, governed, vectorized representations suitable for LLM consumption.\n\nThe organizations winning at Gen AI aren't those with the biggest models—they're those with the cleanest data pipelines and most mature MLOps practices.\n\n📚 Credits: \"Generative AI and LLMs For Dummies, Snowflake Special Edition\" — Author: David Baum | Publisher: John Wiley & Sons, Inc. John Wiley & Sons International Rights, Inc.\n\n#GenerativeAI #LLM \n\n📌 For more informative content, click on the 🔔 (+Connect / Follow) on my LinkedIn  profile:  linkedin.com/in/denisson-c",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413105018003714049",
+      "urn": "urn:li:activity:7413105018003714049"
+    }
+  ],
+  "status": "success",
+  "total": 5
+}

@@ -1,0 +1,1573 @@
+[
+  {
+    "type": "post",
+    "id": "7539004464783896576",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_githubs-pr-projections-reviewer-failed-to-activity-7539004464783896576-3Iq8",
+    "content": "GitHub’s PR Projections reviewer failed to finish all three runs in its weekly update.\n\nEach run took six to eight minutes and used about 4,000 tokens.\n\nAll three ended in a driver-exit failure.\n\nThe idea behind the workflow is useful.\n\nIt runs when someone requests a review on a pull request that changes things like workflows or project dependencies.\n\nIt compares how the project is structured before and after the change, so a reviewer can see effects that take longer to spot in a line-by-line diff.\n\nThe agent called report_incomplete three times across those runs.\n\nThat gives the team a record of an unfinished review.\n\nI want that state right next to the review request, because a quiet bot can look like a bot that found nothing.\n\nThe next time the review runs, the team can check whether a completed comparison actually shows up where the person reviewing the change needs it.\n\n\n------\nFollow: Ali Nademi\n------\n\n\nSave & Repost This. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 905,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1797438732334,
+      "date": "2026-12-16T16:32:12.334Z",
+      "postedAgoShort": "11h",
+      "postedAgoText": "11 hours ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHcV26ogqQAwA/feedshare-shrink_1280/B56aJ_snXgJ0AM-/0/1797438732320?e=1799280000&v=beta&t=lPzLicEFaJZBd4eVhbG1_q_7pihXcsQlqlupPDbspXs",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_githubs-pr-projections-reviewer-failed-to-activity-7539004464783896576-3Iq8?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7539004464783896576",
+    "shareUrn": "urn:li:share:7539004464024727552",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7539004464024727552",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7539004464783896576",
+      "likes": 3,
+      "comments": 5,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538821386534866944",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_claude-code-can-now-rerun-your-code-reviewer-activity-7538821386534866944-VA_m",
+    "content": "Claude Code can now rerun your code reviewer on bugs that already made it through.\n\nOpen Claude Code at your repository root and run /eval-builder.\n\nIt finds pull requests that introduced bugs you later fixed, along with similar changes with no known bugs.\n\nCheck Claude’s examples, then let /code-review run on that set.\n\nThe report shows which bugs it caught and what it flagged on the clean changes.\n\nAdd one rule to REVIEW.md and rerun the same set with the same model.\n\nThere’s a separate workflow for a Claude-powered app.\n\nRun /claude-api build-eval to create test cases, a grader and a baseline for the part of the app you want to improve.\n\nReview the examples and grading criteria before using that score.\n\nThen run /claude-api hillclimb to try changes one at a time, compare results and check the winner on examples held back from tuning.\n\nThe code-review command is in beta for Claude subscribers.\n\nRunning the baseline twice gives you a feel for how much the score moves without any change.\n\n\n------\nFollow: Ali Nademi\n------\n\n\nSave & Repost This. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 420,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://REVIEW.md"
+      },
+      {
+        "start": 1020,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1797395083078,
+      "date": "2026-12-16T04:24:43.078Z",
+      "postedAgoShort": "23h",
+      "postedAgoText": "23 hours ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFagf1xm0VKNg/feedshare-shrink_1280/B56aJ9GGz9GgAI-/0/1797395083275?e=1799280000&v=beta&t=u5ag0iv_ewhgD5D97h7GN6qDgcJqcJwkPthLX8jbHzE",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_claude-code-can-now-rerun-your-code-reviewer-activity-7538821386534866944-VA_m?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538821386534866944",
+    "shareUrn": "urn:li:share:7538821385784111104",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538821385784111104",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538821386534866944",
+      "likes": 5,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506448343674544130",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506448343674544130-d5lg",
+    "content": "Most coding-agent setups don't need eight configuration mechanisms.\n\nA study of 2,853 GitHub repositories found that 90.6% used context files. Most repositories had only one such file, while skills and subagents appeared far less often.\n\nThe researchers call the broader practice “harness engineering”: configuring the software around the agent, not just its prompt.\n\nConsider a TypeScript API.\n\nStart with AGENTS.md containing test commands, coding conventions, and directories the agent must not edit. \n\nIf using Claude Code, let CLAUDE.md import those shared instructions.\n\nAfter repeating a deploy checklist three times, consider extracting a skill. \n\nGive review its own subagent when it overwhelms the main conversation.\n\nUse hooks to enforce boundaries and MCP to connect external systems.\n\nThese are practical choices, not a sequence the study proved superior.\n\nPerhaps agent configuration should grow only when the work exposes a reason for it.\n\n------\n\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 407,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://AGENTS.md"
+      },
+      {
+        "start": 532,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://CLAUDE.md"
+      },
+      {
+        "start": 971,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1017,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1789676748198,
+      "date": "2026-09-17T20:25:48.198Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFbC8jF6aXtqg/feedshare-image-high-res/B56aCxC_d1IUAY-/0/1789676746869?e=1799280000&v=beta&t=QujCmNNhxDkFYIeFNcLlWuAnCNhpvYyftTGxdH1GEo8",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506448343674544130-d5lg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7506448343674544130",
+    "shareUrn": "urn:li:share:7506448342227529728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506448342227529728",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7506448343674544130",
+      "likes": 4,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538472985167323136",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_anthropic-went-back-through-its-own-production-activity-7538472985167323136-a60F",
+    "content": "Anthropic went back through its own production incidents and ran them against its Claude code reviewer.\n\nThe company estimates the reviewer would have caught about one in three of the bugs behind those incidents before they reached Claude.ai users.\n\nI’d run that test on our own code before turning AI review on for every PR.\n\nPick a few incidents your team already investigated and give the reviewer the diff as it appeared before the fix.\n\nLeave the postmortem out of the prompt.\n\nThen check whether it points to the actual failure and gives the author enough detail to do something about it.\n\nRun it on a few ordinary changes too, and count how many comments a developer has to read before finding one worth acting on.\n\nAnthropic’s number comes from a look back at its own incidents.\n\nYour useful number is how often the reviewer catches a mistake on the kind of code your team actually ships.\n\n\n------\nFollow: Ali Nademi  \n------\n\n\nSave & Repost This. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 232,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://Claude.ai"
+      },
+      {
+        "start": 914,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1797312017719,
+      "date": "2026-12-15T05:20:17.719Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQHUizGby7GW-g/videocover-high/B56aJ4JNjqIEAY-/0/1797312011785?e=1798084800&v=beta&t=iIg2uvp9ocxPJ77_Hzz0x6BiJaPSo12H9JAGJqcnKxc",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQHUizGby7GW-g/CeJxzMjVL9DLx8ssq9HR1ytbVcULmJ6PxfdH4nroAPJ0R2Q?e=1798084800&v=beta&t=wpla8qZeMvrhB27fycZB-MkhTLDvM6ng17KGeg1bsAg"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_anthropic-went-back-through-its-own-production-activity-7538472985167323136-a60F?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538472985167323136",
+    "shareUrn": "urn:li:ugcPost:7538472956558098432",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538472956558098432",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538472956558098432",
+      "likes": 3,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7485493461014585344",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_stop-guessing-use-ai-to-diagnose-flaky-tests-activity-7485493461014585344-Hx3L",
+    "content": "Stop Guessing: Use AI to Diagnose Flaky Tests\n\nFlaky tests are a silent killer.\nYou rerun CI, tests pass.\nYou merge, they fail in production.\nYour team spends 2.5% of productive time chasing false failures and patching over symptoms instead of fixing root causes.\nThe problem is diagnosis.\n\nMost flaky test tools just detect (reruns pass/fail ratio) or retry (and mask the bug).\n\nThey don’t tell you WHY a test is non-deterministic: Is it a timing issue? Shared state? Race condition? Mocked service that sometimes fails?\n\nClaude Code reads test code and CI logs together to find the answer.\nThe workflow:\n\n- Pull test retry history from your last 20 CI runs (GitHub Actions artifacts, GitHub API).\n\n- Parse failure patterns: which tests fail sporadically, what errors do they log, are the failures time-correlated or environment-specific.\n\n- Read the test source code. Ask Claude: based on this code and these failure patterns, what’s the non-deterministic behavior.\n\n- Generate fixed test code: add explicit waits, isolate fixture state, mock external calls, parallelize safely.\n\n- Commit, push, let CI verify the fix works.\n\nWhy Claude is better than static analyzers for this:\n\nA linter flags “setTimeout in test” as risky. \nClaude reads the test, the app code it exercises, the CI logs, and the failure mode, then tells you: “This test times out only on slow CI runners.\nReplace the fixed 500ms wait with an explicit wait for the modal to be visible.” Same problem, concrete fix.\n\nThe commands you’d use:\n\nUse the GitHub MCP to fetch CI run artifacts and logs. \nFeed the full test suite and a sample of flaky test runs to Claude with a prompt like:\n\n“Analyze these tests and CI failure logs. Which tests are flaky, what’s the likely root cause of each (timing, state isolation, race condition, external dependency), and what’s the concrete fix.”\n\nClaude returns a ranked list of flaky tests, diagnosis for each, and fixed test code you can commit directly.\n\nWhat you save:\n\nInvestigating a flaky test manually takes an hour:\ndig through CI logs, trace the failure, read the test code, hypothesize, build a fix, iterate. Claude does it in 2 minutes.\nOn a team with 3-5 consistently flaky tests, that’s 5-10 hours a week back in your pocket.\n——\n\nFollow Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n——\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 2256,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2302,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1784680714849,
+      "date": "2026-07-22T00:38:34.849Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHSi04Vzkdocw/feedshare-shrink_1280/B56Z.HQopMIoAM-/0/1784680713391?e=1799280000&v=beta&t=UkM2nDjH4_5X1DA4Nz1Yy_wfmcSDz9kjsNsib47a0UI",
+        "width": 1280,
+        "height": 1600
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_stop-guessing-use-ai-to-diagnose-flaky-tests-activity-7485493461014585344-Hx3L?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7485493461014585344",
+    "shareUrn": "urn:li:share:7485493457826906112",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7485493457826906112",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7485493461014585344",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7519136999153381376",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_ive-seen-ai-agents-look-impressive-in-a-activity-7519136999153381376-YYCj",
+    "content": "I've seen AI agents look impressive in a demo and fall apart when an API times out.\n\nThese are seven patterns I would learn before putting one into production.\n\n1. Routing: Send simple requests to cheaper models and difficult ones to stronger models or specialist tools.\n\n2. Parallelization: Run independent jobs together, then combine the results.\n\n3. Orchestrator-workers: Let one agent break down a messy task and assign pieces to workers.\n\n4. Tool use: Connect APIs and databases, but validate inputs and protect actions from accidental repeats.\n\n5. Reflection: Test an answer, revise it, and stop after a defined number of attempts.\n\n6. Planning: Track steps, dependencies, and completed work so a failure doesn't restart everything.\n\n7. Multi-agent collaboration: Give agents separate jobs, then resolve disagreements before delivering the final result.\n\nI would start with the simplest pattern that handles the job. \n\nMore agents mean more moving parts.\n\nFor any of these, I want logs, checkpoints, timeouts, cost limits, and clear rules for human approval. \n\nA workflow should tell me what failed and what already succeeded.\n\n------\nFollow: Ali Demi\n------\n\n\nSave and repost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 1149,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1792701959408,
+      "date": "2026-10-22T20:45:59.408Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFDAU1AAohyrw/feedshare-shrink_1280/B56aFlXQZQJ4AM-/0/1792701958004?e=1799280000&v=beta&t=jwgqNAn4BRYkCJhKQBeDx0vlIcvyHrHZ-ySveYBEZNQ",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_ive-seen-ai-agents-look-impressive-in-a-activity-7519136999153381376-YYCj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7519136999153381376",
+    "shareUrn": "urn:li:share:7519136997098119168",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7519136997098119168",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7519136999153381376",
+      "likes": 3,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506054368220073984",
+    "linkedinUrl": "https://www.linkedin.com/posts/alinademi_a-coding-agent-does-not-need-a-long-prompt-activity-7506049950909370368-SZqj",
+    "content": "A coding agent does not need a long prompt to do serious work.\n\nFor many migration tasks, three things matter more:\n\nthe change you want,\nthe canonical documentation,\nand a test suite that decides whether the work is finished.\n\nThe interesting part is the third piece: a “machine-checkable definition of done.”\n\nInstead of telling the agent how to solve every step, you give it an objective boundary.\n\nThe docs constrain what “correct” means.\nThe tests constrain what “finished” means.\nThe migration request supplies direction.\n\nThe agent can choose the path between them.\n\nThis is a useful shift in how we prompt coding systems.\n\nAs models get stronger, the prompt may need less explanation and more authority: trusted sources, explicit scope, and verification that cannot be argued with.\n\n------\n\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 807,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 853,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+      "universalName": null,
+      "publicIdentifier": "alinademi",
+      "type": "profile",
+      "name": "Ali Nademi",
+      "linkedinUrl": "https://www.linkedin.com/in/alinademi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+      "info": "Coaching founders & C-suite on AI & automation",
+      "website": "https://cal.com/alidemi/ai-clarity-call",
+      "websiteLabel": "Book an appointment",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQEkdOLSngdT5A/profile-displayphoto-crop_800_800/B56ZtmbqLkKgAI-/0/1766950086089?e=1799280000&v=beta&t=eQfu0eH3q00MWqZ7RiWTWqLIQtdttCDJZD4zEI2O_jw",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "187978861",
+      "profileId": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y"
+    },
+    "postedAt": {
+      "timestamp": 1789582817130,
+      "date": "2026-09-16T18:20:17.130Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG_7LnbsknrbA/feedshare-image-high-res/B56aCq_sHgHUAU-/0/1789575217944?e=1799280000&v=beta&t=5R4ZBXioyoYXx6nMIYOVMA3kfDE51Lymrs5t7aBXYSw",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "repostedBy": {
+      "name": "Agentic AI Engineering",
+      "publicIdentifier": null,
+      "universalName": "agentic-ai-engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A142878134"
+    },
+    "repostedAt": {
+      "timestamp": 1789582817130,
+      "date": "2026-09-16T18:20:17.130Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/alinademi_a-coding-agent-does-not-need-a-long-prompt-activity-7506049950909370368-SZqj?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7506054368220073984?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7506054368220073984%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=oNP1NlmLjbvEo9S6bz9wqQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agentic-ai-engineering/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A142878134",
+      "text": "Agentic AI Engineering reposted this"
+    },
+    "entityId": "7506054368220073984",
+    "shareUrn": "urn:li:share:7506022496328962049",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506022496328962049",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7506049950909370368",
+      "likes": 3,
+      "comments": 4,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7508589801588187136",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_5-ai-agent-design-patterns-from-simple-llm-activity-7508589801588187136-z95Y",
+    "content": "5 AI Agent Design Patterns: From Simple LLM Calls to Production Systems\n\nAn AI agent can use five design patterns without being five different agents.\n\nThe simplest case is Single-Shot: one request goes in, one answer comes out. Useful baseline, but not necessarily an agent.\n\nReAct adds a loop: Reason → Act → Observe. The system uses what happened to decide what to do next.\n\nPlanner–Executor separates planning from doing. Break a goal into tasks, then execute them.\n\nReflection critiques an attempt and revises it.\n\nVerifier-Gated adds a different constraint: defined checks decide whether actions can proceed or outputs can pass.\n\nThese aren't five stages of maturity.\n\nA production system might plan first, use ReAct within each task, reflect on failures, and verify sensitive actions before execution.\n\nThe interesting shift is from asking a model for an answer to designing the conditions under which its actions are acceptable.\n\n------\n\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 954,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1000,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1790187311551,
+      "date": "2026-09-23T18:15:11.551Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHsCyfcNK50Wg/feedshare-image-high-res/B56aCxHYwwK4AU-/0/1789677899059?e=1799280000&v=beta&t=ZfOsLWKS4bUQbkxSAR_DIn-1g4YEB1TeqNIlCa_FFxw",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_5-ai-agent-design-patterns-from-simple-llm-activity-7508589801588187136-z95Y?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7508589801588187136",
+    "shareUrn": "urn:li:share:7506453171733483521",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506453171733483521",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7508589801588187136",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538376142496595968",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_an-ai-agent-can-draft-a-refund-in-seconds-activity-7538376142496595968-SZQ6",
+    "content": "An AI agent can draft a refund in seconds.\n\nGiving it the power to send one is a separate decision.\n\nIn a support workflow, I give the agent read access to the order and refund policy.\n\nIt can then prepare the proposed amount and explain why the order qualifies.\n\nThe tool that actually issues the refund is separate.\n\nOpenAI’s Agents SDK can pause the run before that tool executes and pick up from the saved state after someone makes a decision.\n\nI want the reviewer to see the order number and exact amount at that step.\n\nIf either changes, the updated request goes back for approval.\n\nThe payment backend still checks who’s authorized and gives each approved refund a unique request ID, so retrying the same request doesn’t send money twice.\n\nA support rep can spend less time digging through order history without turning a payment decision into an unattended tool call.\n\n\n------\nFollow: Ali Nademi\n------\n\n\nSave & Repost This. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 893,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1797288928627,
+      "date": "2026-12-14T22:55:28.627Z",
+      "postedAgoShort": "2d",
+      "postedAgoText": "2 days ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQH83Jv2LTC-eQ/feedshare-shrink_1280/B56aJ2xKMlJgAI-/0/1797288928587?e=1799280000&v=beta&t=lIQzsIFWO44C-QOHRE2urkihL1z0tvDM_9TbGySruD4",
+        "width": 1280,
+        "height": 1706
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_an-ai-agent-can-draft-a-refund-in-seconds-activity-7538376142496595968-SZQ6?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538376142496595968",
+    "shareUrn": "urn:li:share:7538376141766680577",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538376141766680577",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538376142496595968",
+      "likes": 3,
+      "comments": 5,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7507868892065632256",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_generating-code-is-not-the-same-as-shipping-activity-7507868892065632256-OMYj",
+    "content": "Generating code is not the same as shipping software.\n\nA function can pass every local test and still fail the first time it meets production: a slow dependency, two users changing the same record, or a database migration that cannot be reversed.\n\nRelease engineering has a useful phrase for this: “canary deployment.”\n\nSend a change to a small slice of real traffic, observe what happens, and expand only when the evidence supports it.\n\nThat precaution reveals the difference between the two jobs.\n\nCode generation produces an implementation.\n\nShipping means deciding what should exist, verifying its behavior, protecting data, managing access, deploying safely, and knowing when to roll back.\n\nAI can make the first part much faster. It does not automatically make the surrounding system trustworthy.\n\nThe unit of progress is not the amount of code produced.\n\nIt is a change that users can depend on.\n\n------\n\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 920,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 966,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1790015433327,
+      "date": "2026-09-21T18:30:33.327Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG2j1LDMEwdeA/feedshare-image-high-res/B56aCxFbrqHkAU-/0/1789677386752?e=1799280000&v=beta&t=BsfI7QQ2CFWifG182hGjXwk92YXW0pN0w82kpbysLPY",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_generating-code-is-not-the-same-as-shipping-activity-7507868892065632256-OMYj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7507868892065632256",
+    "shareUrn": "urn:li:share:7506451024421756929",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506451024421756929",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7507868892065632256",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506777993822773248",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_claude-code-doesnt-need-a-developer-sitting-activity-7506777993822773248-KlEQ",
+    "content": "Claude Code doesn't need a developer sitting at a terminal.\n\nIt can run inside CI.\n\nAnthropic supports running Claude Code through GitHub Actions, GitLab CI/CD, or directly from scripts using its non-interactive mode.\n\nThe interesting technical detail is the -p flag.\n\nIt turns an interactive coding agent into something a pipeline can invoke automatically.\n\nImagine a pull request arriving.\n\nCI checks out the repository, gives Claude the relevant context, and asks it to review the changes or investigate a failing test.\n\nClaude can read files, execute approved commands, and return structured results.\n\nBut the important part is what happens around the agent.\n\nLimit permissions. Protect credentials. Run deterministic tests. Require human approval before merging consequential changes.\n\nThe agent becomes another worker inside the delivery system, rather than a replacement for that system.\n\nSoftware engineering increasingly involves designing the boundaries within which autonomous work can happen.\n\n------\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 1021,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1067,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1789755342918,
+      "date": "2026-09-18T18:15:42.918Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGHMH5UqHI8dQ/feedshare-image-high-res/B56aCxDwOJH0AU-/0/1789676946597?e=1799280000&v=beta&t=xPWn0hINldCcv656YwO1CxlRYa9B4_GWyNiKOQOCxrs",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_claude-code-doesnt-need-a-developer-sitting-activity-7506777993822773248-KlEQ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7506777993822773248",
+    "shareUrn": "urn:li:share:7506449178613469184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506449178613469184",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7506777993822773248",
+      "likes": 4,
+      "comments": 4,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506221494985879552",
+    "linkedinUrl": "https://www.linkedin.com/posts/alinademi_were-building-something-that-could-kill-activity-7506219200722399232-UIR4",
+    "content": "“We’re building something that could kill us all.”\n\n“Then stop building it.”\n\n“Whoa, nobody said anything about stopping.”\n\n“We just need to pace the apocalypse responsibly.”\n\n“Also, fewer AI chips for China.”\n\n“And what about open models?”\n\n“That’s a very serious safety debate.”\n\n“Is this an existential crisis or a PR campaign?”\n\n“Yes.”\n\nAnyway, Claude 15 launches next Tuesday.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+      "universalName": null,
+      "publicIdentifier": "alinademi",
+      "type": "profile",
+      "name": "Ali Nademi",
+      "linkedinUrl": "https://www.linkedin.com/in/alinademi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+      "info": "Coaching founders & C-suite on AI & automation",
+      "website": "https://cal.com/alidemi/ai-clarity-call",
+      "websiteLabel": "Book an appointment",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQEkdOLSngdT5A/profile-displayphoto-crop_800_800/B56ZtmbqLkKgAI-/0/1766950086089?e=1799280000&v=beta&t=eQfu0eH3q00MWqZ7RiWTWqLIQtdttCDJZD4zEI2O_jw",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "187978861",
+      "profileId": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y"
+    },
+    "postedAt": {
+      "timestamp": 1789622663256,
+      "date": "2026-09-17T05:24:23.256Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG7yzFEWRRJxA/feedshare-shrink_1280/B56aCtai79HIAM-/0/1789615813124?e=1799280000&v=beta&t=u8UKW0FUAcYmKaAzgxSReNSruOTdYsUmscJTsG-mBKY",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "repostedBy": {
+      "name": "Agentic AI Engineering",
+      "publicIdentifier": null,
+      "universalName": "agentic-ai-engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A142878134"
+    },
+    "repostedAt": {
+      "timestamp": 1789622663256,
+      "date": "2026-09-17T05:24:23.256Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/alinademi_were-building-something-that-could-kill-activity-7506219200722399232-UIR4?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7506221494985879552?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7506221494985879552%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=RIGPd1tu%2BkMCw%2BuCtqS7pw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/agentic-ai-engineering/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A142878134",
+      "text": "Agentic AI Engineering reposted this"
+    },
+    "entityId": "7506221494985879552",
+    "shareUrn": "urn:li:share:7506192768436736001",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506192768436736001",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7506219200722399232",
+      "likes": 81,
+      "comments": 27,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 39
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 36
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7538657356889403392",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_closing-vs-code-no-longer-has-to-stop-a-scheduled-activity-7538657356889403392-j5W3",
+    "content": "Closing VS Code no longer has to stop a scheduled agent job.\n\nIn VS Code 1.151, a preview setting lets the agent run without a client connected.\n\nThe agent host still runs on a computer that has to stay awake.\n\nStart with a small job that leaves a file someone can check.\n\nTake the latest failed CI run each morning and write down which step failed, the error it printed, and the link to the original run.\n\nGive the job read access to the build logs and a separate place to write the summary.\n\nSet the time, close the editor, then check whether it ran and whether the error in the summary matches the log.\n\nIf there’s no new failure, the job can leave the old report alone and record that it checked.\n\nOnce that’s reliable on an awake machine, the team can decide whether it wants the same check on a shared host.\n\n\n------\nFollow: Ali Nademi \n------\n\n\nSave & Repost This. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 831,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1797355975363,
+      "date": "2026-12-15T17:32:55.363Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGmcR_39iZb7A/feedshare-shrink_1280/B56aJ6w7CBGoAI-/0/1797355975056?e=1799280000&v=beta&t=jxOOvJp7l6HIJGKpLntTqH-lLuvmMHmtgd8T1k8NfNQ",
+        "width": 1200,
+        "height": 1600
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_closing-vs-code-no-longer-has-to-stop-a-scheduled-activity-7538657356889403392-j5W3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538657356889403392",
+    "shareUrn": "urn:li:share:7538657356042219520",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538657356042219520",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7538657356889403392",
+      "likes": 3,
+      "comments": 4,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7506843621023752192",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506843621023752192-DLGB",
+    "content": "Just a quick reminder that Claude now also supports AGENTS.md as well so you don't have to import stuff in cluade.md file from AGENTS.md with @",
+    "contentAttributes": [
+      {
+        "start": 52,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://AGENTS.md"
+      },
+      {
+        "start": 107,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://cluade.md"
+      },
+      {
+        "start": 127,
+        "length": 9,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://AGENTS.md"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1789770989662,
+      "date": "2026-09-18T22:36:29.662Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7506448343674544130",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506843621023752192-DLGB?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7506843621023752192",
+    "shareUrn": "urn:li:share:7506843620226801665",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506843620226801665",
+    "isCollaborative": null,
+    "collaborators": null,
+    "repost": {
+      "id": "7506448343674544130",
+      "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506448343674544130-d5lg",
+      "content": "Most coding-agent setups don't need eight configuration mechanisms.\n\nA study of 2,853 GitHub repositories found that 90.6% used context files. Most repositories had only one such file, while skills and subagents appeared far less often.\n\nThe researchers call the broader practice “harness engineering”: configuring the software around the agent, not just its prompt.\n\nConsider a TypeScript API.\n\nStart with AGENTS.md containing test commands, coding conventions, and directories the agent must not edit. \n\nIf using Claude Code, let CLAUDE.md import those shared instructions.\n\nAfter repeating a deploy checklist three times, consider extracting a skill. \n\nGive review its own subagent when it overwhelms the main conversation.\n\nUse hooks to enforce boundaries and MCP to connect external systems.\n\nThese are practical choices, not a sequence the study proved superior.\n\nPerhaps agent configuration should grow only when the work exposes a reason for it.\n\n------\n\nFollow: Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\n\nRepost this. Thanks.",
+      "contentAttributes": [
+        {
+          "start": 407,
+          "length": 9,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "http://AGENTS.md"
+        },
+        {
+          "start": 532,
+          "length": 9,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "http://CLAUDE.md"
+        },
+        {
+          "start": 971,
+          "length": 8,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+            "firstName": "Ali",
+            "lastName": "Nademi",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 1017,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://buff.ly/TpWy277"
+        }
+      ],
+      "author": {
+        "id": "142878134",
+        "universalName": "agentic-ai-engineering",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Agentic AI Engineering",
+        "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+        "info": "26 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "142878134",
+        "companyId": "142878134"
+      },
+      "postedAt": {
+        "timestamp": 1789676748198,
+        "date": "2026-09-17T20:25:48.198Z",
+        "postedAgoShort": "2mo",
+        "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQFbC8jF6aXtqg/feedshare-image-high-res/B56aCxC_d1IUAY-/0/1789676746869?e=1799280000&v=beta&t=QujCmNNhxDkFYIeFNcLlWuAnCNhpvYyftTGxdH1GEo8",
+          "width": 1086,
+          "height": 1448
+        }
+      ],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-coding-agent-setups-dont-need-eight-activity-7506448343674544130-d5lg?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7506448343674544130",
+      "shareUrn": "urn:li:share:7506448342227529728",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506448342227529728",
+      "isCollaborative": null,
+      "collaborators": null,
+      "engagement": {
+        "id": "7506448343674544130",
+        "likes": 4,
+        "comments": 0,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 4
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7506843621023752192",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7518455941038542850",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-developers-using-ai-still-follow-the-activity-7518455941038542850-tBK_",
+    "content": "Most developers using AI still follow the same routine.\n\nPrompt. Wait. Check the code. Prompt again.\n\nThere's a useful roadmap for becoming an agentic engineer:\n\n1. Fundamentals: Understand prompts, context, and memory.\n2. Harness engineering: Give agents tools, instructions, skills, and hooks.\n3. Verification: Use automated tests, including property-based and mutation testing.\n4. Review: Start with requirements and intent. Inspect risky code carefully.\n5. Memory: Share useful project knowledge across agents.\n6. MCP: Expose your product's tools and data to other agents.\n7. Loops: Let agents plan, execute, test, and retry within defined limits.\n8. Autonomous operation: Run scheduled agents in isolated environments with monitoring.\n\nFor example, tell an agent to build an endpoint that rejects unauthenticated requests and logs the attempts.\n\nLet it write the code and run the tests. Review the security requirements and inspect the implementation before deployment.\n\nMany developers are already spending more time designing these workflows.\n\nWriting code will remain part of the job.\n\n------\nFollow: Ali Demi\n------\n\nSave and repost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 1109,
+        "length": 8,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "firstName": "Ali",
+          "lastName": "Nademi",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAs0VG0BmGW2TFP5wE_ruS6HqlEaVABme1Y",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1792539582500,
+      "date": "2026-10-20T23:39:42.500Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGITIAIZN_Jrw/feedshare-shrink_1280/B56aFbr1ynHgAM-/0/1792539581884?e=1799280000&v=beta&t=tC69PvGcTNRiXWf2lTzmbQPRl-XY3Y_LMMvaBX2oe7I",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_most-developers-using-ai-still-follow-the-activity-7518455941038542850-tBK_?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7518455941038542850",
+    "shareUrn": "urn:li:share:7518455939570618368",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7518455939570618368",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7518455941038542850",
+      "likes": 17,
+      "comments": 5,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7508227500959756288",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_warp-says-its-software-factory-automates-activity-7508227500959756288-gCx1",
+    "content": "Warp says its software factory automates about 75% of changes to its marketing website.\n\nThe interesting detail is which website.\n\nFounder Zach Lloyd isn't suggesting that teams hand their largest codebase to autonomous agents. His approach is called “crawl, walk, run.”\n\nCrawl: Connect one trigger to one agent. A new issue gets triaged. A pull request gets reviewed.\n\nWalk: Connect the stages on a simple product.\n\nTriage → Spec → Implement → Review → Verify → Ship → Monitor.\n\nHumans approve important decisions. Agents handle the repetitive movement between them.\n\nRun: Expand to complex products only after the smaller loop works. Add shared context, evaluations, security controls, and cost tracking.\n\nThat 75% is Warp's own reported figure, not an industry benchmark.\n\nBut it points to an interesting distinction.\n\nGenerating code is one activity.\n\nBuilding a repeatable system that turns requests into verified, shipped software is a different engineering problem.\n\n------\n\nFollow: @Ali Demi\nBook your free AI clarity call, NOW!\nhttps://buff.ly/TpWy277\n\n------\n\n\nRepost this. Thanks.",
+    "contentAttributes": [
+      {
+        "start": 139,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAB9zt8B9FDpOJ1-dz2hi1wfmg1t_27v31M",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAB9zt8B9FDpOJ1-dz2hi1wfmg1t_27v31M",
+          "firstName": "Zach",
+          "lastName": "Lloyd",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAB9zt8B9FDpOJ1-dz2hi1wfmg1t_27v31M",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1037,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://buff.ly/TpWy277"
+      }
+    ],
+    "author": {
+      "id": "142878134",
+      "universalName": "agentic-ai-engineering",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI Engineering",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-engineering/posts",
+      "info": "26 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQHl1dL-1dHfqg/company-logo_400_400/B56Z9pnG10KgAU-/0/1784183287377/agentic_ai_engineering_logo?e=1799280000&v=beta&t=pQ_1QVmMPfEd6jjE2J6uDgPtjEeu1bv1l0fQSLxv4Ok",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "142878134",
+      "companyId": "142878134"
+    },
+    "postedAt": {
+      "timestamp": 1790100932350,
+      "date": "2026-09-22T18:15:32.350Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGTjlCU0ShNYQ/feedshare-shrink_1280/B56aCxGzVJKYAM-/0/1789677745755?e=1799280000&v=beta&t=9NP1J8SqWlyd3G3Kqbqb5jRJjChX2uTTbxuEMbwEylg",
+        "width": 1086,
+        "height": 1448
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-engineering_warp-says-its-software-factory-automates-activity-7508227500959756288-gCx1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7508227500959756288",
+    "shareUrn": "urn:li:share:7506452528763400192",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7506452528763400192",
+    "isCollaborative": null,
+    "collaborators": null,
+    "engagement": {
+      "id": "7508227500959756288",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-engineering",
+      "sessionId": "920f732c-a878-411d-9b70-c2453196c4af"
+    }
+  }
+]

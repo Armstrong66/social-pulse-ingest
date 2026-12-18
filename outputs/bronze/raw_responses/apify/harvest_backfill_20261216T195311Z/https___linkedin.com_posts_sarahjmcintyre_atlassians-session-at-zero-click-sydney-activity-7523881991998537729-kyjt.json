@@ -1,0 +1,107 @@
+[
+  {
+    "type": "post",
+    "id": "7523881991998537729",
+    "linkedinUrl": "https://www.linkedin.com/posts/sarahjmcintyre_atlassians-session-at-zero-click-sydney-activity-7523881991998537729-kyjt",
+    "content": "Atlassian's session at Zero Click Sydney opened with this: your next customer won’t search for you. They’ll ask AI and take the answer it gives.\n\nAngela Feng, VP of Performance & Growth Marketing at Atlassian, said the job of marketing hasn’t changed. The surface did. And being seen is not being chosen.\n\nThree steps. Mentioned. Cited. Recommended. It’s easy to stop at the first.\n\nHere’s what Atlassian did about it. They rewrote for answers, not just ranking:\nAnswers first: +17% entrances on tested pages\nStructured for machines: +28% AI Overview citations\nWritten to the job: +200 new terms earning citations\n\nNo trick in there. Just clearer content, for humans and machines.\n\nIt’s the same tricky balance I’ve been working on with a client: writing content for machines and people at the same time. It's harder than it sounds.\n\nThen the part most people skip. The answer engine is synthesising the web, not reading your homepage in isolation. So reviews, communities, named experts, news and independent proof matter as much as your own pages.\n\nMy take: the places AI reads, like G2 and LinkedIn, belong in the content calendar now. Not just more articles on your own website.  Be where people and AI are looking for answers.\n\nTwo of her closing moves are worth saying, over and over again. Don’t bolt AI onto broken processes. And measure outcomes, not content volume.\n\nWhere is your company stuck right now: mentioned, cited or recommended?",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 9,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/22688/",
+        "textLink": null,
+        "company": {
+          "id": "22688",
+          "name": "Atlassian",
+          "linkedinUrl": "https://www.linkedin.com/company/22688/"
+        }
+      },
+      {
+        "start": 146,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAE6CkMBaOfDC8d53nHotbZkkytTwI9Lxok",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAE6CkMBaOfDC8d53nHotbZkkytTwI9Lxok",
+          "firstName": "Angela",
+          "lastName": "Feng",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAE6CkMBaOfDC8d53nHotbZkkytTwI9Lxok",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAABBh0ABF2i2Y0Tpauxa789AZNwgmy-ApmM",
+      "universalName": null,
+      "publicIdentifier": "sarahjmcintyre",
+      "type": "profile",
+      "name": "Sarah McIntyre",
+      "linkedinUrl": "https://www.linkedin.com/in/sarahjmcintyre?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABBh0ABF2i2Y0Tpauxa789AZNwgmy-ApmM",
+      "info": "Head of Marketing | B2B SaaS | Fractional or in-house | The outside view you can’t get from inside your own jar, plus the hands-on skill to fix the CRM underneath | HubSpot Gold Partner",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQFmIDL6SDvYBQ/profile-displayphoto-crop_800_800/B56aHDBozxJQAI-/0/1794273352027?e=1799280000&v=beta&t=F4VCfo0WKaZvGhL2DDkx2ZrD13dmfAJcgZbBxvzRewU",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "4294464",
+      "profileId": "ACoAAABBh0ABF2i2Y0Tpauxa789AZNwgmy-ApmM"
+    },
+    "postedAt": {
+      "timestamp": 1793833253860,
+      "date": "2026-11-04T23:00:53.860Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHx6wireNYdaA/feedshare-image-high-res/B56aGfo8iMGoAU-/0/1793679674042?e=1799280000&v=beta&t=0VYZ3tj1UU0WLHPEc_3evoEpv0Mf-LgGRtELZu71A4U",
+        "width": 2048,
+        "height": 1151
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFeBVE5l07yrw/feedshare-image-high-res/B56aGfo8trKAAY-/0/1793679674840?e=1799280000&v=beta&t=WlqK7cBEJN7X5kl0pPFclvTxkAMLb8g13VeKlIgC6n8",
+        "width": 2048,
+        "height": 1151
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/sarahjmcintyre_atlassians-session-at-zero-click-sydney-activity-7523881991998537729-kyjt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7523881991998537729",
+    "shareUrn": "urn:li:ugcPost:7523237842173468673",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523237842173468673",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7523237842173468673",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/sarahjmcintyre_atlassians-session-at-zero-click-sydney-activity-7523881991998537729-kyjt",
+      "sessionId": "15ab5274-8000-484c-86ed-f6ffe91675a2"
+    }
+  }
+]

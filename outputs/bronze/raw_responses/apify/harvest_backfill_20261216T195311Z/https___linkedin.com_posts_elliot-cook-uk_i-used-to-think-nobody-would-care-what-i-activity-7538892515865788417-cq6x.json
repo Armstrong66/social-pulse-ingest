@@ -1,0 +1,106 @@
+[
+  {
+    "type": "post",
+    "id": "7538892515865788417",
+    "linkedinUrl": "https://www.linkedin.com/posts/elliot-cook-uk_i-used-to-think-nobody-would-care-what-i-activity-7538892515865788417-cq6x",
+    "content": "I used to think nobody would care what I had to say.\n\nBut last month, I was featured in the Daily Mail🥹...\n\n8 months ago, I started posting on LinkedIn.\n\nI was terrified of putting myself out there, but did it anyway.\n\nAnd the opportunities haven't stopped coming since...\n\nI'm not ashamed to say we bought five copies of that newspaper.\n\nBecause it represents all the hard work we put in to get here.\n\nThank you to everyone reading this...\n\nYour support this year has been overwhelming.\n\nAnd to the person who thinks they have nothing to say...\n\nI promise you, you do.\n\nStart posting. Find your people. Figure it out as you go.\n\nIt could just change your life👨‍🍳.",
+    "contentAttributes": [
+      {
+        "start": 92,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/27673/",
+        "textLink": null,
+        "company": {
+          "id": "27673",
+          "name": "Daily Mail",
+          "linkedinUrl": "https://www.linkedin.com/company/27673/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAADxKDPABJEn5kt0cV3-44yW-cZwPn-cSjRs",
+      "universalName": null,
+      "publicIdentifier": "elliot-cook-uk",
+      "type": "profile",
+      "name": "Elliot Cook",
+      "linkedinUrl": "https://www.linkedin.com/in/elliot-cook-uk?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADxKDPABJEn5kt0cV3-44yW-cZwPn-cSjRs",
+      "info": "LinkedIn Marketing for UK & US Founders | Scaled and monetised 50+ LinkedIn personal brands through ghostwriting & content strategy | Message me ‘ROVA’ to find out more ↓",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQGUoA3YGxWCqw/profile-displayphoto-crop_800_800/B4EaD0KjSsJ0AI-/0/1790802803127?e=1799280000&v=beta&t=B4tSto0HQEuacSLvJHTPKeBJUlXyvWjo3nEXfKO0LaI",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "1011485936",
+      "profileId": "ACoAADxKDPABJEn5kt0cV3-44yW-cZwPn-cSjRs"
+    },
+    "postedAt": {
+      "timestamp": 1797412041632,
+      "date": "2026-12-16T09:07:21.632Z",
+      "postedAgoShort": "10h",
+      "postedAgoText": "10 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E10AQEO85X1ldpFcg/image-shrink_1280/B4EaJ.GxmwKkAc-/0/1797412036018?e=1798056000&v=beta&t=IHqzKUZMXm5G5aqQUKcRuGL6lTcqgjQhyLRCvFAlGwM",
+        "width": 1280,
+        "height": 1603
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/elliot-cook-uk_i-used-to-think-nobody-would-care-what-i-activity-7538892515865788417-cq6x?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538892515865788417",
+    "shareUrn": "urn:li:share:7538892514901270529",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538892514901270529",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538892515865788417",
+      "likes": 1135,
+      "comments": 475,
+      "shares": 10,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 904
+        },
+        {
+          "type": "EMPATHY",
+          "count": 111
+        },
+        {
+          "type": "PRAISE",
+          "count": 102
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 13
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/elliot-cook-uk_i-used-to-think-nobody-would-care-what-i-activity-7538892515865788417-cq6x",
+      "sessionId": "03ab55ad-4f53-4e18-85da-2efe7af45718"
+    }
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "type": "post",
+    "id": "7538759396286423041",
+    "linkedinUrl": "https://www.linkedin.com/posts/nathan-ruberto_someone-has-been-counting-the-days-theyve-activity-7538759396286423041-x1zp",
+    "content": "Someone has been counting the days they've watched my videos.\n\nThey leave the same comment with a new number. This week's said: \"Day 70 of watching your content as a third year ChemE.\"\n\nI spend a lot of time looking at view counts. This is a better number.\n\n𝗜 𝘄𝗿𝗶𝘁𝗲 𝗲𝘃𝗲𝗿𝘆 𝘃𝗶𝗱𝗲𝗼 𝗳𝗼𝗿 𝗮 𝘀𝘁𝘂𝗱𝗲𝗻𝘁 𝗺𝗲𝗲𝘁𝗶𝗻𝗴 𝘁𝗵𝗲 𝗶𝗱𝗲𝗮 𝗳𝗼𝗿 𝘁𝗵𝗲 𝗳𝗶𝗿𝘀𝘁 𝘁𝗶𝗺𝗲. 𝗢𝗻𝗲 𝗼𝗳 𝘁𝗵𝗲𝗺 𝗶𝘀 𝗸𝗲𝗲𝗽𝗶𝗻𝗴 𝗰𝗼𝘂𝗻𝘁.\n\nI think that's pretty cool.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAADkr0_8BxbiNrP3X6gJW2tlLdxuh0R2nWG8",
+      "universalName": null,
+      "publicIdentifier": "nathan-ruberto",
+      "type": "profile",
+      "name": "Nathan Ruberto",
+      "linkedinUrl": "https://www.linkedin.com/in/nathan-ruberto?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADkr0_8BxbiNrP3X6gJW2tlLdxuh0R2nWG8",
+      "info": "Co-Founder, CEO, RARE Labs - Robots & AI that build factories",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHKbC1KBJj9hg/profile-displayphoto-crop_800_800/B56aFZvTCWHEAU-/0/1792506936896?e=1799280000&v=beta&t=fMMeqo5IchUlgEQU61br4IuHrbuIPnuxa57z57-6l54",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "959173631",
+      "profileId": "ACoAADkr0_8BxbiNrP3X6gJW2tlLdxuh0R2nWG8"
+    },
+    "postedAt": {
+      "timestamp": 1797380303451,
+      "date": "2026-12-16T00:18:23.451Z",
+      "postedAgoShort": "19h",
+      "postedAgoText": "19 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHKBhw8qgPMjg/feedshare-shrink_1280/B56aJ8NuFHJgAI-/0/1797380301405?e=1799280000&v=beta&t=zxqR6Z5d92XBwWhwh5-r3vuBTTTZZRi1JdwN7O6TPg8",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/nathan-ruberto_someone-has-been-counting-the-days-theyve-activity-7538759396286423041-x1zp?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538759396286423041",
+    "shareUrn": "urn:li:share:7538759395392770048",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538759395392770048",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538759396286423041",
+      "likes": 18,
+      "comments": 10,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "EMPATHY",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/nathan-ruberto_someone-has-been-counting-the-days-theyve-activity-7538759396286423041-x1zp",
+      "sessionId": "da997692-57f5-4df6-b2cd-0a95aadcb290"
+    }
+  }
+]

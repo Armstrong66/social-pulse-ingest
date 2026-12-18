@@ -1,0 +1,3856 @@
+[
+  {
+    "type": "post",
+    "id": "7461372396969590784",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-chatgpt-excel-activity-7461372396969590784--eNx",
+    "content": "When finance teams review complex models, small errors can easily slip through that’s where ChatGPT for Excel is changing the workflow. \nIn this demo, ChatGPT is used to review a CFO performance workbook before it goes out, by:\n• Checking tie-outs across multiple model tabs\n• Flagging issues like stale source data and revenue mismatches\n• Creating a structured QA issue log\n• Drafting clarification questions for owners\n• Giving a clear overall readiness verdict\nA powerful example of how AI is becoming a real QA layer for financial modeling and decision-making.\n#AI #ChatGPT #Excel #Finance #Automation",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778929805033,
+      "date": "2026-05-16T11:10:05.033Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHGgIzUfaJZLQ/videocover-low/B4DZ4wel0OIMBI-/0/1778929787949?e=1798056000&v=beta&t=B-hr6KYkGczobDVLPVn91BAomMy-c_XgQqLxINyspFU",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQHGgIzUfaJZLQ/CeJxzMnGJMilPzTHw9_R1KdbVcULmh6LxI9H4yWj8bF0AmmMXDg?e=1798056000&v=beta&t=icqcvid_Q9EkDD228ab823Ee1gLfhE4BKRcOd2kII7E"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-chatgpt-excel-activity-7461372396969590784--eNx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7461372396969590784",
+    "shareUrn": "urn:li:ugcPost:7461372293919932416",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7461372293919932416",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7461372293919932416",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7461303771923591168",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_anthropic-pms-agentic-workflows-activity-7461303771923591168-By0L",
+    "content": "An Anthropic Product Manager used Claude Managed Agents to monitor product usage, analyze user feedback, and create tailored demos for different needs and workflows. \nA great example of how AI agents can help teams automate research, stay closer to customer insights, and build more personalized product experiences.\nThe article also breaks down how the system was built and what other teams can apply to their own workflows.\nRead more: https://lnkd.in/gsRz2uAs\n#Claude #AI #ProductManagement #AIAgents #Anthropic",
+    "contentAttributes": [
+      {
+        "start": 437,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gsRz2uAs"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778913443547,
+      "date": "2026-05-16T06:37:23.547Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Anthropic PM's agentic workflows",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-url-metadata-scrapper-pdf/B4DZ4vgAJoHAA4-/0/1778913381124?e=1798056000&v=beta&t=pCpMfaPsalNWWNREs4IX9e7hkRkMvK3B7JGEB-4nq38",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-cover-images_1920/B4DZ4vgAJoHABQ-/0/1778913383515?e=1798056000&v=beta&t=Gnron6ifRYYrWS-lGBH2i7EfXq7bkSXe-UnmghJUtmY",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-cover-images_1920/B4DZ4vgAJoHABQ-/1/1778913383515?e=1798056000&v=beta&t=egweGP3u_Kn3iRjA9qgDJi7qukDIadhM3--YUvdTDsM",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-cover-images_1920/B4DZ4vgAJoHABQ-/2/1778913383515?e=1798056000&v=beta&t=vIoJmoJUaNbkCaFdSpSAQh4pwm1MtICyZ2oBfyHdDuY"
+          ]
+        }
+      ],
+      "totalPageCount": 5,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-master-manifest/B4DZ4vgAJoHABY-/0/1778913383558?e=1798056000&v=beta&t=FbFy7ahCYr411MW_1uGJZ1a49MsbdBpux6pZhKiBacM",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4D1FAQHjMmVRPLsZPg",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-transcript/B4DZ4vgAJoHAA0-/0/1778913383558?e=1798070400&v=beta&t=zuQTElrDuDDHxs8-rzDyWLW0gtzqwtEsGprwCjpnZnc",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-pdf-analyzed/B4DZ4vgAJoHAAY-/0/1778913383558?e=1798070400&v=beta&t=AAjk4afo31ffQG1IIcPbo8bSOiVWNGblSI7Un0btXbQ",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-images_160/B4DZ4vgAJoHAAc-/0/1778913383558?e=1798070400&v=beta&t=uL9SDcERjM8sz99dhVqECfAFOWfm3V073ygIwfdIybQ"
+          },
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-images_1280/B4DZ4vgAJoHAAQ-/0/1778913383558?e=1798070400&v=beta&t=6UgFiG0mq9cvOMyJcfJPmXaZsWKF3pMUs7_faE2ASxc"
+          },
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-images_1920/B4DZ4vgAJoHAAo-/0/1778913383558?e=1798070400&v=beta&t=5dIY0lI3OX1JHsfCZmPvVtnrMgWeC8rdaGcklYKsoNA"
+          },
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-images_800/B4DZ4vgAJoHAAk-/0/1778913383558?e=1798070400&v=beta&t=lXkzqP16-JDwLNIJ1KJQHAkAsGtXinHpmMB735tYCvA"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQHjMmVRPLsZPg/feedshare-document-images_480/B4DZ4vgAJoHAAg-/0/1778913383558?e=1798070400&v=beta&t=kT_sWs9xuTby8LqumexvmIQx1CABYBQOWkiEyzxhe98"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_anthropic-pms-agentic-workflows-activity-7461303771923591168-By0L?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7461303771923591168",
+    "shareUrn": "urn:li:ugcPost:7461303770858119168",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7461303770858119168",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7461303770858119168",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450539421956939777",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-mcp-activity-7450539421956939777-bvBk",
+    "content": "As AI agents become more capable, how they communicate matters just as much as what they can do.\nThis video breaks down how A2A enables agent-to-agent collaboration, while MCP connects agents to tools and resources creating more efficient and scalable workflows.\nA closer look at the building blocks behind smarter agent ecosystems.\n#AI #AIAgents #MCP #Automation #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776347022523,
+      "date": "2026-04-16T13:43:42.523Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGLXJ6pG-7YCQ/videocover-low/B4DZ2WhxlUJIBU-/0/1776346932247?e=1798056000&v=beta&t=9A2ywkEgFFJzglxUp9Kn02w4SQybxHzTQuxi_xwBYps",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGLXJ6pG-7YCQ/mp4-720p-30fp-crf28/B4DZ2WhxlUJICI-/0/1776347016287?e=1798056000&v=beta&t=eDyfYjv0HYQ-6c3gFv33XMrexuAqdHYp1uwkgEfzgjk"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-mcp-activity-7450539421956939777-bvBk?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450539421956939777",
+    "shareUrn": "urn:li:ugcPost:7450538996440473601",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450538996440473601",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450538996440473601",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460226016087564288",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-legaltech-ai-activity-7460226016087564288-rifJ",
+    "content": "Claude is introducing new tools designed specifically for legal teams. \nThe update includes 12 one-click plugins built for common legal workflows across:\n• Commercial legal\n• Corporate legal\n• Intellectual property\n• Litigation\nClaude also now supports 20+ direct integrations with platforms like Thomson Reuters, DocuSign, Ironclad, Relativity, iManage, and NetDocuments.\nA major step toward bringing AI deeper into modern legal operations and document workflows.\nDive in: https://lnkd.in/gQaMBDhg\n#Claude #LegalTech #AI #Productivity #Anthropic",
+    "contentAttributes": [
+      {
+        "start": 474,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gQaMBDhg"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778656486532,
+      "date": "2026-05-13T07:14:46.532Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGwXU5OYNlcbQ/videocover-high/B4DZ4gL_x7G4BM-/0/1778656477678?e=1798056000&v=beta&t=l1Mc0zoCgp137D2BVONlf1gCqlJRr4GEXEHAeGInJ0A",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGwXU5OYNlcbQ/CeJxzMnGJMkn3ia8wdzdxKdbVcULmh6LxI9H4yWj8bF0AgRgWaQ?e=1798056000&v=beta&t=6Tks7asmiRz09wA7YUzXfhT-xHrlI0Uamt_Gst5csMI"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-legaltech-ai-activity-7460226016087564288-rifJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460226016087564288",
+    "shareUrn": "urn:li:ugcPost:7460225964988514308",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460225964988514308",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460225964988514308",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450793821522698240",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-automation-activity-7450793821522698240-3cMt",
+    "content": "Codex is becoming more than just a coding tool\nIt can now use apps on your Mac, connect with your tools, create images, and even learn how you prefer to work.\nWith memory and support for ongoing tasks, it’s moving toward handling repeatable workflows with minimal input.\nA shift from writing code to managing intelligent systems that work alongside you.\n#AI #Codex #Automation #DeveloperTools #Productivity",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776407676106,
+      "date": "2026-04-17T06:34:36.106Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQF53Sxn52nBhg/videocover-high/B4DZ2aJcAXGUBY-/0/1776407660580?e=1798056000&v=beta&t=oFmxtSOWt7_AFP49lO3n553vS1Auo3EX8r7v5d7rf9M",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF53Sxn52nBhg/mp4-720p-30fp-crf28/B4DZ2aJcAXGUCI-/0/1776407665710?e=1798056000&v=beta&t=KqegDD7Ll0V62TN_oH4vgmMZEwBlPYpmEuh__lNS4ZE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-automation-activity-7450793821522698240-3cMt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450793821522698240",
+    "shareUrn": "urn:li:ugcPost:7450793719483633664",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450793719483633664",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450793719483633664",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460600918481494016",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-ai-codingagents-activity-7460600918481494016-F_iS",
+    "content": "Mukund Jha shares his experience building a coding agent with Claude and how AI is helping accelerate modern software development workflows.\nA valuable look into how startups are leveraging AI agents to build faster, automate processes, and scale engineering productivity.\nRead the full story: https://lnkd.in/gRzjymxZ\n#Claude #AI #CodingAgents #SoftwareEngineering #Startups",
+    "contentAttributes": [
+      {
+        "start": 294,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gRzjymxZ"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778745870228,
+      "date": "2026-05-14T08:04:30.228Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHL59ThHPtjpw/videocover-high/B4DZ4lg6zTKEBY-/0/1778745849112?e=1798056000&v=beta&t=f0ogrvuqX9GkvvZRft83j5UrLrZjleILdIZFlPypBtk",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQHL59ThHPtjpw/CeJxzMnGJMslJN6sK8XZ1MdHVcULmp6Pxs9H4-Wj8cl0Al0cXPQ?e=1798056000&v=beta&t=8Da9To1XQnThEgi5dPzcTNDz2rfiFHQOHURup2NfW1s"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-ai-codingagents-activity-7460600918481494016-F_iS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460600918481494016",
+    "shareUrn": "urn:li:ugcPost:7460600805931364352",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460600805931364352",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460600805931364352",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7449189005742567424",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-machinelearning-aiagents-activity-7449189005742567424-sYk4",
+    "content": "AI can speed up development but it also introduces hidden risks.\nFrom poor data quality and model drift to fragile pipelines and unvalidated outputs, AI technical debt builds up when systems are deployed faster than they’re managed or understood. \nThe challenge isn’t just building AI it’s maintaining systems that stay reliable, secure, and scalable over time.\n#AI #MachineLearning #AIAgents #Tech #Data",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776025058208,
+      "date": "2026-04-12T20:17:38.208Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHWGVtUqM-CrA/videocover-low/B4DZ2DVsH9H8BU-/0/1776024996703?e=1798056000&v=beta&t=LaUKMVESgEixHwmybFKFVI243lBC8pqSt0Q086zMJV4",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHWGVtUqM-CrA/mp4-720p-30fp-crf28/B4DZ2DVsH9H8CI-/0/1776025051965?e=1798056000&v=beta&t=EsqeujMK09cbZc7Q58JzR_dcJ_SDhcxyX5Adx-ijbIE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-machinelearning-aiagents-activity-7449189005742567424-sYk4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7449189005742567424",
+    "shareUrn": "urn:li:ugcPost:7449188626887868418",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7449188626887868418",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7449188626887868418",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459501390365749249",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-anthropic-activity-7459501390365749249-F_pl",
+    "content": "AI models like Claude communicate in words, but internally they “think” through numerical activations that humans can’t directly understand.\nAnthropic is introducing Natural Language Autoencoders (NLAs) a new approach that translates those activations into readable language, helping researchers better understand how AI models reason and behave.\nNLAs are already improving AI safety testing and giving deeper insight into why models make certain decisions.\n#AI #Claude #Anthropic #MachineLearning #AISafety",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778483722297,
+      "date": "2026-05-11T07:15:22.297Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQE9RlswSkVIBQ/videocover-low/B4EZ4V45AiJEBI-/0/1778483697702?e=1798056000&v=beta&t=FqIN1R1jja0d19xf1QjFKle9O-ATIZzT9yCcPRI0TsY",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQE9RlswSkVIBQ/CeJxzMnGNMgkzMXXM9HJ1KdbVcULmh6LxI9H4yWj8bF0ASVUVGg?e=1798056000&v=beta&t=PNhT6bNTBoM9KVkLukIGViuQ5B6zbJf3JRZRNAznSLw"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-anthropic-activity-7459501390365749249-F_pl?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459501390365749249",
+    "shareUrn": "urn:li:ugcPost:7459501269251096577",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459501269251096577",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459501269251096577",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460228821372338176",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_chatgpt-openai-ai-activity-7460228821372338176-KpfZ",
+    "content": "“Prepare smarter with ChatGPT.” \nThis new campaign highlights how students and learners can use ChatGPT to study more effectively, organize ideas, and approach learning with greater confidence.\n#ChatGPT #OpenAI #AI #Education #Learning",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778657155364,
+      "date": "2026-05-13T07:25:55.364Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHEfPGFj7dG4w/videocover-high/B4DZ4gOik_I4BM-/0/1778657144710?e=1798056000&v=beta&t=2TGD0avyS5A9cG6QJPoskNN_8bYBDM9vwFuihOFVoBw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQHEfPGFj7dG4w/CeJxzMnGJMkn3z8yO9zRxCdXVcULmF6PxI9H4yWj8bF0AnqoXOw?e=1798056000&v=beta&t=0yoOdH9pyoEszsql6Ixpp0dDFmVxtTkc3mPD0HpV-4s"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_chatgpt-openai-ai-activity-7460228821372338176-KpfZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460228821372338176",
+    "shareUrn": "urn:li:ugcPost:7460228736303607808",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460228736303607808",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460228736303607808",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460227851502419968",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-automation-activity-7460227851502419968-07gN",
+    "content": "Computer Use is changing how Codex interacts with your Mac. \nInstead of taking over your system, Codex can now work across local apps in the background clicking, typing, and completing tasks more naturally like a real assistant.\nIn this video, Ari Weinstein explains:\n• Why computer use matters\n• How Codex works across multiple local apps\n• Running tasks simultaneously in the background\n• Using screenshots + accessibility data\n• App-by-app permission controls\nA fascinating look at the future of AI-powered computer interaction.\n#Codex #AI #Automation #OpenAI #FutureOfWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778656924129,
+      "date": "2026-05-13T07:22:04.129Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEjAbFQwJfhGw/videocover-high/B4DZ4gNgN8GwBQ-/0/1778656874244?e=1798056000&v=beta&t=Qjv0Ls5XqNGK8VF0cruSaW4oYtF7dy_rRPAUnVDBlsg",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQEjAbFQwJfhGw/CeJxzMnGJMkn3S_ezcC93KdfVcULmR6Lxk9H46Wj8fF0AnEIXNw?e=1798056000&v=beta&t=Aof09gwXyyYCCgnfdjpvg76yUKPYXEpa1ffzdOFi4vc"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-automation-activity-7460227851502419968-07gN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460227851502419968",
+    "shareUrn": "urn:li:ugcPost:7460227586451775489",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460227586451775489",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460227586451775489",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460987801879109632",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_why-do-llms-act-like-they-have-emotions-activity-7460987801879109632-VWK_",
+    "content": "Can AI models have internal states that function like emotions?\nTo explore this question, Anthropic invited David Chalmers and Ellie Pavlick to the Solomon R. Guggenheim Museum for a discussion on AI cognition, behavior, and what “emotions” might mean in the context of language models.\nA fascinating conversation at the intersection of philosophy, cognitive science, and artificial intelligence.\n#Claude #AI #Anthropic #CognitiveScience #Philosophy",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778838110418,
+      "date": "2026-05-15T09:41:50.418Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "why do LLMs act like they have emotions",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-url-metadata-scrapper-pdf/B4DZ4rAuU4IUA4-/0/1778838074294?e=1798056000&v=beta&t=UK44VWycgirrDxbEEQc9cvRfgh_a0hy_QlQhw8CuiTo",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-cover-images_1920/B4DZ4rAuU4IUBQ-/0/1778838075279?e=1798056000&v=beta&t=7u1lyZAzEOmuytJgnh6nDEmllWpqlsyl2ihzQNYHWZg",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-cover-images_1920/B4DZ4rAuU4IUBQ-/1/1778838075279?e=1798056000&v=beta&t=k03G3xlTVjzEqT5znMqnGGYTCAnIxS0gxqJVbMsJeKY",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-cover-images_1920/B4DZ4rAuU4IUBQ-/2/1778838075279?e=1798056000&v=beta&t=LJAMvw6RX5e8eonGMgVdHWebkfyGnmRAHK4PToiHE_g"
+          ]
+        }
+      ],
+      "totalPageCount": 8,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-master-manifest/B4DZ4rAuU4IUBY-/0/1778838075320?e=1798056000&v=beta&t=fzFigofqBFuoRWeU0xX9smx5hyv2gtQJ3fSxYdqJJAo",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4D1FAQFe4HwsBP1xHA",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-transcript/B4DZ4rAuU4IUA0-/0/1778838075320?e=1798070400&v=beta&t=7EmFqN_1AMXhHQyL_5L-mKYMxAP15md7KNn1Z2lXfrw",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-pdf-analyzed/B4DZ4rAuU4IUAY-/0/1778838075320?e=1798070400&v=beta&t=LNjyqadayac8kxnJlB20BLmVWswBFyTqUgcvz9l048E",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-images_160/B4DZ4rAuU4IUAc-/0/1778838075320?e=1798070400&v=beta&t=qSJYNMcNdCivljAcdDggz6X3PhF32lUZRCKbLXMvf3A"
+          },
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-images_1920/B4DZ4rAuU4IUAo-/0/1778838075320?e=1798070400&v=beta&t=tP466J4vPlRSVOxsCwnFiLnn3PylYVDMMTqNXV2XOw8"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-images_480/B4DZ4rAuU4IUAg-/0/1778838075320?e=1798070400&v=beta&t=QFjXFuRkRKjBmCiFVBrCSu2rUec4uLegNJh4ngMCIHE"
+          },
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-images_800/B4DZ4rAuU4IUAk-/0/1778838075320?e=1798070400&v=beta&t=ifZyUtrJ21FZa6kreeW1Sc5wJ_JxQCVTBJuZfQ08pdo"
+          },
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFe4HwsBP1xHA/feedshare-document-images_1280/B4DZ4rAuU4IUAQ-/0/1778838075320?e=1798070400&v=beta&t=EHDNCoQtxm6JcAg24EoItnmfhl9bMfWo666oFjbjFx4"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_why-do-llms-act-like-they-have-emotions-activity-7460987801879109632-VWK_?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460987801879109632",
+    "shareUrn": "urn:li:ugcPost:7460987800713277440",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460987800713277440",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460987800713277440",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459869842960109568",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claudecode-ai-softwareengineering-activity-7459869842960109568-mwTt",
+    "content": "Chuma Kabaghe shares how she uses Claude Code to quickly understand unfamiliar codebases, automate testing workflows, and manage multiple coding tasks simultaneously.\nA great look at how AI is helping developers work faster and more efficiently in real-world engineering workflows.\n#ClaudeCode #AI #SoftwareEngineering #Developers #Anthropic",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778571568241,
+      "date": "2026-05-12T07:39:28.241Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGPgo-_atFWEA/videocover-low/B4DZ4bIDfnHkBM-/0/1778571558277?e=1798056000&v=beta&t=BQL8wGRV6zff1Tdg4MHeZkGqaiG_og-7f3rwED756zI",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGPgo-_atFWEA/CeJxzMnGJMknydEnL88h2KdfVcULmR6Lxk9H46Wj8fF0Aq3QXpQ?e=1798056000&v=beta&t=JTpzrhTosdNNJFgFTiukCvs5Axck7ufD4GsLw1SOjnU"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claudecode-ai-softwareengineering-activity-7459869842960109568-mwTt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459869842960109568",
+    "shareUrn": "urn:li:ugcPost:7459869777285701632",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459869777285701632",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459869777285701632",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458748599951142912",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_artificialintelligence-claudeai-productteams-activity-7458748599951142912-pCaz",
+    "content": "How do product teams actually use Claude in real workflows?\nLisa Crofoot explains how her team queries product data and builds internal evals using Claude.\nWatch here: https://lnkd.in/gaXmgmRM\n#ArtificialIntelligence #ClaudeAI #ProductTeams #Automation #Innovation",
+    "contentAttributes": [
+      {
+        "start": 168,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gaXmgmRM"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778304243076,
+      "date": "2026-05-09T05:24:03.076Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQEFkpO9VIcHZw/videocover-low/B4EZ4LMS2ZG8BI-/0/1778304234454?e=1798056000&v=beta&t=8uTrF3GHmn7mmFhhmRLFMa5SnJTnzXr8YFpHq0VuRqM",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQEFkpO9VIcHZw/CeJxzMnGNMvHxDTaKcrdwKdbVcULmh6LxI9H4yWj8bF0ASrgVFQ?e=1798056000&v=beta&t=MhukS26wDhHKbCS2hnZy5AIyrypHevy9ks3_zdHe0Z0"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_artificialintelligence-claudeai-productteams-activity-7458748599951142912-pCaz?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458748599951142912",
+    "shareUrn": "urn:li:ugcPost:7458748533324595200",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458748533324595200",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458748533324595200",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455861848408571904",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-claude-activity-7455861848408571904-A_Bj",
+    "content": "Introducing Claude Security \nClaude can now scan entire codebases for vulnerabilities and suggest targeted fixes helping teams catch issues that traditional tools often miss.\nInstead of relying on static rules, it reasons through code like a security researcheranalyzing interactions, tracing data flows, and validating findings through multi-stage checks.\nA step toward smarter, more reliable application security.\n#AI #CyberSecurity #Claude #DevSecOps #Security",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777615987875,
+      "date": "2026-05-01T06:13:07.875Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHfI1B7B4j_yw/videocover-low/B4DZ3iKzkqJYBM-/0/1777615978232?e=1798056000&v=beta&t=VygoAnbSrW3Frb9I6VtZsyCfd9G6K80o98FMUtoVywY",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHfI1B7B4j_yw/mp4-720p-30fp-crf28/B4DZ3iKzkqJYCA-/0/1777615981283?e=1798056000&v=beta&t=_09kDXBHLLTlJlmZpabDbMuDH7x7_vxs1GR8PzzZ1Kw"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-claude-activity-7455861848408571904-A_Bj?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455861848408571904",
+    "shareUrn": "urn:li:ugcPost:7455861797817004032",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455861797817004032",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455861797817004032",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458469420831604737",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-microsoft365-ai-activity-7458469420831604737-KXwF",
+    "content": "Claude is now available across Excel, PowerPoint, and Word with Outlook in public beta. It seamlessly moves between Microsoft apps while keeping full conversation context intact.\nAvailable on all paid plans.\nTry it here: https://lnkd.in/etRN4fgb\n#Claude #Microsoft365 #AI #Productivity #Automation",
+    "contentAttributes": [
+      {
+        "start": 221,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/etRN4fgb"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778237681587,
+      "date": "2026-05-08T10:54:41.587Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQFaelgQ0djsaw/videocover-high/B4EZ4HOWOpHYBM-/0/1778237663795?e=1798056000&v=beta&t=L-CYRWonvm5_wT-4Fm3nzjA_9E-7hqzGufQ6nQJ7zeo",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQFaelgQ0djsaw/CeJxzMnGNMvHwD_cv8Ih0KdfVcULmh6LxI9H4yWj8bF0Ai4oWzA?e=1798056000&v=beta&t=ubSh2YSlHEmYYkbwZTY4jd4Qa0v-_quaSls6xTQByWE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-microsoft365-ai-activity-7458469420831604737-KXwF?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458469420831604737",
+    "shareUrn": "urn:li:ugcPost:7458469331736248320",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458469331736248320",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458469331736248320",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458759597881806848",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-chrome-activity-7458759597881806848-QD89",
+    "content": "Codex just got a major upgrade \nIt can now work seamlessly with apps and websites inside Chrome, operate across multiple tabs in parallel, and run in the background without interrupting your browsing experience.\nAvailable on macOS and Windows through the Codex Chrome plugin.\nWatch here: https://lnkd.in/eVwUdbXb\n#Codex #AI #Chrome #Automation #Productivity",
+    "contentAttributes": [
+      {
+        "start": 288,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eVwUdbXb"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778306865187,
+      "date": "2026-05-09T06:07:45.187Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQH_D9Vz6ifmKA/videocover-low/B4EZ4LWOk2HQBI-/0/1778306838732?e=1798056000&v=beta&t=HuELWHOO3AbEHl88vpmzPYmzDmujDOF01AqbClrl8i8",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQH_D9Vz6ifmKA/CeJxzMnGNMvEJ98828gh0KdbVcULmh6LxI9H4yWj8bF0Ab6IWCg?e=1798056000&v=beta&t=FoEKyQ0B_uN8M_gb2pP5vko5pLLmYFyj6kIsIiDlO3w"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-chrome-activity-7458759597881806848-QD89?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458759597881806848",
+    "shareUrn": "urn:li:ugcPost:7458759421452566529",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458759421452566529",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458759421452566529",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458756600917393408",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_openai-ai-voiceai-activity-7458756600917393408-6BMW",
+    "content": "OpenAI is introducing three new audio models in the API, unlocking a new generation of real-time voice applications for developers.\nNew releases include:\n• GPT-Realtime-2 with GPT-5-class reasoning\n• GPT-Realtime-Translate for live multilingual translation\n• GPT-Realtime-Whisper for streaming speech-to-text\nThese models make voice experiences more natural, intelligent, and responsive in real time.\nWatch here: https://lnkd.in/er_T3ujf\n#OpenAI #AI #VoiceAI #SpeechRecognition #DeveloperTools",
+    "contentAttributes": [
+      {
+        "start": 413,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/er_T3ujf"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778306150655,
+      "date": "2026-05-09T05:55:50.655Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQF88QrcQ8jdCQ/videocover-low/B4EZ4LThf3IcBM-/0/1778306129964?e=1798056000&v=beta&t=wVDgpAi6m1G4_oRkTi-JlLL3EuGj_8ZsEilWZS4Tk0Y",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQF88QrcQ8jdCQ/CeJxzMnGNMvEJyUgz9kx2KdfVcULmR6Lxk9H46Wj8fF0AjocW3Q?e=1798056000&v=beta&t=qf6HycaezXWJD4WFUE_pAoCMePDIEx4or8WcZ9qEHJw"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_openai-ai-voiceai-activity-7458756600917393408-6BMW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458756600917393408",
+    "shareUrn": "urn:li:ugcPost:7458756438136586240",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458756438136586240",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458756438136586240",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459870518767263745",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claudecode-ai-developers-activity-7459870518767263745-Dqse",
+    "content": "Anthropic is introducing Agent View in Claude Code a new research preview designed to make managing multiple AI coding sessions much easier. \nWith claude agents, developers can dispatch multiple sessions at once without filling up terminal tabs.\nAgent View lets you:\n• Track active and completed sessions\n• See what’s waiting for input\n• Reply inline to unblock tasks\n• Jump between sessions without losing context\nAvailable now on all paid plans.\nRead more: https://lnkd.in/eYPufupN\n#ClaudeCode #AI #Developers #CodingTools #Anthropic",
+    "contentAttributes": [
+      {
+        "start": 459,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eYPufupN"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778571729366,
+      "date": "2026-05-12T07:42:09.366Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHm8yu5ZYvI9A/videocover-low/B4DZ4bIqvqKYBI-/0/1778571719032?e=1798056000&v=beta&t=lMabbrvztRhmfstq316eGUq3L6abHz1caAN6tqlxkbM",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQHm8yu5ZYvI9A/CeJxzMnGJMknyLCwr9I50KdbVcULmh6LxI9H4yWj8bF0AzxUYgA?e=1798056000&v=beta&t=RVKG_AgIiKGFOidnJ16ONvqEywbVGCu9dZistNltCzo"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claudecode-ai-developers-activity-7459870518767263745-Dqse?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459870518767263745",
+    "shareUrn": "urn:li:ugcPost:7459870455068332034",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459870455068332034",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459870455068332034",
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459872834589298688",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-softwareengineering-activity-7459872834589298688-Tks5",
+    "content": "“Codex has helped small teams of people deliver massive value in a very condensed timeframe.”\nJoe Dunleavy and Mike Krolnik share how Codex is transforming the way teams build, collaborate, and ship products faster than ever before.\nOne of the biggest shifts they describe:\n“There is work before Codex, and work after Codex. The time velocity is substantially different.”\nA powerful look at how AI coding agents are changing modern software development workflows.\n#Codex #AI #SoftwareEngineering #Developers #OpenAI",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778572281501,
+      "date": "2026-05-12T07:51:21.501Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEpsYRjYgQCVg/videocover-high/B4DZ4bKw38HoBM-/0/1778572268667?e=1798056000&v=beta&t=ZPaUMyk9w0J-2K2OKXR6RhjRBp0YxkZStcIeSD6pbTw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQEpsYRjYgQCVg/CeJxzMnGJMknyLje28Mh3KdbVcULmh6LxI9H4yWj8bF0AhVUWmw?e=1798056000&v=beta&t=KG23nWgdQ0ZBuRXcWadTG0rBMhBY1mnWAo5OyYqmr6w"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_codex-ai-softwareengineering-activity-7459872834589298688-Tks5?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459872834589298688",
+    "shareUrn": "urn:li:ugcPost:7459872739907080192",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459872739907080192",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459872739907080192",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451225546736398337",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-productivity-aiagents-activity-7451225546736398337-hfWu",
+    "content": "AI Productivity in Action\nAI is becoming part of everyday workflows from personal tasks to enterprise systems.\nThis session explores how RAG, LLMs, and agentic AI improve accuracy, automate operations, and deliver more reliable results across hybrid cloud and mainframe environments.\nA practical look at how AI is driving real productivity gains.\nLearn more: https://ibm.biz/BdpP6Q\n#AI #Productivity #AIAgents #CloudComputing #Automation",
+    "contentAttributes": [
+      {
+        "start": 359,
+        "length": 22,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://ibm.biz/BdpP6Q"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776510607418,
+      "date": "2026-04-18T11:10:07.418Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQGC-3rkeb8J9g/videocover-high/B4EZ2gR_AjKcBY-/0/1776510564135?e=1798056000&v=beta&t=6xKEmkRz7JI2tAr-IwGhzmxGab8LA0gDGS-5pgiD9Nw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGC-3rkeb8J9g/mp4-720p-30fp-crf28/B4EZ2gR_AjKcCI-/0/1776510601202?e=1798056000&v=beta&t=dhsicPasiDRUWwrwYOZSjnHoCZP__3y2eNUKeNDH3gY"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-productivity-aiagents-activity-7451225546736398337-hfWu?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451225546736398337",
+    "shareUrn": "urn:li:ugcPost:7451225321502175234",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7451225321502175234",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451225321502175234",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458076910376579072",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-sales-activity-7458076910376579072-ENyg",
+    "content": "See how Codex helps sales teams prepare for customer meetings faster.\nBy connecting tools like Salesforce, Slack, Google Calendar, email, and docs, Codex brings scattered context into one clear workflow.\nSellers can quickly spot updates, identify opportunities, and ask questions without manually searching across apps.\nA smarter way to turn information into action before every meeting.\n#AI #Codex #Sales #Productivity #Automation",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778144099802,
+      "date": "2026-05-07T08:54:59.802Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGkQTBbbAFf3A/videocover-high/B4DZ4BpV65KgBM-/0/1778144077625?e=1798056000&v=beta&t=fcCKPFNoEFB5ZUNVVtnip68r0vjdlp_LaBgvCe6yOlg",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGkQTBbbAFf3A/CeJxzMnGJMnEqCDMz9U53KdbVcULmh6LxI9H4yWj8bF0Aa4gV9g?e=1798056000&v=beta&t=TSxv1DHIb0WrQg6fYkGy_N48IIDm9W65V95uQ4d5AQ0"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-sales-activity-7458076910376579072-ENyg?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458076910376579072",
+    "shareUrn": "urn:li:ugcPost:7458076768923639808",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458076768923639808",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458076768923639808",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459869317262680065",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-aws-anthropic-activity-7459869317262680065-OlLp",
+    "content": "The Claude Platform on Amazon Web Services (AWS) is now generally available. \nAWS customers can now access the full Claude API experience with native AWS authentication, billing, and commitment retirement.\nNew capabilities include:\n• Claude Managed Agents\n• Advisor strategy\n• Code execution\n• Skills & web search\n• MCP connector and more\nAnthropic operates the service directly, with new features shipping the same day they launch on the native Claude API.\nClaude also remains available on Amazon Bedrock for teams needing strict regional data residency and AWS-only data processing.\nRead more: https://lnkd.in/eVTYZsug\n#Claude #AWS #Anthropic #AI #CloudComputing",
+    "contentAttributes": [
+      {
+        "start": 596,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eVTYZsug"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778571442905,
+      "date": "2026-05-12T07:37:22.905Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHpRX1VzREmMg/feedshare-image-high-res/B4DZ4bHnNLGcAc-/0/1778571441360?e=1799280000&v=beta&t=yySDqKUxErOeM_za_a73V3eTDT2RFHuc_do-4ztnQr4",
+        "width": 800,
+        "height": 450
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-aws-anthropic-activity-7459869317262680065-OlLp?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459869317262680065",
+    "shareUrn": "urn:li:share:7459869316092452865",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7459869316092452865",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459869317262680065",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451907570610401282",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-coding-softwaredevelopment-activity-7451907570610401282-FH1k",
+    "content": "Is AI-Assisted Coding the Future?\nSpec-driven development is reshaping how software is built combining LLMs with structured requirements and SDLC best practices.\nThis approach moves beyond “vibe coding” toward more precise, requirements-driven workflows that improve clarity, consistency, and maintainability.\nA practical shift in how developers collaborate with AI.\n#AI #Coding #SoftwareDevelopment #LLMs #DeveloperTools",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776673214581,
+      "date": "2026-04-20T08:20:14.581Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEEggisXYHxeQ/videocover-high/B4DZ2p.KQgKMBY-/0/1776673140057?e=1798056000&v=beta&t=o-WBIQCx1YT3gUgKLc7iZ0lNcny3HoP16oLuiYbBO2I",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQEEggisXYHxeQ/CeJxzMnGJMirQ8w5M9_Z1DdTVcULiu5ig8S1Q-a6OaHxPXQBjohWr?e=1798056000&v=beta&t=6AAK0rSY1jRUbeQCuSNNqdZgXNgILVy2l28BWgonY4I"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-coding-softwaredevelopment-activity-7451907570610401282-FH1k?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451907570610401282",
+    "shareUrn": "urn:li:ugcPost:7451907222533566464",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7451907222533566464",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451907222533566464",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458749806161739776",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_gpt55-ai-finance-activity-7458749806161739776-v2VW",
+    "content": "When I saw the GPT-5.5 evals come back, I literally did a double take.\nGPT-5.5 continues to impress with stronger multi-step reasoning and better handling of complex financial workflows. A standout result from Box\n team’s testing showed a 19% uplift compared to GPT-5.4 for financial model projections using both structured and unstructured data.\nWatch here: https://lnkd.in/ezABFUci\n#GPT55 #AI #Finance #MachineLearning #Innovation",
+    "contentAttributes": [
+      {
+        "start": 359,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ezABFUci"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778304530659,
+      "date": "2026-05-09T05:28:50.659Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQEeJ5091GN2zA/videocover-low/B4EZ4LNYJhG8BI-/0/1778304518260?e=1798056000&v=beta&t=Heir09HX_Kji3WQUifPAoOHNrWfOxuR5njXBYmWQtMw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQEeJ5091GN2zA/CeJxzMnGNMvHxi_TKcLdwKdbVcULmh6LxI9H4yWj8bF0AbOEV9g?e=1798056000&v=beta&t=1rpF-vwwBAGh4IUlutwS2H_qjB8SkaRapKQQT8lj3JE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_gpt55-ai-finance-activity-7458749806161739776-v2VW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458749806161739776",
+    "shareUrn": "urn:li:ugcPost:7458749727552110592",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458749727552110592",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458749727552110592",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450794607640162304",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7450794607640162304-UY7W",
+    "content": "Build AI Agents with Long-Term Memory\nAI agents become truly useful when they can remember across sessions, and even across text, images, audio, and video.\nThis episode shows how to implement multimodal, persistent memory using Google’s ADK, enabling agents to store, retrieve, and build on past interactions.\nA key step toward more personalized and intelligent AI systems.\n#AI #AIAgents #MachineLearning #Automation #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776407863531,
+      "date": "2026-04-17T06:37:43.531Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQH27B9MLWeq8A/videocover-low/B4DZ2aKGu9GQBU-/0/1776407836246?e=1798056000&v=beta&t=Ka-Ir4XS3gNwLQ3n8cg1VXV-3stwBNFWtS7w9tnva3Q",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQH27B9MLWeq8A/mp4-720p-30fp-crf28/B4DZ2aKGu9GQCI-/0/1776407853279?e=1798056000&v=beta&t=RaHykcbMGbhWor7QRUSkjaxmC4D9m8De9V01Iy3k-AY"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7450794607640162304-UY7W?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450794607640162304",
+    "shareUrn": "urn:li:ugcPost:7450794436596445185",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450794436596445185",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450794436596445185",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450127759852392450",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-developertools-activity-7450127759852392450-9EWJ",
+    "content": "“We built a JavaScript runtime in just two weeks something that would’ve taken a year without Codex.”\nThis highlights the shift happening in development: less time writing every line of code, more time guiding systems toward the outcome you want.\nIt’s not just about speed it’s about changing how software gets built.\n#AI #Codex #DeveloperTools #Automation #FutureOfWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776248874629,
+      "date": "2026-04-15T10:27:54.629Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGwLg7yx_ikDQ/videocover-high/B4DZ2QrrAHJ0BY-/0/1776248862444?e=1798056000&v=beta&t=q5WWKbHoXReL33PIplJzeNDbW-6R5UaoQpKT59Y5tf4",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGwLg7yx_ikDQ/mp4-720p-30fp-crf28/B4DZ2QrrAHJ0CI-/0/1776248867347?e=1798056000&v=beta&t=p32C1jlS3NdMn0MSOI5ShEYxiFi0T6R8PBcCeQ1weUk"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-developertools-activity-7450127759852392450-9EWJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450127759852392450",
+    "shareUrn": "urn:li:ugcPost:7450127675035197440",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450127675035197440",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450127675035197440",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7449342637314252800",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7449342637314252800-64eZ",
+    "content": "As AI agents become more autonomous, securing them requires a shift from static access to dynamic, Zero Trust IAM.\nThis talk breaks down how to manage agent identities with accountability, least-privilege access, and real-time monitoring ensuring every action is controlled, verified, and traceable.\nBecause in agentic systems, security isn’t optional it’s built into every interaction. \n#AI #CyberSecurity #AIAgents #ZeroTrust #IAM",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776061686829,
+      "date": "2026-04-13T06:28:06.829Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQFEWV7TP54V3g/videocover-high/B4DZ2FhTP4IABY-/0/1776061595025?e=1798056000&v=beta&t=mViHfTZcW14kh8GvNW9LoJcc8BZXlqtuWVLClx25Ngo",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQFEWV7TP54V3g/mp4-720p-30fp-crf28/B4DZ2FhTP4IACI-/0/1776061680534?e=1798056000&v=beta&t=4ha2Fd1Y6J-jKUUShlwYLoVrhSJqGNFT2fsx5fuFemM"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7449342637314252800-64eZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7449342637314252800",
+    "shareUrn": "urn:li:ugcPost:7449342205959462912",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7449342205959462912",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7449342205959462912",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455137833012482051",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-design-activity-7455137833012482051-PDor",
+    "content": "Claude now connects to creative tools\nWith the Autodesk Fusion connector, designers and engineers can turn natural language into real design actions, automate repetitive steps, and iterate faster without starting from scratch.\nIt’s a shift toward AI-assisted design workflows moving from idea to manufacturable output more efficiently.\nGet started through the Connectors Directory in the Claude desktop app.\n#AI #Claude #Design #Automation #Engineering",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777443369153,
+      "date": "2026-04-29T06:16:09.153Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQG9Kq1T0PPlhQ/videocover-low/B4DZ3X4UIxHkBI-/0/1777443358669?e=1798056000&v=beta&t=3pyGrQ0NLZNZKUxOTPmZjwFEH07DbfFGMJCeK_kSjEw",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQG9Kq1T0PPlhQ/mp4-720p-30fp-crf28/B4DZ3X4UIxHkB8-/0/1777443362634?e=1798056000&v=beta&t=cFdooDhQJHh6Eg7wkJnNTXp84dwmceeIISCdNi9SXSU"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-design-activity-7455137833012482051-PDor?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455137833012482051",
+    "shareUrn": "urn:li:ugcPost:7455137766322921472",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455137766322921472",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455137766322921472",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458468247072546816",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_making-claude-cowork-work-for-your-team-activity-7458468247072546816-8BOx",
+    "content": "4 effective ways to help your team quickly get started with Claude Cowork and boost productivity from day one.\nRead the full guide: https://lnkd.in/g8cFDtCJ\n#AI #Claude #Productivity #Teamwork #Automation",
+    "contentAttributes": [
+      {
+        "start": 132,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g8cFDtCJ"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778237401741,
+      "date": "2026-05-08T10:50:01.741Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Making Claude Cowork work for your team",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-sanitized-pdf/B4EZ4HNNUeJ4A8-/0/1778237369132?e=1798056000&v=beta&t=II0SkGHLp_5Swq8wkyD-4Ie-DspUSIgmd6bCZ8NCvNQ",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-cover-images_1920/B4EZ4HNNUeJ4BQ-/0/1778237374136?e=1798056000&v=beta&t=inFfH9sq8WATV8jBUJV7Bleo1xnX-EcwwPfoUx2bqlY",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-cover-images_1920/B4EZ4HNNUeJ4BQ-/1/1778237374136?e=1798056000&v=beta&t=4hSE7CfqjBUGaLZbwlC-_KbI0KtiMq98dRWoB_Gnx-Y",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-cover-images_1920/B4EZ4HNNUeJ4BQ-/2/1778237374136?e=1798056000&v=beta&t=VPIQnP9TnbXiAhZpMX9-JeRe7-KnzN8ZvXELFucaQnE"
+          ]
+        }
+      ],
+      "totalPageCount": 6,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-master-manifest/B4EZ4HNNUeJ4BY-/0/1778237374136?e=1798056000&v=beta&t=e_PCOfeDXlnzraHYsaBCd8IKwIyfGX_wugUkqRHgLxY",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4E1FAQEeJdILR3kvpw",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-transcript/B4EZ4HNNUeJ4A0-/0/1778237374136?e=1798070400&v=beta&t=aFBcWxNqfiovPiZW9QxSgH6s1me3CnWL6Q5ePEjr_F8",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-pdf-analyzed/B4EZ4HNNUeJ4AY-/0/1778237374136?e=1798070400&v=beta&t=TaxtV7ICRi8nALL7yTYQYdGlKdhWtrVi8iOArouJcfU",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-images_1920/B4EZ4HNNUeJ4Ao-/0/1778237374136?e=1798070400&v=beta&t=UecP82X_40ItGN5sW_7_LWojTqzKOYTb2elk4uns4qs"
+          },
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-images_160/B4EZ4HNNUeJ4Ac-/0/1778237374136?e=1798070400&v=beta&t=qC2hQvAfFsKzq5mK55qLCVSh_dawlcIH_wjUtVxEgbY"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-images_480/B4EZ4HNNUeJ4Ag-/0/1778237374136?e=1798070400&v=beta&t=g4wSpQ5MnJ_2lBUDoVY2v-tdhnVbE0U0pgQ2d1eB46o"
+          },
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-images_1280/B4EZ4HNNUeJ4AQ-/0/1778237374136?e=1798070400&v=beta&t=R5wsjlQRbsxR5RvH85nbXF8ydwtdhSz7srpRM5Sd4LU"
+          },
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEeJdILR3kvpw/feedshare-document-images_800/B4EZ4HNNUeJ4Ak-/0/1778237374136?e=1798070400&v=beta&t=al0MNpswwwsf474HIyf88jUUoXVPbE8iX1jysl2MqK8"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_making-claude-cowork-work-for-your-team-activity-7458468247072546816-8BOx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458468247072546816",
+    "shareUrn": "urn:li:ugcPost:7458468246116212737",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458468246116212737",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458468246116212737",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458076049256366080",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-aiagents-activity-7458076049256366080-md-1",
+    "content": "Live from Code with Claude: new capabilities for Claude Managed Agents are now rolling out in research preview and public beta.\nWith Dreaming, agents review past sessions, extract patterns, and build curated memories to improve over time leading to significantly higher task completion rates.\nNew features like Outcomes, multiagent orchestration, and webhooks also bring more control, parallel execution, and automation to complex workflows.\nA major step toward more autonomous and continuously improving AI systems.\nRead more: https://lnkd.in/e4xKcpuR\nRequest access to Dreaming: https://lnkd.in/gh7qrp38\n#AI #Claude #AIAgents #Automation #DeveloperTools",
+    "contentAttributes": [
+      {
+        "start": 528,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e4xKcpuR"
+      },
+      {
+        "start": 581,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gh7qrp38"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778143894495,
+      "date": "2026-05-07T08:51:34.495Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQFHUpmjZZg9pg/videocover-high/B4DZ4Bon.yGcBM-/0/1778143888634?e=1798056000&v=beta&t=Th39z5ayAmW_c0ZpOCUqXulBc6rxmFZ5EeN5ZKy1v2c",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQFHUpmjZZg9pg/CeJxzMnGJMnHKz9OrdE92CdXVcULmR6Lxi9H4yWj8bF0AoKcXbQ?e=1798056000&v=beta&t=evEmPuk54VcXxAbOx9xulIS1DdMciexJj59Ckul9uJI"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-aiagents-activity-7458076049256366080-md-1?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458076049256366080",
+    "shareUrn": "urn:li:ugcPost:7458076011344330752",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458076011344330752",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458076011344330752",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454461750936002563",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-automation-activity-7454461750936002563-1xdc",
+    "content": "When designing AI agents, teams often face a key decision build custom components or reuse existing ones.\nThis discussion explores how orchestration, AI workflows, and hybrid approaches help coordinate tools, enforce governance, and automate multi-step tasks more effectively.\nIt’s a practical look at how modular design and collaboration between agents can improve scalability, reliability, and control in real-world systems.\n#AI #AIAgents #Automation #MachineLearning #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777282178625,
+      "date": "2026-04-27T09:29:38.625Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHhAWKxBvmFUg/videocover-high/B4DZ3ORVi2IEBM-/0/1777282146416?e=1798056000&v=beta&t=UbUXjogEgBQJFA5Qi_I_oe_v2dDJkw14roks_df4JtA",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHhAWKxBvmFUg/mp4-720p-30fp-crf28/B4DZ3ORVi2IEB8-/0/1777282169311?e=1798056000&v=beta&t=egxQsyjYbAwHtw6a8qPJbhJ8u6q5y52F2FZnyUHkSmY"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-automation-activity-7454461750936002563-1xdc?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454461750936002563",
+    "shareUrn": "urn:li:ugcPost:7454461582429868032",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7454461582429868032",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7454461582429868032",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454462296795365376",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-gpt55-codex-activity-7454462296795365376-0sFe",
+    "content": "Building Faster with GPT-5.5 & Codex\nWhat was expected to take days was completed in under an hour showing how quickly internal tools can be built with modern AI systems.\nGPT-5.5 also improved efficiency, reducing token usage significantly while maintaining speed across agentic workflows.\nA clear example of how AI is accelerating real-world development and productivity.\n#AI #GPT55 #Codex #Productivity #AIAgents",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777282308768,
+      "date": "2026-04-27T09:31:48.768Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGtwPuc-JfWrw/videocover-high/B4DZ3OR6m0HwBM-/0/1777282298013?e=1798056000&v=beta&t=9aOWkY3ZWDoKBoSZah5qpvSFiEVeIc8WJV_S9B4sWhQ",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGtwPuc-JfWrw/mp4-720p-30fp-crf28/B4DZ3OR6m0HwB8-/0/1777282301754?e=1798056000&v=beta&t=yskMW7PdhG8pZnJt3Czg13WmZXHwh5W-A_Ya83ea33A"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-gpt55-codex-activity-7454462296795365376-0sFe?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454462296795365376",
+    "shareUrn": "urn:li:ugcPost:7454462240205922304",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7454462240205922304",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7454462240205922304",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450109153970171904",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7450109153970171904-d3FI",
+    "content": "The 7 Skills You Need to Build AI Agents\nAs AI agents evolve, so do the skills required to build them. It’s no longer just about prompt engineering it’s about system design, retrieval, reliability, and security.\nThis video breaks down the key skills needed to move toward building AI agents that actually work in real-world production environments.\n#AI #AIAgents #MachineLearning #Automation #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776244438641,
+      "date": "2026-04-15T09:13:58.641Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQFZUi5oGwpGTQ/videocover-low/B4DZ2Qald1JoBU-/0/1776244384054?e=1798056000&v=beta&t=zyNX4wGMDXKFDZ4lbn15owySJcbiD5GTFro8OzureRc",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQFZUi5oGwpGTQ/CeJxzMnGJMgpMzEkx9Mp3DdTVcULiu5ig8S1Q-a6OaHxPXQCKZxaq?e=1798056000&v=beta&t=5bklbNe0oh3HL4-Qf_5FGSh6sNxtYIe-6e9tevn_naA"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7450109153970171904-d3FI?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450109153970171904",
+    "shareUrn": "urn:li:ugcPost:7450108814747590656",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450108814747590656",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450108814747590656",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451915561028210688",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7451915561028210688-ngUa",
+    "content": "AI Agents, Machine Learning & Cybersecurity Explained\nIn this episode, we explore the evolving world of AI  from AI agents and ML workflows to Cybersecurity challenges and the rise of local LLMs.\nIt’s a broad look at how AI systems are being built, secured, and used in real-world applications and where the technology is heading next.\nA great discussion for anyone curious about practical AI development and its impact.\nTell us what you want covered next \n#AI #AIAgents #MachineLearning #CyberSecurity #LLM",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776675119645,
+      "date": "2026-04-20T08:51:59.645Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEFNXfdwif-2Q/videocover-low/B4DZ2qFhcUJIBU-/0/1776675070275?e=1798056000&v=beta&t=cKAxfohu7Axr5O-VU36o0t5DeavmbIPnOyi0Haop37A",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEFNXfdwif-2Q/mp4-720p-30fp-crf28/B4DZ2qFhcUJICI-/0/1776675113739?e=1798056000&v=beta&t=MfDYTaII7S4_wT81Iqa-BZMBmdsdxBoMulNb_4L5BaQ"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7451915561028210688-ngUa?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451915561028210688",
+    "shareUrn": "urn:li:ugcPost:7451915314713427968",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7451915314713427968",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451915314713427968",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454830839684640768",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-llm-activity-7454830839684640768-9Cvn",
+    "content": "We’ve all used AI chatbots but AI agents are taking things a step further, from knowing to doing.\nThis session breaks down how LLMs, tools, and the agentic loop enable real autonomous workflows, along with the key role of automation and security in modern AI systems.\nA clear look at how AI is evolving from assistants into action-driven systems.\n#AI #AIAgents #LLM #Automation #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777370176240,
+      "date": "2026-04-28T09:56:16.240Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQE1fyARXzFyHA/videocover-high/B4DZ3Tg7KgHoBM-/0/1777370119033?e=1798056000&v=beta&t=jp1zDbDQjOJgtSKLR2PqaTG76oCBte2CnWJMZgkFIFQ",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQE1fyARXzFyHA/mp4-720p-30fp-crf28/B4DZ3Tg7KgHoB8-/0/1777370162038?e=1798056000&v=beta&t=_vRs30SO5OAKqNdj_whb6-TYmgkzVtKxYQTouj83Q7M"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-llm-activity-7454830839684640768-9Cvn?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454830839684640768",
+    "shareUrn": "urn:li:ugcPost:7454830556929847296",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7454830556929847296",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7454830556929847296",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458078590954434560",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-chatgpt-excel-activity-7458078590954434560-k_E4",
+    "content": "ChatGPT can now work directly inside Excel and Google Sheets.\nPowered by GPT-5.5, these add-ins help analyze data, update models, audit outputs, and explain spreadsheets using natural language turning messy business data into faster decisions.\nNow available globally across all plans.\n#AI #ChatGPT #Excel #GoogleSheets #Productivity",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778144500483,
+      "date": "2026-05-07T09:01:40.483Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHyAUMjzY2DVg/videocover-high/B4DZ4Bq6Y1G4BM-/0/1778144488496?e=1798056000&v=beta&t=rNElknjT4CzH7VaeROB37U-q8JgsqdCR-Yuxr5eq57M",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQHyAUMjzY2DVg/CeJxzMnGJMnEqNIs0dDdxKdbVcULmh6LxI9H4yWj8bF0AREYU4w?e=1798056000&v=beta&t=_95s-j1eohkwwNANmN2DSyGa54QInzz5GzrGfT1QJBQ"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-chatgpt-excel-activity-7458078590954434560-k_E4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458078590954434560",
+    "shareUrn": "urn:li:ugcPost:7458078527691812864",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458078527691812864",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458078527691812864",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7456290513047105536",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-productivity-activity-7456290513047105536-p-pl",
+    "content": "Codex connects your entire workflow\nBring your tools, projects, and context into one place and start working smarter right away.\nFrom personalizing Codex for your role to connecting apps like Gmail, Drive, Slack, Figma, and Notion, it turns scattered information into clear, actionable outputs like meeting briefs.\nA faster way to go from setup to real productivity.\n#AI #Codex #Productivity #Automation #Workflows",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777718189489,
+      "date": "2026-05-02T10:36:29.489Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQHg7auCiF2ZnQ/videocover-low/B4DZ3oQq4YJ8BI-/0/1777718179051?e=1798056000&v=beta&t=HTCYfv1Y9BmkTFGTqHWUnTdZp9dbccIon1LWtjDyyqs",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQHg7auCiF2ZnQ/mp4-720p-30fp-crf28/B4DZ3oQq4YJ8B8-/0/1777718183025?e=1798056000&v=beta&t=evZeXkDptiWNoivB18K3J6N3gzJNOcBCcHL-EhIijwI"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-productivity-activity-7456290513047105536-p-pl?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7456290513047105536",
+    "shareUrn": "urn:li:ugcPost:7456290439042625537",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7456290439042625537",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7456290439042625537",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451257767656509440",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7451257767656509440-hlMI",
+    "content": "Are AI Agents Secure Enough?\nAs AI agents become more capable, securing them becomes critical.\nThis session explores how to govern AI systems with policies, manage non-human identities, and detect drift to keep systems reliable and safe.\nBecause building powerful AI is only half the challenge securing it is the other.\n#AI #CyberSecurity #AIAgents #ZeroTrust #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776518289484,
+      "date": "2026-04-18T13:18:09.484Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQHjpDalbM9nkA/videocover-low/B4EZ2gvQaBJkBU-/0/1776518237919?e=1798056000&v=beta&t=jkVISnweuDtnR8Y3k5cjX0CVIegBbngSFgFny_9OoTM",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHjpDalbM9nkA/mp4-720p-30fp-crf28/B4EZ2gvQaBJkCI-/0/1776518274048?e=1798056000&v=beta&t=zs0Od-hMnNeQQSPetVI4stWmk2u9RLGzb5wRbeBbdi4"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7451257767656509440-hlMI?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451257767656509440",
+    "shareUrn": "urn:li:ugcPost:7451257501230067712",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7451257501230067712",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451257501230067712",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455861136479977472",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-automation-activity-7455861136479977472-sFvX",
+    "content": "Codex is evolving beyond engineers\nWhat started as a developer tool is becoming something broader helping teams across roles build, test, and ship faster.\nFrom real-world use cases like Virgin Atlantic’s mobile app, Codex is already improving quality and test coverage in production workflows.\nA glimpse into how AI is becoming a tool for everyone, not just engineers.\n#AI #Codex #Automation #Productivity #FutureOfWork",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777615818138,
+      "date": "2026-05-01T06:10:18.138Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQG34hK7qkasPw/videocover-low/B4DZ3iKJtmGQBI-/0/1777615806881?e=1798056000&v=beta&t=kG21LyodaBeJkbXLH_uxDcbuzkxAbOkWU4vw1D1VdtE",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQG34hK7qkasPw/CeJxzMnGJMs709irJdQ90KdbVcULmh6LxI9H4yWj8bF0AqhwXiw?e=1798056000&v=beta&t=5UpLpraBUMe6IHKwPXrBwmUX8KnCtPzto8wwL5y8HvE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-automation-activity-7455861136479977472-sFvX?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455861136479977472",
+    "shareUrn": "urn:li:ugcPost:7455861063842983936",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455861063842983936",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455861063842983936",
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455138623244447746",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-blender-activity-7455138623244447746-7ErY",
+    "content": "Claude now connects to Blender\nWith the new Blender connector, Claude can work directly inside your 3D workflow from debugging scenes to building custom tools and applying changes across multiple objects.\nBy using natural language with Blender’s Python API, it turns complex operations into simple instructions, helping automate repetitive tasks and speed up production. \nA step toward AI becoming a true collaborator inside creative tools not just outside them.\n#AI #Claude #Blender #3D #Automation",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777443557559,
+      "date": "2026-04-29T06:19:17.559Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGghMMS4EHfwQ/videocover-high/B4DZ3X5CWEI0BM-/0/1777443548029?e=1798056000&v=beta&t=Jn6CrUKO-R1u3iKJ55Xzrvgo-ZELoeAF6U8zW4KbPE4",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGghMMS4EHfwQ/CeJxzMnGJMo4wdQ539TRwKdbVcULmh6LxI9H4yWj8bF0AO4sUsQ?e=1798056000&v=beta&t=d7kTHeVPbOAmogZeTs2GRn3qara850rziQB75owXyPQ"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-claude-blender-activity-7455138623244447746-7ErY?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455138623244447746",
+    "shareUrn": "urn:li:ugcPost:7455138562196291584",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455138562196291584",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455138562196291584",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7459500419485114369",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7459500419485114369-aDXd",
+    "content": "If your AI agent forgets what happened two minutes ago, you’re facing the “Goldfish Problem.” \nIn this episode, Annie and Martin break down three essential memory patterns for building smarter AI agents:\n• Session state\n• Multi-agent state\n• Persistence\nA great guide for developers building personalized AI experiences that actually remember and improve over time.\n#AI #AIAgents #MachineLearning #Developers #ArtificialIntelligence",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778483490821,
+      "date": "2026-05-11T07:11:30.821Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4E05AQGDU7CoqrqJlw/videocover-high/B4EZ4V3_.oKIBU-/0/1778483464605?e=1798056000&v=beta&t=rVcwPZMJ3AhDXEDBUTMXV88M1XVWGuoPuvNWuUGgBs8",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4E05AQGDU7CoqrqJlw/CeJxzMnGNMgkzjtfL9_Z0MdDVcULmJ6Px09H42Wj8Yl0AVs4VqA?e=1798056000&v=beta&t=xWT7H2tMz8NlXYrz4IGFdhjkeOdeIWsjjam1pjvWIus"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7459500419485114369-aDXd?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7459500419485114369",
+    "shareUrn": "urn:li:ugcPost:7459500259996557330",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7459500259996557330",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7459500259996557330",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455529444796010496",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-gpt55-activity-7455529444796010496-w9Rh",
+    "content": "Codex with GPT-5.5: A Step Change in AI Performance\nGPT-5.5 is redefining what’s possible in agentic and multi-step workflows  delivering stronger “knowledge lift” and more reliable execution across complex tasks.\nIn real enterprise evaluations, it shows significant error reduction, proving these gains aren’t just theoretical they hold up in production-like environments.\nA clear signal of how rapidly AI coding systems are evolving.\n#AI #Codex #GPT55 #AIAgents #DeveloperTools",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1777536736678,
+      "date": "2026-04-30T08:12:16.678Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEEv1989SFQfw/videocover-high/B4DZ3dcexyJsBM-/0/1777536725582?e=1798056000&v=beta&t=hotaohGNf_bCngTtgyhrQz-LJ57HRHDo6aWk8XszVMY",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQEEv1989SFQfw/CeJxzMnGJMk5JTq2o9Cp2KdbVcULmh6LxI9H4yWj8bF0A9FkZeg?e=1798056000&v=beta&t=2oKcDkEKPCRZ1rboB1LAaxxwFSdfcKQtvi4Da_I0XNQ"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-codex-gpt55-activity-7455529444796010496-w9Rh?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455529444796010496",
+    "shareUrn": "urn:li:ugcPost:7455529379968794624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7455529379968794624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455529379968794624",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7449384199548981249",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7449384199548981249-RezN",
+    "content": "AI agents today are powerful but they forget everything once a session ends.\nAgentic storage changes that by giving agents persistent memory, allowing them to retain knowledge, build on past work, and improve over time. \nCombined with RAG for retrieval and MCP for secure system access, it creates AI systems that are not just reactive but stateful, reliable, and continuously learning. \nA key step toward more capable and production-ready AI agents.\n#AI #AIAgents #MachineLearning #RAG #MCP",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776071596038,
+      "date": "2026-04-13T09:13:16.038Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEBphSeDxFqRA/videocover-low/B4DZ2GHUVVGUBU-/0/1776071560491?e=1798056000&v=beta&t=TzerMTIUxWB9C41Hqg1oyaXBj2YK9McnAii9oWi_2-0",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEBphSeDxFqRA/mp4-720p-30fp-crf28/B4DZ2GHUVVGUCI-/0/1776071588949?e=1798056000&v=beta&t=Jy3ietUgKuw7ECi-mREB3mNcitnJhP_D-vZ0RSWyG1U"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-machinelearning-activity-7449384199548981249-RezN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7449384199548981249",
+    "shareUrn": "urn:li:ugcPost:7449384008725176320",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7449384008725176320",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7449384008725176320",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7450792601718468608",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-openai-activity-7450792601718468608-JErx",
+    "content": "GPT-5.4-Cyber: AI for Security Research\nOpenAI’s latest “cyber-permissive” model is designed for advanced security use cases allowing capabilities that go beyond standard models, but only for verified cybersecurity professionals.\nThis discussion explores what it means for AI in security, from defensive research to the broader evolution of LLMs in high-risk domains.\nA glimpse into how AI is being adapted for more specialized, controlled use.\n#AI #CyberSecurity #OpenAI #AISecurity #LLM",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776407385282,
+      "date": "2026-04-17T06:29:45.282Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQGW46Qopiw2lA/videocover-low/B4DZ2aIFliHYBY-/0/1776407308180?e=1798056000&v=beta&t=FOMlLtk9_vGz-4vpmNo_d6gH7LF68YBKOULUTpnBRBg",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGW46Qopiw2lA/mp4-720p-30fp-crf28/B4DZ2aIFliHYCM-/0/1776407379017?e=1798056000&v=beta&t=BAxI60GupJWEGenOD12Smb8G9y_kl3N2ms7zIRQ_CNk"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-openai-activity-7450792601718468608-JErx?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7450792601718468608",
+    "shareUrn": "urn:li:ugcPost:7450792164940500992",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7450792164940500992",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7450792164940500992",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460225564428300289",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_creations-from-the-maker-section-activity-7460225564428300289-y5T3",
+    "content": "At Code with Claude, a Maker Station powered by cardputers tiny hackable computers turned into a hub of creativity and rapid experimentation. \nWithin just a few hours, people were building everything from practical tools to fun and playful projects, showing how accessible hardware + AI can unlock fast innovation.\nA great reminder that some of the best ideas start with simple tools and curious minds.\n#CodeWithClaude #AI #Makers #Innovation #TechCreativity",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778656378848,
+      "date": "2026-05-13T07:12:58.848Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Creations from the maker section",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-sanitized-pdf/B4DZ4gLc9VGQA8-/0/1778656334684?e=1798056000&v=beta&t=zT-Me4g6Ez0Rjj6wzczdK4KWh-R-RDHspH6firQfsJY",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-cover-images_1920/B4DZ4gLc9VGQBQ-/0/1778656335042?e=1798056000&v=beta&t=_xj5ZsKJ1WjFSVMmi6_yovyOBLKtcfHiHTGwb3q0OgQ",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-cover-images_1920/B4DZ4gLc9VGQBQ-/1/1778656335042?e=1798056000&v=beta&t=1sioRdv5Xe3hH5NcHRwpLVWrDSUdDjwnSHQFxfN_pc4",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-cover-images_1920/B4DZ4gLc9VGQBQ-/2/1778656335042?e=1798056000&v=beta&t=pgnwXq6nxfElYa2K8LwKfXQp5xVEAQF8GiuD1oJPyDk"
+          ]
+        }
+      ],
+      "totalPageCount": 8,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-master-manifest/B4DZ4gLc9VGQBY-/0/1778656335041?e=1798056000&v=beta&t=60mwymM2nfdaoKuOWBEvzwfRMBy2KEkr1p5pUfkDkd4",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4D1FAQFIV8X1ulu3Rg",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-transcript/B4DZ4gLc9VGQA0-/0/1778656335041?e=1798070400&v=beta&t=8WWsdlWAVTEyl1ZQyVzKzwF3PMaYuMc8LofOJbb0CCE",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-pdf-analyzed/B4DZ4gLc9VGQAY-/0/1778656335041?e=1798070400&v=beta&t=dATuB7o8AkWEcDhyESE9NLOdsEBXQgTWJKBhZfSkCY8",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-images_480/B4DZ4gLc9VGQAg-/0/1778656335041?e=1798070400&v=beta&t=zDTIbiuqKBpkcC-SnfQYnUcpvOrLHXVuyF3e-KX6Nuk"
+          },
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-images_800/B4DZ4gLc9VGQAk-/0/1778656335041?e=1798070400&v=beta&t=EA6TVtfi3sh4EDAZvy-TG8LF0yqJ-yX9VYURuh8LQ2k"
+          },
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-images_160/B4DZ4gLc9VGQAc-/0/1778656335041?e=1798070400&v=beta&t=AygV4hDeftGwkd-gf0SO4XmB5ZuMVu0I7JMEh0d2X9c"
+          },
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-images_1280/B4DZ4gLc9VGQAQ-/0/1778656335041?e=1798070400&v=beta&t=Q5dccYGdEgnrQg_6SyL9zx6nH0vb76y3gIp693YorFA"
+          },
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQFIV8X1ulu3Rg/feedshare-document-images_1920/B4DZ4gLc9VGQAo-/0/1778656335041?e=1798070400&v=beta&t=2wYKpafks_zZ8fVHxWzY2fdWHJX1m_MiqZe3S0e8ia4"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_creations-from-the-maker-section-activity-7460225564428300289-y5T3?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460225564428300289",
+    "shareUrn": "urn:li:ugcPost:7460225563513958400",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460225563513958400",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460225563513958400",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460600224927981568",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-for-small-buisness-activity-7460600224927981568-hEs8",
+    "content": "Anthropic is launching Claude for Small Business a new one-click Cowork plugin designed to help small businesses automate everyday workflows more easily. \nClaude can now connect directly with tools like Intuit QuickBooks, PayPal, HubSpot, Canva, DocuSign, Google Workspace, and Microsoft 365.\nWith these integrations, businesses can manage:\n• Invoicing & bookkeeping\n• Contract management\n• CRM updates\n• Design workflows\n• Daily operations automation\nAlso announced:\n→ An AI fluency course for small business owners\n→ The Claude SMB Tour across 10 cities\n→ Partnerships with Workday, LISC, and multiple CDFIs to support solopreneurs and lenders\nLearn more: https://lnkd.in/gKQxAQME\n#Claude #SmallBusiness #AI #Automation #Anthropic",
+    "contentAttributes": [
+      {
+        "start": 658,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gKQxAQME"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778745704872,
+      "date": "2026-05-14T08:01:44.872Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Claude for small buisness",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQGdafxCmudOdA/feedshare-document-url-metadata-scrapper-pdf/B4DZ4lgPi6KMA4-/0/1778745672451?e=1798056000&v=beta&t=VOMtrKbYCK0WJwQDYh5oljbSr7KoE6mbk9VLSP34YA8",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4D1FAQGdafxCmudOdA/feedshare-document-cover-images_1920/B4DZ4lgPi6KMBQ-/0/1778745673958?e=1798056000&v=beta&t=Aawx3pJqeAckBLMQbKZYdyq2VU-bW6nbN8hJWdH9qbw",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQGdafxCmudOdA/feedshare-document-cover-images_1920/B4DZ4lgPi6KMBQ-/1/1778745673958?e=1798056000&v=beta&t=v8HCErqg4Ynp6FSozyPGTg5kUmU_ToGyPxB2LiMjMmY",
+            "https://media.licdn.com/dms/image/v2/D4D1FAQGdafxCmudOdA/feedshare-document-cover-images_1920/B4DZ4lgPi6KMBQ-/2/1778745673958?e=1798056000&v=beta&t=yY5aodStRi0I0X1qEr1shjSQPCuRpK2Gqe43db2-KFo"
+          ]
+        }
+      ],
+      "totalPageCount": 6,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-master-manifest/B4DZ4lgPi6KMBY-/0/1778745674000?e=1798056000&v=beta&t=ktyuJvgVSLqzXV_m9z2rUc4OIYYX-avsS66eyxYaFZs",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4D1FAQGdafxCmudOdA",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQGdafxCmudOdA/feedshare-document-transcript/B4DZ4lgPi6KMA0-/0/1778745674000?e=1798070400&v=beta&t=UwadKpNLqvq1ExGCsDy8VckoJDgH5rQocMVt4BW_uP4",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4D1FAQGdafxCmudOdA/feedshare-document-pdf-analyzed/B4DZ4lgPi6KMAY-/0/1778745674000?e=1798070400&v=beta&t=lpUGXksUHRrOWEIHTIrZXTYEs5GoArh3hCHGFiy1vsY",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-images_1280/B4DZ4lgPi6KMAQ-/0/1778745674000?e=1798070400&v=beta&t=xsRmoq3STqElCnr3W-nHXcUtr1IpIh6_vUGq9OetTbQ"
+          },
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-images_800/B4DZ4lgPi6KMAk-/0/1778745674000?e=1798070400&v=beta&t=OzPOA-UMCA8P3wrZ8E0W-TsokCPG_XiDmbvFEUwAfzY"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-images_480/B4DZ4lgPi6KMAg-/0/1778745674000?e=1798070400&v=beta&t=FJSuBrPhsvZIb-2g4pKQm6OmfQzn9ZktepWaEo2SH7Y"
+          },
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-images_1920/B4DZ4lgPi6KMAo-/0/1778745674000?e=1798070400&v=beta&t=S8rBEBpcnF_ccXYLHJxkAHB0IwzO1VtbGg7P_-t4x5Q"
+          },
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4D1FAQGdafxCmudOdA/feedshare-document-images_160/B4DZ4lgPi6KMAc-/0/1778745674000?e=1798070400&v=beta&t=G8StWoqQefCqQHlGz7gHntzueMHwcsljAF4tnFXFh84"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_claude-for-small-buisness-activity-7460600224927981568-hEs8?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460600224927981568",
+    "shareUrn": "urn:li:ugcPost:7460600223413882880",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7460600223413882880",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7460600223413882880",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452321326939299840",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-automation-activity-7452321326939299840-QSpE",
+    "content": "Can AI Agents Work Like Human Teams?\nAI agents are evolving from solo tools to collaborative systems.\nThis video explores how different roles planners, tool operators, and critics  work together using patterns like ReAct and feedback loops to solve complex tasks more effectively.\nA closer look at how teamwork principles are shaping the future of AI workflows.\n#AI #AIAgents #Automation #MachineLearning #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776771861777,
+      "date": "2026-04-21T11:44:21.777Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQEhpSwK-qRMiQ/videocover-low/B4DZ2v2jJRHoBU-/0/1776771808660?e=1798056000&v=beta&t=q6CN2iZ8F-agIOb-a3sSdZDn5aGY9TZFt2P-8I8xjQ4",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D4D05AQEhpSwK-qRMiQ/CeJxzMnGJMiozyvIK8sh3DdTVcULiu5ig8S1Q-a6OaHxPXQCEzBaH?e=1798056000&v=beta&t=WMfvo1JNp4gz2HHFPb0KBtYjXFdRaN-x7vGM5-3Huqo"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-aiagents-automation-activity-7452321326939299840-QSpE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452321326939299840",
+    "shareUrn": "urn:li:ugcPost:7452321030225764352",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452321030225764352",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7452321030225764352",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7451909763329585152",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7451909763329585152-MSz-",
+    "content": "Architecting Secure AI Agents at Scale\nAI agents are powerful but without proper security design, they can introduce serious risks like prompt injection, data leaks, and unauthorized access.\nThis session explains how to build secure agentic systems using governance, RBAC, DevSecOps principles, and continuous monitoring, ensuring agents stay controlled, compliant, and reliable in real-world environments.\nBecause in agentic AI, security must be designed in not added later.\n#AI #CyberSecurity #AIAgents #DevSecOps #ZeroTrust",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1776673737366,
+      "date": "2026-04-20T08:28:57.366Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQF-2vOfyMBRvg/videocover-low/B4DZ2qALi.JgBU-/0/1776673670009?e=1798056000&v=beta&t=54dBQ0XmctIWYhYeGMEvSmUfrDbN6mbLvCHrjZ3aDlA",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF-2vOfyMBRvg/mp4-720p-30fp-crf28/B4DZ2qALi.JgCI-/0/1776673724888?e=1798056000&v=beta&t=MzH5t4JbONXNytRVXc5HbfWpK7eUdqFTKI0eg28I6Mo"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cybersecurity-aiagents-activity-7451909763329585152-MSz-?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7451909763329585152",
+    "shareUrn": "urn:li:ugcPost:7451909430931038208",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7451909430931038208",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7451909430931038208",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7448318800594345984",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cloudcomputing-devops-activity-7448318800594345984-u_j4",
+    "content": "Use AI to Achieve Operational Excellence\nAI is reshaping how systems are managed in production from observability and troubleshooting to automation and governance.\nThis session explores how AI fits into the Well-Architected Framework, helping teams detect issues earlier, analyze root causes faster, and make better decisions with human oversight where it matters.\nA practical look at balancing innovation with real-world risks.\n#AI #CloudComputing #DevOps #Automation #Tech",
+    "contentAttributes": [],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1775817585133,
+      "date": "2026-04-10T10:39:45.133Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "postVideo": {
+      "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D4D05AQECLPyBvXMu9g/videocover-low/B4DZ12.KnLHwBU-/0/1775817503749?e=1798056000&v=beta&t=zx728IL-XgMFDJQqu0PPC8c9BFogNbT_1LxD3Y7Y19U",
+      "videoUrl": "https://dms.licdn.com/playlist/vid/v2/D4D05AQECLPyBvXMu9g/mp4-720p-30fp-crf28/B4DZ12.KnLHwCI-/0/1775817549158?e=1798056000&v=beta&t=HHfZaHGZ9fmqt8kvoNiXO8zYOYnNesDEsfVJhtnxpIE"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_ai-cloudcomputing-devops-activity-7448318800594345984-u_j4?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7448318800594345984",
+    "shareUrn": "urn:li:ugcPost:7448318404446597120",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7448318404446597120",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7448318404446597120",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458741811969368064",
+    "linkedinUrl": "https://www.linkedin.com/posts/agentic-ai-official_whats-new-with-claude-activity-7458741811969368064-0ZUb",
+    "content": "Claude keeps getting smarter. Here’s a quick look at everything released last month:\n• Claude for Microsoft 365\n • Claude Code routines\n • Claude Code desktop redesign\n • Claude Opus 4.7\n • Claude Design by Anthropic Labs\n • Live Artifacts in Cowork\n • Connectors for everyday life\n • Claude for creative work\nTry them all with the Claude desktop app: claude.com/download\n#Claude #AI #Anthropic #Productivity #Innovation",
+    "contentAttributes": [
+      {
+        "start": 352,
+        "length": 19,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://claude.com/download"
+      }
+    ],
+    "author": {
+      "id": "106157040",
+      "universalName": "agentic-ai-official",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Agentic AI",
+      "linkedinUrl": "https://www.linkedin.com/company/agentic-ai-official/posts",
+      "info": "1,263 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEp1MPgJYZOSA/company-logo_400_400/company-logo_400_400/0/1736978132452?e=1799280000&v=beta&t=PxYZUsyIZFJDa72P_wVBAkAkXTvzJlnQzzW0Ii6SCNg",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "106157040",
+      "companyId": "106157040"
+    },
+    "postedAt": {
+      "timestamp": 1778302624695,
+      "date": "2026-05-09T04:57:04.695Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "document": {
+      "title": "Whats new with claude?",
+      "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-url-metadata-scrapper-pdf/B4EZ4LF9bYJMA4-/0/1778302596830?e=1798056000&v=beta&t=-KFP5urEJIH5-Ss8BTrgSADl8WQYDUDcH1UYi7xFN78",
+      "coverPages": [
+        {
+          "width": 1545,
+          "height": 1931,
+          "imageUrls": [
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-cover-images_1920/B4EZ4LF9bYJMBQ-/0/1778302616364?e=1798056000&v=beta&t=5VMQB8djQeeLSNpOkyE_4ZWJjTqAlmLPN_LJ6b-Bgqg",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-cover-images_1920/B4EZ4LF9bYJMBQ-/1/1778302616364?e=1798056000&v=beta&t=510aTnhV8yye4IQP9R2uYFl4q4ugMnmHLOjxcg_C8zM",
+            "https://media.licdn.com/dms/image/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-cover-images_1920/B4EZ4LF9bYJMBQ-/2/1778302616364?e=1798056000&v=beta&t=eU72DSb1Jt62AIge-ZJDXqWvveICmw253ZV7LaelZqY"
+          ]
+        }
+      ],
+      "totalPageCount": 10,
+      "manifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-master-manifest/B4EZ4LF9bYJMBY-/0/1778302616417?e=1798056000&v=beta&t=h14NUjk7Z3YUQNkVV4zkZr_acG5DnPE3nEZ-VafMrnc",
+      "manifest": {
+        "asset": "urn:li:digitalmediaAsset:D4E1FAQEzmocBSs6Qew",
+        "transcriptManifestUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-transcript/B4EZ4LF9bYJMA0-/0/1778302616417?e=1798070400&v=beta&t=2BnUuA4CQntNioByuNTpXiRMwFmJ9b6NrqijQy5iIUU",
+        "transcribedDocumentUrl": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-pdf-analyzed/B4EZ4LF9bYJMAY-/0/1778302616417?e=1798070400&v=beta&t=aq4QIfeKZ16pG9RX7Ri_VYkFuRCQmh21jrrGVD3jKjE",
+        "scanRequiredForDownload": true,
+        "perResolutions": [
+          {
+            "width": 645,
+            "height": 806,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-images_800/B4EZ4LF9bYJMAk-/0/1778302616417?e=1798070400&v=beta&t=Op2LqCMJOS2rexHr_wx1_sOHjk-F0YBZ9vDt6G2fnTw"
+          },
+          {
+            "width": 135,
+            "height": 168,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-images_160/B4EZ4LF9bYJMAc-/0/1778302616417?e=1798070400&v=beta&t=VFb8X3Kmu-XcrDucbC5aB4QGktNrWgduzgttpsGv7e0"
+          },
+          {
+            "width": 1035,
+            "height": 1293,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-images_1280/B4EZ4LF9bYJMAQ-/0/1778302616417?e=1798070400&v=beta&t=utED2i8g7Vq2uerrF5izU8ttDy_eNcjQuJv43CzEH6c"
+          },
+          {
+            "width": 390,
+            "height": 487,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-images_480/B4EZ4LF9bYJMAg-/0/1778302616417?e=1798070400&v=beta&t=DS0z40t1IPqt-g75qNpa0SC-F2P7HwooXLmtURLbk9s"
+          },
+          {
+            "width": 1545,
+            "height": 1931,
+            "imageManifestUrl": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQEzmocBSs6Qew/feedshare-document-images_1920/B4EZ4LF9bYJMAo-/0/1778302616417?e=1798070400&v=beta&t=0oVmtVk3DxNZoBqED7GIUP2S_s03jb9Gah054CwokA8"
+          }
+        ]
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/agentic-ai-official_whats-new-with-claude-activity-7458741811969368064-0ZUb?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458741811969368064",
+    "shareUrn": "urn:li:ugcPost:7458741811038191616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458741811038191616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458741811038191616",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/agentic-ai-official",
+      "sessionId": "06fffbfc-136d-436f-991c-30c2d3669c3b"
+    }
+  }
+]

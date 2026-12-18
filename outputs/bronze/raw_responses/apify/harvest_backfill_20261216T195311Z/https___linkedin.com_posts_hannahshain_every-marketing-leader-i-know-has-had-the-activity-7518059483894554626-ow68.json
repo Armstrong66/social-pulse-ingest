@@ -1,0 +1,132 @@
+[
+  {
+    "type": "post",
+    "id": "7518059483894554626",
+    "linkedinUrl": "https://www.linkedin.com/posts/hannahshain_every-marketing-leader-i-know-has-had-the-activity-7518059483894554626-ow68",
+    "content": "Every marketing leader I know has had the moment: you present the campaign results, attach revenue numbers to the emails you send, and then someone asks a follow-up question. \n\nRoom goes quiet.\n\nIt’s hard to believe your marketing reports when there’s glaring issues in the data. \n\nAre the AI Agents we’re using in marketing making this harder? Easier? \n\nNext week, I'm hosting a webinar with McGaw on using AI Agents to build email campaigns.\n \nWe’ll get into how attribution reporting breaks down, and what you can do to solve it. \n\nMy job is to ask Dan McGaw, Hamed Kian and Austin Smith the questions your CFO will ask. \nNo softballs.\n\nHave suggestions on what should I ask them? Drop it below and I'll put it to the panel live.\n(Link in the comments to sign up!)",
+    "contentAttributes": [
+      {
+        "start": 393,
+        "length": 5,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/9248325/",
+        "textLink": null,
+        "company": {
+          "id": "9248325",
+          "name": "McGaw",
+          "linkedinUrl": "https://www.linkedin.com/company/9248325/"
+        }
+      },
+      {
+        "start": 552,
+        "length": 9,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAZ1TlwBT6TiT2624IGwAj6opbZ7EfxhQEQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAZ1TlwBT6TiT2624IGwAj6opbZ7EfxhQEQ",
+          "firstName": "Dan",
+          "lastName": "McGaw",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAZ1TlwBT6TiT2624IGwAj6opbZ7EfxhQEQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 563,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAoSFWkBHik83LF2hBGz2e2NnNpRhHrD6QI",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAoSFWkBHik83LF2hBGz2e2NnNpRhHrD6QI",
+          "firstName": "Hamed",
+          "lastName": "Kian",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAoSFWkBHik83LF2hBGz2e2NnNpRhHrD6QI",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 578,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABhjeZIBe7HaCk3XNxxoSm5hf10A946TlvM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABhjeZIBe7HaCk3XNxxoSm5hf10A946TlvM",
+          "firstName": "Austin",
+          "lastName": "Smith",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABhjeZIBe7HaCk3XNxxoSm5hf10A946TlvM",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAADUiAEBmIlcbsFnUdiNy7tQ0coB4EsurZg",
+      "universalName": null,
+      "publicIdentifier": "hannahshain",
+      "type": "profile",
+      "name": "Hannah Shain",
+      "linkedinUrl": "https://www.linkedin.com/in/hannahshain?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADUiAEBmIlcbsFnUdiNy7tQ0coB4EsurZg",
+      "info": "VP Marketing & Growth · B2B SaaS | I build the whole revenue engine: brand, demand, and the ops underneath both | Now building AI agents that do the work | Open to VP/CMO roles",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4D03AQH_2CwOYMcFCg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1597726517209?e=1799280000&v=beta&t=r_ujRrLIPrLYcQaKn9mKdaPpCdAoiHWSfCn6_jTofzw",
+        "width": 600,
+        "height": 600
+      },
+      "urn": "13928449",
+      "profileId": "ACoAAADUiAEBmIlcbsFnUdiNy7tQ0coB4EsurZg"
+    },
+    "postedAt": {
+      "timestamp": 1792445059751,
+      "date": "2026-10-19T21:24:19.751Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQETACFwkC17rg/feedshare-image-high-res/B4EaFWDQ15JgAU-/0/1792445058916?e=1799280000&v=beta&t=olfGEOo5uNg3gnlXwhVEfu0zLLPmvyQnVRo9NtLEnwI",
+        "width": 1536,
+        "height": 1536
+      }
+    ],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/hannahshain_every-marketing-leader-i-know-has-had-the-activity-7518059483894554626-ow68?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7518059483894554626",
+    "shareUrn": "urn:li:share:7518059482493534209",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7518059482493534209",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7518059483894554626",
+      "likes": 3,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/hannahshain_every-marketing-leader-i-know-has-had-the-activity-7518059483894554626-ow68",
+      "sessionId": "b2c5f898-7497-4ced-97f0-c0703615bdb5"
+    }
+  }
+]

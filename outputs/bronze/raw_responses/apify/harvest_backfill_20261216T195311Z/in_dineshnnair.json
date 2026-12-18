@@ -1,0 +1,1016 @@
+[
+  {
+    "type": "post",
+    "id": "7534111681644220416",
+    "linkedinUrl": "https://www.linkedin.com/posts/mitenmehta_sovereignai-agenticai-aigovernance-activity-7534083008484495360-QeEE",
+    "content": "𝐓𝐞𝐥𝐞𝐦𝐞𝐭𝐫𝐲 𝐢𝐧. 𝐅𝐢𝐱𝐞𝐬 𝐚𝐧𝐝 𝐞𝐯𝐚𝐥𝐬 𝐨𝐮𝐭. ✨\nGreat catching up with Vipul Shah, Co-Founder and CEO of Lumoz AI Inc. — and what a story he and his team are building. 🤝\n\nI have seen Lumoz at work first-hand, in production, and I have watched this team approach Agent Quality & Reliability not as an observability tool, but as an autonomous loop — one that finds problems fast and recommends the fixes and evals to resolve them.\n\n💡 \"Telemetry in. Fixes and evals out.\" Simple. Radical. And exactly the loop the agentic enterprise has been missing.\n\nA few highlights that stayed with me:\n\n🔍 𝐅𝐢𝐧𝐝𝐢𝐧𝐠 𝐟𝐚𝐢𝐥𝐮𝐫𝐞𝐬 𝐢𝐧 𝐧𝐞𝐚𝐫 𝐫𝐞𝐚𝐥 𝐭𝐢𝐦𝐞. Agents fail silently — they loop, pick the wrong tool, or make claims their context doesn't support. Lumoz reads the agent's own telemetry and surfaces those failures as they happen, in minutes. They train their own models to do it, and their vision goes further: finding the hidden failures nobody knew to look for.\n\n🛠️ 𝐌𝐚𝐤𝐢𝐧𝐠 𝐞𝐯𝐞𝐫𝐲 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐚𝐜𝐭𝐢𝐨𝐧𝐚𝐛𝐥𝐞. A detection is only the start. Each problem arrives with a root cause, fix recommendations, and suggested evals to prove the fix holds.\n\n🔁 𝐂𝐨𝐦𝐩𝐥𝐞𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐥𝐨𝐨𝐩 𝐭𝐨 𝐝𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭. Through the Lumoz MCP server and Skills, those fixes and evals flow straight to the team's coding agent. The loop is built to close within hours, where the work actually happens: in the code.\n\n📈 𝐄𝐚𝐫𝐥𝐲 𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐰𝐡𝐞𝐫𝐞 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐢𝐬 𝐜𝐨𝐬𝐭𝐥𝐲. With usage growing across travel, retail and fintech, Lumoz is going where the cost of a failure is high and reliability can't wait.\n\nWhy this matters to me: this is the other half of the thesis of my upcoming book, 𝐒.𝐎.𝐕.𝐄.𝐑.𝐄.𝐈.𝐆.𝐍 𝐀𝐈 — that the agentic enterprise will be governed, or it will not scale. Reliability is where governance begins. Agents that can't prove their work can't be trusted with the business — and trust is the whole game. 🎯\n\nTo the investors watching the agent infrastructure layer — private equity, venture capital, family offices: this is the kind of team to know. 👀\n\nCongratulations, Vipul Shah Vipul Shah— and to Dinesh Nair and Jaydeep Marfatia at Lumoz AI. Thank you for the conversation. Onwards. 🙏\n\n#SovereignAI #AgenticAI #AIGovernance #AgentReliability #AILeadership #VentureCapital #PrivateEquity #FamilyOffice",
+    "contentAttributes": [
+      {
+        "start": 60,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+          "firstName": "Vipul",
+          "lastName": "Shah",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 94,
+        "length": 13,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/113584289/",
+        "textLink": null,
+        "company": {
+          "id": "113584289",
+          "name": "Lumoz AI Inc.",
+          "linkedinUrl": "https://www.linkedin.com/company/113584289/"
+        }
+      },
+      {
+        "start": 1991,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+          "firstName": "Vipul",
+          "lastName": "Shah",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2002,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAA0yXgBbVwhJ0iKhidknK891hlwOjnBC5Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAA0yXgBbVwhJ0iKhidknK891hlwOjnBC5Y",
+          "firstName": "Vipul",
+          "lastName": "Shah",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA0yXgBbVwhJ0iKhidknK891hlwOjnBC5Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2021,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAA7RYIBCh23nVqHrB_ljj5pVj9tYirYwUE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAA7RYIBCh23nVqHrB_ljj5pVj9tYirYwUE",
+          "firstName": "Dinesh",
+          "lastName": "Nair",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA7RYIBCh23nVqHrB_ljj5pVj9tYirYwUE",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2037,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+          "firstName": "Jaydeep",
+          "lastName": "Marfatia",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAAAs0kB-NVY1kP5qbNBvjkE_QGvETDMZnA",
+      "universalName": null,
+      "publicIdentifier": "mitenmehta",
+      "type": "profile",
+      "name": "Miten Narendra Mehta",
+      "linkedinUrl": "https://www.linkedin.com/in/mitenmehta?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAAs0kB-NVY1kP5qbNBvjkE_QGvETDMZnA",
+      "info": "Chief AI Officer | AI Operating Partner | Applied AI Transformation — Cost, Growth & Stakeholder Value | Agentic AI & AI Governance | $157M+ in partner-led revenue | Author, S.O.V.E.R.E.I.G.N AI (Coming Soon)",
+      "website": "http://www.mitenmehta.com",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQFoN_qbQIuWXw/profile-displayphoto-crop_800_800/B56aH7Dp_KHgAI-/0/1795213403347?e=1799280000&v=beta&t=5ZdoGrsG5gYQX1Vji1m8k3mHP1J9tODIZx8A3rXXAgo",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "45897",
+      "profileId": "ACoAAAAAs0kB-NVY1kP5qbNBvjkE_QGvETDMZnA"
+    },
+    "postedAt": {
+      "timestamp": 1796272201930,
+      "date": "2026-12-03T04:30:01.930Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHTPS80gh-slA/feedshare-shrink_1280/B56aI5wkbWIQAI-/0/1796265363381?e=1799280000&v=beta&t=wPxJbgTRo-QICjJUXn2LcWrvLKS0DQ3TCsxrq3fGyT8",
+        "width": 1120,
+        "height": 618
+      }
+    ],
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1796272201930,
+      "date": "2026-12-03T04:30:01.930Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/mitenmehta_sovereignai-agenticai-aigovernance-activity-7534083008484495360-QeEE?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7534111681644220416?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7534111681644220416%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=Mo0rbeW4%2F5myc2NGi2cgig%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7534111681644220416",
+    "shareUrn": "urn:li:share:7534083005313818624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7534083005313818624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7534083008484495360",
+      "likes": 13,
+      "comments": 5,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7508175478986518528",
+    "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_aiagents-agentreliability-llms-ugcPost-7508035316407181312-uMAd",
+    "content": "Helping teams debug their agents, one failure keeps coming back. Loops.\n\nWhen most people hear \"loop\" they think of the for loop in a conventional program. AI apps have a different problem. There are many kinds of loop failures, they arise for different reasons, and I expect most AI apps will run into some of them at one point or another.\n\nA loop is an agent doing repetitive work without making progress. Retrying, refining a plan, revisiting information: all legitimate. The failure is repetition without meaningful progress toward the task.\n\nIt can happen in each of the three kinds of work an agent does:\n\n→ Action loops, agent and tool. The same call goes out, or a reworded one, and the task does not move.\n\n→ Reasoning loops, agent and itself. The observation arrives and the agent reaches the conclusion it reached last time.\n\n→ Conversation loops, agent and user. Every turn is a reasonable reply and the exchange comes back to where it started.\n\nWhen your agent is stuck, ask: is it repeating a call, a thought, or an exchange?\n\nUnderneath is one question: did it make progress? Progress means something different for each, which is why no single detection technique finds them all.\n\nFull piece below.\n\nIn SF for Tech Week? I'm hosting an evening on this on Oct 5. Talk, live demo, drinks: https://lnkd.in/eb2QF4Hm\n\n#AIAgents #AgentReliability #LLMs #AIEngineering #Observability",
+    "contentAttributes": [
+      {
+        "start": 1302,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eb2QF4Hm"
+      }
+    ],
+    "author": {
+      "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "universalName": null,
+      "publicIdentifier": "vipulmshah",
+      "type": "profile",
+      "name": "Vipul Shah",
+      "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "info": "CEO & Ex-CPO | Agentic AI",
+      "website": "https://lumoz.ai",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "5467516",
+      "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+    },
+    "postedAt": {
+      "timestamp": 1790088529345,
+      "date": "2026-09-22T14:48:49.345Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "When Agents Get Stuck: Actions, Reasoning and Conversations",
+      "subtitle": "Vipul Shah",
+      "link": "https://www.linkedin.com/pulse/when-agents-get-stuck-actions-reasoning-conversations-vipul-shah-epa7e?trackingId=XG%2FM1GmAIMIIk6HP8iZSAg%3D%3D",
+      "linkLabel": "Open article: When Agents Get Stuck: Actions, Reasoning and Conversations by Vipul Shah • 5 min read",
+      "description": "Where agent loops happen. Naming the category is where the fix starts.Second in a series.In the first post I described the sources of Unknowns in prod",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E12AQGYWKwNEyTNFg/article-cover_image-shrink_720_1280/B4EaDHl7FWIMAQ-/0/1790055002807?e=1799280000&v=beta&t=3zKzQDEUQa9s2-Kuv8qK_VCs102ej2g5lcTFkkBCUJs",
+        "width": 1279,
+        "height": 720
+      }
+    },
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1790088529345,
+      "date": "2026-09-22T14:48:49.345Z"
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/agent-reliability-engineering-7508026001688358912",
+    "newsletterTitle": "Agent Reliability Engineering",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/vipulmshah_aiagents-agentreliability-llms-ugcPost-7508035316407181312-uMAd?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7508175478986518528?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7508175478986518528%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=XG%2FM1GmAIMIIk6HP8iZSAg%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7508175478986518528",
+    "shareUrn": "urn:li:ugcPost:7508035316407181312",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7508035316407181312",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7508035316407181312",
+      "likes": 22,
+      "comments": 2,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 21
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7476388216808321024",
+    "linkedinUrl": "https://www.linkedin.com/posts/dineshnnair_aiagents-agentreliability-llms-activity-7476388216808321024-eWg9",
+    "content": "Production agent failures increasingly look less like test failures and more like fraud patterns: scan, cluster, confirm, fix, then turn each discovery into a new eval.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "universalName": null,
+      "publicIdentifier": "dineshnnair",
+      "type": "profile",
+      "name": "Dinesh Nair",
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "info": "CTO, AGENTIC AI FULL-STACK ENGINEER, ENGINEERING LEADER",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "7619993",
+      "profileId": "ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "postedAt": {
+      "timestamp": 1782509855463,
+      "date": "2026-06-26T21:37:35.463Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7476368358167416832",
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/dineshnnair_aiagents-agentreliability-llms-activity-7476388216808321024-eWg9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7476388216808321024",
+    "shareUrn": "urn:li:share:7476388216221339648",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7476388216221339648",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7476368358167416832",
+      "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_aiagents-agentreliability-llms-activity-7476368358167416832-3zVO",
+      "content": "A few months into helping teams run AI agents, here's a constant: the issues that hurt are the ones nobody thought to test for - new cohorts, novel interactions, silent failures, and changes in external systems outside your control.\n\nTeams run into all of the above at some point, depending on the application. They run extensive tests (evals) - which they should - but they're still surprised by novel failure modes in production. A recent one: agents stuck in loops - reason-act thrash, plan-replan, multi-agent handoffs, and more. A future post will go deep on these.\n\nLoops are just one shape. The bigger pattern is everything nobody anticipated, surfacing only in production. I call these the Unknowns.\n\nWe're learning a lot alongside our customer teams, and I want to share it openly as we go. First set of learnings is up. The short version:\n\n→ Most production surprises are Unknowns - patterns nobody anticipated. Three kinds:\n- behavioral (new usage)\n- drift (the world shifted under you)\n- silent failures (everything looks fine, the outcome still isn't)\n\n→ They compound with multi-agent: each agent looks healthy while the composed system still ships the wrong outcome.\n\n→ Since you can't pre-write a test for what you never imagined, discovery has to happen in production.\n\nWe think the right model is fraud detection: scan, cluster, confirm, fix - then turn each finding into a new eval, so your coverage grows over time.\n\nThat last part matters: this is additive. Discovery adds to your current evals.\n\nIt's the thesis behind what we're building at Lumoz AI - production reliability ops for AI agents, complementing the eval and observability tools teams already use.\n\nFull write-up linked in the comments. First in a series; more learnings to come.\n\nIf you're running agents in production and seeing this, I'd love to hear what you're hitting - my DMs are open.\n\n#AIAgents #AgentReliability #LLMs #AIEngineering #Observability #GenAI #MLOps",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+        "universalName": null,
+        "publicIdentifier": "vipulmshah",
+        "type": "profile",
+        "name": "Vipul Shah",
+        "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+        "info": "CEO & Ex-CPO | Agentic AI",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "5467516",
+        "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+      },
+      "postedAt": {
+        "timestamp": 1782505120794,
+        "date": "2026-06-26T20:18:40.794Z",
+        "postedAgoShort": "5mo",
+        "postedAgoText": "5 months ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/vipulmshah_aiagents-agentreliability-llms-activity-7476368358167416832-3zVO?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7476368358167416832",
+      "shareUrn": "urn:li:share:7476368356929904640",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7476368356929904640",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7476368358167416832",
+        "likes": 117,
+        "comments": 17,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 110
+          },
+          {
+            "type": "INTEREST",
+            "count": 3
+          },
+          {
+            "type": "EMPATHY",
+            "count": 2
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7476388216808321024",
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7520566213698052096",
+    "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_agenticai-aiagents-aseicon2026-activity-7520560026655309824-Xb7J",
+    "content": "Had a great time on the “Emerging Tech & Agentic AI” panel at ASEI Con 2026 with Divya Ashok, Manju Abraham and Anuj Bhalla. Thank you, ASEI (American Society of Engineers of Indian Origin), for hosting.\n\nWe pressure-tested what it really takes for AI agents to make it to production. Three takeaways:\n- “In production” means replacing the old workflow by getting the use case right. Most teams copy the workflow but miss the use case: the judgment humans add that was never written down. That gap is where trust is lost.\n- Reasoning is probabilistic, in humans too. Policies should be deterministic. Blend the two right on a well-defined use case, then keep measuring and improving outcomes.\n- AI can’t make decisions that product leaders haven’t made. Settle the disagreements, write the policies, then automate.\n\nMy Monday-morning advice: learn context engineering, and go beyond the prompt.\n\n#AgenticAI #AIAgents #ASEICon2026",
+    "contentAttributes": [
+      {
+        "start": 81,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAD6edYBVMSamAVbpHwazYAKTpaG9g0K9e0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAD6edYBVMSamAVbpHwazYAKTpaG9g0K9e0",
+          "firstName": "Divya",
+          "lastName": "Ashok",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAD6edYBVMSamAVbpHwazYAKTpaG9g0K9e0",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 94,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAECvygB7r8jfI8M1dpUTOFAumm3Pq4uaZU",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAECvygB7r8jfI8M1dpUTOFAumm3Pq4uaZU",
+          "firstName": "Manju",
+          "lastName": "Abraham",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAECvygB7r8jfI8M1dpUTOFAumm3Pq4uaZU",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 112,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAJioHkB8CSB9ZyqkF9Eu7oMzrMomCfO-lM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAJioHkB8CSB9ZyqkF9Eu7oMzrMomCfO-lM",
+          "firstName": "Anuj",
+          "lastName": "Bhalla",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAJioHkB8CSB9ZyqkF9Eu7oMzrMomCfO-lM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 136,
+        "length": 53,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/71641461/",
+        "textLink": null,
+        "company": {
+          "id": "71641461",
+          "name": "ASEI (American Society of Engineers of Indian Origin)",
+          "linkedinUrl": "https://www.linkedin.com/company/71641461/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "universalName": null,
+      "publicIdentifier": "vipulmshah",
+      "type": "profile",
+      "name": "Vipul Shah",
+      "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "info": "CEO & Ex-CPO | Agentic AI",
+      "website": "https://lumoz.ai",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "5467516",
+      "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+    },
+    "postedAt": {
+      "timestamp": 1793042710709,
+      "date": "2026-10-26T19:25:10.709Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG-TWLQeYhMxQ/feedshare-image-high-res/B56aF5lfR1HQAY-/0/1793041234164?e=1799280000&v=beta&t=0jypveGh9xqB_56Imi5A03HYB84A3Qq3aQ_dZhFqQYE",
+        "width": 2048,
+        "height": 1536
+      }
+    ],
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1793042710709,
+      "date": "2026-10-26T19:25:10.709Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/vipulmshah_agenticai-aiagents-aseicon2026-activity-7520560026655309824-Xb7J?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7520566213698052096?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7520566213698052096%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=wJMSCcouhOrPcOa1ZSeyHw%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7520566213698052096",
+    "shareUrn": "urn:li:share:7520560025119924224",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7520560025119924224",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7520560026655309824",
+      "likes": 49,
+      "comments": 2,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 44
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7447680784985169920",
+    "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_ive-been-in-stealth-for-a-while-heres-activity-7447275436784484352-6adK",
+    "content": "I've been in stealth for a while. Here's why, and what I've been building.\n\nMy career has a common thread running through it: helping teams understand what's happening inside complex systems.\n\nWhether it was building novel ways to monitor complex database bottlenecks or developing cloud automation or delivering full-stack observability for cloud-native apps, end-user experience, and business metrics - the common challenge has always been understanding and managing enterprise applications in production.\n\nThen I co-founded a startup building agentic AI for supply-chain workflows. We built agents that reason, call tools, retrieve documents, and respond.\n\nThe agents would fail in ways that were invisible. The agent wasn't crashing. It was failing semantically. The full production context was missing - what users were actually trying to do, what were their intents, how the agent was making decisions, where it was going off track, what unknowns lingered, how were these problems correlated to changes in upstream systems. It was difficult to build something that gave us that full production picture in near real-time and at scale.\n\nThat's when we realized: every team shipping AI was going to hit this wall - but the problem needed a different perspective that enabled teams to learn from production traffic.\n\nSo, we pivoted. And started building Lumoz.\n\nLumoz is Agentic Production Ops for AI apps (chatbots, copilots, agents) ... powered by production analytics.\n\nWe're coming out of stealth with an initial release, and are expanding to more design partners. If you're building AI agents - customer support, eCommerce, sales/marketing, internal tools, etc. - I'd love to hear what you're struggling with.\n\n- What failures are you catching manually that should be automated?\n- What is the full production picture that you'd like to see?\n- Where does your current tooling fall short?\n\nDM me. I'm not selling - I'm learning. The teams building and operating AI agents right now are defining a new operational discipline, and I want Lumoz to be shaped by the people doing the hard work.\n\nMore to come. This is the first in a series where I'll share what we've learned about why AI agents fail in production and what to do about it.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "universalName": null,
+      "publicIdentifier": "vipulmshah",
+      "type": "profile",
+      "name": "Vipul Shah",
+      "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "info": "CEO & Ex-CPO | Agentic AI",
+      "website": "https://lumoz.ai",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "5467516",
+      "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+    },
+    "postedAt": {
+      "timestamp": 1775665470358,
+      "date": "2026-04-08T16:24:30.358Z",
+      "postedAgoShort": "8mo",
+      "postedAgoText": "8 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1775665470358,
+      "date": "2026-04-08T16:24:30.358Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/vipulmshah_ive-been-in-stealth-for-a-while-heres-activity-7447275436784484352-6adK?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7447680784985169920?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7447680784985169920%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=o6x7my9h%2F7pNH9f7F2RkHQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7447680784985169920",
+    "shareUrn": "urn:li:share:7447275434045517824",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7447275434045517824",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7447275436784484352",
+      "likes": 182,
+      "comments": 47,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 141
+        },
+        {
+          "type": "PRAISE",
+          "count": 29
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 7
+        },
+        {
+          "type": "EMPATHY",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7374325526124994561",
+    "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_layout-aware-rag-with-evidence-pins-building-activity-7374293860321202176-zhLa",
+    "content": "One of the most valuable lessons from our previous startup in supply chain risk automation with agentic AI was that trust is everything. If an AI system can’t show exactly where its answers come from, people won’t rely on it in high-stakes domains.\n\nIn that work, we explored ways to make Retrieval-Augmented Generation (RAG) more trustworthy by grounding answers in the precise regions of complex PDFs like codes, specs, and regulatory docs.\n\nIn this first article, we share how we built layout-aware retrieval with “Evidence Pins” — grounding answers in exact PDF regions. Upcoming parts will cover how we connect this into a full RAG pipeline and extend toward agentic RAG, bridging into our work on reliable and trustworthy AI systems in our new venture.\n\n#AI #RAG #AgenticAI #TrustworthyAI",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "universalName": null,
+      "publicIdentifier": "vipulmshah",
+      "type": "profile",
+      "name": "Vipul Shah",
+      "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "info": "CEO & Ex-CPO | Agentic AI",
+      "website": "https://lumoz.ai",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "5467516",
+      "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+    },
+    "postedAt": {
+      "timestamp": 1758176213771,
+      "date": "2025-09-18T06:16:53.771Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Layout-Aware RAG with Evidence Pins: Building Clickable Citations for PDFs Using Docling, Neo4j",
+      "subtitle": "vipulmshah.medium.com",
+      "link": "https://medium.com/p/layout-aware-rag-with-evidence-pins-building-clickable-citations-for-pdfs-using-docling-neo4j-5305769759f0?source=social.linkedin&_nonce=ulVjKlsf",
+      "linkLabel": "Open article: Layout-Aware RAG with Evidence Pins: Building Clickable Citations for PDFs Using Docling, Neo4j by medium.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQEANAh9XSSA2Q/articleshare-shrink_1280_800/B56Zla7a6HHMAU-/0/1758167151287?e=1798056000&v=beta&t=iGzV8Bde-4XhB1gLhds6-p2Z54o6PQmY_KKcjkPP5Gg",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1758176213771,
+      "date": "2025-09-18T06:16:53.771Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/vipulmshah_layout-aware-rag-with-evidence-pins-building-activity-7374293860321202176-zhLa?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7374325526124994561?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7374325526124994561%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=h1FaLhMMmu5egFQsWrp56Q%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7374325526124994561",
+    "shareUrn": "urn:li:share:7374293859322875904",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7374293859322875904",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7374293860321202176",
+      "likes": 60,
+      "comments": 6,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 52
+        },
+        {
+          "type": "EMPATHY",
+          "count": 5
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7513635754313707523",
+    "linkedinUrl": "https://www.linkedin.com/posts/vipulmshah_sftechweek-aiagents-agentreliability-ugcPost-7513634381526212608-1LsC",
+    "content": "On Monday we hosted \"Telemetry In, Fixes Out: Closing the Agent Reliability Loop\" in San Francisco for SF Tech Week.\n\nWith coding agents, teams are shipping LLM and agent apps faster than anyone can review them, and the failures show up just as fast. The failure space for these apps has exploded. So how do teams close the loop from detecting failures to fixing apps, fast and automated? And where should they focus?\n\nInstead of slides, we answered that by running the full reliability loop live:\n- Business tasks: Lumoz inferred business tasks from the app's telemetry and suggested a focused set of evals for each.\n- Detect: it detected failure signals.\n- Diagnose: it grouped them into problems, showed the root cause, and recommended fixes and evals.\n- Fix: a coding agent pulled the problem through MCP, wrote the fix and a new eval, and closed the loop.\n\nSeeing it go from signal to fix in one sitting is what got the room going. The Q&A ran well past time.\n\nThank you to Harness for hosting us, to Dinesh Nair and Jaydeep Marfatia for running the night with me, and to everyone who came.\n\nIf you're running agents in production and want to see the loop on your use case, links are in the comments.\n\n#SFTechWeek #AIAgents #AgentReliability TECH WEEK by a16z",
+    "contentAttributes": [
+      {
+        "start": 979,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/18249313/",
+        "textLink": null,
+        "company": {
+          "id": "18249313",
+          "name": "Harness",
+          "linkedinUrl": "https://www.linkedin.com/company/18249313/"
+        }
+      },
+      {
+        "start": 1006,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+          "firstName": "Dinesh",
+          "lastName": "Nair",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1022,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+          "firstName": "Jaydeep",
+          "lastName": "Marfatia",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAcgdkBM6R5g94GYhowYYUc4erWUp4cFNs",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1247,
+        "length": 17,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/101737039/",
+        "textLink": null,
+        "company": {
+          "id": "101737039",
+          "name": "TECH WEEK by a16z",
+          "linkedinUrl": "https://www.linkedin.com/company/101737039/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "universalName": null,
+      "publicIdentifier": "vipulmshah",
+      "type": "profile",
+      "name": "Vipul Shah",
+      "linkedinUrl": "https://www.linkedin.com/in/vipulmshah?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg",
+      "info": "CEO & Ex-CPO | Agentic AI",
+      "website": "https://lumoz.ai",
+      "websiteLabel": "Visit my website",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQHK2QHS__ShKw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731605358741?e=1799280000&v=beta&t=QvQmET21utlseepDQuOfsYZpGcYYRa3nUCCXPo5cA5g",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "5467516",
+      "profileId": "ACoAAABTbXwBABH9LjqKLWuasEgeq8NiXi4TyVg"
+    },
+    "postedAt": {
+      "timestamp": 1791390360430,
+      "date": "2026-10-07T16:26:00.430Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFJN6J1fjpqqQ/feedshare-shrink_1280/B56aEXKp1aHQAM-/0/1791390032232?e=1799280000&v=beta&t=JI6B4I13GLOOWlJZPX4FCCxl8-WeRmWul4jCG4ChsbA",
+        "width": 1280,
+        "height": 1707
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQH8Ke801S2kRw/feedshare-shrink_1280/B56aEXKpmQIAAQ-/0/1791390031590?e=1799280000&v=beta&t=CCzje5jumQlgpnJSaqO1SfFzlQzBcBGh4WRweBXw5Po",
+        "width": 1280,
+        "height": 1707
+      }
+    ],
+    "repostedBy": {
+      "name": "Dinesh Nair",
+      "publicIdentifier": "dineshnnair",
+      "universalName": null,
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "repostedAt": {
+      "timestamp": 1791390360430,
+      "date": "2026-10-07T16:26:00.430Z"
+    },
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/vipulmshah_sftechweek-aiagents-agentreliability-ugcPost-7513634381526212608-1LsC?"
+    },
+    "comments": [],
+    "header": {
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7513635754313707523?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7513635754313707523%2CMEMBER_SHARES%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=2RapJhxAPVxS71o2WxtC5w%3D%3D",
+      "imageLink": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "text": "Dinesh Nair reposted this"
+    },
+    "entityId": "7513635754313707523",
+    "shareUrn": "urn:li:ugcPost:7513634381526212608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7513634381526212608",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7513634381526212608",
+      "likes": 45,
+      "comments": 10,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 41
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7260225567893987328",
+    "linkedinUrl": "https://www.linkedin.com/posts/dineshnnair_had-the-pleasure-of-attending-the-genai-summit-activity-7260225567893987328-NcS0",
+    "content": "Had the pleasure of attending the GenAI Summit in Santa Clara this past weekend. A lot of great presentations, panels and pitches. Very exciting to see this world come to life with a lot of smart people working on bleeding edge technology that will shape the future of GenAI. We are at the cusp of the next revolution in technology and we are starting to see how it is changing the way we use software to solve problems.\n\nA few key takeaways -\n• The first generation of GenAI has primarily been used as a tool helping the human handler to perform tasks more efficiently. We are now moving towards a more autonomous, agentic architecture with multiple agents collaborating with each other and completing tasks with little or no human intervention\n\n• RAG s - Vector DBs and Knowledge graphs are being used effectively in a hybrid approach to enhance the responses from LLMs and provide more context\n\n• Security - Great presentation by Raluca Ada Popa about the need for robust security in the context of AI workflows using hardware/on-chip encryption. Her company Opaque Systems is offering encryption in the cloud as a service.\n\nStartups -\n• In the GenAI space, VCs are looking for smaller teams with good revenue potential in an untapped market.\n• Selling this new technology to potential customers is key - so having a strong GTM strategy and sales team is critical.\n• Privacy is a huge concern for customers since a successful GenAI implementation will rely on historic data. Mitigating this will become a key differentiator.\n\nJust a few things that stood out - but there was a lot of information and learnt a lot! Excited for the future in this space!",
+    "contentAttributes": [
+      {
+        "start": 933,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACCZUvABU0DkK9S0k_klt9Fy_XFaPPdF0nU",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACCZUvABU0DkK9S0k_klt9Fy_XFaPPdF0nU",
+          "firstName": "Raluca",
+          "lastName": "Ada Popa",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACCZUvABU0DkK9S0k_klt9Fy_XFaPPdF0nU",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1062,
+        "length": 14,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/67126227/",
+        "textLink": null,
+        "company": {
+          "id": "67126227",
+          "name": "OPAQUE Systems",
+          "linkedinUrl": "https://www.linkedin.com/company/67126227/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "universalName": null,
+      "publicIdentifier": "dineshnnair",
+      "type": "profile",
+      "name": "Dinesh Nair",
+      "linkedinUrl": "https://www.linkedin.com/in/dineshnnair?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU",
+      "info": "CTO, AGENTIC AI FULL-STACK ENGINEER, ENGINEERING LEADER",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D5603AQGwCaxJ9Tnurw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1731681734847?e=1799280000&v=beta&t=7sVlqBkdzkA6RjHs-0nn0VXJAa9svrd7N3vON1JXS9E",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "7619993",
+      "profileId": "ACoAAAB0RZkBqOLNGH6oxQ3kldsRlfsSUjhhkwU"
+    },
+    "postedAt": {
+      "timestamp": 1730972663854,
+      "date": "2024-11-07T09:44:23.854Z",
+      "postedAgoShort": "2yr",
+      "postedAgoText": "2 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/dineshnnair_had-the-pleasure-of-attending-the-genai-summit-activity-7260225567893987328-NcS0?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7260225567893987328",
+    "shareUrn": "urn:li:share:7260225566975352832",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7260225566975352832",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7260225567893987328",
+      "likes": 22,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 22
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/dineshnnair",
+      "sessionId": "65587f7c-159a-429e-a9ff-5c52358bc2ca"
+    }
+  }
+]

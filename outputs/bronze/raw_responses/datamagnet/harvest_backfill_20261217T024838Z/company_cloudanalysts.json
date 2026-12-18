@@ -1,0 +1,487 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 12,
+      "created_at": "2026-12-01T08:15:09.828Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Your sales reps may already have the answers to some of your biggest marketing questions.  It's just that these answers are buried in hundreds of workplace conversations: Outlook, attachments, Chatter, etc.  That's one of the reasons you may find the new Salesforce's Slackbot AI agent - version interesting.\n\nHere are 3 practical opportunities to see the Slackbot advantage:\n• Spotting sales opportunities at risk.\n• Turning sales conversations into marketing intelligence.\n• Transforming complex document reviews into structured Salesforce data.\n\nThis third is particularly interesting for businesses looking beyond simple AI productivity gains towards creating new sources of business intelligence.\n\nWe did not stop at 3; we actually  published a comprehensive guide with 15 use cases, example prompts and an interactive ROI calculator.\n\nWhat'd be your first Slackbot use case?\n\n#Salesforce #Slackbot #Agentforce #BusinessAI",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533443562143944704",
+      "urn": "urn:li:activity:7533443562143944704"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-06T10:29:12.601Z",
+      "is_repost": true,
+      "likes": 2,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7524018853828476928",
+      "original_post_urn": "urn:li:activity:7524018853828476928",
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQG5IYYHyN8gUg/feedshare-shrink_1280/B4EaGot5lnJEAM-/0/1793831967414?e=1799280000&v=beta&t=PTp56L15Q5KPGgKJZtTdZX_epMJ7B80a2qeZkC9ulYI",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Astrid van Dorst",
+          "public_identifier": "astridvandorst",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/astridvandorst",
+          "urn": ""
+        },
+        "comments": 18,
+        "created_at": "2026-11-05T08:04:44.263Z",
+        "is_repost": false,
+        "likes": 17,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:3185",
+            "name": "Salesforce",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_company:10444576",
+            "name": "CloudAnalysts: Marketing Automation & AI Experts",
+            "type": "companyMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 16,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "Marketers, are you ready to do a few summersaults?  Agentic marketing is here.\n\nI just wrote a proposal again this morning for a large organisation looking to move from Marketing Cloud Engagement (SFMC as they still call it), to Marketing Cloud Next. \n\nThey are excited. We are excited. \n\nAnd I can already imagine the fantastic campaigns their marketing team will be able to create in future.\n\nBut I also suspect that they're be in for a few BIG surprises along the way.\n\nBecause moving to Marketing Cloud Next is a marketing transformation, not merely an email marketing platform migration.\n\nAnd that's because how marketing is done, is fundamentally different with agentic marketing. \n\nData Extensions, audiences, Automation Studio workflows... Much of what marketers know today will work differently.\n\nSome processes will move into Data 360. Others into Salesforce Flow. And some? Well, they might not make much sense in an agentic marketing world at all.\n\nThe biggest change of all? No, it's not 'technology'; it will be the role of the marketer. \n\nMoving from Marketing Campaign Development & Execution to becoming a Master of Campaigns and Results Orchestration.  \n\nBecause with agentic marketing, writing a campaign brief becomes a breeze. You describe the campaign goals, audience and objectives, and boom: Marketing Cloud Next will produce a rather detailed campaign brief draft for you.  Edit, detail and approve it.  Move on.\n\nNext, instead of starting every email from scratch, you're reviewing AI-generated drafts, refining the messaging and making creative and messaging decisions.\n\nAnd rather than manually building every step of a journey, you're increasingly directing how the campaign should work, with AI agents helping to do the heavy lifting.\n\nOf course, there will still be plenty of work involved. Data, integrations, governance, testing and human judgement and creativity aren't disappearing.  But there will be less mundane work. And that 'busy time' you'll get back can now be applied to becoming a better marketer. \n\nPerhaps the biggest challenge for marketers may not be learning the new platform? Perhaps it'll be learning what work to stop doing themselves, carving a new role for themselves and setting new standards?\n\nWhat do you think? \nAre marketing teams ready to hand over campaign development to AI agents?\n\n#AgenticMarketing #MarketingCloudNext Salesforce\nCloudAnalysts: Marketing Automation & AI Experts",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524018853828476928",
+        "urn": "urn:li:activity:7524018853828476928"
+      },
+      "shares": 0,
+      "text": "#marketingcloudnext bringing AI to marketers so that they can do more with less. \nBetter marketing, redefined.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524417599338856448",
+      "urn": "urn:li:activity:7524417599338856448"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 3,
+      "created_at": "2026-10-28T18:22:40.041Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Witches, ghosts and 27,000 accidental emails… 🎃 Some Salesforce horror stories are scarier than fiction. Here are six that might keep you awake at night. 👻. \n\n#happyhalloween #salesforceadmin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521275257987706882",
+      "urn": "urn:li:activity:7521275257987706882"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-13T08:18:57.016Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7515671678656466944",
+      "original_post_urn": "urn:li:activity:7515671678656466944",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQGuhhqXSQV9bQ/feedshare-image-high-res/B4EaEQj7yhLEAU-/0/1791279218158?e=1799280000&v=beta&t=zzmOueJ_69Sin0E5EFVteUbw-dDgHUqXRbNmaGhJ9_U",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Astrid van Dorst",
+          "public_identifier": "astridvandorst",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/astridvandorst",
+          "urn": ""
+        },
+        "comments": 11,
+        "created_at": "2026-10-13T07:16:02.619Z",
+        "is_repost": false,
+        "likes": 17,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:3185",
+            "name": "Salesforce",
+            "type": "companyMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 16,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "The more business functions you run in Salesforce, the more important it becomes to design it around the people actually doing the work. \n\nOne of my clients uses the Salesforce CRM across very different teams. Marketing and Sales work in the same system as the team responsible for delivering the service. \n\nThey may work with the same customer, but they need very different information to do their jobs. \n\nSo, they work with different, highly-tailored page layouts, actions and automations.\n\nEach team sees the information relevant to them, organised into collapsable sections so they can quickly find what they need. Then, we added buttons that automate several of their most common 'next steps' (mini-processes with a series of steps all done automatically).\n\nThis has all kinds of benefits, like less searching, less scrolling, fewer repetitive tasks. \n\nIndividually, these configurations may sound small and mundane - not anywhere near as sexy as AI. But, when you add them all up across everything an employee does in a working day, they can save a surprising amount of time. Plus reduces human error.\n\nYes, Headless 360 will change some of this. But for most businesses, the reality is still the standard Salesforce CRM interface - and there's plenty we can do to make it work better, get the team's jobs done easier, faster, and more pleasantly for staff.\n\n--> Does your CRM help your employees get the job done and go home at 5?\n\n=\n\nI write about practical lessons I've learned from designing and improving Salesforce for real businesses, processes and people. \n\nIf something here sounds familiar - or points to something worth improving in your own CRM  or automation setup - let's compare notes.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515671678656466944",
+        "urn": "urn:li:activity:7515671678656466944"
+      },
+      "shares": 0,
+      "text": "#automation #ai #salesforcepartner",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515687509625061376",
+      "urn": "urn:li:activity:7515687509625061376"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 9,
+      "created_at": "2026-09-30T18:39:38.483Z",
+      "is_repost": true,
+      "likes": 7,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:3185",
+          "name": "Salesforce",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7510333092537192448",
+      "original_post_urn": "urn:li:activity:7510333092537192448",
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQEMgDU5B-IcnQ/feedshare-image-high-res/B4EaDoQJskIsAU-/0/1790602943563?e=1799280000&v=beta&t=Q0l0cf0tKzpSLhj-t8tRlbjLhRTD_8enDmNyolUImNI",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Jimson Lee",
+          "public_identifier": "jimsonlee",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/jimsonlee",
+          "urn": ""
+        },
+        "comments": 4,
+        "created_at": "2026-09-28T13:42:24.502Z",
+        "is_repost": false,
+        "likes": 8,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:10801655",
+            "name": "Publicis Sapient",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_company:3185",
+            "name": "Salesforce",
+            "type": "companyMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAAAOXlXsBH3dDiI6xyKXHYZb5Li-B6LrN2R0",
+            "name": "Tracy Keeling",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAAAALSckBWL-jMjTDdCCCIgReel9UY0XJeZ4",
+            "name": "Guilda H.",
+            "type": "profileMention"
+          },
+          {
+            "entity_urn": "urn:li:fsd_profile:ACoAAAEa6UoBl6UcYwYDh5bQTEIxq3d8n77QAD4",
+            "name": "Christopher Taylor",
+            "type": "profileMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 5,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 3,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "Handing off from MCE/MCAE to Marketing Cloud Next (Advanced)?\nWhat could go wrong? \nSeriously?\n\nJOIN US Wednesday Oct 14 @ Publicis Sapient:\nhttps://lnkd.in/eDPnEGvY\n\nYou don't want to miss this session.\n4:00 - 8:00pm\nTalks begon at 5:30pm\n\nSalesforce Tracy Keeling Guilda H. Christopher Taylor",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7510333092537192448",
+        "urn": "urn:li:activity:7510333092537192448"
+      },
+      "shares": 0,
+      "text": "Leave it to Jimson Lee, our company founder and London Marketing Cloud Usergroup leader, to find a sports allegory  🏃‍➡️ 🏃‍➡️ 🏃‍➡️.  Joking aside, it's an important topic for companies using SFMC or Pardot*.    The lineup of speakers consists of product managers - i.e. the ones who define the Salesforce marketing cloud roadmap.   \n\n (* i.e. marketing cloud engagement / marketing cloud account engagement but in-house you may still be calling the software by its classic names). \n\nHope to see you all there!\n\n#marketingcloudnext #agenticmarketing Salesforce",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7511132669406277633",
+      "urn": "urn:li:activity:7511132669406277633"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-17T08:59:34.226Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7429431359993049088",
+      "original_post_urn": "urn:li:activity:7429431359993049088",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQF0u5YrrzS3Hg/feedshare-image-high-res/B4EZxqkc.wGgAU-/0/1771314466989?e=1799280000&v=beta&t=1AvPrmxPSDP5RYxoi-d4nYIU3b_n8zA4g4mNLVyuOpY",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Astrid van Dorst",
+          "public_identifier": "astridvandorst",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/astridvandorst",
+          "urn": ""
+        },
+        "comments": 16,
+        "created_at": "2026-02-17T07:47:48.382Z",
+        "is_repost": false,
+        "likes": 17,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 15,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 2,
+            "reaction_type": "EMPATHY"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "Today, we step into Chinese New Year 2026. It’s a reminder that business, like life, moves in cycles, and that things can and do shift for the better.\n\nChinese New Year isn’t just a celebration at midnight. It’s a period of reset. A time to pause, reflect, and realign before the next chapter begins.\n\nAcross Asia and increasingly around the world, this period is about:\n•  Closing open loops\n•  Clearing debts — financial and emotional\n•  Reconnecting with family and partners\n•  Setting intentions with clarity.\n\nFor business leaders, there’s something powerful in that rhythm.\n\nBefore chasing the next growth target, product launch, or AI initiative, it’s worth asking:\n• What should we leave behind from last year?\n• Which relationships need strengthening?\n• Where are we carrying unnecessary complexity?\n• What does “prosperity” actually mean for us in 2026?\n\nIn Chinese culture, prosperity is not just revenue. It’s stability. Harmony. Long-term continuity. Well-being.\n\nThat’s a perspective many Western businesses are rediscovering -\n• Sustainable growth > short-term spikes.\n• Resilient systems > frantic scaling.\n• Trusted partnerships > transactional wins.\n\nTo all clients, partners, and friends celebrating — wishing you health, clarity, and meaningful prosperity in the year ahead.\n\n新年快乐",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429431359993049088",
+        "urn": "urn:li:activity:7429431359993049088"
+      },
+      "shares": 0,
+      "text": "Happy New Year to our friends and clients around the globe.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429449420011642881",
+      "urn": "urn:li:activity:7429449420011642881"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-15T09:57:37.481Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7417471870603710464",
+      "original_post_urn": "urn:li:activity:7417471870603710464",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E1FAQEWIx-LQkuscw/feedshare-document-cover-images_1920/B4EZu.e5tEKoBQ-/0/1768427333631?e=1798081200&v=beta&t=_dj0eaKvpQ6izogMUmiXFxLCmqlaEAw9tqMu8oLHaYw",
+            "page_count": 6,
+            "title": "Tip-Solo-Entrepreneurs-Free-Salesforce-CRM",
+            "type": "Document",
+            "url": "https://media.licdn.com/dms/document/media/v2/D4E1FAQEWIx-LQkuscw/feedshare-document-url-metadata-scrapper-pdf/B4EZu.e5tEKoA4-/0/1768427331907?e=1798081200&v=beta&t=RCVP04wQeeiiocAL3DCJKhwDCig4Ma7qjiMZIg0witw"
+          }
+        ],
+        "author": {
+          "followers": 0,
+          "logo": "",
+          "name": "Astrid van Dorst",
+          "public_identifier": "astridvandorst",
+          "type": "Person",
+          "url": "https://www.linkedin.com/in/astridvandorst",
+          "urn": ""
+        },
+        "comments": 17,
+        "created_at": "2026-01-15T07:45:03.915Z",
+        "is_repost": false,
+        "likes": 20,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 18,
+            "reaction_type": "LIKE"
+          },
+          {
+            "count": 1,
+            "reaction_type": "INTEREST"
+          },
+          {
+            "count": 1,
+            "reaction_type": "PRAISE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 3,
+        "text": "Today's post is a great tip for my solo-entrepreneur and micro-business friends and followers: how to get a FREE CRM. \n\nIf you run your entire business still from your inbox - and an Excel spreadsheet perhaps - here's your solution to help you make 2026 a stellar business year.\n\nSalesforce now has a ** free ** version! And it’s really useful for solo entrepreneurs, micro-business, and even not-so-tiny businesses which are still without a proper CRM system currently.\n\nI know it'll be useful, because I've actually been that solo-entrepreneur before.\nAnd have experienced first hand, that when you're on your own - even with an assistant - your “CRM” is a very fancy word for: scattered notes, half-forgotten follow-ups, and deals you meant to get back to.\n\nThe thing is, this \"CRM\" may actually work well-enough right up until the time that your business is gaining momentum. Then everything becomes a mess.\n\nSo, why not begin the year right and get your own Salesforce Free Suite org? It lets you put real systems, and good habits in place before things get messy. \n\nIt's for you, and your assistant: 2 free licences.\n\nObviously, you won't get all the bells and whistles that an Enterprise Salesforce client with Agentforce gets. But you know what? These basics will keep your deals moving, let you remind yourself who you've chatted with, what the next steps are to be, and more.\n\nThe Salesforce Free Suite edition gives you features for sales, service, and even marketing. That's really quite amazing! You even get a free Slack workspace - to collaborate with partners.\n\nWhile the word 'free' may entice you, in reality, the value will come from the fact that it will free up your mind for creative client solutions and managerial work, as all those details about each account: they'll be in the database!\n\nAnd trust me on this: it will feel like a relief, and you'll be really proud of yourself, when you've got it all set up and working for you.\n\nMost solo founders organise after they miss opportunities.\nThis lets you do it now, before regret.\n\nWhen you'll get more leads, you just pop them all into your Salesforce Free Suite. No headaches or overwhelm; nothing falls through the scratch. \n\nYou will start to think about your business differently, and become more planning-oriented, rather than reactive to client requests mostly.\n\nQuestion? Leave them in the comments.  If you write \"Salesforce Free for Me\" in your message, and I'll get you the whole setup spiel and links as well.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7417471870603710464",
+        "urn": "urn:li:activity:7417471870603710464"
+      },
+      "shares": 0,
+      "text": "A freebie worth knowing about for all the budding & solo entrepreneurs you know: your son, your coach, shop keepers... Help them succeed by setting them up with a good system to build good habits from day 1.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7417505230277238784",
+      "urn": "urn:li:activity:7417505230277238784"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHPV6Kfnfof5g/feedshare-shrink_1280/B4EZtIfrmPGkAs-/0/1766447825488?e=1799280000&v=beta&t=vNOOPxP4c1pXFCH6UEHKSYaM-HqPVlYVu2y7cqLhhM8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 436,
+        "logo": "https://media.licdn.com/dms/image/v2/D560BAQFAWVd6LMhlhw/company-logo_400_400/company-logo_400_400/0/1701809544153/cloudanalysts_logo?e=1799280000&v=beta&t=Ld_uWYHS3l1rMgiw5qLG_H_MZyfYnTjbCm0WoAjeK4g",
+        "name": "CloudAnalysts: Marketing Automation & AI Experts",
+        "public_identifier": "cloudanalysts",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/cloudanalysts",
+        "urn": ""
+      },
+      "comments": 8,
+      "created_at": "2025-12-23T08:01:20.034Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "As the year closes, the work we value the most wasn't defined by tools or clouds - but by how teams came together to achieve meaningful results. \n\nThis has been 'the year of genuine client partnerships'. \n\nThe kind where progress comes from a team consisting of members with diverse skills, mutual trust and share ownership of outcomes that matter to clients.\n\nOne highlight was working alongside a green energy client to deliver an advanced contract renewal programme:  hyper-personalised, deeply data-driven and delivered at scale to hundreds of thousands of customers.\nThe project was successful because it was built together.\n\nAnd, just before switching off for the holidays, we took \"Project Octopus\" live for another client — a complex set of interconnected automations with many moving parts, all designed to work in concert. A strong example of what’s possible when teams work aligned.\n\nThe real achievement this year was alignment — between teams, between partner and client, and around the results everyone was accountable for.\nGrateful for the people behind the work.\n\nWishing everyone a thoughtful close to the year, and momentum built on strong partnerships in the year ahead. \n\nAnd for this week ahead: \nHAPPY HOLIDAYS!\n\n— CloudAnalysts",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409141043834691584",
+      "urn": "urn:li:activity:7409141043834691584"
+    }
+  ],
+  "status": "success",
+  "total": 8
+}

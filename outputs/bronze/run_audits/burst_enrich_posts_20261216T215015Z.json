@@ -1,0 +1,18 @@
+{
+  "run_id": "burst_enrich_posts_20261216T215015Z",
+  "stage": "burst:linkedin_scraper_api",
+  "started_at": "2026-12-16T21:50:15.053073+00:00",
+  "finished_at": "2026-12-16T21:51:57.822996+00:00",
+  "duration_seconds": 102.77,
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 24
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

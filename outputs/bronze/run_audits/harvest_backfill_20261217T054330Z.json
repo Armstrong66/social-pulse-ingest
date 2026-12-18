@@ -1,0 +1,33 @@
+{
+  "run_id": "harvest_backfill_20261217T054330Z",
+  "stage": "harvest:auto:backfill",
+  "started_at": "2026-12-17T05:43:30.231870+00:00",
+  "finished_at": "2026-12-17T05:43:35.573762+00:00",
+  "duration_seconds": 5.34,
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 5
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "in:salesgeniebydataaxle": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    },
+    "in:amibadani": {
+      "source": "snowball",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 1
+    }
+  }
+}

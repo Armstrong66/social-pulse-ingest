@@ -1,0 +1,412 @@
+[
+  {
+    "type": "post",
+    "id": "7528060306724556800",
+    "linkedinUrl": "https://www.linkedin.com/posts/veracious-ai_aisafety-aigovernance-frontierai-activity-7528059824635334656-XgW5",
+    "content": "There's no single place to see how frontier AI developers are actually managing catastrophic risk. So we built one.\n\nSafety claims are scattered across blog posts, frameworks and papers, and they're hard to compare. The Frontier Safety Ledger brings them together in a weekly-updated scorecard. Veracious AI is independent and has no affiliation with any AI developer.\n\nWhat it does:\n→ Scores 10 frontier developers out of 100 across 7 weighted categories: risk assessment, scheming prevention, safety research, misuse, security, information sharing and planning\n→ Links every score to the reasoning and dated sources behind it\n→ Tracks recent shifts, incidents and a timeline, filterable by company and severity\n→ Cross-references other ratings, including the FLI AI Safety Index and SaferAI\n\nA caveat we want to be upfront about: these are editorial estimates based on public information, and absence of evidence is scored as absence of practice. Private safety work may be underrepresented.\n\nWe're still improving it and would love your feedback. Have a look and let us know in the comments what we could do better.\n\nTry it here: https://lnkd.in/gx5nT-qg\n\nIf you know someone working in AI safety or governance who'd find this useful, please share this with them.\n\n#AISafety #AIGovernance #FrontierAI #ResponsibleAI #AIPolicy",
+    "contentAttributes": [
+      {
+        "start": 1133,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gx5nT-qg"
+      }
+    ],
+    "author": {
+      "id": "27252560",
+      "universalName": "veracious-ai",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "Veracious",
+      "linkedinUrl": "https://www.linkedin.com/company/veracious-ai/posts",
+      "info": "438 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFQ9jvDeBMdmg/company-logo_400_400/company-logo_400_400/0/1681106618261/infiniteai_logo?e=1799280000&v=beta&t=vc5_Zs9mDVvNkvPW5dXB9vpTYdqO86RpXLyNM9rA4J4",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "27252560",
+      "companyId": "27252560"
+    },
+    "postedAt": {
+      "timestamp": 1794829441720,
+      "date": "2026-11-16T11:44:01.720Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQE7NUINwxZxww/feedshare-image-high-res/B56aHkKhMxH4AQ-/0/1794829325424?e=1799280000&v=beta&t=jzxTyCTKk3eSiQ_osXP4kSctjX3O0Im4UI5mBIFW1Z8",
+        "width": 2048,
+        "height": 1070
+      }
+    ],
+    "repostedBy": {
+      "name": "Generative AI & RL Community",
+      "publicIdentifier": null,
+      "universalName": "london-reinforcement-learning-community",
+      "linkedinUrl": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988"
+    },
+    "repostedAt": {
+      "timestamp": 1794829441720,
+      "date": "2026-11-16T11:44:01.720Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/veracious-ai_aisafety-aigovernance-frontierai-activity-7528059824635334656-XgW5?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7528060306724556800?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7528060306724556800%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=3A%2BNLJUnWn1LeTP46dRjvQ%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988",
+      "text": "Generative AI & RL Community reposted this"
+    },
+    "entityId": "7528060306724556800",
+    "shareUrn": "urn:li:share:7528059821460402176",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7528059821460402176",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7528059824635334656",
+      "likes": 8,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/london-reinforcement-learning-community",
+      "sessionId": "5f8ed713-7a77-4881-b3be-9cc3aa4eef71"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7484383210613915650",
+    "linkedinUrl": "https://www.linkedin.com/posts/muhammad-ali-76551016_kimi-3-model-is-topping-almost-every-benchmark-activity-7484379471538499584-gnp0",
+    "content": "Kimi 3 model is topping almost every benchmark! It demolished one of the frontier labs' favourite talking points. Distillation was supposed to be the cheap imitation that never catches up. Apparently the student is now beating the teacher  at a third of the price for users 😅 \n\nMy prediction:  watch how fast \"we need to move fast to stay ahead of China\" turns into \"we need protection from China.\" Same playbook as EVs: lose on price, win on policy. One lab is already making that case in Washington, and it is not subtle. Recent post from their head of strategic futures reads a lot like panic! \n\nIf you are burning seven figures a year on OpenAI or Anthropic, this is the moment to ask what you are actually buying. Both labs are now shipping into the application layer, sector by sector, competing with their own customers. Ask yourself what data the next post-training run is going to eat. It is probably yours!\n\nAnd the quietest casualty of all this is safety. It gets invoked constantly and funded rarely at the highest level, which tells you it is doing rhetorical work rather than technical work. If safety or regulation only ever appears when a market position needs defending, it is not a public good. It is a moat with better PR to protect the wealth funds - not end users!",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ",
+      "universalName": null,
+      "publicIdentifier": "muhammad-ali-76551016",
+      "type": "profile",
+      "name": "Muhammad Ali",
+      "linkedinUrl": "https://www.linkedin.com/in/muhammad-ali-76551016?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ",
+      "info": "AI Policy & Applications | AGI Safety & Education",
+      "website": "https://veracious.ai/news-letter",
+      "websiteLabel": "View my newsletter",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQGy_52UQZmHNg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1699578763306?e=1799280000&v=beta&t=BdhinHEshL3zvqN9JIUdG-JHWQfflZN7Fbyy8rOVNmY",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "55013693",
+      "profileId": "ACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ"
+    },
+    "postedAt": {
+      "timestamp": 1784416010526,
+      "date": "2026-07-18T23:06:50.526Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQHI-gA4qm0WFQ/feedshare-image-high-res/B4EZ93bd.wJgAU-/0/1784415117831?e=1799280000&v=beta&t=5GWcq7TYP7EAnsOwuG1dmv607AKsrMyn24a_mit3qo0",
+        "width": 1536,
+        "height": 1536
+      }
+    ],
+    "repostedBy": {
+      "name": "Generative AI & RL Community",
+      "publicIdentifier": null,
+      "universalName": "london-reinforcement-learning-community",
+      "linkedinUrl": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988"
+    },
+    "repostedAt": {
+      "timestamp": 1784416010526,
+      "date": "2026-07-18T23:06:50.526Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/muhammad-ali-76551016_kimi-3-model-is-topping-almost-every-benchmark-activity-7484379471538499584-gnp0?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7484383210613915650?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7484383210613915650%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=%2FBpYbBmFjtHHBg8nZHe1Iw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988",
+      "text": "Generative AI & RL Community reposted this"
+    },
+    "entityId": "7484383210613915650",
+    "shareUrn": "urn:li:share:7484379470209007616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7484379470209007616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7484379471538499584",
+      "likes": 47,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 43
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/london-reinforcement-learning-community",
+      "sessionId": "5f8ed713-7a77-4881-b3be-9cc3aa4eef71"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7477412449403518976",
+    "linkedinUrl": "https://www.linkedin.com/posts/muhammad-ali-76551016_training-sand-to-think-artificial-general-activity-7477410009467842560-bUof",
+    "content": "Just watched a fascinating talk by Adam Brown on the connection between AI, physics and the future. \n\nThis pipeline stuck with me:\nSand → Silicon → Chips → Neural Networks → Intelligence → Humanoids (hardware as the next frontier)\n\nOne idea in particular is hard to shake: the pace of improvement in LLM performance is now outstripping our ability to design benchmarks for evaluating them.\n\nThink about what that means: within two-three years, we may have models whose intelligence we can no longer reliably measure or test. I don’t buy Mythos hype, but some very respected voices in AI safety raised alarms, and according to Polymarket NSA confirmed that ‘’Mythos broke into almost all of our classified systems, not in weeks, but in hours’’.\n\nWorth a watch for anyone interested in AI👇\nhttps://lnkd.in/e9Sa9w9s",
+    "contentAttributes": [
+      {
+        "start": 788,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/e9Sa9w9s"
+      }
+    ],
+    "author": {
+      "id": "ACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ",
+      "universalName": null,
+      "publicIdentifier": "muhammad-ali-76551016",
+      "type": "profile",
+      "name": "Muhammad Ali",
+      "linkedinUrl": "https://www.linkedin.com/in/muhammad-ali-76551016?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ",
+      "info": "AI Policy & Applications | AGI Safety & Education",
+      "website": "https://veracious.ai/news-letter",
+      "websiteLabel": "View my newsletter",
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4E03AQGy_52UQZmHNg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1699578763306?e=1799280000&v=beta&t=BdhinHEshL3zvqN9JIUdG-JHWQfflZN7Fbyy8rOVNmY",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "55013693",
+      "profileId": "ACoAAANHcT0B7-u6N8_y6vgb5jicau6Dvehx_EQ"
+    },
+    "postedAt": {
+      "timestamp": 1782754051543,
+      "date": "2026-06-29T17:27:31.543Z",
+      "postedAgoShort": "5mo",
+      "postedAgoText": "5 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Training Sand to Think: Artificial General Intelligence & Future of Physics",
+      "subtitle": "youtube.com",
+      "link": "https://www.youtube.com/watch?v=Mw60FH5iflI&t=1s",
+      "linkLabel": "Open video: Training Sand to Think: Artificial General Intelligence & Future of Physics on youtube.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQG2jlvUfcaaRA/articleshare-shrink_1280_800/B4DZ6yzSZsI0Ag-/0/1781116251081?e=1798084800&v=beta&t=ir17ybnpLlQU8TIbK_1J7vW-B9h09rAmlR6Kd_wobuM",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "repostedBy": {
+      "name": "Generative AI & RL Community",
+      "publicIdentifier": null,
+      "universalName": "london-reinforcement-learning-community",
+      "linkedinUrl": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988"
+    },
+    "repostedAt": {
+      "timestamp": 1782754051543,
+      "date": "2026-06-29T17:27:31.543Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/muhammad-ali-76551016_training-sand-to-think-artificial-general-activity-7477410009467842560-bUof?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7477412449403518976?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7477412449403518976%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=yDSvs8IbHHHDFF6fT32c8g%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988",
+      "text": "Generative AI & RL Community reposted this"
+    },
+    "entityId": "7477412449403518976",
+    "shareUrn": "urn:li:share:7477410008448733184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7477410008448733184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7477410009467842560",
+      "likes": 25,
+      "comments": 1,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 18
+        },
+        {
+          "type": "INTEREST",
+          "count": 6
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/london-reinforcement-learning-community",
+      "sessionId": "5f8ed713-7a77-4881-b3be-9cc3aa4eef71"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7515809276381179904",
+    "linkedinUrl": "https://www.linkedin.com/posts/genai-works_vibe-coding-comes-with-a-vibe-tax-at-activity-7514761701032968192-T2pw",
+    "content": "Vibe coding comes with a vibe tax 😅\n\nAt those rates, \"I code manually\" is starting to look like the budget option.\n Turns out a chunk of that tax is wasted context you're paying for without realising it.\n\n A build weekend is a low-cost way to find out where your own costs go.\n\n Open Agent Hackathon is a 72-hour online event, running October 15 to 20.\n\n Teams of 1 to 5 builders compete for up to $20,000 in prizes, and entry is free.\n\n Find the details here: https://lnkd.in/eSzKc9fs \n\n What's the priciest cleanup job AI has handed you?",
+    "contentAttributes": [
+      {
+        "start": 461,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/eSzKc9fs"
+      }
+    ],
+    "author": {
+      "id": "70502230",
+      "universalName": "genai-works",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "GenAI Works",
+      "linkedinUrl": "https://www.linkedin.com/company/genai-works/posts",
+      "info": "6,494,285 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEwHWIvFeRbAQ/company-logo_400_400/B56Zh_H8DaHMAY-/0/1754479445250/genai_works_logo?e=1799280000&v=beta&t=vqNWWVdHdBJEtOhgwUPbrBC7FT57iktFDX09677j_AI",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "70502230",
+      "companyId": "70502230"
+    },
+    "postedAt": {
+      "timestamp": 1791908568473,
+      "date": "2026-10-13T16:22:48.473Z",
+      "postedAgoShort": "2mo",
+      "postedAgoText": "2 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQH3wQRbsB12gw/feedshare-shrink_1280/B4EaEgBaUEIwAU-/0/1791538603504?e=1799280000&v=beta&t=Z16hfCbjjdn-VkQgTnOHBD7vvSmxO3FgdCuWVsO_K48",
+        "width": 526,
+        "height": 529
+      }
+    ],
+    "repostedBy": {
+      "name": "Generative AI & RL Community",
+      "publicIdentifier": null,
+      "universalName": "london-reinforcement-learning-community",
+      "linkedinUrl": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988"
+    },
+    "repostedAt": {
+      "timestamp": 1791908568473,
+      "date": "2026-10-13T16:22:48.473Z"
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/genai-works_vibe-coding-comes-with-a-vibe-tax-at-activity-7514761701032968192-T2pw?"
+    },
+    "comments": [],
+    "header": {
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7515809276381179904?updateEntityUrn=urn%3Ali%3Afsd_update%3A%28urn%3Ali%3Aactivity%3A7515809276381179904%2CCOMPANY_FEED%2CDEBUG_REASON%2CDEFAULT%2Cfalse%29&originTrackingId=1r2b56tA%2FLLRn%2F27S8GqNw%3D%3D",
+      "imageLink": "https://www.linkedin.com/company/london-reinforcement-learning-community/?miniCompanyUrn=urn%3Ali%3Afsd_company%3A14602988",
+      "text": "Generative AI & RL Community reposted this"
+    },
+    "entityId": "7515809276381179904",
+    "shareUrn": "urn:li:share:7514257532899467264",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7514257532899467264",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7514761701032968192",
+      "likes": 3766,
+      "comments": 99,
+      "shares": 139,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2788
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "count": 820
+        },
+        {
+          "type": "PRAISE",
+          "count": 54
+        },
+        {
+          "type": "INTEREST",
+          "count": 50
+        },
+        {
+          "type": "EMPATHY",
+          "count": 36
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 18
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/london-reinforcement-learning-community",
+      "sessionId": "5f8ed713-7a77-4881-b3be-9cc3aa4eef71"
+    }
+  }
+]

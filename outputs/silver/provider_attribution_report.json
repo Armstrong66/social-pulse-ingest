@@ -1,14 +1,40 @@
 {
-  "generated_at": "2026-12-15T21:30:20.279516+00:00",
-  "total_clean_posts": 754,
-  "total_junk_posts": 10,
+  "generated_at": "2026-12-17T06:36:43.887067+00:00",
+  "export_engine": "pandas",
+  "filter_non_english": true,
+  "filter_domain": false,
+  "total_clean_posts": 12997,
+  "domain_relevant_posts": 9190,
+  "off_domain_posts": 3807,
+  "total_junk_posts": 464,
   "by_vendor": {
+    "apify": {
+      "branch": "sustainable",
+      "clean": 4538,
+      "junk": 169,
+      "total": 4707,
+      "clean_yield_pct": 96.4
+    },
     "brightdata_posts": {
       "branch": "sustainable",
-      "clean": 661,
-      "junk": 10,
-      "total": 671,
-      "clean_yield_pct": 98.5
+      "clean": 5730,
+      "junk": 213,
+      "total": 5943,
+      "clean_yield_pct": 96.4
+    },
+    "datamagnet": {
+      "branch": "burst",
+      "clean": 2486,
+      "junk": 77,
+      "total": 2563,
+      "clean_yield_pct": 97.0
+    },
+    "crustdata": {
+      "branch": "burst",
+      "clean": 150,
+      "junk": 5,
+      "total": 155,
+      "clean_yield_pct": 96.8
     },
     "legacy_or_benchmark": {
       "branch": "sustainable",
@@ -21,21 +47,75 @@
   "vendor_usage_ledger": [
     {
       "month_key": "2026-12",
+      "provider_name": "apify",
+      "branch": "sustainable",
+      "credits_used": 4865.0,
+      "records_fetched": 4865,
+      "failed_calls": 2,
+      "updated_at": "2026-12-17T06:32:31.743458+00:00"
+    },
+    {
+      "month_key": "2026-12",
       "provider_name": "brightdata_posts",
       "branch": "sustainable",
-      "credits_used": 931.0,
-      "records_fetched": 844,
-      "failed_calls": 92,
-      "updated_at": "2026-12-15T21:26:06.944778+00:00"
+      "credits_used": 7775.0,
+      "records_fetched": 6889,
+      "failed_calls": 895,
+      "updated_at": "2026-12-17T05:43:35.189020+00:00"
+    },
+    {
+      "month_key": "2026-12",
+      "provider_name": "crustdata",
+      "branch": "burst",
+      "credits_used": 400.0,
+      "records_fetched": 400,
+      "failed_calls": 8,
+      "updated_at": "2026-12-17T05:43:29.832169+00:00"
+    },
+    {
+      "month_key": "2026-12",
+      "provider_name": "datamagnet",
+      "branch": "burst",
+      "credits_used": 88.0,
+      "records_fetched": 2576,
+      "failed_calls": 3,
+      "updated_at": "2026-12-17T04:02:24.385566+00:00"
+    },
+    {
+      "month_key": "2026-12",
+      "provider_name": "linkedin_scraper_api",
+      "branch": "burst",
+      "credits_used": 0.0,
+      "records_fetched": 0,
+      "failed_calls": 31,
+      "updated_at": "2026-12-17T05:04:02.058259+00:00"
+    },
+    {
+      "month_key": "2026-12",
+      "provider_name": "rapidapi",
+      "branch": "burst",
+      "credits_used": 0.0,
+      "records_fetched": 0,
+      "failed_calls": 7,
+      "updated_at": "2026-12-17T04:02:36.440314+00:00"
     },
     {
       "month_key": "2026-12",
       "provider_name": "serpapi_xray",
       "branch": "sustainable",
-      "credits_used": 6.0,
-      "records_fetched": 58,
+      "credits_used": 57.0,
+      "records_fetched": 534,
       "failed_calls": 0,
-      "updated_at": "2026-12-15T20:45:33.209150+00:00"
+      "updated_at": "2026-12-16T20:44:57.737773+00:00"
+    },
+    {
+      "month_key": "2026-12",
+      "provider_name": "serper_xray",
+      "branch": "burst",
+      "credits_used": 106.0,
+      "records_fetched": 898,
+      "failed_calls": 0,
+      "updated_at": "2026-12-17T05:43:28.875446+00:00"
     }
   ]
 }

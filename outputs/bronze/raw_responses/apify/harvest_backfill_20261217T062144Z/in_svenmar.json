@@ -1,0 +1,3466 @@
+[
+  {
+    "type": "post",
+    "id": "7490097879932530689",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_podcast-sven-maru%C5%A1i%C4%87-burra-hrvatska-ima-activity-7490097879932530689-Pbmf",
+    "content": "Hvala Forbes Hrvatska i Vladimir Nisevic na super razgovoru i prilici da malo kontempliramo teme iz bliske budućnosti koje su nam svima na pameti u zadnje vrijeme... Provectus Capital Partners i Burra Group su pokrenuli povjetarac s ambicijom da postane prava ozbiljna bura u IT industriji.",
+    "contentAttributes": [
+      {
+        "start": 6,
+        "length": 15,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/101217717/",
+        "textLink": null,
+        "company": {
+          "id": "101217717",
+          "name": "Forbes Hrvatska",
+          "linkedinUrl": "https://www.linkedin.com/company/101217717/"
+        }
+      },
+      {
+        "start": 24,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E",
+          "firstName": "Vladimir",
+          "lastName": "Nisevic",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 166,
+        "length": 26,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/26235635/",
+        "textLink": null,
+        "company": {
+          "id": "26235635",
+          "name": "Provectus Capital Partners",
+          "linkedinUrl": "https://www.linkedin.com/company/26235635/"
+        }
+      },
+      {
+        "start": 195,
+        "length": 11,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/123094030/",
+        "textLink": null,
+        "company": {
+          "id": "123094030",
+          "name": "Burra Group",
+          "linkedinUrl": "https://www.linkedin.com/company/123094030/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1785778493865,
+      "date": "2026-08-03T17:34:53.865Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7489958773260836864",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_podcast-sven-maru%C5%A1i%C4%87-burra-hrvatska-ima-activity-7490097879932530689-Pbmf?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7490097879932530689",
+    "shareUrn": "urn:li:share:7490097878971961345",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7490097878971961345",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7489958773260836864",
+      "linkedinUrl": "https://www.linkedin.com/posts/vladimir-nisevic-42460129_razgovor-sa-sven-marusic-je-postajao-sve-activity-7489958773260836864-v7ah",
+      "content": "Razgovor sa Sven Marusic je postajao sve zanimljiviji kako je trajao; od Burre smo prešli na opća društvena pitanja budućnosti koja dolazi... u svakom slučaju vrijedi poslušati razmišljanja mog sugovornika",
+      "contentAttributes": [
+        {
+          "start": 12,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E",
+        "universalName": null,
+        "publicIdentifier": "vladimir-nisevic-42460129",
+        "type": "profile",
+        "name": "Vladimir Nisevic",
+        "linkedinUrl": "https://www.linkedin.com/in/vladimir-nisevic-42460129?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E",
+        "info": "Forbes Hrvatska",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4E03AQG_bWo6BSyY_w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1649336373022?e=1799280000&v=beta&t=RwJ5UBU1uYspu9ma1yeGLH7uqxZ4Gqdv5WjO81hFas8",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "100032796",
+        "profileId": "ACoAAAX2YRwBIbYbQDo-0Ljpb9Cex7bu9oJ3s_E"
+      },
+      "postedAt": {
+        "timestamp": 1785745328250,
+        "date": "2026-08-03T08:22:08.250Z",
+        "postedAgoShort": "4mo",
+        "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/vladimir-nisevic-42460129_razgovor-sa-sven-marusic-je-postajao-sve-activity-7489958773260836864-v7ah?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7489958773260836864",
+      "shareUrn": "urn:li:share:7489958772526866432",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7489958772526866432",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7489957323558248448",
+        "likes": 5,
+        "comments": 0,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 4
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7490097879932530689",
+      "likes": 75,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 67
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6857221501045772288",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_the-phoenix-mobile-app-activity-6857221501045772288-FDSn",
+    "content": "We're proudly presenting to the world...",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1634889006864,
+      "date": "2021-10-22T07:50:06.864Z",
+      "postedAgoShort": "5yr",
+      "postedAgoText": "5 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6856939795248095233",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_the-phoenix-mobile-app-activity-6857221501045772288-FDSn?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6857221501045772288",
+    "shareUrn": "urn:li:ugcPost:6857221500445962240",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6857221500445962240",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6856939795248095233",
+      "linkedinUrl": "https://www.linkedin.com/posts/endavaeurope_the-phoenix-mobile-app-activity-6856939795248095233-A7pM",
+      "content": "[In focus: The Phoenix]\n\nThis year brought us a really special project in our collaboration with The Phoenix, a non-profit with a mission to foster healing and recovery from substance use disorder through physical fitness and other meaningful activities, interpersonal connections, and community.\n\n📍 Over the past 15 years, The Phoenix developed and implemented an innovative approach to support people in and touched by recovery to live a sober lifestyle. With over 68K members across thirty US states, they've created a community support system, which we wanted to help them grow as they expand their mission.\n\n🎯 Our goal was to create a mobile application and upgrade their members' experience over the existing web experience. To help members connect with their community, we introduced new features, like Groups — a space where people can interact by posting thoughts or photos based on shared activity, or location-based interests. The app also allows members to reach out and support one another on their journey with the Connect feature.\n\nMembers can now live-stream and watch on-demand Classes and events led by The Phoenix's volunteers through third-party integrations.\n\n📲On the tech side of things, we built the app natively in iOS and then with Android and Kotlin — The Phoenix app was the most complex app we've built with Kotlin Multiplatform so far. The testing process was equally interesting and challenging because we didn't just test the app; we tested the whole system for creating different types of Classes, including the Admin platform.\n\nWe're looking forward to new releases in the next phase, along with more engagement with The Phoenix's team! 💪",
+      "contentAttributes": [
+        {
+          "start": 97,
+          "length": 11,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/15951049/",
+          "textLink": null,
+          "company": {
+            "id": "15951049",
+            "name": "The Phoenix",
+            "linkedinUrl": "https://www.linkedin.com/company/15951049/"
+          }
+        }
+      ],
+      "author": {
+        "id": "209446",
+        "universalName": "endavaeurope",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Endava Europe",
+        "linkedinUrl": "https://www.linkedin.com/company/endavaeurope/posts",
+        "info": "29,087 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D0BAQGhBWZ7XMWytw/company-logo_400_400/company-logo_400_400/0/1706197025892/endavaadriatic_logo?e=1799280000&v=beta&t=j0j11tf3F99n_suyxt-fOY4wiaGxKNIO-J2q1A7RIxI",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "209446",
+        "companyId": "209446"
+      },
+      "postedAt": {
+        "timestamp": 1634821842968,
+        "date": "2021-10-21T13:10:42.968Z",
+        "postedAgoShort": "5yr",
+        "postedAgoText": "5 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "postVideo": {
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/C4D05AQHnKb9P9vLXhw/videocover-high/videocover-high/0/1634821836424?e=1798095600&v=beta&t=x3yjWibTUUqI0jniOhH1a-84AvTlsvzheu1znW9swCE",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/C4D05AQHnKb9P9vLXhw/CeJzLyCnWNTYzKNA1Nkgr0E0uSjOy0MkAiplYYIqZmmCKmRuhiAEAqe0XXA?e=1798095600&v=beta&t=I1mA5kZ--r-76b4hOAV1pyRyoIwV-gBE09cEglCWcWY"
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/endavaeurope_the-phoenix-mobile-app-activity-6856939795248095233-A7pM?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6856939795248095233",
+      "shareUrn": "urn:li:ugcPost:6856939733596020736",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6856939733596020736",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6856939733596020736",
+        "likes": 69,
+        "comments": 1,
+        "shares": 6,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 61
+          },
+          {
+            "type": "PRAISE",
+            "count": 5
+          },
+          {
+            "type": "EMPATHY",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6857221500445962240",
+      "likes": 41,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 40
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6658669453515067392",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_if-you-can-make-it-there-you-can-make-it-activity-6658669453515067392-IdI6",
+    "content": "Five is in the TOP3 Design and Development NYC agencies... #nyc #agencies #newyorkcity #proudmoment \n\nhttps://lnkd.in/gVQpAec",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 4,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/209446/",
+        "textLink": null,
+        "company": {
+          "id": "209446",
+          "name": "Endava Europe",
+          "linkedinUrl": "https://www.linkedin.com/company/209446/"
+        }
+      },
+      {
+        "start": 102,
+        "length": 23,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gVQpAec"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1587550509814,
+      "date": "2020-04-22T10:15:09.814Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "If you can make it there, you can make it anywhere - Five is a top NYC agency by Clutch",
+      "subtitle": "five.agency",
+      "link": "https://five.agency/if-you-can-make-it-there-you-can-make-it-anywhere-five-is-a-top-nyc-agency-by-clutch/?fbclid=IwAR1-bKay2tYUvj9gVi_tM3tbNOHwibrl4DVWTsx7JtgdX4oFeU7eTUNsJXw",
+      "linkLabel": "Open article: If you can make it there, you can make it anywhere - Five is a top NYC agency by Clutch by five.agency",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/C5627AQEzsAs2tBwVmA/articleshare-shrink_800/articleshare-shrink_800/0/1587550357893?e=1798095600&v=beta&t=SHTAcS520v9x_2Q9ZH8LZUaTQq5x5W9A2oKUCWc2NQA",
+        "width": 800,
+        "height": 800
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_if-you-can-make-it-there-you-can-make-it-activity-6658669453515067392-IdI6?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6658669453515067392",
+    "shareUrn": "urn:li:share:6658669452894314496",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6658669452894314496",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6658669453515067392",
+      "likes": 220,
+      "comments": 7,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 199
+        },
+        {
+          "type": "PRAISE",
+          "count": 20
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7142801026117517312",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_ict-business-ict-na-ti-potrebno-je-prilagoditi-activity-7142801026117517312-_s3M",
+    "content": "ICT na Ti! Thanks, Drazen Tomic, for hosting this short but sweet talk about our industry's past and future!",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1702976471452,
+      "date": "2023-12-19T09:01:11.452Z",
+      "postedAgoShort": "2yr",
+      "postedAgoText": "2 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "ICT Business | ICT na Ti: Potrebno je prilagoditi se tržišnim očekivanjima",
+      "subtitle": "ictbusiness.info",
+      "link": "https://www.ictbusiness.info/ictbusiness-tv/ict-na-ti-potrebno-je-prilagoditi-se-trzisnim-ocekivanjima",
+      "linkLabel": "Open article: ICT Business | ICT na Ti: Potrebno je prilagoditi se tržišnim očekivanjima by ictbusiness.info",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQGfPX7Yxx1CGA/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1711452927493?e=1798095600&v=beta&t=uskIgr2j-nOinVRG6qTgEr9FNrNle0G9oO8QXIf3kbY",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_ict-business-ict-na-ti-potrebno-je-prilagoditi-activity-7142801026117517312-_s3M?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7142801026117517312",
+    "shareUrn": "urn:li:share:7142801024259444736",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7142801024259444736",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7142801026117517312",
+      "likes": 185,
+      "comments": 3,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 171
+        },
+        {
+          "type": "PRAISE",
+          "count": 9
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6627626371998973952",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_five-agency-buildingproducts-activity-6627626371998973952-wmtf",
+    "content": "I am really proud to join this great team at Five ! Now when I become \"seasoned\" and \"accomplished\", it's about time for more :)",
+    "contentAttributes": [
+      {
+        "start": 45,
+        "length": 4,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/209446/",
+        "textLink": null,
+        "company": {
+          "id": "209446",
+          "name": "Endava Europe",
+          "linkedinUrl": "https://www.linkedin.com/company/209446/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1580149262428,
+      "date": "2020-01-27T18:21:02.428Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6627477581652348928",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_five-agency-buildingproducts-activity-6627626371998973952-wmtf?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6627626371998973952",
+    "shareUrn": "urn:li:share:6627626370489028608",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6627626370489028608",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6627477581652348928",
+      "linkedinUrl": "https://www.linkedin.com/posts/endavaeurope_five-agency-buildingproducts-activity-6627477581652348928--7iq",
+      "content": "We're happy to announce Sven Marusic joining Five as a Managing Partner! Sven is a seasoned IT veteran and an accomplished entrepreneur, and brings an impressive career with leading roles in global and regional companies. \n\nFive is continuing its journey as a leading digital product agency with strong initiatives under its umbrella, including growth marketing, mobile app builder, research lab, a growing New York office focusing on product design and discovery, and more. Onwards and upwards!\n\n#five #agency #buildingproducts #nyctech",
+      "contentAttributes": [
+        {
+          "start": 24,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "209446",
+        "universalName": "endavaeurope",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Endava Europe",
+        "linkedinUrl": "https://www.linkedin.com/company/endavaeurope/posts",
+        "info": "29,087 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D0BAQGhBWZ7XMWytw/company-logo_400_400/company-logo_400_400/0/1706197025892/endavaadriatic_logo?e=1799280000&v=beta&t=j0j11tf3F99n_suyxt-fOY4wiaGxKNIO-J2q1A7RIxI",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "209446",
+        "companyId": "209446"
+      },
+      "postedAt": {
+        "timestamp": 1580113788045,
+        "date": "2020-01-27T08:29:48.045Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/C4D22AQEsuthw6qK4wA/feedshare-shrink_1280/feedshare-shrink_1280/0/1580113786894?e=1799280000&v=beta&t=W-lHMA29MHGcZp8Wxg8WcZ2xJ_igs_eoUuwI9RCja9c",
+          "width": 1280,
+          "height": 771
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/endavaeurope_five-agency-buildingproducts-activity-6627477581652348928--7iq?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6627477581652348928",
+      "shareUrn": "urn:li:share:6627477581132255232",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6627477581132255232",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6627477581652348928",
+        "likes": 596,
+        "comments": 4,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 579
+          },
+          {
+            "type": "PRAISE",
+            "count": 15
+          },
+          {
+            "type": "EMPATHY",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6627626371998973952",
+      "likes": 200,
+      "comments": 17,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 181
+        },
+        {
+          "type": "PRAISE",
+          "count": 15
+        },
+        {
+          "type": "EMPATHY",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7109928914029797376",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_mwc23-mwclasvegas-endava-activity-7109928914029797376-_GzN",
+    "content": "What happens in Vegas, stays in Vegas (hopefully not) 😀 ... Meet us at the panel discussion about telco digital transformation at #mwc23 #mwclasvegas; SEP, 28TH, 12.00 PM; Tech Talk Stage #endava",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1695139149196,
+      "date": "2023-09-19T15:59:09.196Z",
+      "postedAgoShort": "3yr",
+      "postedAgoText": "3 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4E22AQG400Ho5NnOyQ/feedshare-image-high-res/feedshare-image-high-res/0/1695139148519?e=1799280000&v=beta&t=JcsCTKQwBl3OiG-A6eYWslGnABOZd8KZh_XLdeqOf2E",
+        "width": 1200,
+        "height": 627
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_mwc23-mwclasvegas-endava-activity-7109928914029797376-_GzN?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7109928914029797376",
+    "shareUrn": "urn:li:share:7109928913178345472",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7109928913178345472",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7109928914029797376",
+      "likes": 180,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 167
+        },
+        {
+          "type": "PRAISE",
+          "count": 12
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7313631704575885313",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_turn-on-your-google-translate-and-read-about-activity-7313631704575885313-cRKX",
+    "content": "Turn on your Google translate and read about the Colombian stablecoin innovations!",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1743705679077,
+      "date": "2025-04-03T18:41:19.077Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Minteo y Orangepill: Una alianza estratégica para impulsar la innovación en los pagos digitales",
+      "subtitle": "Orangepill",
+      "link": "https://www.linkedin.com/pulse/minteo-y-orangepill-una-alianza-estrat%25C3%25A9gica-para-impulsar-la-kzenf?trackingId=xMooPf5asHnd8EsbzRjxHw%3D%3D",
+      "linkLabel": "Open article: Minteo y Orangepill: Una alianza estratégica para impulsar la innovación en los pagos digitales by Orangepill • 3 min read",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D12AQE6uHuJdN_6wQ/article-cover_image-shrink_720_1280/B4DZX8cUINHIAM-/0/1743697042711?e=1799280000&v=beta&t=AhrFT8uPTxizCAkxhRPPHo5eL2bX-tLAdxltWwmwyO8",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_turn-on-your-google-translate-and-read-about-activity-7313631704575885313-cRKX?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7313631704575885313",
+    "shareUrn": "urn:li:ugcPost:7313631704135434240",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7313631704135434240",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7313631704135434240",
+      "likes": 29,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 28
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7307446097549881345",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_activity-7307446097549881345-kjbw",
+    "content": null,
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1742230915439,
+      "date": "2025-03-17T17:01:55.439Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Redefining the Customer Experience: How Orangepill and Codified are Transforming the Digital Financial Ecosystem",
+      "subtitle": "Orangepill",
+      "link": "https://www.linkedin.com/pulse/redefining-customer-experience-howorangepilland-codified-transforming-tbebf?trackingId=%2FZ0%2FxYBuJe8HN5yIyIMY5A%3D%3D",
+      "linkLabel": "Open article: Redefining the Customer Experience: How Orangepill and Codified are Transforming the Digital Financial Ecosystem by Orangepill • 3 min read",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D12AQFsj1ECkoEuVw/article-cover_image-shrink_720_1280/B4DZWVeJcAH4AI-/0/1741969490034?e=1799280000&v=beta&t=e6XvmBuQrsy7fHeq2-aYetvmNMyoYNR4Q1Wt9SuhiCo",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_activity-7307446097549881345-kjbw?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7307446097549881345",
+    "shareUrn": "urn:li:ugcPost:7307446097075933184",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7307446097075933184",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7307446097075933184",
+      "likes": 31,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 31
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7316406776843665409",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_its-a-tech-platform-fintech-and-paytech-activity-7316406776843665409-6753",
+    "content": "It's a tech platform, Fintech, and Paytech solution—all in one:)! Simply put, if you have any kind of payment challenges (be it in the old money or new crypto world), Orangepill can solve them.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1744367307864,
+      "date": "2025-04-11T10:28:27.864Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Your path to fintech success begins with the right ally: Orangepill",
+      "subtitle": "Orangepill",
+      "link": "https://www.linkedin.com/pulse/your-path-fintech-success-begins-right-ally-orangepill-orangepill-vctof?trackingId=QAMiGXhppQ5rlQvExaUUZA%3D%3D",
+      "linkLabel": "Open article: Your path to fintech success begins with the right ally: Orangepill by Orangepill • 4 min read",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D12AQHuCxdkQceBqw/article-cover_image-shrink_720_1280/B4DZYgy4_iH4AI-/0/1744306941071?e=1799280000&v=beta&t=sFcgujdh5gjzXAsHo3__zBpxEEGUPE9idjtSgZdInYQ",
+        "width": 1280,
+        "height": 719
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_its-a-tech-platform-fintech-and-paytech-activity-7316406776843665409-6753?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7316406776843665409",
+    "shareUrn": "urn:li:ugcPost:7316406776277434368",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7316406776277434368",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7316406776277434368",
+      "likes": 69,
+      "comments": 0,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 63
+        },
+        {
+          "type": "PRAISE",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "5711779588833554432",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_web-development-with-power-productivity-activity-5711779588833554432-cqNw",
+    "content": "Dakle: InfoCumulus traži web developera s iskustvom razvoja na Microsoft platformi. Od kandidata očekujemo dobro poznavanje .NET, C#, HTML, JavaScript, CSS i ASP.NET MVC tehnologija. \nMinimum 2 godine iskustva, obavezno navesti i projekte na kojima ste radili. Vaše CV-e i reference na projekte šaljite na jobs@infocumulus.com",
+    "contentAttributes": [
+      {
+        "start": 158,
+        "length": 7,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://ASP.NET"
+      },
+      {
+        "start": 306,
+        "length": 20,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "mailto:jobs@infocumulus.com"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1361794373711,
+      "date": "2013-02-25T12:12:53.711Z",
+      "postedAgoShort": "13yr",
+      "postedAgoText": "13 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Web Development with Power, Productivity & Speed",
+      "subtitle": "asp.net",
+      "link": "http://ASP.NET",
+      "linkLabel": "Open article: Web Development with Power, Productivity & Speed by asp.net",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_web-development-with-power-productivity-activity-5711779588833554432-cqNw?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "5711779588833554432",
+    "shareUrn": "urn:li:share:1384901231",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:1384901231",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "5711779588833554432",
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7469761649139208192",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_burra-is-here-and-svens-bringing-it-to-activity-7469761649139208192-hs6u",
+    "content": "Come and join our discussion about football and tech at .debug on Wednesday :)! I have the privilege of hosting a fantastic lineup of panelists that guarantees good fun and provoking thoughts.\n\nOn a serious note, Burra is brought to you by Provectus Capital Partners. We believe in a shared future of regional IT services. This session will be all about our beliefs and plans...",
+    "contentAttributes": [
+      {
+        "start": 56,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/80496337/",
+        "textLink": null,
+        "company": {
+          "id": "80496337",
+          "name": ".debug",
+          "linkedinUrl": "https://www.linkedin.com/company/80496337/"
+        }
+      },
+      {
+        "start": 240,
+        "length": 26,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/26235635/",
+        "textLink": null,
+        "company": {
+          "id": "26235635",
+          "name": "Provectus Capital Partners",
+          "linkedinUrl": "https://www.linkedin.com/company/26235635/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1780929958615,
+      "date": "2026-06-08T14:45:58.615Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7469733813112283136",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_burra-is-here-and-svens-bringing-it-to-activity-7469761649139208192-hs6u?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7469761649139208192",
+    "shareUrn": "urn:li:share:7469761648493514752",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469761648493514752",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7469733813112283136",
+      "linkedinUrl": "https://www.linkedin.com/posts/burra-group_burra-is-here-and-svens-bringing-it-to-activity-7469733813112283136-pRam",
+      "content": "Burra is here — and Sven's bringing it to .debug. 👀\n\nTwo sessions this Wednesday:\n\n→ Panel, 12:45 — \"Champions League of Tech: Managing chaos on the way to the top\"\nWhat carries over from elite sport to hyper-growth: decisions worth millions, keeping a team focused, building a winning culture.\n\n→ Talk, 16:00 — \"Fragmented Croatian IT – how do we put the puzzle together?\"\n7,300 companies, ~5 people each. Croatian IT is propulsive but fragmented. Sven makes the case that there are only two ways forward — consolidation or specialization — and why AI trends are tilting the odds in our favor.\n\nIf you're there, come say hi. 👋",
+      "contentAttributes": [
+        {
+          "start": 20,
+          "length": 4,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "123094030",
+        "universalName": "burra-group",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Burra Group",
+        "linkedinUrl": "https://www.linkedin.com/company/burra-group/posts",
+        "info": "607 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D0BAQFM10j7bVhEfg/company-logo_400_400/B4DZ5oiXEHKAAY-/0/1779870298949/burra_group_logo?e=1799280000&v=beta&t=sJxUfX0wm4ulVZiex2z3NGvlyjpK4Qto6ayWwkJLqdQ",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "123094030",
+        "companyId": "123094030"
+      },
+      "postedAt": {
+        "timestamp": 1780923321989,
+        "date": "2026-06-08T12:55:21.989Z",
+        "postedAgoShort": "6mo",
+        "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQHsTsem9nH99Q/feedshare-shrink_1280/B4DZ6m_MXEJYAM-/0/1780918044572?e=1799280000&v=beta&t=jK1vdjZrYBY9wrjjnwd5ue94fEylf8wJy382mSFJzkY",
+          "width": 1280,
+          "height": 1600
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/burra-group_burra-is-here-and-svens-bringing-it-to-activity-7469733813112283136-pRam?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7469733813112283136",
+      "shareUrn": "urn:li:share:7469711681426747392",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7469711681426747392",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7469733813112283136",
+        "likes": 42,
+        "comments": 0,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 38
+          },
+          {
+            "type": "PRAISE",
+            "count": 2
+          },
+          {
+            "type": "EMPATHY",
+            "count": 1
+          },
+          {
+            "type": "INTEREST",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7469761649139208192",
+      "likes": 163,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 154
+        },
+        {
+          "type": "PRAISE",
+          "count": 7
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7122866830066524160",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_endava-energy-enlit-activity-7122866830066524160-WlKK",
+    "content": "If you want to learn more and exchange ideas about IT solutions in energy industries, see you in Paris. The strong energy team from Endava is there and waiting for you #endava #energy #enlit",
+    "contentAttributes": [
+      {
+        "start": 132,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/9707/",
+        "textLink": null,
+        "company": {
+          "id": "9707",
+          "name": "Endava",
+          "linkedinUrl": "https://www.linkedin.com/company/9707/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1698223788754,
+      "date": "2023-10-25T08:49:48.754Z",
+      "postedAgoShort": "3yr",
+      "postedAgoText": "3 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGTS8bT_SLY-g/feedshare-image-high-res/feedshare-image-high-res/0/1698223788135?e=1799280000&v=beta&t=pkYALijr_1FV-Z7guCkVyW7a3y09MlKjyvnD9LeJko8",
+        "width": 1200,
+        "height": 627
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_endava-energy-enlit-activity-7122866830066524160-WlKK?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7122866830066524160",
+    "shareUrn": "urn:li:share:7122866829391241216",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7122866829391241216",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7122866830066524160",
+      "likes": 132,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 127
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7109559647329538048",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_mwc23-activity-7109559647329538048-BN1G",
+    "content": "I'm really looking forward to the US flavor of MWC experience...",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1695051109154,
+      "date": "2023-09-18T15:31:49.154Z",
+      "postedAgoShort": "3yr",
+      "postedAgoText": "3 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7109553935094333440",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_mwc23-activity-7109559647329538048-BN1G?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7109559647329538048",
+    "shareUrn": "urn:li:share:7109559646792663041",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7109559646792663041",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7109553935094333440",
+      "linkedinUrl": "https://www.linkedin.com/posts/endavanorthamerica_mwc23-activity-7109553935094333440-Q_wc",
+      "content": "Are you attending #MWC23? \n \nWe’ll see you there! \n \nCheck back on our page for updates from the event, and be sure to catch Soma Naidoo’s session on Thursday, September 28, at 12 PM.\n\nAnd make sure to say hi to our team on the ground: Soma Naidoo, Karmen Bradvica-Marohnić, Joe Crivello, Bogdan Mateas and Sven Marusic",
+      "contentAttributes": [
+        {
+          "start": 125,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+            "firstName": "Soma",
+            "lastName": "Naidoo",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 236,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+            "firstName": "Soma",
+            "lastName": "Naidoo",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAE61poBtTHDuahKRH3RB3mMWAiZHCOHGLE",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 249,
+          "length": 24,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAOeEOoB_XZZtsAp2am3rFl3yNjCl3Ar-w0",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAOeEOoB_XZZtsAp2am3rFl3yNjCl3Ar-w0",
+            "firstName": "Karmen",
+            "lastName": "Bradvica-Marohnić",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAOeEOoB_XZZtsAp2am3rFl3yNjCl3Ar-w0",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 275,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABmgP0BvJt8JE_unH3u7jvfFagmDPPjFUM",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABmgP0BvJt8JE_unH3u7jvfFagmDPPjFUM",
+            "firstName": "Joe",
+            "lastName": "Crivello",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABmgP0BvJt8JE_unH3u7jvfFagmDPPjFUM",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 289,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAg1NcEB_nD-conwU3vFs0jT_KLmRsmdMqU",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAg1NcEB_nD-conwU3vFs0jT_KLmRsmdMqU",
+            "firstName": "Bogdan",
+            "lastName": "Mateas",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAg1NcEB_nD-conwU3vFs0jT_KLmRsmdMqU",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 307,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "3698240",
+        "universalName": "endavanorthamerica",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Endava North America",
+        "linkedinUrl": "https://www.linkedin.com/company/endavanorthamerica/posts",
+        "info": "22,273 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D0BAQEi2C0DTktiBA/company-logo_400_400/company-logo_400_400/0/1706197871780/endavanorthamerica_logo?e=1799280000&v=beta&t=jwv_1KY0a3pA57mla6rlYMYjGMreGbCETFCIDpiP-os",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "3698240",
+        "companyId": "3698240"
+      },
+      "postedAt": {
+        "timestamp": 1695049747251,
+        "date": "2023-09-18T15:09:07.251Z",
+        "postedAgoShort": "3yr",
+        "postedAgoText": "3 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5610AQFYlJAJxPBvDg/image-shrink_1280/image-shrink_1280/0/1695049745437?e=1798095600&v=beta&t=OymJtGj746SkCOA0Iudf02g1bpprSjglLczypPDNLcg",
+          "width": 1200,
+          "height": 627
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/endavanorthamerica_mwc23-activity-7109553935094333440-Q_wc?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7109553935094333440",
+      "shareUrn": "urn:li:share:7109553934289039361",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7109553934289039361",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7109553935094333440",
+        "likes": 21,
+        "comments": 0,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 19
+          },
+          {
+            "type": "PRAISE",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7109559647329538048",
+      "likes": 25,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 24
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6760134053908770816",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_e247-sven-maru%C5%A1i%C4%87-kako-sastaviti-i-upravljati-activity-6760134053908770816-0KzC",
+    "content": "Cool podcast... :) all about life in between windsurfing and business.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1611741555669,
+      "date": "2021-01-27T09:59:15.669Z",
+      "postedAgoShort": "5yr",
+      "postedAgoText": "5 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6760112298792108032",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_e247-sven-maru%C5%A1i%C4%87-kako-sastaviti-i-upravljati-activity-6760134053908770816-0KzC?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6760134053908770816",
+    "shareUrn": "urn:li:share:6760134053401255936",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6760134053401255936",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6760112298792108032",
+      "linkedinUrl": "https://www.linkedin.com/posts/surove-strasti_e247-sven-maru%C5%A1i%C4%87-kako-sastaviti-i-upravljati-activity-6760112298792108032--kzU",
+      "content": "Sven Marušić je IT-ovac koji je sasvim prirodno kroz svoju karijeru prešao u poduzetnike i menadžere. Nakon početka u HT-u, osnovao je firmu InfoCumulus za konzultacije o cloudu, koju je kupio Span, a nakon toga je Sven prešao u Five gdje je dobio priliku raditi u odličnoj okolini s dugogodišnjim prijateljima i prakički voditi domaći dio firme. Kako je i entuzijastičan windsurfer, u međuvremenu je tijekom “odmora” osnovao i Surf&Bike shop SurfPerna – kako kaže, da ima što raditi na odmoru. Pričali smo o tome kada i zašto pokrenuti svoju firmu, koja je važnost stvaranja i odabira radne atmosfere i suradnika, kada i kako prodati firmu, te kako formirati i voditi timove. Sven je jedan od najživopisnijih IT-evaca koje smo imali prilike ugostiti, te ima odličan mindset od kojeg će puno naučiti oni koji grade firme.\n\n----\nZnate li za Surove Strasti Academy? Educirajte se uz naše lektire, sažetke najboljih knjiga o specifičnim vještinama i zanjima, te uživajte u intervjima prije nego što ih javno objavimo, na academy.surovestrasti.com\n\n#mindset #five #ict #management #leadership Sven Marusic Sasa Tenodi Ivan Voras Five\n\nhttps://lnkd.in/d4vN4Fq",
+      "contentAttributes": [
+        {
+          "start": 1089,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 1102,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAKyrJkBo7vWAzI4njxYd7WhCab7k_WCrl4",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAKyrJkBo7vWAzI4njxYd7WhCab7k_WCrl4",
+            "firstName": "Sasa",
+            "lastName": "Tenodi",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAKyrJkBo7vWAzI4njxYd7WhCab7k_WCrl4",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 1114,
+          "length": 10,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAACipI4BbBq1q-T5YEq0qK2tdBgpstbhGZs",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAACipI4BbBq1q-T5YEq0qK2tdBgpstbhGZs",
+            "firstName": "Ivan",
+            "lastName": "Voras",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAACipI4BbBq1q-T5YEq0qK2tdBgpstbhGZs",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 1125,
+          "length": 4,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/209446/",
+          "textLink": null,
+          "company": {
+            "id": "209446",
+            "name": "Endava Europe",
+            "linkedinUrl": "https://www.linkedin.com/company/209446/"
+          }
+        },
+        {
+          "start": 1018,
+          "length": 25,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "http://academy.surovestrasti.com"
+        },
+        {
+          "start": 1131,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/d4vN4Fq"
+        }
+      ],
+      "author": {
+        "id": "11509143",
+        "universalName": "surove-strasti",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Surove Strasti",
+        "linkedinUrl": "https://www.linkedin.com/company/surove-strasti/posts",
+        "info": "2,496 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4D0BAQH3iK6GJI44pA/company-logo_400_400/company-logo_400_400/0/1630557296977/surove_strasti_logo?e=1799280000&v=beta&t=_DdTpjfp9LhD6gNbfAgy9EH_HogtoqOcUOaSOWgfLKI",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "11509143",
+        "companyId": "11509143"
+      },
+      "postedAt": {
+        "timestamp": 1611736368845,
+        "date": "2021-01-27T08:32:48.845Z",
+        "postedAgoShort": "5yr",
+        "postedAgoText": "5 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "E247 – Sven Marušić – Kako sastaviti i upravljati timovima u tvrtci // Five",
+        "subtitle": "surovestrasti.com",
+        "link": "https://surovestrasti.com/e247-sven-marusic-kako-sastaviti-i-upravljati-timovima-u-tvrtci-five/",
+        "linkLabel": "Open article: E247 – Sven Marušić – Kako sastaviti i upravljati timovima u tvrtci // Five by surovestrasti.com",
+        "description": null,
+        "image": {
+          "url": "https://media.licdn.com/dms/image/sync/v2/C4D27AQHsu7MkmTIZiw/articleshare-shrink_800/articleshare-shrink_800/0/1712496267995?e=1798095600&v=beta&t=Ek7pNcu_KphU-m_ptXoLxAGeljjEJkbaWOubev4zQgE",
+          "width": 800,
+          "height": 800
+        }
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/surove-strasti_e247-sven-maru%C5%A1i%C4%87-kako-sastaviti-i-upravljati-activity-6760112298792108032--kzU?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6760112298792108032",
+      "shareUrn": "urn:li:share:6760112298179739649",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6760112298179739649",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6760112298792108032",
+        "likes": 39,
+        "comments": 1,
+        "shares": 2,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 39
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6760134053908770816",
+      "likes": 141,
+      "comments": 3,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 135
+        },
+        {
+          "type": "PRAISE",
+          "count": 5
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6729435629324668929",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_in-focus-supermajority-supermajority-is-activity-6729435629324668929-lBRp",
+    "content": "Yes, we went all-in for gender equality...",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1604422480899,
+      "date": "2020-11-03T16:54:40.899Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6729391860239876096",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_in-focus-supermajority-supermajority-is-activity-6729435629324668929-lBRp?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6729435629324668929",
+    "shareUrn": "urn:li:ugcPost:6729435628678721536",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6729435628678721536",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6729391860239876096",
+      "linkedinUrl": "https://www.linkedin.com/posts/endavaeurope_in-focus-supermajority-supermajority-is-activity-6729391860239876096-Piwd",
+      "content": "[In focus: Supermajority]\nSupermajority is an NGO dedicated to building and affirming women’s power for a more equitable future for all women, especially women of color. In 2020, that has meant building the largest women-to-women voter engagement program in history.\nFIVE joined forces with Supermajority in February to build a digital platform to support the movement - ensuring women who are mobilized for this moment will stay involved as the fight continues post-election. And then the pandemic hit: we observed Covid increase the complexity of an already complicated system of voting in the US, where the rules vary state-to-state, and the priority of equipping Supermajority members with the tools to prepare themselves and their friends to vote skyrocketed. Our voter checklist features, rolled out early this fall, were designed to ensure members had everything they needed to cast their vote safely & securely.\nAs of this post, 94k+ members have signed up for the platform - a home for women’s activism where members get exclusive access to the information, resources, and tools to take real, meaningful action and a community of like-minded women to do it with. No matter the outcome of this election, the work is far from over - for both Supermajority and FIVE! ⚡️",
+      "contentAttributes": [
+        {
+          "start": 26,
+          "length": 13,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/14069184/",
+          "textLink": null,
+          "company": {
+            "id": "14069184",
+            "name": "Supermajority",
+            "linkedinUrl": "https://www.linkedin.com/company/14069184/"
+          }
+        }
+      ],
+      "author": {
+        "id": "209446",
+        "universalName": "endavaeurope",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Endava Europe",
+        "linkedinUrl": "https://www.linkedin.com/company/endavaeurope/posts",
+        "info": "29,087 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D0BAQGhBWZ7XMWytw/company-logo_400_400/company-logo_400_400/0/1706197025892/endavaadriatic_logo?e=1799280000&v=beta&t=j0j11tf3F99n_suyxt-fOY4wiaGxKNIO-J2q1A7RIxI",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "209446",
+        "companyId": "209446"
+      },
+      "postedAt": {
+        "timestamp": 1604412045536,
+        "date": "2020-11-03T14:00:45.536Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "postVideo": {
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/C4D05AQGeRLgS5KSGoQ/videocover-high/videocover-high/0/1604412039890?e=1798095600&v=beta&t=Tra0iPcLOJDOkNyZrvgFX_LhM5Mai_HYGy1k4sK0qlE",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/v2/C4D05AQGeRLgS5KSGoQ/mp4-720p-30fp-crf28/mp4-720p-30fp-crf28/0/1604412044395?e=1798095600&v=beta&t=tCnULczMg73b0oHdtHkADifqY5h6B7t7Fe0jwj1XxYY"
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/endavaeurope_in-focus-supermajority-supermajority-is-activity-6729391860239876096-Piwd?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6729391860239876096",
+      "shareUrn": "urn:li:ugcPost:6729391810214432768",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:6729391810214432768",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6729391810214432768",
+        "likes": 35,
+        "comments": 0,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 29
+          },
+          {
+            "type": "PRAISE",
+            "count": 4
+          },
+          {
+            "type": "EMPATHY",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6729435628678721536",
+      "likes": 18,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 17
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "5803777284548620288",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_analiza-industrijskih-potreba-za-ict-rje%C5%A1enjima-activity-5803777284548620288-zqfZ",
+    "content": "Nismo još gotovi... Ispunite anketu. Ima sigurno još dobrih filmova koje niste pogledali.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1383728333604,
+      "date": "2013-11-06T08:58:53.604Z",
+      "postedAgoShort": "13yr",
+      "postedAgoText": "13 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Analiza industrijskih potreba za ICT rješenjima",
+      "subtitle": "surveymonkey.com",
+      "link": "https://www.surveymonkey.com/s/IstrazivanjeICTpotreba",
+      "linkLabel": "Open article: Analiza industrijskih potreba za ICT rješenjima by surveymonkey.com",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_analiza-industrijskih-potreba-za-ict-rje%C5%A1enjima-activity-5803777284548620288-zqfZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "5803777284548620288",
+    "shareUrn": "urn:li:share:5803777515109482505",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:5803777515109482505",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "5803777284548620288",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7321443151112560641",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_it-was-super-cool-to-feel-the-demo-fever-activity-7321443151112560641-GFfJ",
+    "content": "It was super cool to feel the demo fever again after a long time at Robotiq.ai's Automation Summit 2025. It was a privilege to present Orangepill in my hometown at this great conference. \n\nThank you Darko Jovisic and Marko Gudelj, PhD!",
+    "contentAttributes": [
+      {
+        "start": 68,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/12595932/",
+        "textLink": null,
+        "company": {
+          "id": "12595932",
+          "name": "Robotiq.ai",
+          "linkedinUrl": "https://www.linkedin.com/company/12595932/"
+        }
+      },
+      {
+        "start": 135,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/85649286/",
+        "textLink": null,
+        "company": {
+          "id": "85649286",
+          "name": "Orangepill",
+          "linkedinUrl": "https://www.linkedin.com/company/85649286/"
+        }
+      },
+      {
+        "start": 199,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+          "firstName": "Darko",
+          "lastName": "Jovisic",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 217,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAOezhMBMxntDjvXW7LIXGIulC8vu4YjNgI",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAOezhMBMxntDjvXW7LIXGIulC8vu4YjNgI",
+          "firstName": "Marko",
+          "lastName": "Gudelj, PhD",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAOezhMBMxntDjvXW7LIXGIulC8vu4YjNgI",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1745568073061,
+      "date": "2025-04-25T08:01:13.061Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGnd42hiVG1XA/feedshare-shrink_1280/B4DZZr9vw4GcAk-/0/1745568071577?e=1799280000&v=beta&t=w-DNEIUVLGzdfNOv4SdAEQ98Z7N3VNrFa39_9gfH18A",
+        "width": 1280,
+        "height": 1706
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_it-was-super-cool-to-feel-the-demo-fever-activity-7321443151112560641-GFfJ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7321443151112560641",
+    "shareUrn": "urn:li:share:7321443149816520704",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7321443149816520704",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7321443151112560641",
+      "likes": 162,
+      "comments": 5,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 139
+        },
+        {
+          "type": "PRAISE",
+          "count": 18
+        },
+        {
+          "type": "EMPATHY",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "5911052325937520640",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_net-win-8-tabletphone-developer-net-activity-5911052325937520640-SZVb",
+    "content": ".NET Win 8 tablet/phone developer & .NET CRM developer.... mail your CV to:  jobs@infocumulus.com",
+    "contentAttributes": [
+      {
+        "start": 77,
+        "length": 20,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "mailto:jobs@infocumulus.com"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1409304696545,
+      "date": "2014-08-29T09:31:36.545Z",
+      "postedAgoShort": "12yr",
+      "postedAgoText": "12 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_net-win-8-tabletphone-developer-net-activity-5911052325937520640-SZVb?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "5911052325937520640",
+    "shareUrn": "urn:li:share:5911052326654738432",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:5911052326654738432",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "5911052325937520640",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6738418030490992640",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_operational-excellence-as-a-key-business-activity-6738418030490992640-c6ey",
+    "content": "I was privileged to deliver a keynote at the virtual BE-terna annual conference. Thanks for the invite Kresimir Mlinaric, I am already preparing for the 2021 session. 🤓 #operationalexcellence #conference",
+    "contentAttributes": [
+      {
+        "start": 53,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/919600/",
+        "textLink": null,
+        "company": {
+          "id": "919600",
+          "name": "BE-terna",
+          "linkedinUrl": "https://www.linkedin.com/company/919600/"
+        }
+      },
+      {
+        "start": 103,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428",
+          "firstName": "Kresimir",
+          "lastName": "Mlinaric",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1606564052222,
+      "date": "2020-11-28T11:47:32.222Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "6738116511967264768",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_operational-excellence-as-a-key-business-activity-6738418030490992640-c6ey?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6738418030490992640",
+    "shareUrn": "urn:li:share:6738418029945724928",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6738418029945724928",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "6738116511967264768",
+      "linkedinUrl": "https://www.linkedin.com/posts/kresimir-mlinaric-7757891_operational-excellence-as-a-key-business-activity-6738116511967264768--jMB",
+      "content": "There are different ways how you can learn - read books, attend training, learn through practice... But when you want to gain excellence, probably you want to learn from the best!\n\nIf you want to listen how operational excellence is lived in practice in Five agency (#2 mobile development agency in NY on Clutch's list), all you have to do is click twice...\n\nhttps://lnkd.in/dw5E39s\n\nThanks again Sven Marusic - we don't want to let down event participants, so please start preparing new speech :)\n\n#operationalexcellence #beterna #fiveagency",
+      "contentAttributes": [
+        {
+          "start": 397,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "firstName": "Sven",
+            "lastName": "Marusic",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 359,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/dw5E39s"
+        }
+      ],
+      "author": {
+        "id": "ACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428",
+        "universalName": null,
+        "publicIdentifier": "kresimir-mlinaric-7757891",
+        "type": "profile",
+        "name": "Kresimir Mlinaric",
+        "linkedinUrl": "https://www.linkedin.com/in/kresimir-mlinaric-7757891?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428",
+        "info": "Managing Partner at Span Evolve | Guiding organizations through digital evolution",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4D03AQHK-b4R28SNSg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1603797851829?e=1799280000&v=beta&t=4-gD6ixAI82rO2a3ZjefD3plTHENkA7UilzJqA7XT2I",
+          "width": 250,
+          "height": 250
+        },
+        "urn": "4910345",
+        "profileId": "ACoAAABK7QkBtZMAPd2Bdel5PMZd1oIZmtm0428"
+      },
+      "postedAt": {
+        "timestamp": 1606492164604,
+        "date": "2020-11-27T15:49:24.604Z",
+        "postedAgoShort": "6yr",
+        "postedAgoText": "6 years ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "Operational excellence as a key business test | BE-terna",
+        "subtitle": "be-terna.com",
+        "link": "https://www.be-terna.com/insights/operational-excellence-as-a-key-business-test",
+        "linkLabel": "Open article: Operational excellence as a key business test | BE-terna by be-terna.com",
+        "description": null,
+        "image": {
+          "url": "https://media.licdn.com/dms/image/sync/v2/C4D27AQEjbMDM-u-UTA/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1712405423481?e=1798095600&v=beta&t=B7CmjT7tEce5uAEnFB5mgKqa36HXLBQtXABztWsvx54",
+          "width": 1280,
+          "height": 719
+        }
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/kresimir-mlinaric-7757891_operational-excellence-as-a-key-business-activity-6738116511967264768--jMB?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "6738116511967264768",
+      "shareUrn": "urn:li:share:6738116511342325760",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6738116511342325760",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "6738116511967264768",
+        "likes": 27,
+        "comments": 3,
+        "shares": 1,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 26
+          },
+          {
+            "type": "PRAISE",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "6738418030490992640",
+      "likes": 64,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 61
+        },
+        {
+          "type": "PRAISE",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7313234977876250624",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_orangepill-team-dinner-in-bogota-cool-crew-activity-7313234977876250624-_ulG",
+    "content": "Orangepill team dinner in Bogota! Cool crew for even cooler tech! I’m enjoying my time here and looking forward to what future brings!",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/85649286/",
+        "textLink": null,
+        "company": {
+          "id": "85649286",
+          "name": "Orangepill",
+          "linkedinUrl": "https://www.linkedin.com/company/85649286/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1743611092061,
+      "date": "2025-04-02T16:24:52.061Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGb0PakQVtoCQ/feedshare-image-high-res/B4DZX3Uc_bG4A0-/0/1743611091262?e=1799280000&v=beta&t=gWOcsqG0fu7kN2ZRDXhZtnbR2L-XAd45IhgPjUZRxj0",
+        "width": 2048,
+        "height": 1536
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_orangepill-team-dinner-in-bogota-cool-crew-activity-7313234977876250624-_ulG?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7313234977876250624",
+    "shareUrn": "urn:li:share:7313234976920027137",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7313234976920027137",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7313234977876250624",
+      "likes": 193,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 178
+        },
+        {
+          "type": "PRAISE",
+          "count": 7
+        },
+        {
+          "type": "EMPATHY",
+          "count": 6
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7274724613001990144",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_luka-abrus-and-viktor-marohni%C4%87-brought-me-activity-7274724613001990144-q1CE",
+    "content": "Luka Abrus and Viktor Marohnić brought me from the beach back into the office 5 years ago. It’s a period short enough to be planned, while sufficient to execute something meaningful. In the last Five@Five, we’ve done a lot. \nLet’s say 3S: scaled, streamlined, and finally sold it. Our team is now an integral part of Endava, a great IT services company operating globally, listed on NYSE, and delivering projects to the biggest companies in the world.\n\nFrom Jan, 1st, 2025, I am starting a new chapter in my professional life. As previously said on Facebook, let the pictures talk about what’s next for me… \nThe future is all about: strong winds, deep snow, and many miles on trails.\n\n...and of course, some serious business:\n \nOrangepill is the hot fintech startup of my dear friend Tomislav Bišćan. I know very little about startups and even less about fintech. So, what’s more natural than to help them out by all means possible? 😊\n \nMy very best finance team at SQ Capital has big plans for the future. Although I started as an investor only, I’ll take a more active role in their advisory board.\n \nOld InfoCumulus friends are all building great businesses. Still, they need a shoulder to cry, beer in good company, and a helping hand when times get tough. Matija Nakic, Darko Jovisic, Stjepan Vukovic - you get me guys.\n \nTo conclude – my professional life gets down to friends and sports. What’s there to dislike?! 🤩",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAv55gBAL7Mxbjl3uTvKTYPdkwKsi2-Vhw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAv55gBAL7Mxbjl3uTvKTYPdkwKsi2-Vhw",
+          "firstName": "Luka",
+          "lastName": "Abrus",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAv55gBAL7Mxbjl3uTvKTYPdkwKsi2-Vhw",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 15,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAACajCQBOOK-uZ9muAO3G9SP5ABARkdKb3s",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAACajCQBOOK-uZ9muAO3G9SP5ABARkdKb3s",
+          "firstName": "Viktor",
+          "lastName": "Marohnić",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAACajCQBOOK-uZ9muAO3G9SP5ABARkdKb3s",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 317,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/9707/",
+        "textLink": null,
+        "company": {
+          "id": "9707",
+          "name": "Endava",
+          "linkedinUrl": "https://www.linkedin.com/company/9707/"
+        }
+      },
+      {
+        "start": 728,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/85649286/",
+        "textLink": null,
+        "company": {
+          "id": "85649286",
+          "name": "Orangepill",
+          "linkedinUrl": "https://www.linkedin.com/company/85649286/"
+        }
+      },
+      {
+        "start": 784,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABIDj8BTpsgeldyOau4lUbRIvWWnGQtoBM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABIDj8BTpsgeldyOau4lUbRIvWWnGQtoBM",
+          "firstName": "Tomislav",
+          "lastName": "Bišćan",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABIDj8BTpsgeldyOau4lUbRIvWWnGQtoBM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 966,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/33211417/",
+        "textLink": null,
+        "company": {
+          "id": "33211417",
+          "name": "SQ Capital",
+          "linkedinUrl": "https://www.linkedin.com/company/33211417/"
+        }
+      },
+      {
+        "start": 1261,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAGbTuABrLapLHpEqbJrdXpjbI6RDRmfNEM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAGbTuABrLapLHpEqbJrdXpjbI6RDRmfNEM",
+          "firstName": "Matija",
+          "lastName": "Nakic",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAGbTuABrLapLHpEqbJrdXpjbI6RDRmfNEM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1275,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+          "firstName": "Darko",
+          "lastName": "Jovisic",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAuvYsBTgUtpm0zxGOEDA32Zx53jFKvzOc",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1290,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADPKC8BrSqpi_qxIILydhoGcbrqZeztoQM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADPKC8BrSqpi_qxIILydhoGcbrqZeztoQM",
+          "firstName": "Stjepan",
+          "lastName": "Vukovic",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADPKC8BrSqpi_qxIILydhoGcbrqZeztoQM",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1734429505587,
+      "date": "2024-12-17T09:58:25.587Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGy21YBbpcSJQ/feedshare-image-high-res/B4DZPUDdbtHcA0-/0/1734429503619?e=1799280000&v=beta&t=woBvXdEk2Y95-RwwGUTgVBYaqtb0jKy-HKR7AoHLgsY",
+        "width": 2048,
+        "height": 1536
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGRbt7_xsRMTg/feedshare-image-high-res/B4DZPUDdcHG0A0-/0/1734429501227?e=1799280000&v=beta&t=WIKnl7yWgKJB25YWPENdUvH_nbjI_sVJZw1dbDWab-s",
+        "width": 2048,
+        "height": 1536
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGk0yA6y2Y_9Q/feedshare-shrink_1280/B4DZPUDdb9HgAw-/0/1734429498711?e=1799280000&v=beta&t=9WXQEcVpm3jUG5vrznRuvUcjK5pndcQW1nDf4iGMIBM",
+        "width": 1280,
+        "height": 1920
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_luka-abrus-and-viktor-marohni%C4%87-brought-me-activity-7274724613001990144-q1CE?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7274724613001990144",
+    "shareUrn": "urn:li:ugcPost:7274724611429138432",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7274724611429138432",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7274724611429138432",
+      "likes": 405,
+      "comments": 17,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 303
+        },
+        {
+          "type": "PRAISE",
+          "count": 62
+        },
+        {
+          "type": "EMPATHY",
+          "count": 33
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6874342826340032513",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_celebrating-10k-endavans-worldwide-activity-6874342826340032513-Vld9",
+    "content": "We're a 10.000+ company now :) https://lnkd.in/dKKd_ZzS Congrats Endava!",
+    "contentAttributes": [
+      {
+        "start": 65,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/9707/",
+        "textLink": null,
+        "company": {
+          "id": "9707",
+          "name": "Endava",
+          "linkedinUrl": "https://www.linkedin.com/company/9707/"
+        }
+      },
+      {
+        "start": 31,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dKKd_ZzS"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1638971048913,
+      "date": "2021-12-08T13:44:08.913Z",
+      "postedAgoShort": "5yr",
+      "postedAgoText": "5 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Celebrating 10K Endavans Worldwide",
+      "subtitle": "youtube.com",
+      "link": "https://youtu.be/cHiFoTH9JO0",
+      "linkLabel": "Open video: Celebrating 10K Endavans Worldwide on youtu.be",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/C4D27AQE_hNXPcvqJ7w/articleshare-shrink_1280_800/articleshare-shrink_1280_800/0/1711432034299?e=1798095600&v=beta&t=Trw4M6Y_6ei1gHt4cGurQ4R7vWhVR_wtlC7nKZpzvmY",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_celebrating-10k-endavans-worldwide-activity-6874342826340032513-Vld9?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6874342826340032513",
+    "shareUrn": "urn:li:share:6874342825710891009",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6874342825710891009",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6874342826340032513",
+      "likes": 100,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 86
+        },
+        {
+          "type": "PRAISE",
+          "count": 11
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7036718514602196992",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_its-my-privilege-and-joy-to-be-a-speaker-activity-7036718514602196992-_vrf",
+    "content": "It's my privilege and joy to be a speaker at the Product World conference in Opatija, 20.04.2023...\n\nCheck out other great speakers, interesting topics, and agenda at: https://lnkd.in/gBdHxMQb \n\nSee you there soon...",
+    "contentAttributes": [
+      {
+        "start": 168,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gBdHxMQb"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1677684429789,
+      "date": "2023-03-01T15:27:09.789Z",
+      "postedAgoShort": "3yr",
+      "postedAgoText": "3 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/C5622AQHOsMay1op-Vw/feedshare-image-high-res/feedshare-image-high-res/0/1677684240076?e=1799280000&v=beta&t=ZxYnPjwUc-TiM2d2sxQlozJA0Lx0Oy8obKEqpryOlPc",
+        "width": 1186,
+        "height": 667
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_its-my-privilege-and-joy-to-be-a-speaker-activity-7036718514602196992-_vrf?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7036718514602196992",
+    "shareUrn": "urn:li:share:7036717723711664129",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7036717723711664129",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7036718514602196992",
+      "likes": 148,
+      "comments": 2,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 141
+        },
+        {
+          "type": "PRAISE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7325562529731002369",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_do-you-want-your-own-coin-talk-to-orangepill-activity-7325562529731002369-IVAv",
+    "content": "Do you want your own coin? Talk to Orangepill... \n\nFrom new crypto asset creation to its management within the merchant-hosted wallet, Orangepill can be your trusted partner.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1746550209458,
+      "date": "2025-05-06T16:50:09.458Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Custom Digital Assets with Orangepill",
+      "subtitle": "Orangepill",
+      "link": "https://www.linkedin.com/pulse/custom-digital-assets-orangepill-orangepill-fztnf?trackingId=KJkHfZQmVyOLohb8EeknOg%3D%3D",
+      "linkLabel": "Open article: Custom Digital Assets with Orangepill by Orangepill • 2 min read",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D12AQFWzx1yNCptjQ/article-cover_image-shrink_720_1280/B4DZaguut3HwAM-/0/1746453329056?e=1799280000&v=beta&t=aPjhorTWdPnVdf5RVROAE8h5Qb58denkD-3WKEr13Q0",
+        "width": 1279,
+        "height": 720
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_do-you-want-your-own-coin-talk-to-orangepill-activity-7325562529731002369-IVAv?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7325562529731002369",
+    "shareUrn": "urn:li:ugcPost:7325562529185714176",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7325562529185714176",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7325562529185714176",
+      "likes": 31,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 31
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488333236021014528",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_corporateresponsibility-autizam-communityimpact-activity-7488333236021014528-7HAZ",
+    "content": "Ajde da jednom i LinkedIn ima neki koristan status ❤️! Vidimo se u Sošicama 5.9. \nSvatko može pretrčat/hodat 5k i pri tome napraviti dobro djelo… Svi ste pozvani i prijavite se obavezno na link u Sinketovom postu…",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1785357769971,
+      "date": "2026-07-29T20:42:49.971Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7488329777079185408",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_corporateresponsibility-autizam-communityimpact-activity-7488333236021014528-7HAZ?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7488333236021014528",
+    "shareUrn": "urn:li:share:7488333235433771009",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488333235433771009",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7488329777079185408",
+      "linkedinUrl": "https://www.linkedin.com/posts/sinisa-resanovic_corporateresponsibility-autizam-communityimpact-activity-7488329777079185408-fusf",
+      "content": "Ove godine ne trčimo samo za rezultat❤️\n\nPovodom 30. obljetnice Žumberačke utrke odlučili smo napraviti nešto drugačije.\nSudjelovanje na utrci je besplatno, a svi koji žele mogu umjesto kotizacije donirati sredstva Centru za autizam Zagreb, našem dugogodišnjem partneru.\nVjerujemo da sport ima najveću vrijednost kada povezuje ljude i pomaže zajednici.\nZato vas pozivamo da 5. rujna budete dio utrke koja ima i sportski i humanitarni cilj.\nPrijave na:\nhttps://lnkd.in/dBEX_Gum\n\n#CorporateResponsibility #Autizam #CommunityImpact #ŽumberačkaUtrka",
+      "contentAttributes": [
+        {
+          "start": 452,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/dBEX_Gum"
+        }
+      ],
+      "author": {
+        "id": "ACoAAABMb_gBQhL2JiiWSZI621aNMyiAFNHlRZc",
+        "universalName": null,
+        "publicIdentifier": "sinisa-resanovic",
+        "type": "profile",
+        "name": "Sinisa Resanovic",
+        "linkedinUrl": "https://www.linkedin.com/in/sinisa-resanovic?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAABMb_gBQhL2JiiWSZI621aNMyiAFNHlRZc",
+        "info": "Senior Executive Director Central Finance and Corporate Controlling at Atlantic Grupa",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4D03AQEoKoItVNKVpQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1732215723043?e=1799280000&v=beta&t=kzKCKBbp2ceiukmqskPt1PHD2U5ns-nQFwrfcWI9BNc",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "5009400",
+        "profileId": "ACoAAABMb_gBQhL2JiiWSZI621aNMyiAFNHlRZc"
+      },
+      "postedAt": {
+        "timestamp": 1785356945295,
+        "date": "2026-07-29T20:29:05.295Z",
+        "postedAgoShort": "4mo",
+        "postedAgoText": "4 months ago • Edited • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQGqlNeTYRMzuQ/feedshare-image-high-res/B4DZ.vkQD_I8AU-/0/1785356944066?e=1799280000&v=beta&t=A8cA8g3l96GCY-_cgIFei1iiL-q04xrq3Q9j0CL_bQA",
+          "width": 2048,
+          "height": 1334
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/sinisa-resanovic_corporateresponsibility-autizam-communityimpact-activity-7488329777079185408-fusf?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7488329777079185408",
+      "shareUrn": "urn:li:share:7488329775929802752",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488329775929802752",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7488329777079185408",
+        "likes": 116,
+        "comments": 0,
+        "shares": 4,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 97
+          },
+          {
+            "type": "PRAISE",
+            "count": 9
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 6
+          },
+          {
+            "type": "EMPATHY",
+            "count": 4
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7488333236021014528",
+      "likes": 52,
+      "comments": 1,
+      "shares": 2,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 48
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "5801222188904218624",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_analiza-industrijskih-potreba-za-ict-rje%C5%A1enjima-activity-5801222188904218624-pd2W",
+    "content": "Sudjelujte u našem istraživanju i osvojite Cinestar ulaznice.... (ima ih još dovoljno za sve - prvih 300 dobija po dvije)...\nDragi prijatelji!\n\nInfoCumulus i HT surađjuju na projektu istraživanja hrvatskog ICT tržišta. Istraživanje provodimo putem online ankete.\nCiljani ispitanici su direktori malih tvrtki (7-107 zaposlenika), međutim svi oni koji aktivno sudjeluju u vođenju određenog poslovnog procesa su dobrodošli. \n \nIspunite anketu: http://lnkd.in/b-ZinqC , a 2 kino ulaznice čekaju na vas. \n\nHvala!\nPS. nemojte shareati unutar jedne firme.",
+    "contentAttributes": [
+      {
+        "start": 441,
+        "length": 22,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "http://lnkd.in/b-ZinqC"
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1383119151331,
+      "date": "2013-10-30T07:45:51.331Z",
+      "postedAgoShort": "13yr",
+      "postedAgoText": "13 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Analiza industrijskih potreba za ICT rješenjima",
+      "subtitle": "surveymonkey.com",
+      "link": "https://www.surveymonkey.com/s/IstrazivanjeICTpotreba",
+      "linkLabel": "Open article: Analiza industrijskih potreba za ICT rješenjima by surveymonkey.com",
+      "description": null,
+      "image": null
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_analiza-industrijskih-potreba-za-ict-rje%C5%A1enjima-activity-5801222188904218624-pd2W?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "5801222188904218624",
+    "shareUrn": "urn:li:share:5801222356818984961",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:5801222356818984961",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "5801222188904218624",
+      "likes": 7,
+      "comments": 0,
+      "shares": 3,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  },
+  {
+    "type": "post",
+    "id": "6664482194267996160",
+    "linkedinUrl": "https://www.linkedin.com/posts/svenmar_stop-solving-problems-w-steve-portigal-activity-6664482194267996160-u969",
+    "content": "If you are into digital products, #TBD is the place to be on Monday, May 18th... Can you get in depends on how well you navigate the Five network.... #newyorkcity #nyc #design #productdesigners",
+    "contentAttributes": [
+      {
+        "start": 133,
+        "length": 4,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/209446/",
+        "textLink": null,
+        "company": {
+          "id": "209446",
+          "name": "Endava Europe",
+          "linkedinUrl": "https://www.linkedin.com/company/209446/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "universalName": null,
+      "publicIdentifier": "svenmar",
+      "type": "profile",
+      "name": "Sven Marusic",
+      "linkedinUrl": "https://www.linkedin.com/in/svenmar?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A",
+      "info": "CEO @ Burra.Group // Advisor @ Provectus Capital Partners",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D4D03AQF2PPVoebaBtw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1674653908563?e=1799280000&v=beta&t=EtgCzAfqC91EsJRVkq03oj03FHemJbKjLJTO4F1OMzk",
+        "width": 652,
+        "height": 652
+      },
+      "urn": "4040718",
+      "profileId": "ACoAAAA9qA4BAWjOGWu4yrpaVow-ZSoktjrAT7A"
+    },
+    "postedAt": {
+      "timestamp": 1588936375205,
+      "date": "2020-05-08T11:12:55.205Z",
+      "postedAgoShort": "6yr",
+      "postedAgoText": "6 years ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Stop Solving Problems w/ Steve Portigal (online talk & workshops)",
+      "subtitle": "tbd.five.agency",
+      "link": "https://tbd.five.agency/?fbclid=IwAR0_V961QNRGNK4GxZdDZXjt7mD_Bsj1zTKOUDLhXV7CM7H7avIs8294VCk",
+      "linkLabel": "Open article: Stop Solving Problems w/ Steve Portigal (online talk & workshops) by tbd.five.agency",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/C5627AQFHGTWddYRgeA/articleshare-shrink_800/articleshare-shrink_800/0/1775240449788?e=1798095600&v=beta&t=Iq3oemtiBlnMeMqRHilahrsRRBD2wYtkZdYr2Q4CAJM",
+        "width": 549,
+        "height": 437
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/svenmar_stop-solving-problems-w-steve-portigal-activity-6664482194267996160-u969?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "6664482194267996160",
+    "shareUrn": "urn:li:share:6664482193575944193",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:6664482193575944193",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "6664482194267996160",
+      "likes": 16,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 16
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/in/svenmar",
+      "sessionId": "686367fb-0816-4368-b72e-124172f92ab2"
+    }
+  }
+]

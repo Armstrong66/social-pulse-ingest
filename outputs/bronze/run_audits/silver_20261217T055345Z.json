@@ -1,0 +1,23 @@
+{
+  "run_id": "silver_20261217T055345Z",
+  "stage": "export_silver",
+  "started_at": "2026-12-17T05:53:45.779171+00:00",
+  "finished_at": "2026-12-17T05:56:36.625913+00:00",
+  "duration_seconds": 170.84,
+  "fetched": 11037,
+  "inserted": 10519,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {
+    "duplicate_pure_repost": 41
+  },
+  "dropped": {
+    "short_text": 270,
+    "non_english": 143,
+    "job_spam": 38,
+    "empty_text": 26
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

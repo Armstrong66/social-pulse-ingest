@@ -1,0 +1,449 @@
+[
+  {
+    "type": "post",
+    "id": "7538900113537196033",
+    "linkedinUrl": "https://www.linkedin.com/posts/swefintech_nya-medlemmar-i-swefintech-varmt-v%C3%A4lkomna-activity-7538900113537196033-kzc2",
+    "content": "NYA MEDLEMMAR I SWEFINTECH\n\nVarmt välkomna Mastercard, Nordic Financial Consulting och SolvaPay till SweFinTech! Vi ser fram emot att lära känna er bättre och samarbeta framöver.\n\nMastercard är ett globalt teknikföretag inom betalningsbranschen som kopplar samman konsumenter, företag, banker och myndigheter i över 210 länder och territorier. Genom säkra betalningsnätverk, data, digitala lösningar och mervärdestjänster möjliggör Mastercard snabba, smidiga och trygga transaktioner, samtidigt som företaget driver innovation inom områden som cybersäkerhet, open banking, digital identitet och finansiell inkludering.\n\nKontakta Anna Kratz på anna.kratz@mastercard.com om ni vill veta mer om Mastercard eller inleda ett samarbete.\n\n\nNordic Financial Consulting (NFC) är ett Stockholmsbaserat konsultbolag med inriktning på riskhantering och regulatoriska frågor inom finanssektorn. NFC erbjuder rådgivning och operativt stöd till finansiella institut inom bland annat riskhantering, regulatorisk rapportering, kapital- och likviditetshantering, riskmodellering och tillståndsansökningar. Företaget erbjuder även outsourcing- och interimslösningar inom sina specialistområden.\n\nKontakta Simon Måssebäck på simon.masseback@nfc-consulting.se om ni vill veta mer om Nordic Financial Consulting eller inleda ett samarbete.\n\n\nSolvaPay är ett betalningslager för agentbaserad handel (agentic commerce). Genom en enda integration kan SaaS-tjänster, API:er och MCP-servrar ta betalt av AI-agenter, antingen per anrop eller via abonnemang. Plattformen gör det även möjligt för företags egna AI-agenter att betala leverantörer inom förutbestämda ramar och via reglerade betalningslösningar. SolvaPay utsågs till vinnare i kategorin New Entry vid Nordic Fintech Awards 2026 och deltar i både Mastercard Start Path och Visa Innovation Program Europe.\n\nKontakta Viggo Stenseth på viggo@solvapay.com om ni vill veta mer om SolvaPay eller inleda ett samarbete.\n\nRoslana Cederhage ✨ Richard Wachtmeister Ylva Persson Anders Kumlin Caroline Åkerberg Claudia Gomez Lotta Domonkos Olle Asplund Peter Orthén Rasmus Brenter Isabella Moraga Carolina Olsson Oscar Lundquist",
+    "contentAttributes": [
+      {
+        "start": 43,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/mastercard/",
+        "textLink": null,
+        "company": {
+          "id": "3015",
+          "name": "Mastercard",
+          "linkedinUrl": "https://www.linkedin.com/company/mastercard/"
+        }
+      },
+      {
+        "start": 55,
+        "length": 27,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/nordic-financial-consulting/",
+        "textLink": null,
+        "company": {
+          "id": "91012676",
+          "name": "Nordic Financial Consulting",
+          "linkedinUrl": "https://www.linkedin.com/company/nordic-financial-consulting/"
+        }
+      },
+      {
+        "start": 87,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/solvapay/",
+        "textLink": null,
+        "company": {
+          "id": "107424138",
+          "name": "SolvaPay",
+          "linkedinUrl": "https://www.linkedin.com/company/solvapay/"
+        }
+      },
+      {
+        "start": 101,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/24769236/",
+        "textLink": null,
+        "company": {
+          "id": "24769236",
+          "name": "SweFinTech",
+          "linkedinUrl": "https://www.linkedin.com/company/24769236/"
+        }
+      },
+      {
+        "start": 180,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/mastercard/",
+        "textLink": null,
+        "company": {
+          "id": "3015",
+          "name": "Mastercard",
+          "linkedinUrl": "https://www.linkedin.com/company/mastercard/"
+        }
+      },
+      {
+        "start": 629,
+        "length": 10,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAADcABsBnFYAKNJyZT1JAhjBtGWeNICo5rQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAADcABsBnFYAKNJyZT1JAhjBtGWeNICo5rQ",
+          "firstName": "Anna",
+          "lastName": "Kratz",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAADcABsBnFYAKNJyZT1JAhjBtGWeNICo5rQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 643,
+        "length": 25,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "mailto:anna.kratz@mastercard.com"
+      },
+      {
+        "start": 692,
+        "length": 10,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/mastercard/",
+        "textLink": null,
+        "company": {
+          "id": "3015",
+          "name": "Mastercard",
+          "linkedinUrl": "https://www.linkedin.com/company/mastercard/"
+        }
+      },
+      {
+        "start": 733,
+        "length": 27,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/nordic-financial-consulting/",
+        "textLink": null,
+        "company": {
+          "id": "91012676",
+          "name": "Nordic Financial Consulting",
+          "linkedinUrl": "https://www.linkedin.com/company/nordic-financial-consulting/"
+        }
+      },
+      {
+        "start": 1186,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAANwqToB9dFxavoHrjCWg8LDzWlV9UTBf6Y",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAANwqToB9dFxavoHrjCWg8LDzWlV9UTBf6Y",
+          "firstName": "Simon",
+          "lastName": "Måssebäck",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAANwqToB9dFxavoHrjCWg8LDzWlV9UTBf6Y",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1205,
+        "length": 33,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "mailto:simon.masseback@nfc-consulting.se"
+      },
+      {
+        "start": 1262,
+        "length": 27,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/nordic-financial-consulting/",
+        "textLink": null,
+        "company": {
+          "id": "91012676",
+          "name": "Nordic Financial Consulting",
+          "linkedinUrl": "https://www.linkedin.com/company/nordic-financial-consulting/"
+        }
+      },
+      {
+        "start": 1320,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/solvapay/",
+        "textLink": null,
+        "company": {
+          "id": "107424138",
+          "name": "SolvaPay",
+          "linkedinUrl": "https://www.linkedin.com/company/solvapay/"
+        }
+      },
+      {
+        "start": 1848,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAACjUG4B6OcJ754domL6hUqjHMQxnFMXqTo",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAACjUG4B6OcJ754domL6hUqjHMQxnFMXqTo",
+          "firstName": "Viggo",
+          "lastName": "Stenseth",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAACjUG4B6OcJ754domL6hUqjHMQxnFMXqTo",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1866,
+        "length": 18,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "mailto:viggo@solvapay.com"
+      },
+      {
+        "start": 1908,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/solvapay/",
+        "textLink": null,
+        "company": {
+          "id": "107424138",
+          "name": "SolvaPay",
+          "linkedinUrl": "https://www.linkedin.com/company/solvapay/"
+        }
+      },
+      {
+        "start": 1946,
+        "length": 19,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAhHqloB43JceetVa6GW9Z8PFJrWmMcrG1s",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAhHqloB43JceetVa6GW9Z8PFJrWmMcrG1s",
+          "firstName": "Roslana",
+          "lastName": "Cederhage ✨",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAhHqloB43JceetVa6GW9Z8PFJrWmMcrG1s",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1966,
+        "length": 20,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAIt4Q8Bh2es_wBPWygCkL_qMejS_8ldLRM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAIt4Q8Bh2es_wBPWygCkL_qMejS_8ldLRM",
+          "firstName": "Richard",
+          "lastName": "Wachtmeister",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAIt4Q8Bh2es_wBPWygCkL_qMejS_8ldLRM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 1987,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAiULLIBmP-oQeElyleEZJ_-dioRdskWsko",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAiULLIBmP-oQeElyleEZJ_-dioRdskWsko",
+          "firstName": "Ylva",
+          "lastName": "Persson",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAiULLIBmP-oQeElyleEZJ_-dioRdskWsko",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2000,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABEkHsBNY0vlMlH8XnFcmDnvL16NpFoZwQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABEkHsBNY0vlMlH8XnFcmDnvL16NpFoZwQ",
+          "firstName": "Anders",
+          "lastName": "Kumlin",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAABEkHsBNY0vlMlH8XnFcmDnvL16NpFoZwQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2014,
+        "length": 17,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAABXvlXcBYgQ5QFPMv_QLJUGKSfhOQvSwyio",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAABXvlXcBYgQ5QFPMv_QLJUGKSfhOQvSwyio",
+          "firstName": "Caroline",
+          "lastName": "Åkerberg",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAABXvlXcBYgQ5QFPMv_QLJUGKSfhOQvSwyio",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2032,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAHZQuIB0BXoQSEpxrtQnYkpeUfLJsljg5U",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAHZQuIB0BXoQSEpxrtQnYkpeUfLJsljg5U",
+          "firstName": "Claudia",
+          "lastName": "Gomez",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAHZQuIB0BXoQSEpxrtQnYkpeUfLJsljg5U",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2046,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAamzmoBljZFvRd0mMs3rmicZ3RPjaHg08o",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAamzmoBljZFvRd0mMs3rmicZ3RPjaHg08o",
+          "firstName": "Lotta",
+          "lastName": "Domonkos",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAamzmoBljZFvRd0mMs3rmicZ3RPjaHg08o",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2061,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAcftA4BaPmCOIRI0AdJkKjPUfwp9LIWUlQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAcftA4BaPmCOIRI0AdJkKjPUfwp9LIWUlQ",
+          "firstName": "Olle",
+          "lastName": "Asplund",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAcftA4BaPmCOIRI0AdJkKjPUfwp9LIWUlQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2074,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAAhT58Bj7lvdanpUBgxV9GCAXdB68rZdQU",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAAhT58Bj7lvdanpUBgxV9GCAXdB68rZdQU",
+          "firstName": "Peter",
+          "lastName": "Orthén",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAhT58Bj7lvdanpUBgxV9GCAXdB68rZdQU",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2087,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAKrVVYBoxQ-TUOZB4rF6CrbqAKOPIIvbtM",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAKrVVYBoxQ-TUOZB4rF6CrbqAKOPIIvbtM",
+          "firstName": "Rasmus",
+          "lastName": "Brenter",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAAKrVVYBoxQ-TUOZB4rF6CrbqAKOPIIvbtM",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2102,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADXMv0MB7sT7d14q8pUUoWjauNj08W0T5zk",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADXMv0MB7sT7d14q8pUUoWjauNj08W0T5zk",
+          "firstName": "Isabella",
+          "lastName": "Moraga",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAADXMv0MB7sT7d14q8pUUoWjauNj08W0T5zk",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2118,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAC54pjgBR8ZRryYPunvRq0nLQZ_UxwRMWJA",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAC54pjgBR8ZRryYPunvRq0nLQZ_UxwRMWJA",
+          "firstName": "Carolina",
+          "lastName": "Olsson",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAC54pjgBR8ZRryYPunvRq0nLQZ_UxwRMWJA",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 2134,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACQVhNsBmjNJ6midvSpfqiXOot1osVNKGco",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACQVhNsBmjNJ6midvSpfqiXOot1osVNKGco",
+          "firstName": "Oscar",
+          "lastName": "Lundquist",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAACQVhNsBmjNJ6midvSpfqiXOot1osVNKGco",
+          "publicIdentifier": null
+        }
+      }
+    ],
+    "author": {
+      "id": "24769236",
+      "universalName": "swefintech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "SweFinTech",
+      "linkedinUrl": "https://www.linkedin.com/company/swefintech/posts",
+      "info": "5,049 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E0BAQF_J96uWBWpGg/company-logo_400_400/company-logo_400_400/0/1631355417475?e=1799280000&v=beta&t=D5ECLzFfb-yGu4rUZRZBYDuYHkA_cssS5OibImYJE5U",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "24769236",
+      "companyId": "24769236"
+    },
+    "postedAt": {
+      "timestamp": 1797413853058,
+      "date": "2026-12-16T09:37:33.058Z",
+      "postedAgoShort": "10h",
+      "postedAgoText": "10 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFJjICdMRIwDQ/feedshare-shrink_1280/B4DaJ.Ns_XI4AI-/0/1797413851526?e=1799280000&v=beta&t=I7v_ugV7X62hFza-A4rnKQuhDCGi52fE8DQUSPfU7_o",
+        "width": 1200,
+        "height": 1200
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/swefintech_nya-medlemmar-i-swefintech-varmt-v%C3%A4lkomna-activity-7538900113537196033-kzc2?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7538900113537196033",
+    "shareUrn": "urn:li:share:7538900111968329728",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7538900111968329728",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7538900113537196033",
+      "likes": 46,
+      "comments": 11,
+      "shares": 5,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 33
+        },
+        {
+          "type": "PRAISE",
+          "count": 11
+        },
+        {
+          "type": "EMPATHY",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/posts/swefintech_nya-medlemmar-i-swefintech-varmt-v%c3%a4lkomna-activity-7538900113537196033-kzc2",
+      "sessionId": "f3590cb7-36c8-4cce-966d-5556fbaf9a40"
+    }
+  }
+]

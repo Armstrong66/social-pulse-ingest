@@ -1,0 +1,18 @@
+{
+  "run_id": "burst_crustdata_20261216T214350Z",
+  "stage": "burst:crustdata",
+  "started_at": "2026-12-16T21:43:50.861957+00:00",
+  "finished_at": "2026-12-16T21:43:54.559566+00:00",
+  "duration_seconds": 3.7,
+  "fetched": 0,
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {
+    "provider_error": 4
+  },
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {}
+}

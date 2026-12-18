@@ -1,0 +1,1871 @@
+[
+  {
+    "type": "post",
+    "id": "7492784475924393984",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_architecting-enterprise-e-commerce-ai-support-activity-7492784475924393984-vKMk",
+    "content": "In e-commerce support engineering, standard conversational bots break down the moment a customer issue spans multiple internal microservices. Consider a common scenario: an incoming delivery delay caused by a supplier backlog across external ERPs, fulfillment centers, and Shopify APIs.\n\nTraditional chatbots needs to be improved due to three core friction points:\n\n1. Unconstrained API Rate Limits & Tight Coupling: Hardcoding direct REST/GraphQL calls inside LLM tool signatures creates brittle architectures that quickly trigger API rate limits and choke under load.\n\n2. Context Window Inflation & State Loss: Multi-turn diagnostic conversations that fetch raw order histories rapidly fill LLM context windows, spiking costs and causing state drift.\n\n3. Privilege Escalation Risks: Allowing an unmonitored LLM agent to execute high-value mutation operations (e.g., creating re-shipments or issuing refunds) directly from customer input creates severe security vulnerabilities.\n\nTo solve this, enterprise support architectures must decouple tool execution via Model Context Protocol (MCP), enforce deterministic orchestration using LangGraph state machines, and place strict Role-Based Access Control (RBAC) guardrails between customer-facing responses and store manager execution gates.\n\nLearn more about Architecting Enterprise E-Commerce AI Support: LangGraph, Shopify MCP, and RBAC Guardrails https://lnkd.in/dNDZchvH\n\n\n#CEO #CISO #CIO #CTO #AI #AI24x7Tech",
+    "contentAttributes": [
+      {
+        "start": 1399,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/dNDZchvH"
+      }
+    ],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1786419028264,
+      "date": "2026-08-11T03:30:28.264Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Architecting Enterprise E-Commerce AI Support: LangGraph, Shopify MCP, and RBAC Guardrails - AI24x7 Technologies",
+      "subtitle": "ai24x7.tech",
+      "link": "https://ai24x7.tech/enterprise-ecommerce-ai-agent-langgraph-mcp-shopify/",
+      "linkLabel": "Open article: Architecting Enterprise E-Commerce AI Support: LangGraph, Shopify MCP, and RBAC Guardrails - AI24x7 Technologies by ai24x7.tech",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQGthYC7g-Yi6Q/articleshare-shrink_1280_800/B4DZ_tt7PEJ0Ak-/0/1786399670741?e=1798084800&v=beta&t=yQLCtSXLPoiXKgvhdhQ4WJ3byBiUyND42aYapeIwtHo",
+        "width": 1280,
+        "height": 698
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_architecting-enterprise-e-commerce-ai-support-activity-7492784475924393984-vKMk?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7492784475924393984",
+    "shareUrn": "urn:li:share:7492703790945562624",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7492703790945562624",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7492784475924393984",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453682766204010496",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_workspace-agents-in-chatgpt-codex-powered-activity-7453682766204010496-d5RG",
+    "content": "Workspace #agents are new Digital workers in today’s workspace ! \n\nPost your comments, how are you using it in your #work environment !\n\n#CEO #CTO #CISO #AiAgents",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1777096454192,
+      "date": "2026-04-25T05:54:14.192Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7452775776988364801",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_workspace-agents-in-chatgpt-codex-powered-activity-7453682766204010496-d5RG?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453682766204010496",
+    "shareUrn": "urn:li:ugcPost:7453682765679656961",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7453682765679656961",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7452775776988364801",
+      "linkedinUrl": "https://www.linkedin.com/posts/openai_workspace-agents-in-chatgpt-codex-powered-activity-7452775776988364801-VlFd",
+      "content": "Introducing workspace agents in ChatGPT—shared agents that can handle complex tasks and long-running workflows across tools and teams.\n\nAgents are built to help with the kind of work that takes time, context, and follow-through: coordinating across tools like Slack and Linear, tracking progress, and moving tasks forward without needing constant supervision.\n\nBuild an agent once, then share it across teams. Describe the job, and ChatGPT helps turn it into a working agent that can use your team’s best practices. Use agents for tasks like qualifying leads, routing feedback, reviewing requests, pulling reports, or researching vendors. \n\nWorkspace agents are now available in research preview for ChatGPT Business, Enterprise, Edu, and Teachers plans. \n\nhttps://lnkd.in/gcQa97X4",
+      "contentAttributes": [
+        {
+          "start": 260,
+          "length": 5,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/1612748/",
+          "textLink": null,
+          "company": {
+            "id": "1612748",
+            "name": "Slack",
+            "linkedinUrl": "https://www.linkedin.com/company/1612748/"
+          }
+        },
+        {
+          "start": 270,
+          "length": 6,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/29309454/",
+          "textLink": null,
+          "company": {
+            "id": "29309454",
+            "name": "Linear",
+            "linkedinUrl": "https://www.linkedin.com/company/29309454/"
+          }
+        },
+        {
+          "start": 757,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gcQa97X4"
+        }
+      ],
+      "author": {
+        "id": "11130470",
+        "universalName": "openai",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "OpenAI",
+        "linkedinUrl": "https://www.linkedin.com/company/openai/posts",
+        "info": "12,442,749 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQHpzXbqSyR74A/company-logo_400_400/B56ZT8EYB8HsAY-/0/1739395793272/openai_logo?e=1799280000&v=beta&t=1uagXIeiFezHz0VqiJ_KZAHb851xSKmv-boCQBjv9AI",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "11130470",
+        "companyId": "11130470"
+      },
+      "postedAt": {
+        "timestamp": 1776880211112,
+        "date": "2026-04-22T17:50:11.112Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "postVideo": {
+        "thumbnailUrl": "https://media.licdn.com/dms/image/v2/D5605AQETmJvBvxk8mw/feedshare-thumbnail_720_1280/B56Z22UBOfKgA0-/0/1776880197515?e=1798084800&v=beta&t=5wCbUYE3gSpZtXbDGfAqqUAfJF-MICxnSjYG2ad9PnU",
+        "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQETmJvBvxk8mw/CeJxzMjWLMjIKS_RN9cx2dNTVcQLzQ53807zTXfLR-IFo_FA0fiQaP10XAOBdGis?e=1798084800&v=beta&t=XjO30AyprjEC_u4ejr_GMXwel5y8Aopp33gFNMBvNDA"
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/openai_workspace-agents-in-chatgpt-codex-powered-activity-7452775776988364801-VlFd?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7452775776988364801",
+      "shareUrn": "urn:li:ugcPost:7452775542828818432",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7452775542828818432",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7452775542828818432",
+        "likes": 2448,
+        "comments": 119,
+        "shares": 242,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 2140
+          },
+          {
+            "type": "INTEREST",
+            "count": 104
+          },
+          {
+            "type": "PRAISE",
+            "count": 103
+          },
+          {
+            "type": "EMPATHY",
+            "count": 81
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 15
+          },
+          {
+            "type": "ENTERTAINMENT",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7453682765679656961",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7453999339749736448",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_enterpriseai-agenticworkflows-digitaltransformation-activity-7453999339749736448-YOMD",
+    "content": "The Shift from Chatbots to Agents\n\nMoving Beyond the Chatbox: Why Your Business Needs an Agentic Backbone\n\nThe era of \"just asking questions\" is evolving. While standard AI can summarize a meeting or draft an email, the next frontier for the enterprise is Agentic Workflows.\n\nAt AI24x7 Technologies, we aren’t just building interfaces; we are architecting the Enterprise Agentic Backbone. By leveraging the Model Context Protocol (MCP) and advanced Retrieval-Augmented Generation (RAG), we transition from passive tools to autonomous digital workers. \n\nThese agents don't just talk—they execute. Imagine:\n• Autonomous ITSM Architects that update tickets and resolve incidents in real-time.\n• Knowledge Engines that bridge the gap between your siloed data and actionable insights.\n• Custom Tool Integrations that allow AI to securely interact with your existing software stack.\n\nAI transformation isn't about adding another tool to your belt; it’s about building a system that works while you scale.\n\nReady to move beyond the prompt? Let’s discuss how to architect your agentic future.\n\n#EnterpriseAI #AgenticWorkflows #DigitalTransformation #MCP #RAG #AI24x7 #CEO #CIO #CISO",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1777171931207,
+      "date": "2026-04-26T02:52:11.207Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_enterpriseai-agenticworkflows-digitaltransformation-activity-7453999339749736448-YOMD?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7453999339749736448",
+    "shareUrn": "urn:li:share:7453999339137540096",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7453999339137540096",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7453999339749736448",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458344314671124480",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_google-llmmodel-ai24x7-activity-7458344314671124480-bdmO",
+    "content": "Gemini 3.1 Flash-lite is GA on Gemini Enterprise now #Google #LLMmodel #Ai24x7",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1778207853954,
+      "date": "2026-05-08T02:37:33.954Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Gemini 3.1 Flash-Lite is generally available on Gemini Enterprise",
+      "subtitle": "Google Cloud",
+      "link": "https://www.linkedin.com/pulse/gemini-31-flash-lite-generally-available-enterprise-google-cloud-4iv4c?trackingId=OtK%2BB3spxr0%2BrO4YA3TQbA%3D%3D",
+      "linkLabel": "Open article: Gemini 3.1 Flash-Lite is generally available on Gemini Enterprise by Google Cloud • 4 min read",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQFS9pnDAVpyWg/article-cover_image-shrink_720_1280/B56Z4D1LnOH8AI-/0/1778180734101?e=1799280000&v=beta&t=MWO202wzfH8EMtt-YHgW6af_9N2nLKnsikO_bNMEDwc",
+        "width": 1279,
+        "height": 720
+      }
+    },
+    "newsletterUrl": "https://www.linkedin.com/newsletters/transformation-today-7058789513858310144",
+    "newsletterTitle": "Transformation Today",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_google-llmmodel-ai24x7-activity-7458344314671124480-bdmO?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458344314671124480",
+    "shareUrn": "urn:li:ugcPost:7458344314247749632",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458344314247749632",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458344314247749632",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7452997913477136385",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_the-pace-of-technological-change-since-last-activity-7452997913477136385-YEWt",
+    "content": "Agentic AI Era is here ! Sundar Pichai key post !  \n\nhttps://lnkd.in/gTuJXC7n",
+    "contentAttributes": [
+      {
+        "start": 25,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+          "firstName": "Sundar ",
+          "lastName": "Pichai ",
+          "linkedinUrl": "https://www.linkedin.com/in/ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+          "publicIdentifier": null
+        }
+      },
+      {
+        "start": 53,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gTuJXC7n"
+      }
+    ],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1776933172578,
+      "date": "2026-04-23T08:32:52.578Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7452695688645087232",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_the-pace-of-technological-change-since-last-activity-7452997913477136385-YEWt?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7452997913477136385",
+    "shareUrn": "urn:li:share:7452997912810115072",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452997912810115072",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7452695688645087232",
+      "linkedinUrl": "https://www.linkedin.com/posts/sundarpichai_the-pace-of-technological-change-since-last-activity-7452695688645087232-MjaF",
+      "content": "The pace of technological change since last year’s Cloud Next has never been faster. Our first-party models now process more than 16 billion tokens per minute via direct API use, up from 10 billion last quarter. To support this growth, in 2026, just over half of our overall machine learning compute investment is expected to go towards the Cloud business to benefit our customers and partners.\n\nThis week at Cloud Next we’re sharing an extraordinary range of new partnerships and innovations, including our new Gemini Enterprise Agent Platform, the new mission control to build, scale, govern, and optimize agents. \n\nWe also unveiled our eighth-generation TPUs, including TPU 8t for training and TPU 8i for inference, to provide the massive throughput needed to run millions of agents (great to get my hands on these!)\n\nTo be the best partner, we always want to be “customer zero” for our own technologies. This helps us imagine, test, build and scale the best Google technologies for our cloud customers, for today and tomorrow. Our database service Bigtable, which powers so many Google services, and our TPUs, which have been so important in training and powering our Gemini models, are great examples.  We’ve been using AI to generate code internally at Google for a while. Today, 75% of all new code at Google is now AI-generated and approved by engineers, up from 50% last fall. And teams across the company — from marketing to security — are using AI to work more effectively.\n\nWe’re firmly in our agentic Gemini era. Read more of what we announced at Cloud Next here: https://lnkd.in/e8JXGbqV",
+      "contentAttributes": [
+        {
+          "start": 1577,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/e8JXGbqV"
+        }
+      ],
+      "author": {
+        "id": "ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+        "universalName": null,
+        "publicIdentifier": "sundarpichai",
+        "type": "profile",
+        "name": "Sundar Pichai",
+        "linkedinUrl": "https://www.linkedin.com/in/sundarpichai?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+        "info": "CEO at Google",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQHC8_1s7IHNHg/profile-displayphoto-crop_800_800/B56Z36YnjDIkAI-/0/1778022254573?e=1799280000&v=beta&t=H7DTYwgdWOgtB65h109MoQLjdj3u1J4RcipOya-MRvI",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "1317361366",
+        "profileId": "ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ"
+      },
+      "postedAt": {
+        "timestamp": 1776861116563,
+        "date": "2026-04-22T12:31:56.563Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQGOgIiFDQrenQ/feedshare-shrink_1280/B4EZ21LO8IGkAM-/0/1776861114998?e=1799280000&v=beta&t=zsZ7R5jvfkmEpbx-b5PYKhFPBe6iajoWwJj_f_8N1vw",
+          "width": 1280,
+          "height": 1700
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/sundarpichai_the-pace-of-technological-change-since-last-activity-7452695688645087232-MjaF?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7452695688645087232",
+      "shareUrn": "urn:li:share:7452695687290527744",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7452695687290527744",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7452695688645087232",
+        "likes": 26220,
+        "comments": 810,
+        "shares": 755,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 23757
+          },
+          {
+            "type": "PRAISE",
+            "count": 1108
+          },
+          {
+            "type": "EMPATHY",
+            "count": 988
+          },
+          {
+            "type": "INTEREST",
+            "count": 263
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 100
+          },
+          {
+            "type": "ENTERTAINMENT",
+            "count": 4
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7452997913477136385",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7456096073590267904",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_aiworld-oracleai-agentmemory-activity-7456096073590267904-IiZS",
+    "content": "Oracle Agent Memory ! \n\nTransforming raw enterprise data into a long-term \"Agent Memory\" is the key to moving beyond simple chatbots to truly autonomous workflows. \n\nhttps://lnkd.in/gHcXPrRc\n\n#Oracle #CEO #CIO #CTO #AI24x7 #AiAgents",
+    "contentAttributes": [
+      {
+        "start": 166,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/gHcXPrRc"
+      }
+    ],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1777671831510,
+      "date": "2026-05-01T21:43:51.510Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7455796925074690048",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_aiworld-oracleai-agentmemory-activity-7456096073590267904-IiZS?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7456096073590267904",
+    "shareUrn": "urn:li:share:7456096072868945921",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7456096072868945921",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7455796925074690048",
+      "linkedinUrl": "https://www.linkedin.com/posts/raosandesh_aiworld-oracleai-agentmemory-activity-7455796925074690048-CyhK",
+      "content": "🚀 Announcing the release of Oracle Agent Memory part of the Unified Memory Core announced at #AIWorld \n\nAI agents are only as good as their memory, Oracle AI Agent Memory is a game-changer for building truly intelligent, context-aware agents\n\n🔍 What is it?\nOracle AI Agent Memory is a fully managed, persistent memory service built on Oracle AI Database that allows AI agents to store, retrieve, and reason over past interactions, user preferences, and enterprise context\n\n💡 Why it matters\n\nWithout memory, agents are stateless and repetitive. \nWith memory:\n• Conversations become contextual and continuous\n• Responses become personalized and relevant\n• Agents can learn, adapt, and improve over time\n\n⚡ Key advantages\n\n• 🧠 Persistent memory across sessions\n• 🔒 Enterprise-grade security & governance\n• 📈 Built to scale on the Oracle AI Database\n• 🔗 Seamless integration with Oracle Private Agent Factory\n• 🎯 Better accuracy, reduced repetition, improved user experience\n\n🛠️ How to get started\n\nYou can start building in minutes using the Python SDK:\n\npip install oracleagentmemory\n----\nfrom oracleagentmemory.core import OracleAgentMemory\n....\nembedder = Embedder(model=\"YOUR_EMBEDDING_MODEL\")\nllm = Llm(model=\"YOUR_LLM\")\ndb_pool = ...  # an oracledb connection or connection pool\nmemory = OracleAgentMemory(connection=db_pool, embedder=embedder, llm=llm)\n\nmessages = [\n    {\n        \"role\": \"user\",\n        \"content\": \"Orange juice has become my favorite breakfast drink lately. What can I pair it with?\",\n    },\n    {\n        \"role\": \"assistant\",\n        \"content\": \"Try eggs and toast, avocado toast, or a breakfast sandwich.\",\n    },\n]\nthread = memory.create_thread(user_id=\"user_123\")\n# add_messages will add messages to the DB and extract memories automatically\nthread.add_messages(messages)\n# add_memory adds memory to the DB\nthread.add_memory(\"The user likes orange juice with breakfast.\")\n---\n\n📚 Docs: https://lnkd.in/gZynMnCj\n💻 SDK: https://lnkd.in/gF7xWV46\n🌐 Overview: https://lnkd.in/gbvNci7X\n\n🏗️ When combined with Oracle Private Agent Factory, this unlocks a powerful pattern\n👉 Build secure, enterprise-grade AI agents with memory baked in by design\n\n📌 Bottom line:\nIf you’re building AI agents today, memory is not optional anymore - it’s the foundation for intelligence\n\nSungpack Hong Tirthankar Lahiri Shasank Chavan Damien Hilloulin Kumar G. Varun Allen Hosler Rhicheek Patra, Ph.D. Valentin Venzin Ingo Kossyk Louis Faucon Richmond Alake Wojtek P. Anna Leyderman Kartik Talamadupula Girdhari Ghantiyala Arjun Upadhyay Rohan Aggarwal Agnivo Saha Fei Chen Hariharan Lakshmanan Juan Loaiza Hasan Rizvi Karthik B. Jenny Tsai Arpan Shah Imran Moin\n\n#OracleAI #AgentMemory #AIAgents #OracleDatabase #PrivateAgentFactory #GenAI #EnterpriseAI",
+      "contentAttributes": [
+        {
+          "start": 1912,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gZynMnCj"
+        },
+        {
+          "start": 1944,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gF7xWV46"
+        },
+        {
+          "start": 1981,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gbvNci7X"
+        },
+        {
+          "start": 2288,
+          "length": 13,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAEt-IIB2LR4_esue-EIF_C2FgZyASLxGaw",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAEt-IIB2LR4_esue-EIF_C2FgZyASLxGaw",
+            "firstName": "Sungpack",
+            "lastName": "Hong",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAEt-IIB2LR4_esue-EIF_C2FgZyASLxGaw",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2302,
+          "length": 17,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAAMsdEB4v--0Gf7kfDriDCSWxvBvo27_cM",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAAMsdEB4v--0Gf7kfDriDCSWxvBvo27_cM",
+            "firstName": "Tirthankar",
+            "lastName": "Lahiri",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAMsdEB4v--0Gf7kfDriDCSWxvBvo27_cM",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2320,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAWQynMB9fzmJZw43PtvEYqZQwFwDjku04o",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAWQynMB9fzmJZw43PtvEYqZQwFwDjku04o",
+            "firstName": "Shasank",
+            "lastName": "Chavan",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAWQynMB9fzmJZw43PtvEYqZQwFwDjku04o",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2335,
+          "length": 16,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAACpvyjsBsPf5RIQ9AY7MYgInRRfuK5k0U6g",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAACpvyjsBsPf5RIQ9AY7MYgInRRfuK5k0U6g",
+            "firstName": "Damien",
+            "lastName": "Hilloulin",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAACpvyjsBsPf5RIQ9AY7MYgInRRfuK5k0U6g",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2352,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAGFgnsB7sDaLaaDtNXMUqv0huSbzn0nvBE",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAGFgnsB7sDaLaaDtNXMUqv0huSbzn0nvBE",
+            "firstName": "Kumar",
+            "lastName": "G. Varun",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAGFgnsB7sDaLaaDtNXMUqv0huSbzn0nvBE",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2367,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABvn3ZsBnRL1jGzY1OmPriw7s8Hou-r-WGk",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABvn3ZsBnRL1jGzY1OmPriw7s8Hou-r-WGk",
+            "firstName": "Allen",
+            "lastName": "Hosler",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABvn3ZsBnRL1jGzY1OmPriw7s8Hou-r-WGk",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2380,
+          "length": 21,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAhR4yUB6jt6IysqmBuwGAOPcANxGZ8VgI0",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAhR4yUB6jt6IysqmBuwGAOPcANxGZ8VgI0",
+            "firstName": "Rhicheek",
+            "lastName": "Patra, Ph.D.",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAhR4yUB6jt6IysqmBuwGAOPcANxGZ8VgI0",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2402,
+          "length": 15,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAClSvkkB5b2VccUbSiI2B-MIvcvSWriPhkw",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAClSvkkB5b2VccUbSiI2B-MIvcvSWriPhkw",
+            "firstName": "Valentin",
+            "lastName": "Venzin",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAClSvkkB5b2VccUbSiI2B-MIvcvSWriPhkw",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2418,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABsFMogBEuZm1MWcIN-8L-wFnFc7EuBtUXU",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABsFMogBEuZm1MWcIN-8L-wFnFc7EuBtUXU",
+            "firstName": "Ingo",
+            "lastName": "Kossyk",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABsFMogBEuZm1MWcIN-8L-wFnFc7EuBtUXU",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2430,
+          "length": 12,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABHXJGoBbVpQ6Vvp9AvLCm9GQjYzF7X_Ffc",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABHXJGoBbVpQ6Vvp9AvLCm9GQjYzF7X_Ffc",
+            "firstName": "Louis",
+            "lastName": "Faucon",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABHXJGoBbVpQ6Vvp9AvLCm9GQjYzF7X_Ffc",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2443,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABRSVV8BgBrZnFnLBoitqk8tpv0TMo7Dhro",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABRSVV8BgBrZnFnLBoitqk8tpv0TMo7Dhro",
+            "firstName": "Richmond",
+            "lastName": "Alake",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABRSVV8BgBrZnFnLBoitqk8tpv0TMo7Dhro",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2458,
+          "length": 9,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAALDhbUBPuwkLDhEMftNOYHFwkByc8Cotwk",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAALDhbUBPuwkLDhEMftNOYHFwkByc8Cotwk",
+            "firstName": "Wojtek",
+            "lastName": "P.",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAALDhbUBPuwkLDhEMftNOYHFwkByc8Cotwk",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2468,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABx7SABj949-rOWHckz7pUgWBOhR08R78g",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABx7SABj949-rOWHckz7pUgWBOhR08R78g",
+            "firstName": "Anna",
+            "lastName": "Leyderman",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABx7SABj949-rOWHckz7pUgWBOhR08R78g",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2483,
+          "length": 19,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABK51vYB-zMvwB9Ch-HEdxdaGdVOoxZPOec",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABK51vYB-zMvwB9Ch-HEdxdaGdVOoxZPOec",
+            "firstName": "Kartik",
+            "lastName": "Talamadupula",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABK51vYB-zMvwB9Ch-HEdxdaGdVOoxZPOec",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2503,
+          "length": 19,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAACAWG8B7NTZMMlSXRxy9Al1WSUVGSd10iE",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAACAWG8B7NTZMMlSXRxy9Al1WSUVGSd10iE",
+            "firstName": "Girdhari",
+            "lastName": "Ghantiyala",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAACAWG8B7NTZMMlSXRxy9Al1WSUVGSd10iE",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2523,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAYc7TUB_vXUOiwc9REFejr6SoqVPeygpjQ",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAYc7TUB_vXUOiwc9REFejr6SoqVPeygpjQ",
+            "firstName": "Arjun",
+            "lastName": "Upadhyay",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAYc7TUB_vXUOiwc9REFejr6SoqVPeygpjQ",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2538,
+          "length": 14,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAACNQBm8B3O2oCNZZBghVZCwp-0A0FmFDMKY",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAACNQBm8B3O2oCNZZBghVZCwp-0A0FmFDMKY",
+            "firstName": "Rohan",
+            "lastName": "Aggarwal",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAACNQBm8B3O2oCNZZBghVZCwp-0A0FmFDMKY",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2553,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAABT1AOkBMnDv_VhBxePjJjge5oubD0UGM1k",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAABT1AOkBMnDv_VhBxePjJjge5oubD0UGM1k",
+            "firstName": "Agnivo",
+            "lastName": "Saha",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAABT1AOkBMnDv_VhBxePjJjge5oubD0UGM1k",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2565,
+          "length": 8,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAMs1BEB7VcgmPfxmhRuJ7n7ujv6hl8-zuk",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAMs1BEB7VcgmPfxmhRuJ7n7ujv6hl8-zuk",
+            "firstName": "Fei",
+            "lastName": "Chen",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAMs1BEB7VcgmPfxmhRuJ7n7ujv6hl8-zuk",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2574,
+          "length": 20,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAACy2f4B_y3EpjkavQCSu-PjA7v2-ed2KHM",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAACy2f4B_y3EpjkavQCSu-PjA7v2-ed2KHM",
+            "firstName": "Hariharan",
+            "lastName": "Lakshmanan",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAACy2f4B_y3EpjkavQCSu-PjA7v2-ed2KHM",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2595,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAA89Vb4BlqP8sJNEMRZSFVGlNu_8vAYZ7Mg",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAA89Vb4BlqP8sJNEMRZSFVGlNu_8vAYZ7Mg",
+            "firstName": "Juan",
+            "lastName": "Loaiza",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAA89Vb4BlqP8sJNEMRZSFVGlNu_8vAYZ7Mg",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2607,
+          "length": 11,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAajZ4ABmQJHXbO1SJDy770mYPANlsNrAc4",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAajZ4ABmQJHXbO1SJDy770mYPANlsNrAc4",
+            "firstName": "Hasan",
+            "lastName": "Rizvi",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAajZ4ABmQJHXbO1SJDy770mYPANlsNrAc4",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2619,
+          "length": 10,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAEOcPgBu1mD9BJPgPDBa8_RQf_7BRM-DLQ",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAEOcPgBu1mD9BJPgPDBa8_RQf_7BRM-DLQ",
+            "firstName": "Karthik",
+            "lastName": "B.",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAEOcPgBu1mD9BJPgPDBa8_RQf_7BRM-DLQ",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2630,
+          "length": 10,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABLiRMB5ydNPBaZ2CSCrHwwf9zQyBoDJ88",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABLiRMB5ydNPBaZ2CSCrHwwf9zQyBoDJ88",
+            "firstName": "Jenny",
+            "lastName": "Tsai",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABLiRMB5ydNPBaZ2CSCrHwwf9zQyBoDJ88",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2641,
+          "length": 10,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAAAUvPgBmEqYBbW8NDsubVAORkiZCu4u1vg",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAAAUvPgBmEqYBbW8NDsubVAORkiZCu4u1vg",
+            "firstName": "Arpan",
+            "lastName": "Shah",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAAAUvPgBmEqYBbW8NDsubVAORkiZCu4u1vg",
+            "publicIdentifier": null
+          }
+        },
+        {
+          "start": 2652,
+          "length": 10,
+          "type": "PROFILE_MENTION",
+          "hyperlink": "https://www.linkedin.com/in/ACoAAABdMf4Bp0XJASY7xI0rnqjorP52Bqi1Kqk",
+          "textLink": null,
+          "profile": {
+            "id": "ACoAAABdMf4Bp0XJASY7xI0rnqjorP52Bqi1Kqk",
+            "firstName": "Imran",
+            "lastName": "Moin",
+            "linkedinUrl": "https://www.linkedin.com/in/ACoAAABdMf4Bp0XJASY7xI0rnqjorP52Bqi1Kqk",
+            "publicIdentifier": null
+          }
+        }
+      ],
+      "author": {
+        "id": "ACoAAAB_CpsB0FAXLsSsFD08Xl6f4EbRFxTk52o",
+        "universalName": null,
+        "publicIdentifier": "raosandesh",
+        "type": "profile",
+        "name": "Sandesh Rao",
+        "linkedinUrl": "https://www.linkedin.com/in/raosandesh?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAB_CpsB0FAXLsSsFD08Xl6f4EbRFxTk52o",
+        "info": "Applied AI & Forward Deployed Engineering Leader | Agentic AI, AI Agents, RAG, NL2SQL | AIOps at Fleet Scale | Built orgs of 150+ | 160+ talks/yr",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": null,
+        "urn": "8325787",
+        "profileId": "ACoAAAB_CpsB0FAXLsSsFD08Xl6f4EbRFxTk52o"
+      },
+      "postedAt": {
+        "timestamp": 1777600508946,
+        "date": "2026-05-01T01:55:08.946Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5622AQHjctPmj3SAsw/feedshare-image-high-res/B56Z3hPzAOGoAY-/0/1777600508172?e=1799280000&v=beta&t=bEGKjCqtGK78k4T5eF0aV-zcCSpg4Dv0MXRVU9MsJcI",
+          "width": 1536,
+          "height": 1024
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/raosandesh_aiworld-oracleai-agentmemory-activity-7455796925074690048-CyhK?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7455796925074690048",
+      "shareUrn": "urn:li:share:7455796923040432128",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455796923040432128",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7455796925074690048",
+        "likes": 404,
+        "comments": 11,
+        "shares": 55,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 358
+          },
+          {
+            "type": "PRAISE",
+            "count": 31
+          },
+          {
+            "type": "INTEREST",
+            "count": 8
+          },
+          {
+            "type": "EMPATHY",
+            "count": 7
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7456096073590267904",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460915090117222400",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_github-oracleskills-oracle-db-skills-activity-7460915090117222400-ck7M",
+    "content": "#Oracle AI database - Skills now available #Github",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1778820774583,
+      "date": "2026-05-15T04:52:54.583Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7460836395939536896",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_github-oracleskills-oracle-db-skills-activity-7460915090117222400-ck7M?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460915090117222400",
+    "shareUrn": "urn:li:share:7460915089630539777",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7460915089630539777",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7460836395939536896",
+      "linkedinUrl": "https://www.linkedin.com/posts/oracledevs_github-oracleskills-oracle-db-skills-activity-7460836395939536896-Hwh4",
+      "content": "It's official: Our Skills for Oracle AI Database have been posted to our skills repo!\n\nCheck it out.👇",
+      "contentAttributes": [],
+      "author": {
+        "id": "4815807",
+        "universalName": "oracledevs",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Oracle Developers",
+        "linkedinUrl": "https://www.linkedin.com/showcase/oracledevs/posts",
+        "info": "41,497 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQEf5Zw1KPfvcg/company-logo_400_400/company-logo_400_400/0/1713302802518/oracledevs_logo?e=1799280000&v=beta&t=Nxh0MmNksjXZAgMEOxiUdV4LMNBEvIP_7_vvN1t3tN8",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "4815807",
+        "companyId": "4815807"
+      },
+      "postedAt": {
+        "timestamp": 1778802012429,
+        "date": "2026-05-14T23:40:12.429Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "article": {
+        "title": "GitHub - oracle/skills: Oracle DB Skills is a curated library of 100+ practical, documentation-backed guides for working with Oracle Database, organized by domain",
+        "subtitle": "github.com",
+        "link": "https://social.ora.cl/6049BBzwcW",
+        "linkLabel": "Open article: GitHub - oracle/skills: Oracle DB Skills is a curated library of 100+ practical, documentation-backed guides for working with Oracle Database, organized by domain by social.ora.cl",
+        "description": null,
+        "image": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E10AQGNl3wVbw_CPw/image-shrink_1280/B4EZ4o3Ic2IkAc-/0/1778802002148?e=1798084800&v=beta&t=Ps2KueAhIyqAaoBcHpuAX8cMq2Ok-8o1aovgEEu3pIk",
+          "width": 1200,
+          "height": 600
+        }
+      },
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/oracledevs_github-oracleskills-oracle-db-skills-activity-7460836395939536896-Hwh4?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7460836395939536896",
+      "shareUrn": "urn:li:share:7460836395209748480",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7460836395209748480",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7460836395939536896",
+        "likes": 144,
+        "comments": 2,
+        "shares": 28,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 128
+          },
+          {
+            "type": "INTEREST",
+            "count": 7
+          },
+          {
+            "type": "EMPATHY",
+            "count": 4
+          },
+          {
+            "type": "PRAISE",
+            "count": 4
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7460915090117222400",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7460407328442490881",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_google-has-been-recognized-as-a-leader-in-activity-7460407328442490881-QHHb",
+    "content": "AI application developement platforms : Midcycle update ! \n\n#Google has been recognized as a leader in the #Gartner Magic Quadrant \n\n#Ai24x7 #CEO #CTO #AIdevelopment",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1778699714766,
+      "date": "2026-05-13T19:15:14.766Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7460378173533437953",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_google-has-been-recognized-as-a-leader-in-activity-7460407328442490881-QHHb?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7460407328442490881",
+    "shareUrn": "urn:li:share:7460407327897174016",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7460407327897174016",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7460378173533437953",
+      "linkedinUrl": "https://www.linkedin.com/posts/google-cloud_google-has-been-recognized-as-a-leader-in-activity-7460378173533437953-YUAr",
+      "content": "Google has been recognized as a Leader in the Gartner Magic Quadrant™ for AI Application Development Platforms: Midcycle Update!\n\nIn the report, Google is positioned highest in 'Ability to Execute' among all vendors evaluated. We believe this recognition validates our focus on building the enterprise-grade foundation required to ship agents at scale:\n\n1. Govern by default: Embedding accountability and oversight into every layer of the agent lifecycle.\n2. Persistence for long-running tasks: Enabling agents to follow through on complex, long-running tasks.\n3. Visibility for predictable outcomes: Turning observability into reliable business outcomes.\n\nLearn more → https://goo.gle/4djSj2m",
+      "contentAttributes": [
+        {
+          "start": 46,
+          "length": 7,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/2078/",
+          "textLink": null,
+          "company": {
+            "id": "2078",
+            "name": "Gartner",
+            "linkedinUrl": "https://www.linkedin.com/company/2078/"
+          }
+        },
+        {
+          "start": 670,
+          "length": 23,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://goo.gle/4djSj2m"
+        }
+      ],
+      "author": {
+        "id": "3648281",
+        "universalName": "google-cloud",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "Google Cloud",
+        "linkedinUrl": "https://www.linkedin.com/showcase/google-cloud/posts",
+        "info": "3,531,806 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQFrZn5P9fEf9A/company-logo_400_400/B4EZ22TKwAJ4Ac-/0/1776879971686/google_cloud_logo?e=1799280000&v=beta&t=cEaCwQYdmVgFnFy-V3Eeq5YOkaALIN3HZf2dlFB6DqQ",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "3648281",
+        "companyId": "3648281"
+      },
+      "postedAt": {
+        "timestamp": 1778692763694,
+        "date": "2026-05-13T17:19:23.694Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4E10AQFAjBRJJ4PBlQ/image-shrink_1280/B4EZ4iWYdSKIAc-/0/1778692753751?e=1798084800&v=beta&t=NP1opyq2TGVhd1HXaOjQ4cpBj_t9WCjyOzvxQKmFbxc",
+          "width": 1280,
+          "height": 1425
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/google-cloud_google-has-been-recognized-as-a-leader-in-activity-7460378173533437953-YUAr?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7460378173533437953",
+      "shareUrn": "urn:li:share:7460378172661075968",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7460378172661075968",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7460378173533437953",
+        "likes": 1527,
+        "comments": 21,
+        "shares": 289,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 1274
+          },
+          {
+            "type": "PRAISE",
+            "count": 164
+          },
+          {
+            "type": "EMPATHY",
+            "count": 63
+          },
+          {
+            "type": "INTEREST",
+            "count": 23
+          },
+          {
+            "type": "ENTERTAINMENT",
+            "count": 2
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7460407328442490881",
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7455721081560014848",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_enterpriseai-tokeneconomy-agenticworkflows-activity-7455721081560014848-HBl8",
+    "content": "The Token Economy: The New Unit of Enterprise Value\n\nIn the age of Agentic AI, tokens are the fundamental currency of business efficiency. To scale, leaders must treat token consumption as a strategic KPI, not just a technical cost.\n\nThe Efficiency Formula -\nSuccess is measured by the ratio of business output to token expenditure.\n\nStrategic Execution\n• Prioritize RAG: Use Retrieval-Augmented Generation to provide high-precision context without the massive overhead of custom fine-tuning.\n• Leverage MCP: Adopt the Model Context Protocol to reduce the \"Token Tax.\" Standardizing tool-use via MCP creates a leaner, interoperable backbone for your agents.\n• Optimize Context: Every token in a prompt is a recurring expense. High-density, low-word-count engineering is the key to profitability.\n\nThe Bottom Line: Don't just automate—architect. A lean token economy is the difference between a pilot project and a profitable enterprise engine.\n\n#EnterpriseAI #TokenEconomy #AgenticWorkflows #AIROI #MCP #CEO #AI24x7",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1777582426443,
+      "date": "2026-04-30T20:53:46.443Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQG21ZEhFPlBTA/feedshare-image-high-res/B56Z3gK0GxGUAU-/0/1777582424768?e=1799280000&v=beta&t=wlWKbelyOg5nprFA627fiWdT5xgJImHiYv3OJQSkqYQ",
+        "width": 1408,
+        "height": 768
+      }
+    ],
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_enterpriseai-tokeneconomy-agenticworkflows-activity-7455721081560014848-HBl8?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7455721081560014848",
+    "shareUrn": "urn:li:share:7455721080175874048",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455721080175874048",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7455721081560014848",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458977413931352064",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_ceo-ciso-cio-activity-7458977413931352064-nmE7",
+    "content": "Scaling Without the Surge: Mastering the Token Economy in Agentic Workflows\n\nThe greatest threat to enterprise AI adoption isn't just security—it’s the \"Token Tax.\" As organizations move from simple chatbots to autonomous agentic loops, the exponential growth in context and multi-turn reasoning can lead to alarming margin erosion if left unmanaged.\n\n#CEO #CISO #CIO #AI #TokenEconomy #GeminiCLI #AIFinOps #EnterpriseArchitecture #AI24x7",
+    "contentAttributes": [],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1778358796580,
+      "date": "2026-05-09T20:33:16.580Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Scaling Without the Surge: Mastering the Token Economy in Agentic Workflows",
+      "subtitle": "AI24x7 | AI Agents, Agentic AI experts community",
+      "link": "https://www.linkedin.com/pulse/scaling-without-surge-mastering-token-economy-agentic-workflows-y8wkc?trackingId=oGTwuM0wmNXALidL6fzXaQ%3D%3D",
+      "linkLabel": "Open article: Scaling Without the Surge: Mastering the Token Economy in Agentic Workflows by AI24x7 | AI Agents, Agentic AI experts community • 2 min read",
+      "description": "The greatest threat to enterprise AI adoption isn't just security—it’s the Token Tax. As organizations move from simple chatbots to autonomous agentic",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQHByIjoT1-exg/article-cover_image-shrink_720_1280/B56Z4Ob5ZqGoAI-/0/1778358657850?e=1799280000&v=beta&t=yW8K3cljRTCLKNRsjVE2PaHowlrdHaYmUTAB7QPvc_A",
+        "width": 1024,
+        "height": 576
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_ceo-ciso-cio-activity-7458977413931352064-nmE7?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7458977413931352064",
+    "shareUrn": "urn:li:ugcPost:7458977413457391616",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7458977413457391616",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7458977413457391616",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 1
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7462614498202308609",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_the-gemini-app-becomes-more-agentic-delivering-activity-7462614498202308609-KhNu",
+    "content": "Google introduced Google Gemini Spark. 🥰  A 24/7 personal AI agent that helps you navigate your digital life, taking action on your behalf and under your direction. \n\n➡️ It runs on Gemini 3.5 and is built on Google Antigravity, which means that it can perform long-running tasks easily in the background.\n\n➡️ And because it runs on dedicated virtual machines on Google Cloud, you don’t even need to keep your laptop open. \n\n➡️ Spark will integrate seamlessly across Google tools, and soon with third parties through MCP. \n\nhttps://lnkd.in/ehzT_4aY",
+    "contentAttributes": [
+      {
+        "start": 523,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ehzT_4aY"
+      }
+    ],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1779225945044,
+      "date": "2026-05-19T21:25:45.044Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The Gemini app becomes more agentic, delivering proactive, 24/7 help",
+      "subtitle": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "linkLabel": "Open article: The Gemini app becomes more agentic, delivering proactive, 24/7 help by blog.google",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQHbyhT-t7DC8g/articleshare-shrink_1280_800/B4EZ6DmPcyIAAY-/0/1780324302636?e=1798084800&v=beta&t=rK-ChcuzweoP0R5Lm9KfI2sRDDNVKrcgeEMQOG1TfiE",
+        "width": 1280,
+        "height": 719
+      }
+    },
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_the-gemini-app-becomes-more-agentic-delivering-activity-7462614498202308609-KhNu?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7462614498202308609",
+    "shareUrn": "urn:li:share:7462614497594204160",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7462614497594204160",
+    "isCollaborative": false,
+    "collaborators": [],
+    "engagement": {
+      "id": "7462614498202308609",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7454000711056662528",
+    "linkedinUrl": "https://www.linkedin.com/posts/ai24x7-tech_we-built-an-ai-benchmark-that-measures-real-activity-7454000711056662528-kglW",
+    "content": "Zapier  AI benchmark is here to measure real work ! \n\nhttps://lnkd.in/ge-v4iVK\n\n#CEO #CISO #CIO #AI24x7",
+    "contentAttributes": [
+      {
+        "start": 0,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/2418251/",
+        "textLink": null,
+        "company": {
+          "id": "2418251",
+          "name": "Zapier",
+          "linkedinUrl": "https://www.linkedin.com/company/2418251/"
+        }
+      },
+      {
+        "start": 54,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/ge-v4iVK"
+      }
+    ],
+    "author": {
+      "id": "13218197",
+      "universalName": "ai24x7-tech",
+      "publicIdentifier": null,
+      "type": "company",
+      "name": "AI24x7 | AI Agents, Agentic AI experts community",
+      "linkedinUrl": "https://www.linkedin.com/company/ai24x7-tech/posts",
+      "info": "276 followers",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/D560BAQEOvDzt3Va2rA/company-logo_400_400/B56Z2DnDbjHEAY-/0/1776029546856/lessons24x7_logo?e=1799280000&v=beta&t=wXaiBpdur6eIYP3dsigonbKmooW40c3HoB72LrTHeJc",
+        "width": 400,
+        "height": 400
+      },
+      "urn": "13218197",
+      "companyId": "13218197"
+    },
+    "postedAt": {
+      "timestamp": 1777172258152,
+      "date": "2026-04-26T02:57:38.152Z",
+      "postedAgoShort": "7mo",
+      "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7451976737317404673",
+    "socialContent": {
+      "hideShareAction": true,
+      "hideSendAction": true,
+      "trustInterventionBanner": null,
+      "shareUrl": "https://www.linkedin.com/posts/ai24x7-tech_we-built-an-ai-benchmark-that-measures-real-activity-7454000711056662528-kglW?"
+    },
+    "comments": [],
+    "header": {
+      "text": null
+    },
+    "entityId": "7454000711056662528",
+    "shareUrn": "urn:li:share:7454000710331027456",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7454000710331027456",
+    "isCollaborative": false,
+    "collaborators": [],
+    "repost": {
+      "id": "7451976737317404673",
+      "linkedinUrl": "https://www.linkedin.com/posts/wadefoster_we-built-an-ai-benchmark-that-measures-real-activity-7451976737317404673-CBjw",
+      "content": "We built an AI benchmark that measures real work.\n\nToday we're releasing it to everyone.\n\nAI evals tell you whether a model can do complex reasoning or generate code. Useful, but usually not the question our customers ask. They want to know: can this model find the right CRM record, send the right follow-up, and not break anything along the way?\n\nWe went looking for a benchmark that tested that. Nobody had built one, so we did.\n\n𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻𝗕𝗲𝗻𝗰𝗵 drops AI models into realistic business environments across six domains (Sales, Marketing, Ops, Support, Finance, HR) and checks whether the work actually got done. \n\nThe tasks include live CRM data, inbox threads with ambiguous context, and multi-step tool chains where one wrong call cascades. Scoring is deterministic: either the right records were updated and the right messages were sent, or they weren't.\n\nZapier processes over 2B tasks a month across 3.7M businesses…we see automation workloads at a scale no one else does. AutomationBench was built on those patterns so we could decide which models to roll out across Zapier.\n\nIt’s useful enough that we're releasing it publicly today. Open task set, open methodology, open leaderboard. Everyone should have access to this.\n\nNo model has cracked 10%. Yet. \n\nTry it here: https://lnkd.in/gNaXsuDj",
+      "contentAttributes": [
+        {
+          "start": 861,
+          "length": 6,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/2418251/",
+          "textLink": null,
+          "company": {
+            "id": "2418251",
+            "name": "Zapier",
+            "linkedinUrl": "https://www.linkedin.com/company/2418251/"
+          }
+        },
+        {
+          "start": 1278,
+          "length": 24,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "https://lnkd.in/gNaXsuDj"
+        }
+      ],
+      "author": {
+        "id": "ACoAAALKJOMBxy5ZxULBUrLtJy8PJ8hDHL6vMt8",
+        "universalName": null,
+        "publicIdentifier": "wadefoster",
+        "type": "profile",
+        "name": "Wade Foster",
+        "linkedinUrl": "https://www.linkedin.com/in/wadefoster?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAALKJOMBxy5ZxULBUrLtJy8PJ8hDHL6vMt8",
+        "info": "Co-founder & CEO at Zapier, YC & Mizzou Alum",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQEIrVE0Xuv4CQ/profile-displayphoto-shrink_800_800/B56ZaXz1bcHAAc-/0/1746303670845?e=1799280000&v=beta&t=CKyjRne-5EfEnjljlhiXhC7ry9qoXySDTedE1IVCOL4",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "46802147",
+        "profileId": "ACoAAALKJOMBxy5ZxULBUrLtJy8PJ8hDHL6vMt8"
+      },
+      "postedAt": {
+        "timestamp": 1776689705209,
+        "date": "2026-04-20T12:55:05.209Z",
+        "postedAgoShort": "7mo",
+        "postedAgoText": "7 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D5610AQF2zPIAfpbAtw/image-shrink_1280/B56Z2q9We0IQAk-/0/1776689703319?e=1798084800&v=beta&t=9J1_zi-xLSlE-i1a6pUV3Nts15PFZtVK6fadmTEg8Lw",
+          "width": 1280,
+          "height": 1048
+        }
+      ],
+      "socialContent": {
+        "hideShareAction": true,
+        "hideSendAction": true,
+        "trustInterventionBanner": null,
+        "shareUrl": "https://www.linkedin.com/posts/wadefoster_we-built-an-ai-benchmark-that-measures-real-activity-7451976737317404673-CBjw?"
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7451976737317404673",
+      "shareUrn": "urn:li:share:7451976734184415232",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7451976734184415232",
+      "isCollaborative": false,
+      "collaborators": [],
+      "engagement": {
+        "id": "7451976737317404673",
+        "likes": 237,
+        "comments": 30,
+        "shares": 20,
+        "reactions": [
+          {
+            "type": "LIKE",
+            "count": 170
+          },
+          {
+            "type": "INTEREST",
+            "count": 29
+          },
+          {
+            "type": "PRAISE",
+            "count": 25
+          },
+          {
+            "type": "EMPATHY",
+            "count": 12
+          },
+          {
+            "type": "APPRECIATION",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "engagement": {
+      "id": "7454000711056662528",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://linkedin.com/company/ai24x7-tech",
+      "sessionId": "f586322d-e364-4496-a0be-3ab81f6d0c8d"
+    }
+  }
+]

@@ -1,0 +1,2846 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF9haQcJY6pDA/feedshare-shrink_1280/B4EaJbdgHEG8AQ-/0/1796830790339?e=1799280000&v=beta&t=hvxCHsKVUel9O4n14D5jj6IU86-C-y2UjaNAxj6pj6E",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-16T15:00:40.186Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "There is one category of design work that consistently gets pushed aside, even when everyone agrees it matters.\n\nThe systemic work. The template audit. The brand rules nobody has written down. The modular rebuild of an email template that five people have patched since 2022.\n\nIt never gets done because it is difficult to do when campaigns are actively shipping. You cannot rebuild the template that this week's send depends on.\nFor many teams, December is one of the best opportunities to tackle that work before the next campaign cycle begins.\n\nHere is what is worth looking at:\n\nAudit your email and landing page templates. Not a vibe check. Email client rendering, landing page browser compatibility, module structure, code quality, responsive behaviour and form usability. Find out which problems are real and prioritize them before Q1 starts generating new ones.\n\nCodify the brand rules that currently live in people's heads. Which weights, which spacing, which colour on which background, what an approved variant looks like. This is the work that makes AI-assisted production more reliable. Documented brand rules give teams a foundation for guiding AI-generated content and designs, and evaluating whether the output actually meets brand standards.\n\nDecide which templates are worth updating, rebuilding or retiring. Sometimes the answer is a targeted improvement. Sometimes it is a complete rebuild. And sometimes several templates should become one. These decisions are easier to make when nothing is mid-flight.\n\nInventory your assets. Banners, icons, illustrations. What exists, what is current, and what is being recreated from scratch each quarter because nobody can find the original?\n\nThe teams that start January fast are not necessarily the ones who built their Q1 assets in December. They are the ones who fixed the system those assets get built in.\n\nUse the quieter weeks to make the improvements that will pay off all year.\n\nWant your templates audited while there is room to act on the findings? Let's talk.\n\n👉 https://lnkd.in/gUqgja2n\n\n#DesignOps #EmailDesign #BrandSystems #CreativeOps #MarketingOps #MarTech #B2BMarketing #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538981429045592064",
+      "urn": "urn:li:activity:7538981429045592064"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEUMU37HOCggg/feedshare-image-high-res/B56aI3vp4nJsAY-/0/1796231569213?e=1799280000&v=beta&t=K0zEHmwfyEcLg8RYL4ryEvQG7wfNiUynLJkZt7RlpZo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-15T15:00:34.161Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Every Marketo subscription is being moved to the AWS public cloud, and each instance gets its own migration window with roughly thirty days' notice.\n\nThirty days is generous. The problem is almost never the timeline. It is that the notice lands in one person's inbox and the people it affects never hear about it.\nWhat the window actually means: Marketo Engage is unavailable. Marketo-hosted landing pages and forms are affected, embedded forms may be unable to process submissions, and integrations and data collection are interrupted.\n\nFour things that catch teams out:\n\nScheduled batch campaigns need reviewing before the window. Scheduled campaigns are paused during the migration. Do not assume everything will execute exactly as originally planned when service returns. Check the schedule, identify affected sends and plan any necessary rescheduling.\n\nEmbedded Marketo forms need advance preparation. If you use Marketo forms on external pages, contact Adobe Support with your Form IDs and Munchkin ID at least two business days before the window. Practitioners recommend allowing a week and freezing new form development in the week before and a few days after migration.\n\nNew AWS IP addresses need to be added to relevant allowlists. Your IT team needs to review restrictions covering login, API access, email sending, web tracking and integrations. Existing IP entries should remain in place, so this is an addition rather than a replacement. Start that conversation early, because it is a ticket in someone else's queue.\n\nImports and exports should not run during the window. If you have an archive or bulk data project in flight, check the dates against each other. The same goes for Salesforce refreshes, bulk loads and other changes that could affect CRM synchronisation.\n\nWorth saying: early practitioner reports include migrations completing within the assigned window, with scheduled activity resuming and no campaign or CRM sync backlog. Others have reported integration issues worth checking after the move.\n\nThe risk is not just the migration. It is nobody having read the notice or coordinated the work it triggers.\n\nAlign your Salesforce admins so no bulk loads run during the window, tell your stakeholders more than once, and check whether any important campaign activity is scheduled inside it.\n\nWant help preparing for your migration window? Let's talk.\n👉 https://lnkd.in/gUqgja2n\n\n#Marketo #MarketoEngage #Adobe #AWS #MarketingOps #MarTech #MarketingAutomation #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538619015909318657",
+      "urn": "urn:li:activity:7538619015909318657"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHUReaEpThZ-w/feedshare-image-high-res/B4EaJbeiYrJAAU-/0/1796831061817?e=1799280000&v=beta&t=bHzr5Y6QzkJ4oKiwtI0DDZdp5HfncxcHK9Dbhl6bjeI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-11T15:00:22.236Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most Marketo archive plans are built on a misreading of the daily allowance, and it costs people days.\n\nThe quota is 500 MB a day, shared across leads, activities, program members and custom objects, resetting at midnight Central. Once you exceed it you cannot create or enqueue a new job until the reset.\n\nWhat it does not do is interrupt a job that is already running. Queued or processing jobs run to completion. Nothing is truncated at the 500 MB line, and aside from the quota there is no maximum file size.\n\nWe confirmed this with a client’s team during an archiving project. Their timeline had three unnecessary days in it because somebody had assumed a large extract would be cut off.\n\nThe constraint that actually sets your timeline is elsewhere: each activity extract accepts a createdAt range of 31 days or fewer. Three years of activity history is 36 or more separate jobs, sequenced against a two-job concurrency limit. That is the number to plan around.\n\nTwo other things worth knowing before you sketch a schedule:\n\nBulk Extract does not cover everything. Opportunities come out through the REST Opportunities API, with a 300-record batch limit and filtering restricted to searchable or dedupe fields. Different pattern, own slot in the plan.\n\nCheck your AWS migration window. Adobe recommends avoiding imports and exports during it. A window landing mid-sequence is a pause nobody budgeted for.\n\nFull guide, including how to scope the extraction user as read-only before any credentials move.\n\nRead more: https://lnkd.in/eUZkmC3z\n\nPlanning a Marketo archive, consolidation or migration and want the sequencing checked? Let’s talk.\n\n👉 https://lnkd.in/gUqgja2n\n#Marketo #MarketoEngage #MarketingOps #DataMigration #API #MarTech #DataGovernance #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537169414429855744",
+      "urn": "urn:li:activity:7537169414429855744"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFTqS2cXGpAaw/feedshare-shrink_1280/B4EaI3S9QCIYAI-/0/1796224046366?e=1799280000&v=beta&t=m4zMl6glznjNXOhKSJCFyzFEJaqK4IGCVltX4IE6yNo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-04T15:00:11.505Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If your HubSpot contract renews in January, the conversation is probably happening in December. And the preparation should already be underway.\n\nIf you're heading into one, here are three things worth having answers to.\n\n1. What are you actually consuming, not what were you sold?\nSeats are one part of the equation. Credits are another. Some Breeze agents and AI-powered features consume HubSpot Credits based on the actions they perform, while others use recurring consumption. Your subscription may include monthly credits, but additional usage can introduce costs beyond your included allowance.\n\nIf you cannot say what you've consumed this year, you cannot confidently forecast next year's usage, and you'll be negotiating against a number somebody else prepared.\n\n2. Which seats are actually needed?\nEvery portal deserves a seat audit. Look at users who have left, people who rarely need access, and teams that were onboarded for pilots that have since ended.\n\nUnassigning a user doesn't automatically remove the paid seat from your subscription, so review both seat assignments and the number of seats you're purchasing. Identify what can be reduced at renewal rather than carrying unnecessary costs into another commitment.\n\n3. What is actually being used?\nYour subscription tier may include features that were never configured, never adopted, or no longer serve your team's needs.\n\nReview which tools and capabilities your team genuinely uses, and compare that against what each available tier offers. Understanding what you would gain or lose by changing tiers gives you a much stronger position when evaluating your renewal.\n\nNone of this needs to be adversarial. HubSpot is a good platform, and the goal isn't to make the renewal difficult. It's to understand what you're paying for, what you're getting out of it, and whether it still makes sense for your business.\nThe difference is whether you arrive with your own numbers or with theirs.\n\nWant a second set of eyes on your portal before the renewal conversation? Let's talk.\n\n👉 https://lnkd.in/gUqgja2n\n\n#HubSpot #RevOps #Budgeting #B2BMarketing #MarketingOps #Breeze #MarTech #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534632654361628720",
+      "urn": "urn:li:activity:7534632654361628720"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGUIcRHtXYYlg/feedshare-image-high-res/B4EaI3TYLiLAAQ-/0/1796224156682?e=1799280000&v=beta&t=JfBJ_Kl6JvsDszlkuBP2J0A5FgmlV0672fNa1lO7G6g",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-12-03T15:00:01.376Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If this year felt like more Marketo change than usual, that is because it was. Put end to end, it is a lot:\n\nFour API deadlines passed between 31 July and 30 September. SOAP API support ended, Merge Leads calls were capped at 25 IDs, REST API authentication stopped accepting the access_token query parameter, and Get Lead Activities and Get Lead Changes calls using listId began returning error 1003 for static lists containing 10,000 or more leads.\n\nBranded return-path MX records for the second migration cohort had to be updated by 31 August. A DNS change, owned by a team that does not read Marketo release notes.\n\nEvery subscription is moving to AWS, with roughly 30 days' notice per instance. Marketo is unavailable during the migration window, and batch campaigns scheduled inside it need to be reviewed and rescheduled rather than assumed to run afterward.\n\nThe interface got a visual refresh, with updated menus, icons and layout. Classic remains selectable through the January 2027 release.\n\nGrab Images from Web was deprecated in November, and custom activity attribute API names were restricted to alphanumeric characters and underscores.\n\nNone of these changes should have been a surprise. They were announced through release notes, migration notices and Adobe documentation, all freely available and almost nobody reads cover to cover.\n\nThat is the actual lesson from 2026, and it is not about any individual change. An instance with someone regularly monitoring release notes and migration notices had time to prepare. An instance without that oversight found out through symptoms: a report that went flat, a job that silently returned nothing, a DNS record nobody knew existed.\n\n2027 will look much the same. The release notes keep coming, AWS migrations continue, and the January release is the next known checkpoint.\n\nSomebody should own reading them.\n\nWant someone to own that for your instance? Let's talk.\n👉 https://lnkd.in/gUqgja2n\n\n#Marketo #MarketoEngage #Adobe #MarketingOps #MarTech #MarketingAutomation #RevOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534270224011821058",
+      "urn": "urn:li:activity:7534270224011821058"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQE9dT5Gckwe5A/feedshare-image-high-res/B4EaHV1gpUIYAY-/0/1794588937015?e=1799280000&v=beta&t=mXqAcYt-v5k3F_gax9GIQehFQxS-FTyYQxEi4GTvrYM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-30T15:00:51.588Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Marketing Ops budgets tend to account for licences, headcount, and agency fees, then overlook the same four costs every year.\n\n1. Consumption costs that are not licences. AI credits, agent actions, metered API usage, and per-generation fees. These can scale with activity rather than seats, which means the number you budget in December may bear little resemblance to what you pay in June unless somebody is monitoring usage and pricing changes. If you cannot say what you consumed this year, you cannot forecast next year.\n\n2. API capacity. Rarely a line item in the budget, but a hard ceiling on integration capacity. API quotas, rate limits, and concurrency limits vary by platform, and multiple integrations may compete for the same allocation. Teams discover the constraints when something important starts failing, usually during a quarter close.\n\n3. Data cleanup time. Everyone agrees it matters and nobody schedules it, so it happens reactively in the middle of a project that was scoped without it. Budgeting a dedicated allocation each quarter is usually less expensive than having the work repeatedly push projects over budget.\n\n4. Documentation hours. The cheapest thing you can fund and the first thing cut. Every undocumented process creates future maintenance overhead, troubleshooting time, or knowledge-transfer work. The cost shows up somewhere, regardless of whether you planned for it.\n\nThe pattern is the same across all four: the money gets spent either way. The only question is whether it comes out of a line you chose or out of a project that overran.\n\nWorth an hour before your 2027 numbers get locked.\n\nWant help sizing any of these before planning closes?\n👉 https://lnkd.in/gUqgja2n\n\n#MarketingOps #Budgeting #RevOps #MarTech #Marketo #B2BMarketing #MarketingAutomation #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183271019593728",
+      "urn": "urn:li:activity:7533183271019593728"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGKZPp7zt7M2w/feedshare-image-high-res/B4EaHV0TTMKwAQ-/0/1794588620303?e=1799280000&v=beta&t=TbkkJY7hXHpJTtDs9ggjMUMBeRuiQmIMt1SI2ZdBTw8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-26T15:00:42.386Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Thanksgiving to everyone taking the day. Keeping it short today.\nRather than a list of things we are grateful for in the abstract, here are four things we are genuinely thankful we found in client instances this year, each one caught before it became somebody's bad week.\n\nAn integration running on administrator credentials nobody could account for. Set up by someone who had left. Still connected. Still carrying permissions far beyond what the integration needed.\n\nA nightly data extract that had been returning zero rows for five weeks. The pipeline reported success every night. Nobody had configured a check to flag that the output was empty.\n\nA static list that quietly grew past 10,000 records and broke an activity sync. Built when it held four thousand records. Nobody revisited the integration as the list grew.\n\nA Smart Campaign that had been active since 2019 with no meaningful purpose. It was not causing obvious harm. It also was not doing anything useful. Nobody had reviewed its qualification rules, dependencies, or whether it still needed to be active.\n\nThe common thread is that none of these were caused by careless work. They were caused by good teams under deadline pressure with no time budgeted for looking back at what they built.\n\nIf some of this sounds familiar, you're not alone. Regularly reviewing what is already running is one of the most commonly deferred responsibilities in marketing operations.\n\nEnjoy the long weekend. Check the error logs next week.\n\nNeed a second set of eyes on your Marketo instance?\n👉 https://lnkd.in/gUqgja2n\n\n#Thanksgiving #MarketingOps #Marketo #MarketingAutomation #MarTech #RevOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531733680961159169",
+      "urn": "urn:li:activity:7531733680961159169"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHlEbtoh6ZMow/feedshare-image-high-res/B4EaHV3fzfIIAQ-/0/1794589457908?e=1799280000&v=beta&t=0M4o0X56spj79mKKJGOXyP-zcrk38i_D9TDX8CQiSBs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-23T15:00:15.716Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "This is one of the busiest email periods of the year, with crowded inboxes and holiday schedules starting to affect engagement.\n\nWhatever reputation you build this week is what your January programs will launch into.\n\nFive things worth checking before anything goes out:\n\nSuppress your non-engagers first, not after. Sending to disengaged contacts increases the risk of spam complaints. With mailbox providers monitoring complaint rates closely, expanding a send to an unengaged audience is an unnecessary reputation risk.\n\nTest your unsubscribe process end to end. Check that one-click unsubscribe works, that the email's unsubscribe link is functional, and that suppression propagates across every connected system. Including the legacy list somebody set up two years ago.\n\nCheck send times against holiday schedules, not just best-practice charts. A Wednesday afternoon send into a US audience during Thanksgiving week may land when many recipients are already away. Consider whether the timing gives your audience a realistic opportunity to engage.\n\nInclude Outlook in your seed testing. Outlook is an important client to test for B2B campaigns, particularly across desktop and web versions. Check your actual audience's email client distribution and prioritize testing accordingly.\n\nDecide whether the send is actually worth it. This is the least popular item on the list, but potentially the one with the best return. A send that exists because the calendar said so, landing in a week when nobody is paying attention, costs you resources and potentially reputation without delivering meaningful results.\n\nNone of this takes long. All of it is easier than spending February trying to diagnose a deliverability problem that started with your holiday sending strategy.\n\nWant a deliverability review before your December sends?\n👉 https://lnkd.in/gUqgja2n\n\n#EmailMarketing #EmailDeliverability #B2BMarketing #MarketingOps #Marketo #DemandGeneration #MarTech #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530646405502181377",
+      "urn": "urn:li:activity:7530646405502181377"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGF8b0P1PwUpQ/feedshare-shrink_1280/B4EaHV3FGqHQAM-/0/1794589348521?e=1799280000&v=beta&t=-PxpX5FeKmRv0Ur9-odSaVMTSjldOYuPRmeyESxagvM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-20T15:00:54.905Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Gmail and Outlook can now reject mail that fails their sender rules outright, not just send it to spam. Here's what that means for a B2B list going into 2027.\n\nGmail has started stepping up enforcement, including temporary and permanent rejections. Microsoft requires SPF, DKIM and DMARC from high-volume senders to Outlook.com. Google has also said that aligning both SPF and DKIM will likely become a requirement.\n\nBoth sets of rules are about consumer mailboxes. Google's cover personal Gmail accounts, not Workspace, and Microsoft's cover Outlook.com, Hotmail and Live addresses, not business mailboxes. A mostly corporate list won't see rejections the way a consumer sender would.\n\nThat still doesn't make authentication optional. Almost every B2B list has personal addresses in it, and in Marketo, the piece that gets you DMARC alignment is custom DKIM, not the SPF include.\n\nTwo more Marketo details worth checking:\n\n1. One-click unsubscribe is already handled for marketing emails, but it applies to your whole instance. If you run several brands from one instance, someone leaving one newsletter leaves all of them.\n\n2. Email Suspended only blocks sends for 24 hours, but the box stays checked afterward. Filter on it and you'll undercount who you can actually reach.\n\nWe put together a before-January checklist for Marketo senders here: https://lnkd.in/e4_kcZq9\n\n#EmailDeliverability #Marketo #DMARC #MarketingOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529559406276132865",
+      "urn": "urn:li:activity:7529559406276132865"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHyO5JEwZW55w/feedshare-image-high-res/B56aHK_vivJ4AQ-/0/1794407070234?e=1799280000&v=beta&t=_md2TF95LQpbuE1sPXkqdjxKBWpCcJRGK_LlS7OPTJ0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-13T15:01:27.926Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "For years your design bottleneck was also your brand’s quality control.\nOne designer, or one small team, touched every asset. That was slow, and everyone complained about it. It also meant nothing went out that had not passed through someone who knew the brand.\n\nAI removed the bottleneck. It removed the guardrail at the same time, and most teams don't notice the second part until inconsistencies start showing up.\n\nWhat we keep seeing:\n\nVolume stopped being the constraint, so volume exploded. Five personas, three regions, two languages, every channel. Work that used to get cut for capacity now gets made, and nobody actually decided that should happen.\n\nTen people generating means ten interpretations of the brand. Each one defensible on its own. Put a quarter’s output side by side and it looks like four different companies.\n\nReview became the new bottleneck. You can generate thirty assets in an afternoon. Someone still has to look at all thirty, and that someone is usually the designer you were trying to free up.\n\nNone of it fixes the build. AI can help create email content and creative, but it cannot compensate for a poorly built template. If the underlying HTML isn't designed for email client compatibility, that beautiful email can still break in Outlook.\n\nThe pattern is consistent. The teams getting real speed from AI do not necessarily have better tools. They codified the brand first: approved templates and assets, a shared prompt library, explicit guardrails on what the system can and cannot generate, and a review workflow that catches inconsistencies before they become a problem.\n\nThat is the work, so we packaged it. We build the system your team needs to produce its own content: branded templates, a shared prompt library, output guardrails, review workflows, and training. Your team gets the tools and processes to produce consistently without relying on us for every asset.\n\nThe same logic applies to email and landing page templates, banner sets, and icon libraries. Build the system first. Then the speed is real.\n\nIf your AI output is fast and your brand is drifting, those are the same problem.\n\nWant to see what that system looks like for your brand?\n👉 https://lnkd.in/gUqgja2n\n\n#AI #DesignOps #BrandSystems #EmailDesign #CreativeOps #MarketingOps #MarTech #B2BMarketing #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527022829717049344",
+      "urn": "urn:li:activity:7527022829717049344"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEoNtzKJCdHUg/feedshare-image-high-res/B56aF.kLH1JYAY-/0/1793124774780?e=1799280000&v=beta&t=ZrvfReOUoFto644qUA2Ki2lMS83zb_RRmNXk7P_DRfo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-11-09T15:04:52.705Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Teams evaluating Breeze usually ask what the agents can do. The more useful question is whether their HubSpot data gives those agents the context they need.\n\nAI agents rely on the information, relationships and permissions available to them. In a CRM, three data-model issues can limit the quality of their output.\n\nProperties that mean different things to different teams.\n\nLifecycle stage is one example. If Marketing and Sales use the same field to represent different milestones, an agent may interpret a record incorrectly. Shared definitions and clear ownership matter.\n\nAssociations that are missing or incomplete.\n\nContacts without relevant company associations. Deals linked to the wrong contacts. These gaps can leave an agent without important account context, even when the information exists elsewhere in the CRM.\n\nFree-text fields where standardised values would work better.\n\nIf Industry contains multiple spellings or variations of the same category, reporting and segmentation become harder. Agents working with that data may also struggle to group records consistently.\n\nThese issues are not unusual. They often emerge as a HubSpot portal grows, new teams come on board and governance fails to keep pace.\n\nThe risk changes when AI enters the picture. Inconsistent data can distort a report. When an agent uses that same data to make recommendations or trigger actions, the consequences can extend further before someone spots the problem.\n\nBefore expanding agent usage, start with three practical steps:\n\n1. Audit your highest-value properties. Ask the teams using each field to define it. Resolve conflicting definitions and document ownership.\n\n2. Review association quality. Identify missing or incorrect relationships that prevent users and agents from seeing the full context of a record.\n\n3. Standardise key values. Where a controlled list makes sense, clean up existing values before enforcing consistent inputs going forward.\n\nBreeze capabilities matter. So does the quality of the CRM underneath them.\n\nYour data model sets the limits on what your agents can reliably do.\n\nWant to assess whether your HubSpot portal is ready for broader AI adoption?\n\n👉 https://lnkd.in/gUqgja2n\n\n#HubSpot #Breeze #DataGovernance #RevOps #CRM #B2BMarketing #MarketingOps #MarTech #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525574137160007680",
+      "urn": "urn:li:activity:7525574137160007680"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQF6KMOAQJGEAA/feedshare-shrink_1280/B56aD9iuorGoAM-/0/1790960134951?e=1799280000&v=beta&t=g_uGwt-SOZBTl0Hq1k6NjrS9tSBd-H6XPSKmFmj56Oc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-23T14:05:33.826Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Adobe’s October release for Marketo Engage is here, bringing new capabilities across the platform, including continued expansion of AI-powered functionality.\n\nBefore you start exploring what’s new, four things are worth checking in your own instance. They can determine how quickly your team can put new functionality to work.\n\n1. Is Coworker for Marketo Engage enabled, and are the required terms accepted?\nAdobe’s current AI experience for Marketo Engage is called Coworker for Marketo Engage. If your team plans to use it, confirm the feature is enabled, the required Adobe GenAI terms have been accepted, and the appropriate users have the necessary permissions.\n\n2. Who owns access and governance?\nNew capabilities should not become “whoever happens to be in Marketo that afternoon.” Decide which users need access, who approves it, and who owns the governance around how new functionality is used.\n\n3. What does your API usage actually look like?\nReview your current Marketo API consumption before adding new integrations or automation. Look at quotas, rate limits, concurrency, and which systems are consuming API capacity. If you sync with Salesforce, review Salesforce API usage separately as well.\n\n4. How clean is the instance you're building on?\nReview naming conventions, program structure, field values, permissions, and outdated assets. New functionality does not fix an instance that lacks clear governance. A little cleanup now can make new capabilities much easier to adopt.\n\nThe features will keep coming. The readiness work is much less exciting, but it is what determines whether a new capability becomes useful or just becomes another thing in your instance.\n\nWant to know where your instance actually stands after the latest release?\n👉 https://lnkd.in/gUqgja2n\n\n#Marketo #MarketoEngage #Adobe #MarketingOps #AI #MarTech #MarketingAutomation #RevOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7519398616424243200",
+      "urn": "urn:li:activity:7519398616424243200"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQG5-WLHeJH35A/feedshare-image-high-res/B56aDPe2U0GcAU-/0/1790187365896?e=1799280000&v=beta&t=nb9tn0tKghlGgIVRm8tCdNv36pXFfSLPka-XlxTEPuU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-21T14:04:16.684Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Marketing teams keep telling us the same thing: we have automated content creation, so why are campaigns still slow to launch?\n\nUsually, it is not the copy. It is the build.\n\nWhen your email template system is not modular, every campaign becomes a custom job. Someone opens last quarter’s email, copies it, edits the HTML, breaks a table, fixes the table, tests across email clients, and discovers the mobile view collapsed.\n\nMultiply that by every campaign, every region, and every platform you run.\n\nA modular system changes the maths. Pre-approved blocks, locked brand styling, editable content zones, and modules designed to hold up across Outlook and mobile. Marketers assemble instead of rebuild, and the brand stays consistent without someone having to police every email.\n\nIt matters even more when teams are running Marketo Engage, HubSpot, and Marketing Cloud across different parts of the organisation. A shared design system gives those teams the same visual language, component standards, and production rules, even when the underlying platforms are different.\n\nThe speed you get from AI-assisted content only shows up in your launch calendar if the build step can keep pace.\n\nLooking at your email templates and wondering how much time they are costing you? Get in touch: https://lnkd.in/gUqgja2n\n\n#EmailDesign #EmailMarketing #ModularDesign #Marketo #HubSpot #B2BMarketing #MarTech #MarketingOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518673517136015360",
+      "urn": "urn:li:activity:7518673517136015360"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGUUz8lgQYcNQ/feedshare-shrink_1280/B56aDPf9tmG0AU-/0/1790187658352?e=1799280000&v=beta&t=7GmoB-Vxlupk1FnCGUHZXK5biLMe3SLkModJYGLkRr4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-14T14:00:50.843Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Turning on a Breeze agent can be quick. Understanding what it costs you three months later takes considerably longer.\n\nBreeze agents can consume HubSpot Credits based on usage, rather than simply on the number of seats. That changes how you have to think about scale.\n\nA prospecting agent researching new leads, a customer agent handling inbound questions, a data agent enriching or updating records. Each of those is a volume decision, and volume decisions compound.\n\nMost teams we talk to can tell us which agents are enabled. Far fewer can tell us which agents are driving the most credit consumption, or whether the work they perform is worth what it costs.\n\nThree questions worth answering before you scale usage:\n\n1. Which agents are actually enabled, and who approved each one?\n2. What is each agent scoped to act on, and is that scope tighter than “everything”?\n3. Who reviews credit consumption monthly, and what happens when it spikes?\n\nAgentic AI in HubSpot is genuinely useful. It just needs the same governance you would apply to any other system that spends money on your behalf.\n\nWant a second set of eyes on your HubSpot instance before budget season? \n\nLets talk: https://lnkd.in/gUqgja2n\n\n#HubSpot #Breeze #AIAgents #RevOps #B2BMarketing #MarketingAutomation #MarTech #MarketingOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516135938717257729",
+      "urn": "urn:li:activity:7516135938717257729"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHzGRvkNlWfDQ/feedshare-shrink_1280/B56aDPfgggGcAM-/0/1790187538706?e=1799280000&v=beta&t=VYjLVr1cGuWW1bg_Da_OBWD3FtWcvUHhjENGAoJKIOE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-10-12T14:03:32.906Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "It’s Thanksgiving in Canada today. A good number of our clients are in the US, so consider this a six-week preview.\n\nFive things marketing ops teams should be grateful for, none of which will ever appear in a QBR:\n\n1. Whoever documented the naming convention. They are almost certainly gone. Their spreadsheet is still the only reason anybody can find a program built before 2023.\n\n2. The sandbox. Specifically the one time it caught the thing that would have emailed your entire database twice.\n\n3. The client who said “let’s fix the data first.” Rare, correct, and the reason that project came in on time.\n\n4. Seed records. The unglamorous discipline of testing against records that are not real customers or prospects. Nobody has ever been thanked for this. Everybody should be.\n\n5. The colleague who answered the Slack message at 4:55 on a Friday. You know exactly who you are picturing.\n\nMarketing ops is mostly invisible when it works. Today seems like a reasonable day to make some of it visible.\n\nWhat’s on your list?\n\nIf your marketing ops function is running on tribal knowledge and things nobody ever had time to document, that is a solvable problem. Let’s talk.\n\nhttps://lnkd.in/gUqgja2n\n\n#MarketingOps #MarketingAutomation #Marketo #MOPs #RevOps #B2BMarketing #MarTech #MACInsight #Thanksgiving",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7515411842727501824",
+      "urn": "urn:li:activity:7515411842727501824"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D561FAQHq7YRd5l-SfQ/feedshare-document-cover-images_1920/B56aENkd5sJcBU-/0/1791229027314?e=1798081200&v=beta&t=K5GFoBkNt6AfMOkdM1KYLIIPGlNc0_jEKTNkEajIHBE",
+          "page_count": 8,
+          "title": "Marketo API Deadlines: A 2026 Checklist",
+          "type": "Document",
+          "url": "https://media.licdn.com/dms/document/media/v2/D561FAQHq7YRd5l-SfQ/feedshare-document-url-metadata-scrapper-pdf/B56aENkd5sJcA8-/0/1791229027140?e=1798081200&v=beta&t=TRqjBXpVKnuLFFmVDMkXhVGDntUU3X_CcEPZg8FhHwM"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-10-09T14:04:25.093Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Four Marketo API deadlines passed between July 31 and September 30, and some of the failures they cause are easy to miss.\n\nThe most recent one changed how Get Lead Activities and Get Lead Changes handle static lists. Point either call at a list of 10,000 or more records and it now fails with error 1003.\n\nAdobe expects that to affect a small number of instances, but for years pointing an activity extract at a static list was the easy way to build one, and lists keep growing long after the integration is built.\n\nWhat makes it easy to miss is that Marketo usually returns an HTTP 200 even when a call fails, with the error tucked inside the response. A pipeline that only checks the status code can keep logging clean runs, and the first sign of trouble can be a flat line on a dashboard that somebody eventually asks about in a quarterly review.\n\nThe other three landed over the summer: the SOAP API was retired on July 31, Merge Leads started skipping calls with more than 25 IDs the same day, and access_token stopped being accepted as a query parameter on August 31.\nWe wrote up what changed, the checks worth running this week, and the order we’d fix things in.\n\nRead more: https://lnkd.in/g2dD3F7M\n\nIf you’d like our team to run the check for you, we’re happy to help.\n\n👉 https://lnkd.in/gUqgja2n\n\n#Marketo #MarketoEngage #MarketingOps #MarTech #MarketingAutomation #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7514324898018689024",
+      "urn": "urn:li:activity:7514324898018689024"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEy-TyQ9GBO2w/feedshare-image-high-res/B4DaDFBTGNIkAU-/0/1790011847550?e=1799280000&v=beta&t=RXQAisoTfxkdakuDtysIjnoXgGa1dGEeFc0FdTdS_Ko",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-25T14:03:03.401Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Salesforce is bringing marketing closer to Salesforce Core, Data 360, Flow, and Agentforce.\n\nThat changes more than the technology behind the scenes. It changes how teams think about:\n→ Customer data and identity\n→ Journey orchestration\n→ Real-time activation\n→ AI and automation\n→ Integrations and governance\n→ The cost and complexity of your marketing stack\n\nAnd that means one thing: Moving to Marketing Cloud Next shouldn't be about rebuilding what you already have.\n\nIt's an opportunity to rethink your architecture, simplify your operations, and build a marketing engine designed for what's next.\n\nWe've broken down what's actually different between Marketing Cloud and Marketing Cloud Next, what happens to your existing programs, and why now is the time to start planning your transition.\n\nRead the full breakdown: https://lnkd.in/dXFqxYsJ\n\nAlready thinking about making the switch? Talk to our Marketing Cloud experts: https://lnkd.in/gERrgurh.\n\n#MarketingCloud #MarketingCloudNext #Salesforce #MarketingAutomation #MarketingOperations",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7509251125259370496",
+      "urn": "urn:li:activity:7509251125259370496"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEtJtWtonbXPw/feedshare-image-high-res/B56aCwi_UkG0Ac-/0/1789668357686?e=1799280000&v=beta&t=pFke_vzCX617iLqA_kQNXqyGgGFx3pBtVvhhOcQVnq0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-09-23T14:03:29.416Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Your buyers are increasingly asking ChatGPT, Gemini, and Perplexity for vendor recommendations before they ever fill out a form.\n\nIf your brand isn't showing up in those answers, you may be invisible at the top of the funnel, before the lead even exists in Marketo.\n\nAnswer Engine Optimization (AEO) is about improving your brand's visibility in AI-generated answers. And for B2B marketing teams, that changes some of the assumptions behind traditional demand gen.\n\nThe path to becoming a lead is changing. Buyers may be researching, comparing, and forming preferences in AI search before they ever visit your website or enter your database.\n\nThat means your demand gen strategy needs to account for what happens before the form fill, not just what happens after it.\n\nWant to talk through what this means for your Marketo strategy and top-of-funnel approach?\n\n👉 https://lnkd.in/gERrgurh\n\n#AEO #AnswerEngineOptimization #Marketo #DemandGeneration #B2BMarketing #AISearch #MarTech #MarketingOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7508526458642878464",
+      "urn": "urn:li:activity:7508526458642878464"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGmMyZ53WZ9MA/feedshare-image-high-res/B56aCHY_PdH0AU-/0/1788977870052?e=1799280000&v=beta&t=XrRcx6l1c_8jXc6W4NrEvVvfrNxh4O5nElPdtJVtyHM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-21T14:08:12.251Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "September is the best time to find out your Marketo instance has a problem. October is the worst.\n\nBefore Q4 campaigns go live and your team has zero bandwidth, here's what to check:\n\n✅ Database hygiene - Are inactive or invalid records inflating your numbers or hurting deliverability?\n\n✅ API usage - Does anything rely on Get Lead Activities or Get Lead Changes with a listId tied to a static list of 10,000+ leads? The September 30 enforcement deadline is real.\n\n✅ Engagement program performance - Which streams need to be refreshed, paused, or retired before Q4?\n\n✅ Lead scoring calibration - Does your scoring model still reflect how your best leads actually behave?\n\n✅ Integration sync errors - Are issues silently piling up between Marketo and your CRM?\n\nA few hours now can save you a very bad October later.\nWant someone to run through these with you? Reach out and let's take a look before Q4 gets busy.\n\n 👉 https://lnkd.in/gERrgurh\n\n#Marketo #MarketingOps #Q4Planning #MarketingAutomation #B2BMarketing #MarTech #RevenueOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7507802869207711744",
+      "urn": "urn:li:activity:7507802869207711744"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQFGxv8cGUjnAw/feedshare-image-high-res/B56aCMthOfJAAU-/0/1789067138299?e=1799280000&v=beta&t=sTv2RnPzW-S_Au1Bgfb7i2YL2p79NHp-YfReOQQ-U-U",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-18T14:04:38.738Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Adobe is moving every Marketo Engage subscription onto the AWS public cloud. It's happening pod by pod.\n\nYour window is a full outage. Landing pages, forms, data collection and CRM \nintegrations are all down while it runs.\n\nYou get roughly 30 days' notice. That sounds generous until you look at what it actually triggers.\n\nThe one item with real lead time is IP allowlisting. Adobe's guidance is to work with your IT department to add the new addresses. In practice that's rarely one list in one place. Corporate firewalls, SFTP allowlists, webhook endpoints, CRM network restrictions, any CDN sitting in front of Marketo. Different owners, different ticket queues, and almost none of them managed by marketing.\n\nAnd if you embed Marketo forms on non-Marketo pages, that's a support ticket with its own deadline. At least two business days before your window, with the Form ID and your Munchkin ID in hand. Which assumes somebody knows which forms are embedded where.\n\nIf your pod isn't on Adobe's published schedule yet, that's not an exemption. Adobe adds and changes dates periodically.\n\nThis is the second Adobe change in two months that turns out to be an inventory question rather than a technical one. The fix is short. The discovery isn't.\n\nFull breakdown in the blog post: https://lnkd.in/gqwS9tua\n\n#Marketo #MarketoEngage #AdobeMarketo #MarketingOps #MarketingAutomation #MOps #AdobeExperienceCloud",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7506714810072539136",
+      "urn": "urn:li:activity:7506714810072539136"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHw_eqr12rTWw/feedshare-image-high-res/B4EaCBtGTnH4Ac-/0/1788882478617?e=1799280000&v=beta&t=Asw9nR0QSmSZH36QlZJ7bJ5KHYiY7XEtj9EeP6TGpbc",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 213,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGHsxnap5ulLw/company-logo_400_400/B4EZzjRsLQJEAY-/0/1773339591778/crm_forge_solutions_logo?e=1799280000&v=beta&t=JVkKzm192kUzSbFx1UehrxGsHpy4goZ_7WZlTOcuRMg",
+        "name": "CRM Forge Solutions",
+        "public_identifier": "crm-forge-solutions",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/crm-forge-solutions",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-15T15:56:39.559Z",
+      "is_repost": true,
+      "likes": 4,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:3702258",
+          "name": "Dreamforce",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7505626883527569411",
+      "original_post_urn": "urn:li:activity:7505626883527569411",
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "We're on the ground in San Francisco and Dreamforce is officially underway. 🎉\n\nIf you're here today, come find us. Whether you want to debrief the keynote, get a straight answer on what Winter '27 means for your org, or just connect with someone who works in Salesforce every day, we're here to help.\n\nDrop a comment, send us a DM, or reach out directly and we'll find time today or tomorrow.\n\nNot at Dreamforce but want to talk? We're still just one message away.\n\n 👉 https://lnkd.in/gN2a6pBi\n\n#Dreamforce #Dreamforce2026 #Salesforce #Agentforce #CRMForge #SalesforceAdmin #ImAtDreamforce #RevOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7505655835642138625",
+      "urn": "urn:li:activity:7505655835642138625"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFYi1Wr10pdEQ/feedshare-shrink_1280/B4EaCBnyxLH8AQ-/0/1788881087823?e=1799280000&v=beta&t=nMpGLaQLP6wSs9jvRiTFdpBEu4NZPBJv4jbFa1K6rtA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-09T14:00:01.230Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Two major platforms. Two very different bets on AI. One decision for your B2B marketing team.\n\nAdobe Marketo Engage is adding agentic AI capabilities designed around enterprise marketing operations, campaign execution, data quality, and the complex workflows B2B teams manage at scale. HubSpot Breeze is pushing further into autonomous execution, with Prospecting Agent now available across paid tiers and able to research prospects, identify buyers, and draft outreach.\n\nBoth are real. Both are moving fast. But they’re built around different approaches to AI, automation, and the role of the marketing platform.\nAnd choosing the wrong platform for your organization can be an expensive mistake.\n\nEvaluating your MAP stack or thinking about a platform change? Let's have a straight conversation about what actually fits your team, processes, and growth model.\n\n 👉 https://lnkd.in/gERrgurh\n\n#Marketo #HubSpot #AIAgents #HubSpotBreeze #MarketingAutomation #B2BMarketing #MarTech #MarketingOps #MACInsight",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7503452155329146880",
+      "urn": "urn:li:activity:7503452155329146880"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-04T15:24:33.465Z",
+      "is_repost": true,
+      "likes": 4,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:105715795",
+          "name": "CRM Forge Solutions",
+          "type": "companyMention"
+        }
+      ],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7501278124555563008",
+      "original_post_urn": "urn:li:activity:7501278124555563008",
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D5622AQHUyMwQbyl2OA/feedshare-shrink_1280/B56aBEQmU_IcAQ-/0/1787851597347?e=1799280000&v=beta&t=kAUZmonzUS-xzCeMonW0Q7M94A16IUZPfqG5qN3LRKY",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 213,
+          "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGHsxnap5ulLw/company-logo_400_400/B4EZzjRsLQJEAY-/0/1773339591778/crm_forge_solutions_logo?e=1799280000&v=beta&t=JVkKzm192kUzSbFx1UehrxGsHpy4goZ_7WZlTOcuRMg",
+          "name": "CRM Forge Solutions",
+          "public_identifier": "crm-forge-solutions",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/crm-forge-solutions",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-09-03T14:01:11.902Z",
+        "is_repost": false,
+        "likes": 1,
+        "mentions": [
+          {
+            "entity_urn": "urn:li:fsd_company:3702258",
+            "name": "Dreamforce",
+            "type": "companyMention"
+          }
+        ],
+        "reactions": [
+          {
+            "count": 1,
+            "reaction_type": "LIKE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "We're heading to San Francisco. 🌉\n\nCRM Forge will be at Dreamforce, September 15–17, and we'd love to connect in person.\n\nWhether you're a Salesforce Admin preparing for Winter '27, a RevOps leader evaluating Agentforce, or a team heading into a Salesforce implementation and looking for a second opinion — let's talk.\n\nWith Agentforce moving from experimentation into production and Winter '27 bringing new capabilities and changes to Salesforce orgs, there's a lot to talk about.\n\nIf you're attending Dreamforce, let's get time on the calendar before schedules fill up.\n\n 👉 Book time: https://lnkd.in/gN2a6pBi\n\n#Dreamforce #Dreamforce2026 #Salesforce #Agentforce #CRMForge #RevOps #SalesforceAdmin #CRM #SalesforceConsulting",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7501278124555563008",
+        "urn": "urn:li:activity:7501278124555563008"
+      },
+      "shares": 0,
+      "text": "CRM Forge Solutions is heading to #Dreamforce! Keep an eye out for the team and book some time to connect while they’re there!",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7501661490496778241",
+      "urn": "urn:li:activity:7501661490496778241"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQH7dSaGDW7vkg/feedshare-image-high-res/B56aBERQzCJYAU-/0/1787851771287?e=1799280000&v=beta&t=8y4cbP5qiU1mXvIr46pssMQVNtGnhZ9Q24pt-1X9eLU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-09-02T14:01:07.701Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 3,
+      "text": "There's a Marketo API change taking effect September 30 — and if your integrations aren't ready, you may not realize there's a problem until calls start failing.\n\nStarting September 30, 2026, calls to the Get Lead Activities and Get Lead Changes endpoints that include a listId parameter will return errors when the referenced static list contains 10,000 or more leads.\n\nIf your Marketo instance relies on large static lists for syncing, reporting, or segmentation, now is the time to check whether your integrations are affected.\nThe deadline is September 30. The time to check is now — not October 1.\n\nNot sure if your Marketo setup is impacted? Let's talk before the deadline hits.\n\n 👉 https://lnkd.in/gERrgurh\n\n#Marketo #MarketingAutomation #MarketoAPI #MarTech #B2BMarketing #MarketingOps #RevenueOps #MACInsight #MarketingAutomationCanada",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7500915719069511681",
+      "urn": "urn:li:activity:7500915719069511681"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 48033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQELWwztKB5e5A/mp4-720p-30fp-crf28/B56aBYeB3eJwB8-/0/1788190667898?e=1798081200&v=beta&t=ZFSqRYuatjLnRKr3RhusVi7PkrEdF5Xysyw15bCdoas"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-31T15:37:53.715Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:236175",
+          "name": "Adobe Marketo",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAWf74YBlLK4Rct25chTqii3pkh9XlWtna8",
+          "name": "Kaitlyn Fazari",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Still on Marketo's classic email editor? Here's a sneak peek from our recent webinar Adobe Marketo's new Email Designer!\n\nOur own Kaitlyn Fazari walked through what the new experience means for day-to-day marketing operations — AI-assisted content creation, Brand Themes, template migration, and more flexible personalisation.\n\n#Marketo #AdobeMarketoEngage #MarketingOperations #MarketingAutomation #EmailMarketing #MarTech #DigitalMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7500215295526072320",
+      "urn": "urn:li:activity:7500215295526072320"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGjZhLTuz9kDw/feedshare-image-high-res/B56aBEPUGFJAAU-/0/1787851260519?e=1799280000&v=beta&t=BAWuNhZ3xgM6dlSPGUB-8edL3NRiCHTna6XP3ja7PVQ",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-27T17:21:01.144Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Marketo AI is now live for all subscriptions — a single AI workspace for exploring, planning, and optimizing Marketo Engage. Three purpose-built skills are available today:\n\n✅ Investigate leads — find out why a specific lead didn't MQL, qualify for a program, or progress through the lifecycle, with a plain-language explanation\n ✅ Validate programs — an agent checks your setup against best practices and catches issues before you launch\n ✅ Import leads — import and dedupe lead lists into Marketo Engage with field mapping assistance\n\nYou can also just ask Marketo AI questions directly — \"how do I build a nurture campaign?\" — and it draws on Adobe's own documentation to answer, no ticket needed.\n\nMore is coming: campaign planning from a brief, full program generation, data standardization, performance insights, and callable agents/webhooks for Smart Campaigns are all marked \"coming soon\" in the product today. Adobe's building this out fast, so treat this as a snapshot, not a fixed feature set — worth checking back.\n\nWant help getting it rolled out properly for your team? Let's talk.\n\n👉 https://lnkd.in/d9v5TScc\n\n#Marketo #MarketingAutomation #MarTech #AI #MarketingOps #LeadManagement #B2BMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7498791696021929984",
+      "urn": "urn:li:activity:7498791696021929984"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHrd_hWDSnJEw/feedshare-shrink_1280/B56Z_8N_FmHUAM-/0/1786642952856?e=1799280000&v=beta&t=_nr1yQ3aRUn8julpz3Uy3b2q7o1caJFkD_t7yMxXsPE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-21T14:00:24.129Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Marketo MCP and Marketo AI keep getting mentioned in the same breath. They're not the same thing.\n\nOne is a connector - a bridge that lets MCP-compatible AI tools (like Claude, Cursor, Copilot, or your own agent) interact directly with your Marketo instance.\n\nThe other is Adobe's native AI assistant, built into the Marketo UI. It helps users reason through tasks and uses MCP behind the scenes to execute supported actions.\n\nUnderstanding the difference changes:\n → Who should own the rollout\n → What your InfoSec conversation looks like\n → Which capability actually solves your problem\n\nWe broke down both layers side by side - what each can do, where each fits, and when to use one over the other.\n\n📖 Read the full breakdown: https://lnkd.in/gFSUFqPS\n\n#Marketo #MarketingOps #MCP #MarketingAutomation #AdobeSummit #AI #MOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7496566881927970816",
+      "urn": "urn:li:activity:7496566881927970816"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGdB8P3JG1l6w/feedshare-shrink_1280/B56aAV_fslIYAM-/0/1787075361890?e=1799280000&v=beta&t=p3cf4hH7gVg81xdo6h7n7ESoC0GYfL5tlXTTx0QlNcg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-19T14:00:12.064Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 3,
+      "text": "Three Marketo changes are coming over the next six weeks.\nTwo take effect August 31. Another follows on September 30.\n\nThe changes cover:\n🔹 Branded return-path MX records\n🔹 REST API authentication\n🔹 A new 10,000-member limit for static lists used in activity API calls\n\nThe technical fixes are relatively straightforward.\n\nThe harder part? Knowing what connects to your Marketo instance, how those connections work, and who owns them.\n\nOne of these changes is particularly easy to miss because email can continue sending even when the required MX record update hasn't been made.\n\nOur latest blog breaks down all three changes, what to check, and why an up-to-date integration inventory can make future Marketo changes much easier to manage.\n\n👉 Read the blog: https://lnkd.in/g8aZGEGX\n\nAnd if your Marketo integrations aren't fully documented, we've created an \nIntegration Inventory Template to help you get started.\n\nEmail marketing@mac-marketing-automation.ca to get the Integration Inventory Template.\n\n#Marketo #MarketingOperations #MarketingAutomation #AdobeMarketo",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495842055592493058",
+      "urn": "urn:li:activity:7495842055592493058"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHUUBFZF-FeUw/feedshare-image-high-res/B4DZ_SqQjuIcAY-/0/1785945721318?e=1799280000&v=beta&t=gGoL0uZL0mbKyXy1rRV66RQdE8srDgu1tVPyzBDnLts",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-05T16:02:02.146Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "As of July 31, 2026, Marketo's SOAP API and support for the access_token query parameter have officially been retired.\n\nIf your integrations haven't already moved to the REST API using the Authorization header, they may already be failing or returning authentication errors. It's worth checking now instead of waiting for someone to notice a broken sync.\n\nAnother change that took effect on July 31: the Merge Leads API is now limited to a maximum of 25 lead IDs per request.\n\nThe next deadline to watch is September 30, 2026. Beginning then, calls to Get Lead Activities and Get Lead Changes that reference a Static List containing more than 10,000 leads will return errors.\n\nIf you rely on large list-based integrations, now is the time to identify and update them.\n\nWe regularly audit and modernize Marketo integrations and can help identify anything that needs attention before the next deadline.\n\n👉 https://lnkd.in/d9v5TScc\n\n#Marketo #MarTech #API #MarketingOperations #DataMigration #MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490799286180384769",
+      "urn": "urn:li:activity:7490799286180384769"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQETTgJdm4UdOA/feedshare-image-high-res/B56Z.KhiSWGUAU-/0/1784735475092?e=1799280000&v=beta&t=lFu8oBF3rL2kUARyn8eZE1zOcUsMcOkvrfRgXOQwOpM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-08-03T14:00:18.998Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy Civic Day, Canada! \n\nEnjoy the extra day to relax, recharge, and make the most of summer.\n\n#HappyCivicDay #CivicHoliday",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490043878826225664",
+      "urn": "urn:li:activity:7490043878826225664"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEo_m9DX26Y-w/feedshare-image-high-res/B56Z.kmFqeK4AU-/0/1785172876156?e=1799280000&v=beta&t=mJRXav6WwjmHlMyBRBfSIlsiwMaw-Eixkd7__xcw99I",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-07-29T14:00:01.790Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "HubSpot just dropped its biggest AI release yet, and if you're running HubSpot, here's what actually matters for your team.\n\nAt Spring Spotlight 2026, HubSpot announced more than 100 updates centred around one idea: AI is only as good as the context behind it.\n\nHere are four of the biggest announcements:\n\n- HubSpot AEO (Answer Engine Optimization)\nHubSpot shared that organic traffic across its customer base is down 27% year over year, while AI referral traffic has tripled. AEO helps your brand appear and stay visible in AI-driven search experiences like ChatGPT, Gemini, and Perplexity. Now in public beta.\n\n- Prospecting Agent (Rebuilt)\nThe updated Prospecting Agent helps automate much of the prospecting lifecycle. Early users are seeing outreach response rates that are twice the industry benchmark. It monitors buying signals such as funding rounds, hiring activity, and technology changes, then drafts personalized outreach automatically.\n\n- Smart Deal Progression\nAfter every sales call, Smart Deal Progression analyzes meeting transcripts alongside deal history, including past emails, notes, and prior interactions, to suggest CRM field updates, draft follow-up emails, and surface recommended next steps. Less admin. More selling.\n\n- Customer Agent (Enhanced)\nCustomer Agent pulls from your documentation, customer data, and conversation history to resolve customer inquiries autonomously when it has sufficient context, escalating more complex cases when needed. Scale support without scaling headcount.\n\nThe through-line?\n\n\"Most AI tools have access to data. What they don't have is context. If data is what happened, context is why. Without it, AI gives you generic output.\"\n— Duncan Lennox, CPTO, HubSpot\n\nThese features deliver the most value when your CRM is well configured and your data is clean.\n\nAt MAC, we help teams get their HubSpot portals AI-ready with clean data, well-defined pipelines, and the right configuration so features like these can deliver meaningful results.\n\nCurious what that looks like for your team? Let's connect.\nhttps://lnkd.in/gERrgurh\n\n#HubSpot #HubSpotSpotlight #MarketingAutomation #CRM #AI #AEO #MarketingOps #RevOps #B2BMarketing #MAC",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7488231867322867712",
+      "urn": "urn:li:activity:7488231867322867712"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHMIMRSSX_z5w/feedshare-shrink_1280/B56Z9cuoLZGsAM-/0/1783967155160?e=1799280000&v=beta&t=wK06PApCRlFuP2o2fSnXePXKDkuGMReoKISjDi4ydzM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-07-17T14:00:10.244Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAABSmcyQBRLHZoFZYzh_MMNy5SYBLB045TH0",
+          "name": "Aditi Dutta",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Dirty data doesn't happen overnight - but it compounds fast. \n\nOne of the most underused features in Marketo Engage? Picklist Management. Most teams don't touch it until their segmentation breaks, their attribution stops making sense, or their Smart Lists start lying to them.\n\nOur latest blog breaks it all down - the four picklist statuses (Managed, Unmanaged, Seeded, CRM), the Display vs. Submitted value architecture, and exactly when (and when not) to use governed picklists.\n\nMore importantly, it connects the dots between field governance and real business outcomes: revenue attribution Finance will sign off on, ABM programs that reach the right accounts, and M&A consolidations that don't inherit a data debt nightmare.\n\nA great one from Aditi Dutta - worth a read if you're managing a Marketo instance or thinking about your data quality strategy.\n\nhttps://lnkd.in/ghFv8FDp\n\n#MarketoEngage #DataGovernance #MarketingAutomation #RevOps #MarTech #MACInsights",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483883248394190849",
+      "urn": "urn:li:activity:7483883248394190849"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEHudpGQEJQeg/feedshare-shrink_1280/B56Z9B2XckGoAM-/0/1783516198952?e=1799280000&v=beta&t=QhLw5A89RMly4jUnFEDygG6Dv1lYH9YB5j6wMz-V8E4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-07-08T14:00:17.102Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most agencies have a dirty little secret.\n\nThe senior people sell. The junior people build. Not here.\n\nAt MAC, there are no juniors on your account. No offshore handoffs. No one learns as they go. Your project isn't someone else's training ground.\nThe person who scopes your project has delivered dozens like it. The person configuring your Marketo instance has done it before, in your industry, for your use case.\n\nExperience isn't something we put in our pitch deck. It's in the room every time we work on your account.\n\nTired of being someone's practice run? Let's talk about what real expertise looks like on your account. Reach out today: https://lnkd.in/evAYfEUU\n\n#MarketingAutomation #Marketo #HubSpot #Salesforce #CRM #MarketingOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7480621786368221184",
+      "urn": "urn:li:activity:7480621786368221184"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQF3PaspcbLIvg/feedshare-image-high-res/B56Z83qFh3KUAU-/0/1783345207630?e=1799280000&v=beta&t=KvcD4JGblH0zpabbIPUvhKQJZmd9T0la4RcZ5sotPmU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-07-06T14:00:11.777Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Tomorrow's the day.\n\nIf your team is still using Marketo's classic email editor, this is your chance to get a practical look at what Adobe's new Email Designer means for your day-to-day marketing operations.\n\nThe new experience introduces AI-assisted content creation, Brand Themes, improved template management, and more flexible personalisation capabilities. But before making the move, it's important to understand how migration works and what impact it may have on your existing processes.\n\nJoin MAC's certified Marketo experts tomorrow at 10:00 AM EST for a hands-on walkthrough of:\n✓ AI content and image generation\n✓ Brand Themes and design governance\n✓ Template migration best practices\n✓ Conditional content and personalisation\n✓ Common questions around AMP, APIs, Velocity scripting, and more\n\nWhether you're responsible for email production, template management, marketing operations, or platform administration, you'll leave with a clear understanding of what the new Email Designer offers and how to approach the transition.\n\nCan't make it live? Register anyway and we'll send the recording to all registrants.\n\nLast chance to save your spot: https://lnkd.in/gnTfYerN\n\n#Marketo #AdobeMarketoEngage #MarketingOperations #MarketingAutomation #EmailMarketing #MarTech #DigitalMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7479896988302594048",
+      "urn": "urn:li:activity:7479896988302594048"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHSE11bcvtVQQ/feedshare-shrink_1280/B56Z70py7oIUAM-/0/1782221058118?e=1799280000&v=beta&t=QvAxpuOJnER9MiUJ1VA5kZRZga_Xu6w533D6epg1q28",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-07-01T14:00:22.442Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Canada Day is a time to reflect on our heritage, values, and the beauty of our diverse country. 🇨🇦 We hope your day is brimming with fun and celebration. \n\nCheers to a joyful Canada Day! 🥂\n\n#CanadaDay",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7478085093706706944",
+      "urn": "urn:li:activity:7478085093706706944"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEll9dUSI7_6w/feedshare-image-high-res/B56Z70orotG4AY-/0/1782220765992?e=1799280000&v=beta&t=AxJJfmrR10JWIsEpbPVifZtubfDs_iypk0U5KgN_2ok",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-29T14:00:04.867Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Still debating whether it's worth moving from Marketo's classic email editor?\nThe question isn't just when to migrate. It's whether your team is prepared to take advantage of what Adobe's new Email Designer actually offers.\n\nAI-assisted content creation. Brand Themes. Improved template management. More flexibility for personalisation. Faster email production.\n\nThe challenge? Understanding what changes, what stays the same, and what you need to plan for before making the move.\n\nThat's exactly what we'll cover in our upcoming webinar on July 7 at 10:00 AM EST.\n\nJoin MAC's certified Marketo experts as they walk through:\n✓ AI content and image generation\n✓ Brand Themes and design governance\n✓ Template migration best practices\n✓ Conditional content and personalisation\n✓ Common migration questions around AMP, APIs, Velocity scripting, and more\n\nIf Marketo is part of your marketing stack, this session will give you a practical understanding of the new Email Designer and help you determine the right path forward for your team.\n\nReserve your spot before registration closes: https://lnkd.in/gnTfYerN\n\n#Marketo #AdobeMarketoEngage #MarketingOperations #MarketingAutomation #EmailMarketing #MarTech #DigitalMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477360244260593664",
+      "urn": "urn:li:activity:7477360244260593664"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 124300,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFq5kY6tMqKTA/mp4-720p-30fp-crf28/B56Z70pSo9IQB8-/0/1782220935536?e=1798081200&v=beta&t=fI1MHIaLw3MMIQTZZgQs0BluVfQ_cLDSjABx0ggx5I4"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-24T14:00:08.735Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADRBoaUB1Oz7i742ETXxUdgPIDEomuqoK4s",
+          "name": "Russel R.",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Theory is one thing. Seeing it end-to-end is another.\n\nRussel R. from MAC walks through a real abandoned cart scenario: Adobe Analytics captures the behavior, CDP builds the high-intent profile, and Marketo fires a personalized campaign automatically. Then the interaction feeds right back into AEP.\n\nNo manual suppression. No custom objects. No lag. A true 360-degree loop.\n\n🎥 Watch the full webinar for the complete walkthrough: https://lnkd.in/e-y7UN-a\n\n#MarketingAutomation #AdobeExperiencePlatform #RealTimeCDP #MarketoEngage #CustomerJourney",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475548321156112384",
+      "urn": "urn:li:activity:7475548321156112384"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHm28bMm7iQFQ/feedshare-image-high-res/B56Z7RDaCYJoAU-/0/1781623792033?e=1799280000&v=beta&t=lF2Osb12bV4gl5DSno65WUWygW3idIIZD_PxEGHhybI",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-18T15:45:02.798Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Still using Marketo's classic email editor?\n\nAdobe's new Email Designer is more than a visual refresh. It changes how teams build, manage, personalise, and scale email campaigns.\n\nJoin MAC's certified Marketo experts on July 7 at 10:00 AM EST for a practical walkthrough of the new experience, including:\n\n- AI-powered content and image generation\n- Brand Themes and template governance\n- Migrating existing email templates\n- Conditional content and personalisation\n- URL tracking, token fallback text, and segmentation\n-Real-world migration considerations, including AMP, APIs, Velocity scripting, and Interactive Webinars\n\nWhether you're a marketer building campaigns, a marketing ops professional managing the platform, or a leader evaluating the move, this session will help you understand what to expect and how to prepare.\n\nRegister now and get your questions answered.\nhttps://lnkd.in/gnTfYerN\n\n\n#Marketo #AdobeMarketoEngage #MarketingAutomation #MarketingOperations #EmailMarketing #MarTech #DigitalMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7473400393176088577",
+      "urn": "urn:li:activity:7473400393176088577"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQFFBNIXPvLuaQ/feedshare-shrink_1280/B56Z7Q29A5JoAQ-/0/1781620527508?e=1799280000&v=beta&t=OAtCWGCjV36EJyXoLF-QW_hfrZFMzq4nhmmfFZSeLw8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-16T15:26:55.841Z",
+      "is_repost": false,
+      "likes": 9,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Many Marketo teams are racing to adopt agentic AI before the underlying marketing architecture is ready. In our latest executive briefing, we break down what that means and what leaders should focus on first.\n\nFrom reducing manual campaign orchestration with AI-driven workflows, to strengthening identity resolution through unified, real-time customer data, to the three governance guardrails every MOps leader should have in place before scaling AI, this is essential reading for modern marketing teams.\n\nThe bottom line: AI agents don't fix fragmented data or undefined revenue processes. They amplify them. The right strategy and operational foundation have to come first.\n\nRead the Full Article: https://lnkd.in/gY3ytDXZ\n\nWant to get in touch? Contact us: https://lnkd.in/gERrgurh\n\n\n\n#AdobeMarketo #MarketoEngage #AgenticAI #MarketingAutomation #MarketingOps #MarTech #B2BMarketing #RevOps #MarketoConsulting",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7472671058416975872",
+      "urn": "urn:li:activity:7472671058416975872"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D5627AQHKreAa-YpT8g/articleshare-shrink_1280_800/B56Z6uG5u2GoAg-/0/1781037505912?e=1798081200&v=beta&t=zxYeDQa8hyDfRsGA2U73_blmZGGwFCbbNgkkudrzm0g",
+          "title": "Marketo MCP vs REST API:What Every MOps Team Needs to Know in 2026",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 2,
+      "created_at": "2026-06-10T14:00:13.459Z",
+      "is_repost": false,
+      "likes": 23,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAACJfBKUBgz_ZHgIFNjYQUHvAqvE-IUgufPA",
+          "name": "Ankit W.",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 19,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 4,
+      "text": "Adobe's Marketo MCP is in beta - and it's changing how MOps teams interact with the platform.\n\nFor the first time, your AI assistant can manage Marketo in plain English. No JSON. No API calls. Just describe what you want.\n\nBut if you're running on the REST API (as most serious MOps and integration teams are), the real question is: does MCP replace it?\n\nShort answer: no. Better answer: they're built for different jobs.\n\nHere's what our Marketing Solutions Architect Ankit W. found after mapping both interfaces across 35 capability areas:\n\n✅ MCP live today - Programs, Smart Lists, Smart Campaigns, Snippets, Bulk Lead Export, Tokens\n\n🔜 MCP coming soon - Emails, Email Templates, Landing Pages, Journeys, Files/Design Studio (these aren't gaps - they're in the pipeline)\n\n⚙️ REST stays authoritative - Lead writeback, CRM sync, Custom Objects, User Management, Bulk operations\n\n🚫 Deliberately disabled in MCP - delete_program, merge_leads, delete_smart_list — because an AI making irreversible mistakes at scale is a real risk\n\nThe most interesting part? A handful of MCP tools have NO REST equivalent at all:\n→ Faceted analysis with inline visualisation\n→ Rule & flow step discovery (essential for AI-built campaigns)\n→ Auto-suggest for smart lists and campaigns\n→ AI-powered rule building (coming soon)\n\nThese aren't REST endpoints wrapped in a nicer interface. They're genuinely new capabilities designed for how AI agents reason.\n\nOur take at MAC: use both. Use MCP for day-to-day MOps workflows. Keep REST for data engineering, CRM integration, and destructive operations. Bridge the gaps with custom MCP tools that wrap your REST endpoints.\n\nWe've written the full breakdown - capability table, what's coming, what's disabled, and how to think about your stack.\n\n🔗 Read it on the MAC blog: https://lnkd.in/gxbgFvyw\n\n#MarketingAutomation #Marketo #AdobeMarketo #MOps #MCP #AI #MarTech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470474910851563524",
+      "urn": "urn:li:activity:7470474910851563524"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHSdPHpsr9qXw/feedshare-shrink_1280/B4EZ6PGlzYKIAM-/0/1780517330382?e=1799280000&v=beta&t=SYQWVpYk3aTXuqCaWXh6ypP_ZJxv053okm8VVOcivtY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-06-05T14:00:20.236Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Marketo just became a different product - and most teams haven't caught up yet.\n\nAt Adobe Summit 2026, Adobe didn't just refresh Marketo Engage. They repositioned it from a campaign execution platform into an AI-native, agent-driven marketing operations stack. \n\nHere's the short version of what changed:\n\nThe new MCP Server means instead of clicking through menus to build a smart campaign, you type a brief and watch the platform assemble it. Add the Journey Agent on the roadmap, and your entire nurture architecture can be generated from a single prompt.\n\nThe AI Email Designer now lets marketers ask an assistant to suggest subject lines, write body copy, and select images tailored to different personas or buying stages - all inside the platform. \n\nBut there's also a hard deadline: the Marketo SOAP API and the REST access_token query parameter are both being deprecated on July 31, 2026. If your integrations haven't been audited, now is the time. \n\nAt Marketing Automation Canada, we help marketing teams get the most out of Marketo - whether that's migrating legacy integrations before the deadline or building out an agentic campaign strategy for what's next.\n\nCurious how this affects your instance? Let's talk: https://lnkd.in/gERrgurh\n\n#MarketingAutomation #Marketo #Adobe",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468662999948648448",
+      "urn": "urn:li:activity:7468662999948648448"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQEa_hY9DbTSNQ/feedshare-shrink_1280/B4DZ5qcKwOH4AM-/0/1779902229799?e=1799280000&v=beta&t=p04z17kegMtJxBZEJRJ328NeRvvrQRmyrCXucJTElg8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-27T17:17:10.950Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most marketing ops teams are optimizing for activity, not outcomes.\n\nMQL volume. Email delivery rates. Form fills. Metrics that are easy to report on but difficult to connect to revenue. And the longer a team operates this way, the harder it becomes to justify marketing's seat at the revenue table.\n\nThe fix isn't a better dashboard. It's a better model.\n\nHere's the funnel-stage attribution framework we help our clients build - and the one we believe every marketing automation program should be running on:\n\nStage 1 - Qualified Reach (Top of Funnel)\nNot how many people saw it. How many right-fit people saw it. Attribution starts with audience quality, not audience size.\n\nStage 2 - Intent-Based Engagement (Mid Funnel)\nClicks and opens only matter when they're tied to a lead score threshold that sales has agreed to. Engagement without sales alignment is just internal applause.\n\nStage 3 - Pipeline Acceleration (Late Funnel)\nThe most undertracked stage in most programs. Which campaigns touched an open opportunity, and did they shorten the sales cycle? Late-funnel influence is where marketing automation earns its budget and rarely gets credit for it.\n\nStage 4 - Revenue Influence (Closed Revenue)\nEvery campaign should be tagged to a funnel stage at build time, not reconstructed retroactively during a quarterly attribution meeting. That discipline is what separates programs that drive revenue from programs that simply report around it.\n\nThe reason most teams don't run this model isn't complexity. It's that Stage 2 requires marketing and sales to agree on definitions - and that conversation takes real organizational alignment.\n\nThe teams that have it don't fight for budget. They show the math.\n\nGet in touch to discuss more: https://lnkd.in/gERrgurh",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465451046883000320",
+      "urn": "urn:li:activity:7465451046883000320"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHG8PUAFul2eQ/feedshare-image-high-res/B4EZ5FjF0tJ0AY-/0/1779283287702?e=1799280000&v=beta&t=6lHrBScasMIdchUAjzpRJNQtJHaCjE5w3DLlB_tHZZg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-21T14:00:16.795Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most MarTech roadmaps fail before a single workflow is built.\nNot because the technology is wrong - because the roadmap was built around technical requests, not business outcomes. The result is a stack full of activity, and a forecast full of guesswork.\n\nWhen success is measured by emails sent and workflows created, marketing quietly disconnects from the only metric that matters to the C-suite: predictable revenue growth.\n\nA revenue-aligned roadmap looks different. Every initiative traces back to a commercial outcome. Attribution is architected from day one — not debated at the end of the quarter. And the data foundation is treated as infrastructure, not an afterthought.\n\nWe've put together a full executive briefing on how to build one - covering governance frameworks, the crawl-walk-run methodology, and the structural decisions that turn your MA platform from a cost center into a revenue engine.\n\nRead full briefing here: https://lnkd.in/evzi2mPY\n\nGet in touch to create your roadmap: https://lnkd.in/gERrgurh\n\n#MarketingAutomation #MarTech #RevenueMarketing #MarketingOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463227167532032000",
+      "urn": "urn:li:activity:7463227167532032000"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-12T14:17:16.203Z",
+      "is_repost": true,
+      "likes": 6,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7459969128393682944",
+      "original_post_urn": "urn:li:activity:7459969128393682944",
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQHEUKnMUZ0gUA/feedshare-image-high-res/B4EZ4ciZCGJAAU-/0/1778595238283?e=1799280000&v=beta&t=mpYXcmtihDSExgTs6b2upRS6Vf3nWPyMinKwsV1yjqU",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 213,
+          "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGHsxnap5ulLw/company-logo_400_400/B4EZzjRsLQJEAY-/0/1773339591778/crm_forge_solutions_logo?e=1799280000&v=beta&t=JVkKzm192kUzSbFx1UehrxGsHpy4goZ_7WZlTOcuRMg",
+          "name": "CRM Forge Solutions",
+          "public_identifier": "crm-forge-solutions",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/crm-forge-solutions",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-05-12T14:13:59.733Z",
+        "is_repost": false,
+        "likes": 2,
+        "mentions": [],
+        "reactions": [
+          {
+            "count": 2,
+            "reaction_type": "LIKE"
+          }
+        ],
+        "shared_post": null,
+        "shares": 1,
+        "text": "Most teams will take the wrong lesson from TDX 2026.\n\nThey will focus on the features. The models. The demos.\n\nThat is not where the risk or the opportunity is.\n\nSalesforce is clearly moving toward a more composable, AI-native platform.\nHeadless 360 expands how you build. Agentforce Vibes 2.0 brings deeper, more flexible AI into the core of the system.\n\nAI can now interact more directly with your data, workflows, and business logic. Within your existing permissions, but at far greater speed and scale.\n\nThat changes the game.\n\nBecause now your CRM is not just a system of record. It is becoming a system that AI actively operates on. And that exposes a hard truth.\n\n- If your data is inconsistent, AI will act on inconsistent data\n- If your processes are broken, AI will execute broken processes faster\n- If your architecture is unclear, AI will amplify that ambiguity\n\nThis is not a tooling problem. It is a foundation problem. The teams that win here are not the ones who adopt the fastest. They are the ones whose CRM is structured well enough to support what they are about to turn on.\nEveryone else is about to automate noise at scale.\n\nIf TDX got you thinking about where your Salesforce environment actually stands, we'd love to talk. Visit crm-forge.com/contact-us",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7459969128393682944",
+        "urn": "urn:li:activity:7459969128393682944"
+      },
+      "shares": 0,
+      "text": "Most companies are focused on the AI features. Few are asking whether their Salesforce environment is actually ready for them. That gap is where the real challenge begins.\n\nhttps://lnkd.in/ePNHENpr",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7459969952448499712",
+      "urn": "urn:li:activity:7459969952448499712"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFVVOHCMYw1mA/feedshare-shrink_1280/B4EZ3wKXRoHQAM-/0/1777850742100?e=1799280000&v=beta&t=B3gd7UcWFXwbeFDFZfaW4KMQ0UboQIXRLLQq120X-sY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-05-05T14:00:21.270Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most marketing automation teams are measuring the wrong things.\nOpen rates. Click rates. Email volume. Unsubscribe rates.\n\nThe dashboard looks full, but ask one simple question: “What pipeline did our MA platform generate this quarter?” …and the room goes quiet. That silence is costly.\n\nMarketing automation isn’t a communications tool. It’s revenue infrastructure.\n\nWhen it’s built right, with intent-based segmentation, lead scoring aligned to sales stages, and nurture flows tied to pipeline milestones, it doesn’t just move contacts through a sequence. It moves deals forward.\n\nBut most teams never get there. They inherit a platform. They inherit templates. They inherit KPIs set years ago.\n\nAnd no one stops to ask: Are we measuring what actually matters?\n\nHere’s what a strategy-led MA program looks like:\n\n- Every campaign maps to a pipeline stage, not just an engagement metric\n- Lead scoring is co-owned with sales, not built in a silo\n- Nurtures are driven by buying signals, not content calendars\n- Attribution is not debated quarterly. It is built into the architecture from day one\n\nTechnology isn’t the problem. The intention behind it is.\n\nIf your MA platform can’t tell you what it’s contributing to the pipeline, don’t call your reporting vendor. Revisit the strategy.\n\nBecause even the best automation won’t fix a program that was never designed to drive revenue.\n\n#MarketingAutomation #DemandGeneration #PipelineMarketing #MarketingOps #B2BMarketing #RevenueMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7457428980451782656",
+      "urn": "urn:li:activity:7457428980451782656"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-29T14:00:33.178Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "\"If you work across HubSpot, Salesforce, and Marketo - how can you really be an expert in any of them?\"\n\nWe get this question a lot.\n\nThe answer: cross-platform experience doesn't dilute expertise. It pressure-tests it.\n\nWhy 👇",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7455254703203942400",
+      "urn": "urn:li:activity:7455254703203942400"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFXq4k3JRtA-Q/feedshare-shrink_1280/B4EZ3VbtsVGYAM-/0/1777402305587?e=1799280000&v=beta&t=10fmr5kwzT285IoCv3TAi_DlRBPm__RXsMkwV45yYrA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-04-28T18:51:46.852Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAAAQulPIBCVJECSAMJRWRTtVL6yxbt98vme0",
+          "name": "Manish Rohilla",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Connecting AI to Marketo? There's one security detail most teams miss during setup.\n\nAt Adobe Summit 2026, Adobe officially showcased the Marketo MCP server as part of its agentic AI vision and teams are moving quickly to get it configured. But the default setup has a gap that's easy to overlook, and the consequences of getting it wrong aren't small.\n\nOur Lead Marketing Solutions Architect, Manish Rohilla, worked through the closed beta firsthand and documented everything: the setup quirks, the 403 errors, the Node.js dependency, and most importantly a straightforward fix that keeps your Marketo credentials out of plain-text config files and shared logs.\n\nIf your team is planning this integration, this is worth 14 minutes of your time before you start.\n\nRead the full guide: https://lnkd.in/ekAk63qy\n\n#Marketo #MarketingOps #AdobeSummit #MCP #AI #MarketingAutomation #Agentic",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7454965605239287808",
+      "urn": "urn:li:activity:7454965605239287808"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHVlsDqBiLDPw/feedshare-image-high-res/B4EZ3PMqs5IMAU-/0/1777297697877?e=1799280000&v=beta&t=C60I7uIGgtRV3Bn5KfLKs9r96jRbQPePHyhMMtRjTWQ",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-27T14:00:01.051Z",
+      "is_repost": false,
+      "likes": 7,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Before: 4 disconnected platforms, 2 reporting tools, zero alignment\nAfter: 1 roadmap, full pipeline visibility, 3 fewer tools\n\nOperational chaos is rarely a software problem. It’s an architectural one.\nWe recently stepped into an environment many enterprise teams would recognize:\n • 4 disconnected platforms (HubSpot, Marketo, Salesforce, and a legacy CDP)\n • 2 conflicting reporting tools\n • Zero alignment between what Marketing was generating and what Sales was closing\n\nWhen no one owns the gaps between systems, data becomes a liability instead of an asset. The result: duplicate records, broken attribution, and constant manual workarounds - a hidden “complexity tax.”\n\nIn 90 days, we moved this team from friction to clarity:\n\nOne unified roadmap\nEvery technical sprint ties directly to revenue outcomes.\n\nFull pipeline visibility\nA single source of truth for both Marketing and Sales trust.\n\nReduced tool sprawl\n3 redundant tools decommissioned - no loss in capability.\n\nWe didn’t add new software. We applied a “Single Architect” approach to the existing stack - prioritizing data integrity before scale, and fixing the foundation before turning automation back on.\n\nIf your tech stack feels like a collection of silos, you don’t need another tool. You need a roadmap.\n\nGet in touch to know more: https://lnkd.in/gUqgja2n\n\n#TechStack #MarketingOps #HubSpot #Salesforce #Marketo #MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7454529792722300928",
+      "urn": "urn:li:activity:7454529792722300928"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 77333,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHpGLRWbSNGaA/mp4-720p-30fp-crf28/B4EZ2SDmCqGYCM-/0/1776271917494?e=1798081200&v=beta&t=1KXrPhQWy1AuJV6R4dJxlmHG9tPt4djplEwYVh8QrAU"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-16T14:00:19.132Z",
+      "is_repost": false,
+      "likes": 11,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_profile:ACoAADRBoaUB1Oz7i742ETXxUdgPIDEomuqoK4s",
+          "name": "Russel R.",
+          "type": "profileMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Batch uploads. Scheduled nurtures. Fixed cadences.\n\nBy the time your next batch runs, the opportunity may already be gone.\n\nRussel R. from MAC explains why real-time, behavior-driven triggers are no longer a nice-to-have. Every touchpoint should be relevant, timely, and personalized to where the buyer is right now.\n\nSee how to build this in practice - watch the full webinar: https://lnkd.in/e-y7UN-a\n\n#RealTimeMarketing #MarketingStrategy #CDP #MarketoEngage #RevenueMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450543602038026241",
+      "urn": "urn:li:activity:7450543602038026241"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGLrzBz9SHIng/feedshare-shrink_1280/B56Z2MsbpEIYAM-/0/1776181951272?e=1799280000&v=beta&t=ky0_E7SB44qOTR2iOVDzmiY3pmrBshhxPL4ZTiVeMbo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-15T14:00:03.580Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 9,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 5,
+      "text": "Adobe Summit 2026 is just a few days away, and the MAC team will be in Las Vegas.\n\nIf you're attending April 20-22, we'd love to meet. Come find us at the booth or book a 1:1 session using the link below.\n\nhttps://lnkd.in/eRzXw5CZ\n\nLooking forward to seeing everyone at the Summit.\n\n#AdobeSummit #MarTech #MarketingOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450181148942553089",
+      "urn": "urn:li:activity:7450181148942553089"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGtuIH2LkblJA/feedshare-shrink_1280/B4EZ1ozynYHcAM-/0/1775579900691?e=1799280000&v=beta&t=mOEy6684HcNFOZZ9iDMZPICQDNIK26XTuHkjnokfMDA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-07T16:38:21.824Z",
+      "is_repost": false,
+      "likes": 17,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 15,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 8,
+      "text": "We’re heading to Adobe Summit 2026 in Las Vegas from April 20-22, and we’d love to connect.\n\nIf you’re attending, schedule some time to chat with our team about marketing automation, Marketo strategy, and some of the new AI solutions we’ve been working on.\n\nAlways great to reconnect with customers, partners, and fellow marketers at Summit.\n\nLet’s meet while we’re there: https://lnkd.in/eRzXw5CZ\n\n#AdobeSummit #MarketingAutomation #MarTech",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7447321884540661760",
+      "urn": "urn:li:activity:7447321884540661760"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEkZBvjnl9iQg/feedshare-shrink_1280/B4EZ0qyKpgHAAM-/0/1774539287438?e=1799280000&v=beta&t=tynZCA1yNBpfvvP7RWGGdjZdWkFmCeXxi6BEYci64Fs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-06T14:00:20.486Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Most Salesforce consultants don’t touch marketing automation. Most MA agencies don’t touch CRM.\n\nThis is the fundamental reason many enterprise tech stacks end up in a state of operational chaos.\n\nWhen you hire a Salesforce specialist, they optimize for the CRM. When you hire a Marketo agency, they optimize for the send. No one is optimizing for the revenue lifecycle that connects them.\n\nThe result?\n • Sync errors that go unnoticed for weeks\n • Duplicate records that bloat your database costs\n • Attribution models that don’t pass the CFO’s sanity check\n\nAt MAC, we own the entire system. We don’t believe in “translation layers” or departmental handoffs. We build unified architectures where marketing automation and CRM function as a single, high-performance engine.\n\nDon't manage tools. Architect a system.\n\nGet in touch to know more: https://lnkd.in/gUqgja2n\n#TechStack #MarketingOps #HubSpot #Salesforce #Marketo",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446919729061040128",
+      "urn": "urn:li:activity:7446919729061040128"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFNI73l4ojQKw/feedshare-image-high-res/B4EZ0qqgyTGwAU-/0/1774537280966?e=1799280000&v=beta&t=_NuWb3ib7pLwYVpJcFM9BWOph1c-DA_kzVBRycPo8M8",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-30T14:00:24.324Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "73.7% of marketers plan to maintain or increase investment in voice search optimization in 2026. 🎙️📈\n\nAs the way people search continues to evolve, optimizing for voice isn’t optional - it’s becoming a strategic differentiator for discovery and engagement.\n\nBook a call with our certified experts at MAC: https://lnkd.in/gERrgurh\n\n#VoiceSearch #SEO #MarketingTrends #DigitalMarketing #AI #SearchOptimization #ContentStrategy #FutureOfSearch",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444383030099546112",
+      "urn": "urn:li:activity:7444383030099546112"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQHrTTFytI-hjg/feedshare-image-high-res/B4DZ0BmrPNIwAU-/0/1773848409443?e=1799280000&v=beta&t=TYcnu3JvAbz_im-XxebeJilKxNsUdfQPMsrAdFBGESw",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-20T14:00:22.814Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "With Adobe’s late 2025 integration upgrade, we are seeing a fundamental shift in how enterprise B2B organizations handle lead velocity. This isn't just about \"faster syncing\"—it is about restoring the trust between Marketing and Sales that is so often eroded by stale data and processing backlogs.\n\nAt Marketing Automation Corp (MAC), we’ve seen how \"chaos\" in the CRM sync leads to \"chaos\" in the revenue pipeline. The new CRM Sync Dashboard and modernized tech stack provide the visibility RevOps leaders need to move toward true \"clarity.\"\n\nWhy this matters for your 2026 kickoff:\nEliminate Sync Backlogs: Get leads to your reps while they are still hot.\nProactive Monitoring: No more guessing if the sync is healthy; see the metrics in real-time.\nUnified Reality: Ensure Sales and Marketing are looking at the same data, at the same time.\n\nStop letting technical latency dictate your lead conversion rates.\n\nRead our full analysis of how to leverage this upgrade for your 2026 strategy: https://lnkd.in/dEV4uN9c\n\n#MarTech #Marketo #Salesforce #RevOps #MarketingAutomation #DataIntegrity",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440759145110122496",
+      "urn": "urn:li:activity:7440759145110122496"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEh7WwP5XZeEw/feedshare-image-high-res/B4EZy.tXGnGgAY-/0/1772726088355?e=1799280000&v=beta&t=tzalzNrTtCzC-prj5i_KQ5BZQbrSzCWPoxWERWHXXB4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-11T14:00:08.050Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Nearly a quarter of marketers are already adapting their SEO strategies for generative AI search (ChatGPT, Gemini, Claude).\n\nSearch behavior is shifting fast - discovery is moving from links to answers. The brands that rethink content for AI-first discovery now will be the ones that stay visible tomorrow.\n\n#SEO #GenerativeAI #AIinMarketing #DigitalMarketing #ContentStrategy #SearchTrends #MarketingStrategy #FutureOfSearch",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437497592395116545",
+      "urn": "urn:li:activity:7437497592395116545"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHb-oKj3A1P1Q/feedshare-image-high-res/B4EZy.lM55JsAU-/0/1772723949480?e=1799280000&v=beta&t=WCm_ksPHT2GA7hxd7TIgUgy66R_6hBw2uIUeDYHPmK0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-06T15:00:19.228Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Exciting news! HubSpot is deepening its partnership with AWS to help startups and partners scale.\n\nHighlights of the expanded collaboration:\n• More support for founders via HubSpot for Startups - access, education, community\n• New opportunities for app and solutions partners through the Partner Growth Accelerator\n• Joint innovation using Amazon Bedrock to power AI solutions\n\nA big win for growth-focused teams, founders, and the startup ecosystem.\n\nSource: https://lnkd.in/evGJXbtg\n\n#HubSpot #AWS #Startups #ScaleWithTech #GrowthEcosystem #Innovation #SaaS #Partnership #AI #Entrepreneurship",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435700799445348355",
+      "urn": "urn:li:activity:7435700799445348355"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4D22AQFPOZ2Ln7muiw/feedshare-image-high-res/B4DZybPYhqIYAY-/0/1772131027389?e=1799280000&v=beta&t=lOT16xpBjryerTZzJfntS-xNidYTqIryaX-nSC9jAUM",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-02T15:00:37.067Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "1 day to go!! \n\nJoin Marketing Automation Corp and Yard for Segment Smarter, Activate Faster, a live webinar focused on building behaviour-driven journeys using Adobe Experience Platform and Marketo Engage.\n\nIf you’re looking for practical frameworks and real-world examples you can apply right away, this session is for you.\n\n👉 Register here: https://lnkd.in/g73m2GDn",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434251322805346304",
+      "urn": "urn:li:activity:7434251322805346304"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGggKoKfxCKeA/feedshare-shrink_1280/B56ZyMQx6xG4Ag-/0/1771879735240?e=1799280000&v=beta&t=4lcINmJXuxLXxl8EamCI0LcnWSHFJGoGaQrDq0sUVzs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-27T15:00:17.488Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Across the industry, we continue to see that companies that align Account-Based Marketing (ABM) with Account-Based Advertising (ABA) can drive up to 60% higher win rates compared to disjointed efforts.\n\nReference: AdRoll ABM statistics (2026)\nhttps://lnkd.in/gpVFVWNG\n\nHere’s why this matters:\n✔ Sales and marketing align on the same target accounts and strategy\n✔ Advertising reinforces the accounts that matter most\n✔ Every dollar spent connects back to real pipeline and closed revenue\n\nThis isn’t just a buzzword. It’s a framework that drives measurable outcomes.\n\nAt Marketing Automation Canada, we help teams operationalise ABM and ABA strategies so campaigns are not only aligned, but impactful.\n\n👉 Want to turn account alignment into more closed deals?\n\nLet’s connect: https://lnkd.in/gERrgurh\n\n#ABM #AccountBasedMarketing #AccountBasedAdvertising #B2BMarketing #RevenueMarketing #SalesAndMarketingAlignment #MarTech #MarketingAutomationCanada",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7433164077088120832",
+      "urn": "urn:li:activity:7433164077088120832"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGdOvMelSO6Lg/feedshare-image-high-res/B56ZyWLxH6HsAY-/0/1772046193390?e=1799280000&v=beta&t=mWqZeL6hNXP5x4LdoM2T9hFJSsBFMcqX9wtxD9LqICA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-26T15:00:12.197Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Only 5 days to go!! \n\nJoin Marketing Automation Corp and Yard for Segment Smarter, Activate Faster, a live webinar focused on building behaviour-driven journeys using Adobe Experience Platform and Marketo Engage.\n\nWe’ll walk through how to:\n ✔️ Capture high-intent behavioural signals beyond basic clicks\n ✔️ Translate complex behaviours into actionable CDP traits\n ✔️ Activate Marketo journeys that adapt as customer intent changes\n ✔️ Continuously refine segmentation using real-time engagement data\n\nIf you’re looking for practical frameworks and real-world examples you can apply right away, this session is for you.\n\n👉 Register here: https://lnkd.in/g73m2GDn",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432801667030409216",
+      "urn": "urn:li:activity:7432801667030409216"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEAR2AdF07wXQ/feedshare-shrink_1280/B4EZxsZDLSKIAc-/0/1771345032261?e=1799280000&v=beta&t=cfvCB7ET7KuUvCvxNwYyYTxJksrOJNbDjhlgtF1qpes",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-25T15:00:17.320Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Dashboards are only as good as the accuracy of the numbers behind them. When meetings turn into debates over where a metric came from, the problem usually isn’t the tool, it’s that your data and your actual business processes have drifted apart.\n\nAdding more automation or more reports won’t fix a lack of trust. It’s usually a sign to step back and realign the fundamentals.\n\nLet's find the disconnect. Book a 30-minute strategy call to get started.\n\nhttps://lnkd.in/gERrgurh\n\n#MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432439300652429312",
+      "urn": "urn:li:activity:7432439300652429312"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGXOS5owSN_GQ/feedshare-image-high-res/B4EZx873OyGkAU-/0/1771622593847?e=1799280000&v=beta&t=SJOCXDDNShImfxqWohrk6jC5bxIZKyQ2eosNo0liCc4",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-23T15:00:16.367Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 8,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Join Marketing Automation Corp and Yard for Segment Smarter, Activate Faster, a live webinar focused on building behaviour-driven journeys using Adobe Experience Platform and Marketo Engage.\n\nWe’ll walk through how to:\n ✔️ Capture high-intent behavioural signals beyond basic clicks\n ✔️ Translate complex behaviours into actionable CDP traits\n ✔️ Activate Marketo journeys that adapt as customer intent changes\n ✔️ Continuously refine segmentation using real-time engagement data\n\nIf you’re looking for practical frameworks and real-world examples you can apply right away, this session is for you.\n\n👉 Register here: https://lnkd.in/g73m2GDn",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7431714520923996165",
+      "urn": "urn:li:activity:7431714520923996165"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQGG08n3JGRDcQ/feedshare-shrink_1280/B4EZxsZkfWIsAc-/0/1771345168593?e=1799280000&v=beta&t=pRqhRrzob6N4lNvp9669oO4IM6JM9iAVbEH8U6cFBtU",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-18T15:00:15.978Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "HubSpot has officially entered its predictive era.\nIn 2026, HubSpot is no longer just helping teams track activity - it’s helping them predict what to do next.\n\nWith AI-powered HubSpot, teams can:\n✔ Get next-best action recommendations\n✔ Identify revenue risk earlier in the funnel\n✔ Surface real-time insights across sales and marketing\n✔ Focus on the deals and accounts that actually matter\n\nBut here’s the reality 👇\nAI doesn’t fix broken CRM foundations - it exposes them.\nClean data, clear lifecycle stages, and well-designed automation are no longer optional if you want AI to drive real results.\n\nAt Marketing Automation Canada, we help companies design and optimize HubSpot + AI workflows so predictive insights actually turn into revenue impact.\n\n👉 Curious if your HubSpot setup is AI-ready?\nLet’s talk: https://lnkd.in/gERrgurh\n\nExplore HubSpot’s AI & CRM direction: https://lnkd.in/d5qrqK8S\n\n#HubSpot #RevOps #SalesOps #MarketingOps #Strategy #B2BGrowth #MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429902579964485632",
+      "urn": "urn:li:activity:7429902579964485632"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D5627AQHVix5csggjxw/articleshare-shrink_1280_800/B56ZwuMql8GsAQ-/0/1770301598505?e=1798081200&v=beta&t=TUHks7Psv0fjIHwePaEGeT_cgU2Wrnh1MUrtJGdbBMo",
+          "title": "Scaling Marketing Velocity: Leveraging Marketo GenAI and Adobe Express for 2026 Operations",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-16T15:00:10.089Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "For many enterprise teams, \"technical debt\" has become a major roadblock to revenue. Adobe’s 2025 Marketo Engage updates are designed to fix exactly that - moving the needle from manual administrative burdens to high-impact automation.\n\nIn our latest deep dive, we break down the 5 critical updates that will define your ROI this year:\n\nReal-time Intent: Capturing granular behavioral data during webinars.\nGlobal Scalability: Using tokens to maintain brand integrity across workspaces.\nVisual Architecture: Moving away from \"hidden logic\" to transparent lead journeys.\nSync Integrity: New dashboards to ensure your CRM data remains a single source of truth.\n\nStop running campaigns and start fixing the engine. Read the full blog here: \nhttps://lnkd.in/gr8aJKqn\n\n#Marketo #MarTech #RevOps #MarketingAutomation #ROI #DigitalStrategy",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429177779533041664",
+      "urn": "urn:li:activity:7429177779533041664"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 1,
+      "created_at": "2026-02-11T14:34:29.205Z",
+      "is_repost": false,
+      "likes": 20,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:11543189",
+          "name": "Marketing Automation Corp.",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:500156",
+          "name": "Yard Digital",
+          "type": "companyMention"
+        },
+        {
+          "entity_urn": "urn:li:fsd_company:1480",
+          "name": "Adobe",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 15,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        },
+        {
+          "count": 1,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 11,
+      "text": "Static lists and generic nurtures aren’t enough anymore. Modern marketing needs to respond to real customer behaviour - in real time.\n\nJoin Marketing Automation Corp. and Yard Digital to see how Adobe Experience Platform and Marketo Engage work together to turn intent signals into dynamic, behaviour-driven journeys that accelerate the customer lifecycle.\n\n🗓 Tuesday, March 3rd, 2026\n⏰ 4:00 PM GMT / 11:00 AM ET\n\nRegister for the webinar: https://lnkd.in/g73m2GDn\n\n#MarketingAutomation #B2BMarketing #DigitalMarketing #CustomerJourney #BehaviorDrivenMarketing #Personalization #DemandGeneration #LifecycleMarketing",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427359377269063682",
+      "urn": "urn:li:activity:7427359377269063682"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHRkaC4hjEjtQ/feedshare-image-high-res/B56ZwfzjKKK4AY-/0/1770060133198?e=1799280000&v=beta&t=ym6pKQ-2cXaoedb1OEERliBYUCHihdUM1h_-0_ii5Sg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-02-04T15:00:06.580Z",
+      "is_repost": false,
+      "likes": 6,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "HubSpot raised the bar at its Fall 2025 Spotlight, unveiling 200+ new features and product updates designed to help teams grow smarter in the age of AI.\nWhat stood out most?\n\n- Hybrid human + AI teamwork at the core of the platform\n- A brand-new Data Hub for deeper, more connected insights\n- Breeze Agents, Breeze Studio, and Breeze Marketplace to scale automation while keeping humans in control\n- AI-powered CPQ inside Commerce Hub to simplify quoting and revenue workflows\n\nThis isn’t just a product update - it’s a clear vision for how businesses can move from strategy to execution faster, with AI built directly into everyday workflows.\n\nCurious to see how this will change the way marketing, sales, and service teams operate in 2026 and beyond? Book a meeting with our HubSpot experts to see what this means for your team.\n\nhttps://lnkd.in/gERrgurh\n\n#HubSpot #FallSpotlight #MarketingTechnology #AIinBusiness #CRM #RevenueOperations #DigitalTransformation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424829110427934720",
+      "urn": "urn:li:activity:7424829110427934720"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHZwRq0ZmBXLQ/feedshare-image-high-res/B56ZvXYr8IJUAY-/0/1768845131724?e=1799280000&v=beta&t=CiI0lv7N1GqbE9Ne9SiXCGNF2oW2nC88VmJSE8YOQbY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-28T15:00:05.086Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "In 2026, marketing automation won’t be optional - it will be a core requirement for teams using CRM and sales platforms like Salesforce and HubSpot.\n\nHigh-performing organizations are already prioritizing:\n• Seamless integration between CRM, marketing, and sales tools\n• Real-time customer data activation\n• Unified customer journeys across every touchpoint\n• Better alignment between marketing, sales, and revenue teams\n\nWhen your systems work together, your teams gain clarity, speed, and consistency - leading to stronger engagement and better results across the funnel.\n\nAt MAC, we help businesses integrate marketing automation with their CRM and sales platforms so customer data flows in real time and every interaction feels connected and intentional.\n\nWant to prepare for what’s next? Talk to us about building a unified, future-ready system:\nhttps://lnkd.in/gERrgurh\n\n#CRM #MarketingAutomation #SalesOps  #MarTech #CRMIntegration",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422292389102432257",
+      "urn": "urn:li:activity:7422292389102432257"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQEE07fdWuALIQ/feedshare-shrink_1280/B56Zu4xzxwIoAs-/0/1768331624110?e=1799280000&v=beta&t=abIWU90TpSExq3FPY65mCB4W4puxDeuPzTHEMo8k5NY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-23T15:00:14.742Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 4,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "As we head into 2026, many marketing ops teams are stuck in the same production trap: endless template fixes, manual updates, and constant “quick requests” that quietly drain strategic momentum.\n\nIn our latest executive briefing, Scaling Marketing Velocity: Leveraging Marketo GenAI and Adobe Express for 2026 Operations, we explore how Marketo’s newest GenAI capabilities and Adobe Express integration can fundamentally change how fast (and smart) your team operates.\n\nInside the briefing:\n • How Image-to-HTML can cut production cycles from days to minutes\n • Using Global Tokens for instant, instance-wide updates\n • Reinvesting reclaimed hours into revenue-driving strategy\n • Scaling creative with GenAI - without scaling headcount or agency spend\n\nMarketing automation should accelerate growth - not hold it hostage to technical debt.\n\nRead the full briefing: https://lnkd.in/g9ytVSAy\n\n#MarketingAutomation #Marketo #MarketingOps #GenAI #RevenueOperations #DigitalTransformation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420480490274582528",
+      "urn": "urn:li:activity:7420480490274582528"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGI0eLuGM-hBw/feedshare-image-high-res/B56Zu33FyCH4As-/0/1768316231710?e=1799280000&v=beta&t=U9GXR6loUAck2211b7J692g2T0hai50krOvwDKGvZkE",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-15T15:00:05.353Z",
+      "is_repost": false,
+      "likes": 4,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "CRM isn’t a nice-to-have anymore. It’s how almost every scaling organization manages customer relationships. But usage does not always equal impact. True power comes when the system is optimized for how an organization operates. \n\nIf that alignment feels off, it’s usually worth stepping back and assessing. A short 30-minute readiness check with MAC can help.\n\nStart the conversation: https://lnkd.in/gERrgurh",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7417581347969576960",
+      "urn": "urn:li:activity:7417581347969576960"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGcymyTH9InIg/feedshare-shrink_1280/B56Zu30h4FJoAs-/0/1768315560323?e=1799280000&v=beta&t=k8oq_w61sv5wUPLX4qGW3CD0O68YmweGvjwPH0Xzy3M",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-13T15:00:12.749Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "If you’re waiting until 2026 to figure out AI, you’re already behind the 77% of marketers who are currently using it to personalize at scale.\n\nBut here is the catch: AI is only as smart as the data it can access.\nTo move beyond \"First Name\" tokens and into true behavioral personalization, your AI-powered automation needs a direct line to your CRM. When those two are synced, 2026 looks very different:\n\nPredictive Content: Serving the exact case study a lead needs based on their specific CRM industry tag - automatically.\n\nDynamic Send Times: Using AI to hit an inbox when a prospect is historically active, not just when your workflow says \"wait 2 days.\"\n\nAutomated Intent Signals: AI flagging a \"warm\" account in your CRM before a human even looks at the report.\n\nThe goal isn't to \"use AI\" - it's to use AI to make your marketing feel less like a sequence and more like a conversation.\n\nIf your current stack doesn't allow for this kind of \"intelligence,\" you’re likely spending more time on manual segments than on actual strategy.\n\nIs your data ready for AI? Let’s pressure-test your current setup in a quick 30-minute readiness check. No pitch, just a look at your roadmap to see where you can automate the heavy lifting.\n\nBook a call here: https://lnkd.in/gERrgurh\n\n#MarketingAutomation #AIinMarketing #Personalization #MarTech #DataStrategy",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416856603259224066",
+      "urn": "urn:li:activity:7416856603259224066"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGRsGeouAqfeQ/feedshare-shrink_1280/B56ZuZhSrkKgAs-/0/1767807201211?e=1799280000&v=beta&t=Kh0Ok6cUD3Q1nfJQRwy9o207M1MB7PL8Ow92MbOBa4o",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-07T17:33:22.082Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Personalization just levelled up as Marketo’s new Email Designer makes conditional content easier to activate and scale. Read more to see what this unlocks!\n\n\n#MarketingAutomation #EmailMarketing #Marketo #MarTech #Personalization #CustomerExperience #B2BMarketing #MarketingOps",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414720818921787393",
+      "urn": "urn:li:activity:7414720818921787393"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQFyoE1blChQ-Q/feedshare-image-high-res/B56Zs3RQD8GsAo-/0/1766158829407?e=1799280000&v=beta&t=AKDYPdMTCSYLx8C3pDWRL7EVo3yWEEnMH2llB-7iK0c",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-01T15:00:10.458Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [
+        {
+          "entity_urn": "urn:li:fsd_company:11543189",
+          "name": "Marketing Automation Corp.",
+          "type": "companyMention"
+        }
+      ],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 3,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Happy New Year from all of us at Marketing Automation Corp.! 🎉\n\nHere’s to a successful and exciting 2026.\n\n#HappyNewYear #Welcome2026 #MarketingAutomation",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7412507939262926848",
+      "urn": "urn:li:activity:7412507939262926848"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQH_9tkjxG3RpQ/feedshare-shrink_1280/B56Zs3PHHIKIAs-/0/1766158268663?e=1799280000&v=beta&t=UV_Cgsj-TPJ7UrqRPWwByJHEyLOMZKLla1HRFx6R-5s",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-25T15:00:14.057Z",
+      "is_repost": false,
+      "likes": 10,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 7,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        },
+        {
+          "count": 2,
+          "reaction_type": "PRAISE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Merry Christmas and Happy Holidays - may the season bring you joy, peace, and new beginnings! 🎄✨\n\n#MarketingAutomationCorp #HappyHolidays #MerryChristmas",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409971239299190784",
+      "urn": "urn:li:activity:7409971239299190784"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQHf4zEHjS_-FA/feedshare-shrink_1280/B56Zs3UdfzIAAw-/0/1766159671366?e=1799280000&v=beta&t=kBOdZVwK7Y9Jgq1cQLeFUEOtfr7KF3ByOv6CIpvDdDs",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-22T15:00:14.459Z",
+      "is_repost": false,
+      "likes": 8,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 6,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "The January 31, 2026 cutoff for the Marketo SOAP API and the legacy REST API access_token parameter is only weeks away, and this shift will affect any organization still relying on older integrations.\n\nIf your CRM connections, middleware, custom workflows, or data-cleaning tools haven’t been updated, you may see sync failures and halted lead flow as soon as the deadline hits.\n\nOur latest blog breaks down what the sunset means, the risks involved, and how to make sure your instance is fully prepared. We also outline how MAC can run a rapid integration audit if you need support ahead of the transition.\n\n🔗 Read the full post here: https://lnkd.in/gJSdhWjX\n\nIf you’re unsure whether your setup will be impacted, now is the right time to review it.\n\n#Marketo #AdobeMarketo #MarketingOps #MarTech #RevOps #APISunset #IntegrationAudit #MarketingAutomationCorp",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408884077388451842",
+      "urn": "urn:li:activity:7408884077388451842"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D5622AQGfK3AYBjXczw/feedshare-image-high-res/B56ZsOpSAXIkAw-/0/1765477261875?e=1799280000&v=beta&t=SY5r-A4gC6AyrvXo9zvOWJ5nVEhcAnwxrVjL6wFjbXA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 5756,
+        "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHYSJ8uap3eTQ/company-logo_400_400/company-logo_400_400/0/1702489164823/marketing_automation_canada_logo?e=1799280000&v=beta&t=4ClAT2bqbfdqt987yKMA32AH6CJRqsISr6k6Axf7CQk",
+        "name": "Marketing Automation Corp.",
+        "public_identifier": "marketing-automation-canada",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/marketing-automation-canada",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2025-12-19T15:00:10.019Z",
+      "is_repost": false,
+      "likes": 5,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 5,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Your CRM + marketing automation stack shouldn’t feel heavier every quarter.\nIf it does, that’s usually a signal that your tools have outgrown your process, not the other way around.\n\nHere are 3 signs a platform change (or consolidation) belongs on your 2026 roadmap:\n\n1. Reporting doesn’t match reality: What you see in dashboards ≠ what your team feels day-to-day.\n\n2. Admin time is creeping up: Too many workarounds, manual steps, and “only one person knows how this works.”\n\n3. Marketing → Sales handoff is messy: Lead quality debates, routing confusion, lifecycle drift.\n\nYou don’t need to rip anything out overnight. But you do want clarity on whether staying put or switching is the smarter move before the pain becomes a fire.\n\nIf a migration is even possibly on your radar for 2026, we’re happy to do a free 30-minute readiness check to pressure-test the path.\n\nNo prep. No pitch. Just a quick alignment conversation.\n\nBook a call with us: https://lnkd.in/gUqgja2n\n\n#MarketingAutomation #Hubspot",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407796895168983041",
+      "urn": "urn:li:activity:7407796895168983041"
+    }
+  ],
+  "status": "success",
+  "total": 74
+}

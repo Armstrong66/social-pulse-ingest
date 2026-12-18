@@ -1,0 +1,52 @@
+{
+  "run_id": "harvest_backfill_20261217T024332Z",
+  "stage": "harvest:datamagnet:backfill",
+  "started_at": "2026-12-17T02:43:32.392941+00:00",
+  "finished_at": "2026-12-17T02:44:15.030203+00:00",
+  "duration_seconds": 42.64,
+  "fetched": 313,
+  "inserted": 313,
+  "updated": 0,
+  "unchanged": 0,
+  "skipped": {},
+  "dropped": {},
+  "anomaly_count": 0,
+  "anomalies": [],
+  "per_seed": {
+    "company:growthspree-b2b-saas-marketing-agency": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:integrated-go-to-market-solutions": {
+      "source": "serpapi_xray",
+      "fetched": 206,
+      "inserted": 206,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:b2b-saas-seo-agency": {
+      "source": "serpapi_xray",
+      "fetched": 7,
+      "inserted": 7,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:aimers-agency": {
+      "source": "serpapi_xray",
+      "fetched": 100,
+      "inserted": 100,
+      "updated": 0,
+      "errors": 0
+    },
+    "company:b2b-saas-startups": {
+      "source": "serpapi_xray",
+      "fetched": 0,
+      "inserted": 0,
+      "updated": 0,
+      "errors": 0
+    }
+  }
+}

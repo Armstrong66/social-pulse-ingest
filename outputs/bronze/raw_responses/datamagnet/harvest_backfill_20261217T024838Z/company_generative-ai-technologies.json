@@ -1,0 +1,1809 @@
+{
+  "credit_used": 1,
+  "cursor": null,
+  "message": [
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHcKR1H2rFRZA/mp4-720p-30fp-crf28/B4EZ1dpYiEHYCM-/0/1775392625287?e=1798081200&v=beta&t=TaTPq67KjdJ-KNM4bym1jJywxlkPso3cpxmrPLzsrm0"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:37:13.083Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "INTEREST"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Salary = constant, rent rise. Housing collapse pattern 2026 vs 2008 year.\nBuild own indicators with \nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446536422511157248",
+      "urn": "urn:li:activity:7446536422511157248"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQE1yKxgyAO5SA/mp4-720p-30fp-crf28/B4EZ1dmoCWG0CI-/0/1775391902227?e=1798081200&v=beta&t=Pk1ZcXnshwBH1uWoFiE5AXuCnJk5bk2nD-ZsWrPLgSI"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:25:18.547Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446533309272178688",
+      "original_post_urn": "urn:li:ugcPost:7446533309272178688",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "1929 vs 2001 vs 2026 year, Nasdaq collapse risks\nTrade smart in time of World Economical Depression.\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446533425529925632",
+      "urn": "urn:li:activity:7446533425529925632"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQE1yKxgyAO5SA/mp4-720p-30fp-crf28/B4EZ1dmoCWG0CI-/0/1775391902227?e=1798081200&v=beta&t=Pk1ZcXnshwBH1uWoFiE5AXuCnJk5bk2nD-ZsWrPLgSI"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:25:07.146Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "1929 vs 2001 vs 2026 year, Nasdaq collapse risks\nTrade smart in time of World Economical Depression.\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446533377710559232",
+      "urn": "urn:li:activity:7446533377710559232"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF1k6U6Zn5Bnw/feedshare-shrink_1280/B4EZ1dlpnTI0AM-/0/1775391644364?e=1799280000&v=beta&t=hrVy4ubI1X8Nnwb6roPQusF-GuzzAO48-Qvp_cP9TXo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:20:51.319Z",
+      "is_repost": true,
+      "likes": 2,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446532278152941571",
+      "original_post_urn": "urn:li:activity:7446532278152941571",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "+22% \n\nSpeed in decision, precision in victory\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446532304694398976",
+      "urn": "urn:li:activity:7446532304694398976"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF1k6U6Zn5Bnw/feedshare-shrink_1280/B4EZ1dlpnTI0AM-/0/1775391644364?e=1799280000&v=beta&t=hrVy4ubI1X8Nnwb6roPQusF-GuzzAO48-Qvp_cP9TXo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:20:44.991Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "+22% \n\nSpeed in decision, precision in victory\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446532278152941571",
+      "urn": "urn:li:activity:7446532278152941571"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG89KrZ2D4XmQ/mp4-720p-30fp-crf28/B4EZ1dlDkBHYCI-/0/1775391491106?e=1798081200&v=beta&t=R1yzvwJYjiXzlFnFE8MG8LfFbzc1sdYOvgEZhrifJdk"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:19:12.420Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446531525501833216",
+      "original_post_urn": "urn:li:ugcPost:7446531525501833216",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Generative in trading. AI Agents, Trading Bots. Anomaly detection.\nhttps://paradoxalpha.com\n\nSpeed of decisions, precision in victory. \n\nAI Trading Agents.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446531889881944064",
+      "urn": "urn:li:activity:7446531889881944064"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG89KrZ2D4XmQ/mp4-720p-30fp-crf28/B4EZ1dlDkBHYCI-/0/1775391491106?e=1798081200&v=beta&t=R1yzvwJYjiXzlFnFE8MG8LfFbzc1sdYOvgEZhrifJdk"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T12:18:18.026Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Generative in trading. AI Agents, Trading Bots. Anomaly detection.\nhttps://paradoxalpha.com\n\nSpeed of decisions, precision in victory. \n\nAI Trading Agents.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446531661736906753",
+      "urn": "urn:li:activity:7446531661736906753"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFRDTYniDl2NA/mp4-720p-30fp-crf28/B4EZ1dcpxRH0CI-/0/1775389288163?e=1798081200&v=beta&t=C2CqPfPuYoRs7Wbf-50fkP9s0yTxuCo_S6lXfEZddSA"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T11:41:32.770Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Current Mag 7+ drawdowns from 52wk highs...\n$NVDA -21%\n$GOOGL -22%\n$MSFT -36%\n$AAPL -14%\n$AMZN -23%\nS&P 500 under pressure, potential future correction\n----------- \nQuants, Data Scientist \nhttps://paradoxalpha.com\n-------------\n$META -34%\n$TSLA -28%\n$AVGO -27%\n$ORCL -60%\n$CRM -39%\n$NFLX -31%\n$AMD -25%\n$PLTR -31%\n$MU -24%\n$IBM -27%\n$V $MA 20% \n$LLY -23% @finviz_com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446522412222812160",
+      "urn": "urn:li:activity:7446522412222812160"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFCMoDN4qxAFA/feedshare-shrink_1280/B4EZ1dL1STH0AM-/0/1775384876486?e=1799280000&v=beta&t=T_hzohOKRhDRMnBITj0ge-gp0D8YXwKaJSCjHYe7mro",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:28:24.058Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446503894521700352",
+      "original_post_urn": "urn:li:activity:7446503894521700352",
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Looking for Chief Data Scientists to design Trading Bots\n----------\nhttps://paradoxalpha.com\nRate = 1750 eur/day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446504004630654976",
+      "urn": "urn:li:activity:7446504004630654976"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFCMoDN4qxAFA/feedshare-shrink_1280/B4EZ1dL1STH0AM-/0/1775384876486?e=1799280000&v=beta&t=T_hzohOKRhDRMnBITj0ge-gp0D8YXwKaJSCjHYe7mro",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:27:57.806Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 2,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Looking for Chief Data Scientists to design Trading Bots\n----------\nhttps://paradoxalpha.com\nRate = 1750 eur/day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446503894521700352",
+      "urn": "urn:li:activity:7446503894521700352"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEuVqe0PMZbIA/feedshare-image-high-res/B4EZ1dLO1EJEAY-/0/1775384718902?e=1799280000&v=beta&t=8nXmygPuQ633PUr5XLYZkY7fID8rfPsKSKqmjA0Vqsw",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:25:23.814Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446503231318487041",
+      "original_post_urn": "urn:li:activity:7446503231318487041",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Upgrade your Data Scientists to rank Chief Data Scientists.\n-------------\nSubscribe and test AI Trading Agents. \nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446503248632606720",
+      "urn": "urn:li:activity:7446503248632606720"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEuVqe0PMZbIA/feedshare-image-high-res/B4EZ1dLO1EJEAY-/0/1775384718902?e=1799280000&v=beta&t=8nXmygPuQ633PUr5XLYZkY7fID8rfPsKSKqmjA0Vqsw",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:25:19.686Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 2,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Upgrade your Data Scientists to rank Chief Data Scientists.\n-------------\nSubscribe and test AI Trading Agents. \nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446503231318487041",
+      "urn": "urn:li:activity:7446503231318487041"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:23:54.061Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446502838119063552",
+      "original_post_urn": "urn:li:activity:7446502838119063552",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "We’ve just updated our Page. Visit our Page to see the latest updates.\n-------\nOur product \"AI Hedge Fund\" Lego Blocks, multiple AI Trading Agents:\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446502872181043200",
+      "urn": "urn:li:activity:7446502872181043200"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:23:45.940Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "We’ve just updated our Page. Visit our Page to see the latest updates.\n-------\nOur product \"AI Hedge Fund\" Lego Blocks, multiple AI Trading Agents:\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446502838119063552",
+      "urn": "urn:li:activity:7446502838119063552"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG_t36Z0K9Ppw/mp4-720p-30fp-crf28/B4EZ1dJfqwGYCI-/0/1775384265892?e=1798081200&v=beta&t=G1Ok8TUE5JjnQUB64ZBGkKfTxyFN1zm8FDiKkiFoTW4"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:18:09.259Z",
+      "is_repost": true,
+      "likes": 2,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446501270762418176",
+      "original_post_urn": "urn:li:ugcPost:7446501270762418176",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "🛢️ Oil $1000.\n 🥇 Gold $1.\nWorld gone crazy? 😄\nOur AI just smiles. 😎\nparadoxalpha.com\n----------\nPARADOX ALPHA   Find the signal.\nparadoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446501425976602624",
+      "urn": "urn:li:activity:7446501425976602624"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG_t36Z0K9Ppw/mp4-720p-30fp-crf28/B4EZ1dJfqwGYCI-/0/1775384265892?e=1798081200&v=beta&t=G1Ok8TUE5JjnQUB64ZBGkKfTxyFN1zm8FDiKkiFoTW4"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T10:17:50.528Z",
+      "is_repost": false,
+      "likes": 2,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        },
+        {
+          "count": 1,
+          "reaction_type": "EMPATHY"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "🛢️ Oil $1000.\n 🥇 Gold $1.\nWorld gone crazy? 😄\nOur AI just smiles. 😎\nparadoxalpha.com\n----------\nPARADOX ALPHA   Find the signal.\nparadoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446501347413090304",
+      "urn": "urn:li:activity:7446501347413090304"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 15000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFCcW43RTLgsw/mp4-720p-30fp-crf28/B4EZ1c8lKmHECI-/0/1775380881259?e=1798081200&v=beta&t=AhyhQlcEA2jn65-qL5UMp44UFBllCSyUm8o9imFs0Z4"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T09:21:38.942Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446487047554592769",
+      "original_post_urn": "urn:li:ugcPost:7446487047554592769",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "https://paradoxalpha.com\n---------\n🛢️🛢️🛢️🛢️🛢️Oil jumps to $1000🛢️🛢️🛢️🛢️🛢️. \n🥇🥇🥇 Gold drops to $1🥇🥇🥇 \nPeople start using gold instead oil.\nEveryone panics.\n------------\nOur AI just smiles. 😎 PARADOX ALPHA 😄\n-------------------------\nTrend • Divergence • Pivot • Volume • Momentum\nFind the signal in the madness.\n Target alpha with a smile.\n paradoxalpha.com\nOr even shorter:\nWorld gone crazy? 😄\n Oil at $1000. Gold at $1.\n Our AI still finds the trade.\nPARADOX ALPHA\n Smile. Signal. Alpha.\n paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446487205956460545",
+      "urn": "urn:li:activity:7446487205956460545"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 15000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFCcW43RTLgsw/mp4-720p-30fp-crf28/B4EZ1c8lKmHECI-/0/1775380881259?e=1798081200&v=beta&t=AhyhQlcEA2jn65-qL5UMp44UFBllCSyUm8o9imFs0Z4"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T09:21:28.030Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "https://paradoxalpha.com\n---------\n🛢️🛢️🛢️🛢️🛢️Oil jumps to $1000🛢️🛢️🛢️🛢️🛢️. \n🥇🥇🥇 Gold drops to $1🥇🥇🥇 \nPeople start using gold instead oil.\nEveryone panics.\n------------\nOur AI just smiles. 😎 PARADOX ALPHA 😄\n-------------------------\nTrend • Divergence • Pivot • Volume • Momentum\nFind the signal in the madness.\n Target alpha with a smile.\n paradoxalpha.com\nOr even shorter:\nWorld gone crazy? 😄\n Oil at $1000. Gold at $1.\n Our AI still finds the trade.\nPARADOX ALPHA\n Smile. Signal. Alpha.\n paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446487160188358656",
+      "urn": "urn:li:activity:7446487160188358656"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQH7667HGpMH0Q/feedshare-image-high-res/B4EZ1c69y4JAAU-/0/1775380454878?e=1799280000&v=beta&t=3VSuq29jMfhQjex9_-Z_I5JsfCpmWtVqkKqYiSUEroo",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T09:14:16.450Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 AI Bot Trading for Alpha Control\nhttps://paradoxalpha.com\n\nOur AI trading bot uses powerful indicators to target smarter trades:\n Trend • Divergence • Pivot • Volume • Momentum\nBuilt to help filter noise, improve timing, and focus on alpha-driven opportunities.\n✅ Multi-indicator intelligence\n ✅ Automated execution\n ✅ Real-time market monitoring\n ✅ Smarter signal control\nTarget alpha with AI precision.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446485350010589184",
+      "urn": "urn:li:activity:7446485350010589184"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFEL07VQ8miSw/feedshare-shrink_1280/B4EZ1c6gRqGQAM-/0/1775380333931?e=1799280000&v=beta&t=elV-if21ip3nV1FzN2daDFbYdwcr73488F6wjeyi1Z0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-05T09:12:14.734Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 0,
+      "text": "🚀 AI Bot Trading for Alpha Control\nhttps://paradoxalpha.com\n\nOur AI trading bot uses powerful indicators to target smarter trades:\n Trend • Divergence • Pivot • Volume • Momentum\nBuilt to help filter noise, improve timing, and focus on alpha-driven opportunities.\n✅ Multi-indicator intelligence\n ✅ Automated execution\n ✅ Real-time market monitoring\n ✅ Smarter signal control\nTarget alpha with AI precision.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446484839496609794",
+      "urn": "urn:li:activity:7446484839496609794"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG30GMDERa4hQ/mp4-720p-30fp-crf28/B4EZ1aOxrdH0CI-/0/1775335318868?e=1798081200&v=beta&t=0KBP_pElZ_xJCiMKIGYUk7yzf9UlcuKooJry9Oj7JbY"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-04T20:43:26.375Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7446295963150909440",
+      "original_post_urn": "urn:li:ugcPost:7446295963150909440",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Paradox Alpha AI bots trade like warriors Paradoxalpha traders wars AI Bots \nBuy & Sell\n\nhttps://paradoxalpha.com\n\n#traders #forex #film #gold #oil #sp500 #btc",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446296396300742656",
+      "urn": "urn:li:activity:7446296396300742656"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG30GMDERa4hQ/mp4-720p-30fp-crf28/B4EZ1aOxrdH0CI-/0/1775335318868?e=1798081200&v=beta&t=0KBP_pElZ_xJCiMKIGYUk7yzf9UlcuKooJry9Oj7JbY"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-04T20:42:05.613Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Paradox Alpha AI bots trade like warriors Paradoxalpha traders wars AI Bots \nBuy & Sell\n\nhttps://paradoxalpha.com\n\n#traders #forex #film #gold #oil #sp500 #btc",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446296057560387584",
+      "urn": "urn:li:activity:7446296057560387584"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHS_uW79rSo4w/feedshare-image-high-res/B4EZ1Yt73jG0AU-/0/1775309930263?e=1799280000&v=beta&t=3HZT-Dr-HIiBB43D6mg0juJGUGwK1ruIfJWVNOeYyio",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-04T13:38:55.979Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7446189545265631234",
+      "original_post_urn": "urn:li:activity:7446189545265631234",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "AI Robots automated trading agents\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446189565717057536",
+      "urn": "urn:li:activity:7446189565717057536"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHS_uW79rSo4w/feedshare-image-high-res/B4EZ1Yt73jG0AU-/0/1775309930263?e=1799280000&v=beta&t=3HZT-Dr-HIiBB43D6mg0juJGUGwK1ruIfJWVNOeYyio",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-04T13:38:51.103Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "AI Robots automated trading agents\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7446189545265631234",
+      "urn": "urn:li:activity:7446189545265631234"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQFegnBNNtgP9w/articleshare-shrink_1280_800/B4EZ1VOyuzIsAQ-/0/1775251435030?e=1798081200&v=beta&t=AE95yzmkdSbYC-jKc1DcoMu16iM1H5LHu9KBxzXPNmI",
+          "title": "Samba Paradoxalpha.com #ParadoxAlpha #TradingConEstilo #traders #samba #crypto #memes #silver #gold",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T21:24:55.701Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445944430890704896",
+      "original_post_urn": "urn:li:activity:7445944430890704896",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Salsa & Samba World Economics 2026, oil prices goes to 200$\n---------------\nTop Predictive Analytics\nhttps://paradoxalpha.com\n---------------------------------\nhttps://lnkd.in/emNAfCDB",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445944449425276928",
+      "urn": "urn:li:activity:7445944449425276928"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQFegnBNNtgP9w/articleshare-shrink_1280_800/B4EZ1VOyuzIsAQ-/0/1775251435030?e=1798081200&v=beta&t=AE95yzmkdSbYC-jKc1DcoMu16iM1H5LHu9KBxzXPNmI",
+          "title": "Samba Paradoxalpha.com #ParadoxAlpha #TradingConEstilo #traders #samba #crypto #memes #silver #gold",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T21:24:51.282Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Salsa & Samba World Economics 2026, oil prices goes to 200$\n---------------\nTop Predictive Analytics\nhttps://paradoxalpha.com\n---------------------------------\nhttps://lnkd.in/emNAfCDB",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445944430890704896",
+      "urn": "urn:li:activity:7445944430890704896"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQG3Qj9jafm90w/feedshare-image-high-res/B4EZ1U_IHVHEAU-/0/1775247328084?e=1799280000&v=beta&t=1-RPPUZqCfGmYDIn0bjoa1vCL8nKVhQjRmNST8f7_Do",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T20:16:15.624Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445926973509455872",
+      "original_post_urn": "urn:li:activity:7445926973509455872",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Looking for Battle Data Scientist, Elite Forces\nhttps://paradoxalpha.com\n-----------\nSenior / Principal Data Scientist, Quants, Top Mathematicians\nGross : 300,000 eur \nRate : 1000 eur/day - 1500 eur/day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445927168569749504",
+      "urn": "urn:li:activity:7445927168569749504"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQG3Qj9jafm90w/feedshare-image-high-res/B4EZ1U_IHVHEAU-/0/1775247328084?e=1799280000&v=beta&t=1-RPPUZqCfGmYDIn0bjoa1vCL8nKVhQjRmNST8f7_Do",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T20:15:29.118Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Looking for Battle Data Scientist, Elite Forces\nhttps://paradoxalpha.com\n-----------\nSenior / Principal Data Scientist, Quants, Top Mathematicians\nGross : 300,000 eur \nRate : 1000 eur/day - 1500 eur/day",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445926973509455872",
+      "urn": "urn:li:activity:7445926973509455872"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGek6GgiYhhZQ/mp4-720p-30fp-crf28/B4EZ1U4U1IHYCI-/0/1775245547020?e=1798081200&v=beta&t=-zyQxvyrZV_qfSwKq49WZKhHkx0hDCiLAJ1pE1vdeaw"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T19:47:07.586Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7445919472919420928",
+      "original_post_urn": "urn:li:ugcPost:7445919472919420928",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Make own AI Hedge funds with lego library of AI bots\nConvert heatmap from RED to GREEN !\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445919836766904320",
+      "urn": "urn:li:activity:7445919836766904320"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGek6GgiYhhZQ/mp4-720p-30fp-crf28/B4EZ1U4U1IHYCI-/0/1775245547020?e=1798081200&v=beta&t=-zyQxvyrZV_qfSwKq49WZKhHkx0hDCiLAJ1pE1vdeaw"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T19:45:52.210Z",
+      "is_repost": false,
+      "likes": 1,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Make own AI Hedge funds with lego library of AI bots\nConvert heatmap from RED to GREEN !\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445919520617263104",
+      "urn": "urn:li:activity:7445919520617263104"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHFm2C8c45h1g/articleshare-shrink_1280_800/B4DaJAqWiZJ4Ao-/0/1796381174270?e=1798081200&v=beta&t=V88_bQWXgrlhKUelulOppqbNsWl5t2Ixm1FYJJK3_68",
+          "title": "Paradoxalpha.com #ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T19:45:13.235Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445900442431250432",
+      "original_post_urn": "urn:li:activity:7445900442431250432",
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 2,
+      "text": "Looking for #Senor #Data #Scientists / #Principal #Data #Scientists,\n#rate 1000-3200 eur/day +\nGross : 300,000- 400,000 eur \n-------\nBuilding AI Hedge Fund Paradoxalpha.com\nhttps://paradoxalpha.com\n------\n#ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold #AI #Hedge #Fund\n#JPMorgan #Deutsche #Mellon #BAML #BankofIreland\n#BP #Exxon #Chevron\n#Barrick #Gold\nhttps://paradoxalpha.com\n-------\nhttps://lnkd.in/eEarHHx7",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445919357144096769",
+      "urn": "urn:li:activity:7445919357144096769"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHFm2C8c45h1g/articleshare-shrink_1280_800/B4DaJAqWiZJ4Ao-/0/1796381174270?e=1798081200&v=beta&t=V88_bQWXgrlhKUelulOppqbNsWl5t2Ixm1FYJJK3_68",
+          "title": "Paradoxalpha.com #ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T18:31:37.563Z",
+      "is_repost": true,
+      "likes": 3,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445900442431250432",
+      "original_post_urn": "urn:li:activity:7445900442431250432",
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 2,
+      "text": "Looking for #Senor #Data #Scientists / #Principal #Data #Scientists,\n#rate 1000-3200 eur/day +\nGross : 300,000- 400,000 eur \n-------\nBuilding AI Hedge Fund Paradoxalpha.com\nhttps://paradoxalpha.com\n------\n#ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold #AI #Hedge #Fund\n#JPMorgan #Deutsche #Mellon #BAML #BankofIreland\n#BP #Exxon #Chevron\n#Barrick #Gold\nhttps://paradoxalpha.com\n-------\nhttps://lnkd.in/eEarHHx7",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445900836473360384",
+      "urn": "urn:li:activity:7445900836473360384"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHFm2C8c45h1g/articleshare-shrink_1280_800/B4DaJAqWiZJ4Ao-/0/1796381174270?e=1798081200&v=beta&t=V88_bQWXgrlhKUelulOppqbNsWl5t2Ixm1FYJJK3_68",
+          "title": "Paradoxalpha.com #ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold",
+          "type": "Article"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T18:30:03.616Z",
+      "is_repost": false,
+      "likes": 3,
+      "mentions": [],
+      "reactions": [
+        {
+          "count": 3,
+          "reaction_type": "LIKE"
+        }
+      ],
+      "shared_post": null,
+      "shares": 2,
+      "text": "Looking for #Senor #Data #Scientists / #Principal #Data #Scientists,\n#rate 1000-3200 eur/day +\nGross : 300,000- 400,000 eur \n-------\nBuilding AI Hedge Fund Paradoxalpha.com\nhttps://paradoxalpha.com\n------\n#ParadoxAlpha #TradingConEstilo #traders #forex #crypto #memes #silver #gold #AI #Hedge #Fund\n#JPMorgan #Deutsche #Mellon #BAML #BankofIreland\n#BP #Exxon #Chevron\n#Barrick #Gold\nhttps://paradoxalpha.com\n-------\nhttps://lnkd.in/eEarHHx7",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445900442431250432",
+      "urn": "urn:li:activity:7445900442431250432"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 10000,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEsBoE8FnM9sg/mp4-720p-30fp-crf28/B4EZ1SSdkfJICI-/0/1775202067321?e=1798081200&v=beta&t=gujIWqZXy1Uqan9ofCqaK_HyFQucB8Q5wF-rmZTXn64"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T07:41:11.861Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Squid Game Data Scientists Hackathon Game Team Building\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445737150815342592",
+      "urn": "urn:li:activity:7445737150815342592"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEVj2VQyztpEQ/feedshare-image-high-res/B4EZ1SSRNSG8AY-/0/1775202014290?e=1799280000&v=beta&t=nd10F_hGJzr2qr5QlynmVKK6Ozx9XOfrrIIk7Vox8x0",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-03T07:40:15.059Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 0,
+      "text": "Best indicator to design AI Hendge Funds\nLooking for large scale projects on Predictive Analytics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445736912570478592",
+      "urn": "urn:li:activity:7445736912570478592"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEavilfVgBmfg/mp4-720p-30fp-crf28/B56Z1Jvwr5IACI-/0/1775058752084?e=1798081200&v=beta&t=lEV4NS3C1uBGMB_yJ8T4BUUsR29BdZXv-tUnuFCEJWE"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-02T22:32:04.410Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7445135994175070211",
+      "original_post_urn": "urn:li:ugcPost:7445135994175070211",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "AI Hedge fund, Chief Data Scientist work\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445598959189938176",
+      "urn": "urn:li:activity:7445598959189938176"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEHo2xtTOaLzA/feedshare-shrink_800/B4EZ1QUwZyIEAc-/0/1775169111894?e=1799280000&v=beta&t=kbmQ2R4EH7y3UmcRz8_rGmegb7bHVp1cdbJBSB9YBic",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-02T22:31:57.836Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7445598909055299584",
+      "original_post_urn": "urn:li:activity:7445598909055299584",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Design your own Daily rate with AI Hedge fund !\nDesign AI TRADING BOT !  https://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445598931616501761",
+      "urn": "urn:li:activity:7445598931616501761"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQEHo2xtTOaLzA/feedshare-shrink_800/B4EZ1QUwZyIEAc-/0/1775169111894?e=1799280000&v=beta&t=kbmQ2R4EH7y3UmcRz8_rGmegb7bHVp1cdbJBSB9YBic",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-02T22:31:52.457Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Design your own Daily rate with AI Hedge fund !\nDesign AI TRADING BOT !  https://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445598909055299584",
+      "urn": "urn:li:activity:7445598909055299584"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEavilfVgBmfg/mp4-720p-30fp-crf28/B56Z1Jvwr5IACI-/0/1775058752084?e=1798081200&v=beta&t=lEV4NS3C1uBGMB_yJ8T4BUUsR29BdZXv-tUnuFCEJWE"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T15:52:38.011Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "AI Hedge fund, Chief Data Scientist work\nhttps://paradoxalpha.com",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7445136048961155073",
+      "urn": "urn:li:activity:7445136048961155073"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFuT5UDtllD7w/feedshare-image-high-res/B4EZ1GWh7YIQAU-/0/1775001804758?e=1799280000&v=beta&t=JsKGAvJr-L72y5wU45YE-clTcZ9KFC7X-4gIhUmX7WY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T00:03:39.139Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7444897174125006848",
+      "original_post_urn": "urn:li:activity:7444897174125006848",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Team of 6 Sigma Expert & Senior Data Scientists Openwork\nDeep Learning , Predictive Analtytics, Data science",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444897230022553600",
+      "urn": "urn:li:activity:7444897230022553600"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHzpRmDYoL9Eg/mp4-720p-30fp-crf28/B4EZ1GVr4oHgCI-/0/1775001585001?e=1798081200&v=beta&t=r-sUrXe9_OqJVYVM3dEL0r1gQchviUrlgkS6-STuX5M"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T00:03:36.338Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7444896233548169216",
+      "original_post_urn": "urn:li:ugcPost:7444896233548169216",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Hedge data scientists openwork predictive analytics\nhttps://clck.ru/3SsNHT",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444897218274349056",
+      "urn": "urn:li:activity:7444897218274349056"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQFuT5UDtllD7w/feedshare-image-high-res/B4EZ1GWh7YIQAU-/0/1775001804758?e=1799280000&v=beta&t=JsKGAvJr-L72y5wU45YE-clTcZ9KFC7X-4gIhUmX7WY",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-04-01T00:03:25.812Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Team of 6 Sigma Expert & Senior Data Scientists Openwork\nDeep Learning , Predictive Analtytics, Data science",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444897174125006848",
+      "urn": "urn:li:activity:7444897174125006848"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHzpRmDYoL9Eg/mp4-720p-30fp-crf28/B4EZ1GVr4oHgCI-/0/1775001585001?e=1798081200&v=beta&t=r-sUrXe9_OqJVYVM3dEL0r1gQchviUrlgkS6-STuX5M"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T23:59:50.396Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Hedge data scientists openwork predictive analytics\nhttps://clck.ru/3SsNHT",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444896270604947458",
+      "urn": "urn:li:activity:7444896270604947458"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFYxMj34nTlrg/mp4-720p-30fp-crf28/B4EZ1GVbNEJ0CI-/0/1775001517019?e=1798081200&v=beta&t=p22-MdlL8OHR3nwUTJ7U7qtRc9VNsFo6bbPcTbUMKkw"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T23:58:51.151Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7444895937153585153",
+      "original_post_urn": "urn:li:ugcPost:7444895937153585153",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Hedge data scientists openwork predictive analytics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444896022113333248",
+      "urn": "urn:li:activity:7444896022113333248"
+    },
+    {
+      "attachments": [
+        {
+          "duration": 6033,
+          "type": "Video",
+          "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFYxMj34nTlrg/mp4-720p-30fp-crf28/B4EZ1GVbNEJ0CI-/0/1775001517019?e=1798081200&v=beta&t=p22-MdlL8OHR3nwUTJ7U7qtRc9VNsFo6bbPcTbUMKkw"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T23:58:42.036Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Hedge data scientists openwork predictive analytics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444895983882227712",
+      "urn": "urn:li:activity:7444895983882227712"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHCDE4OPBinmQ/feedshare-shrink_800/B4EZ1GVLDcGoAc-/0/1775001448924?e=1799280000&v=beta&t=B3BU94eBaRlPCPNKGzpLm-RLNooJIU4qScBjEUbdrUg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T23:57:34.986Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7444895681883901952",
+      "original_post_urn": "urn:li:activity:7444895681883901952",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": null,
+      "shares": 1,
+      "text": "Generative AI Technologies & Paradoxalpha.com\n\nWhy hire a team of average analysts when one elite AI leader can outperform them?\nChief AI & Data Scientist Available now | $5,000/day\n-------------------------\nOpen to hedge funds, prop trading, fintech, and advanced AI companies.\n\nI deliver:\n1. Predictive analytics. Trading intelligence. Generative AI systems. Real business impact.\n\nBuilt for firms that want an edge — not excuses.\nDM for high-value contracts.\n#OpenToWork #AI #DataScience #PredictiveAnalytics #Trading #HedgeFund #GenerativeAI #Quant\nhttps://clck.ru/3SsNHT",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444895702654091264",
+      "urn": "urn:li:activity:7444895702654091264"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQHCDE4OPBinmQ/feedshare-shrink_800/B4EZ1GVLDcGoAc-/0/1775001448924?e=1799280000&v=beta&t=B3BU94eBaRlPCPNKGzpLm-RLNooJIU4qScBjEUbdrUg",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T23:57:30.034Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "Generative AI Technologies & Paradoxalpha.com\n\nWhy hire a team of average analysts when one elite AI leader can outperform them?\nChief AI & Data Scientist Available now | $5,000/day\n-------------------------\nOpen to hedge funds, prop trading, fintech, and advanced AI companies.\n\nI deliver:\n1. Predictive analytics. Trading intelligence. Generative AI systems. Real business impact.\n\nBuilt for firms that want an edge — not excuses.\nDM for high-value contracts.\n#OpenToWork #AI #DataScience #PredictiveAnalytics #Trading #HedgeFund #GenerativeAI #Quant\nhttps://clck.ru/3SsNHT",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444895681883901952",
+      "urn": "urn:li:activity:7444895681883901952"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T21:23:15.242Z",
+      "is_repost": true,
+      "likes": 0,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7444856741441265664",
+      "original_post_urn": "urn:li:activity:7444856741441265664",
+      "reactions": [],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQF_yqWsRzGr8Q/feedshare-shrink_1280/B4EZ1FxwebH0AQ-/0/1774992165081?e=1799280000&v=beta&t=gR5J5z4GMFW0IoieBncXDH57OTp7pXmeeR8RIknSkGA",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 1415,
+          "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+          "name": "Generative AI Technologies",
+          "public_identifier": "generative-ai-technologies",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/generative-ai-technologies",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2026-03-31T21:22:45.909Z",
+        "is_repost": false,
+        "likes": 0,
+        "mentions": [],
+        "reactions": [],
+        "shared_post": null,
+        "shares": 1,
+        "text": "https://paradoxalpha.com\n\n2026 is the year to build the future of AI investing.\n--------------------------\nGenerative AI Technologies is shaping a next-generation AI hedge fund with an ambitious vision: to build one of the world’s most powerful predictive analytics-driven investment platforms by 2030.\n-----------------------------\nWe are looking for exceptional:\n* Traders\n* Data Scientists, Actuary mathematicians\n* Predictive Analytics Experts\n* Quant Researchers\n* AI/ML Engineers\nOur mission is to build alpha like LEGO blocks — combining data, signals, models, and market intelligence into a powerful generative system for smarter trading and investment decisions.\nIf you believe in the future of AI, quant trading, forecasting, and intelligent portfolio design, this is the time to join us.\nLet’s build the future of hedge funds with Generative AI + Predictive Analytics.\n\n#AIHedgeFund #GenerativeAI #PredictiveAnalytics #QuantTrading #DataScience #MachineLearning #AlgorithmicTrading #HedgeFund #FinTech #TradingJobs #QuantResearch #AIJobs #Forecasting #InvestmentTechnology #GenerativeAITechnologies",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444856741441265664",
+        "urn": "urn:li:activity:7444856741441265664"
+      },
+      "shares": 0,
+      "text": "AI Hedge Fund, Leaders in Predictive Analytics",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444856864472842240",
+      "urn": "urn:li:activity:7444856864472842240"
+    },
+    {
+      "attachments": [
+        {
+          "image": "https://media.licdn.com/dms/image/v2/D4E22AQF_yqWsRzGr8Q/feedshare-shrink_1280/B4EZ1FxwebH0AQ-/0/1774992165081?e=1799280000&v=beta&t=gR5J5z4GMFW0IoieBncXDH57OTp7pXmeeR8RIknSkGA",
+          "text": "No alternative text description for this image",
+          "type": "Image"
+        }
+      ],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-03-31T21:22:45.909Z",
+      "is_repost": false,
+      "likes": 0,
+      "mentions": [],
+      "reactions": [],
+      "shared_post": null,
+      "shares": 1,
+      "text": "https://paradoxalpha.com\n\n2026 is the year to build the future of AI investing.\n--------------------------\nGenerative AI Technologies is shaping a next-generation AI hedge fund with an ambitious vision: to build one of the world’s most powerful predictive analytics-driven investment platforms by 2030.\n-----------------------------\nWe are looking for exceptional:\n* Traders\n* Data Scientists, Actuary mathematicians\n* Predictive Analytics Experts\n* Quant Researchers\n* AI/ML Engineers\nOur mission is to build alpha like LEGO blocks — combining data, signals, models, and market intelligence into a powerful generative system for smarter trading and investment decisions.\nIf you believe in the future of AI, quant trading, forecasting, and intelligent portfolio design, this is the time to join us.\nLet’s build the future of hedge funds with Generative AI + Predictive Analytics.\n\n#AIHedgeFund #GenerativeAI #PredictiveAnalytics #QuantTrading #DataScience #MachineLearning #AlgorithmicTrading #HedgeFund #FinTech #TradingJobs #QuantResearch #AIJobs #Forecasting #InvestmentTechnology #GenerativeAITechnologies",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444856741441265664",
+      "urn": "urn:li:activity:7444856741441265664"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-05T10:46:29.023Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7356235023764594689",
+      "original_post_urn": "urn:li:activity:7356235023764594689",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQE8hy1XOjWy_w/feedshare-image-high-res/B4EZhaYxasGYAw-/0/1753863101179?e=1799280000&v=beta&t=iPiPoyzHnMnuOMg4rmm_8RN77zhCgUwSoef5dTccvB0",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 1415,
+          "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+          "name": "Generative AI Technologies",
+          "public_identifier": "generative-ai-technologies",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/generative-ai-technologies",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2025-07-30T08:11:41.903Z",
+        "is_repost": false,
+        "likes": 0,
+        "mentions": [],
+        "reactions": [],
+        "shared_post": null,
+        "shares": 3,
+        "text": "#chief #predictive #expert #openwork \n#mutlivariate\n#banking #hedge #funds #telco #ai #factories #oil",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7356235023764594689",
+        "urn": "urn:li:activity:7356235023764594689"
+      },
+      "shares": 1,
+      "text": "#openwork #profitable #data #scientist #expert \n#chief #predictive #expert #openwork \n#mutlivariate\n#banking \n#hedge #funds #telco #ai\n#factories #oil\n\nBP plc = 437,1 GBP\nChevron = 167,87\nShell = 2750 GBP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413893647399596033",
+      "urn": "urn:li:activity:7413893647399596033"
+    },
+    {
+      "attachments": [],
+      "author": {
+        "followers": 1415,
+        "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+        "name": "Generative AI Technologies",
+        "public_identifier": "generative-ai-technologies",
+        "type": "Company",
+        "url": "https://www.linkedin.com/company/generative-ai-technologies",
+        "urn": ""
+      },
+      "comments": 0,
+      "created_at": "2026-01-05T10:46:16.595Z",
+      "is_repost": true,
+      "likes": 1,
+      "mentions": [],
+      "original_post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7356235023764594689",
+      "original_post_urn": "urn:li:activity:7356235023764594689",
+      "reactions": [
+        {
+          "count": 1,
+          "reaction_type": "APPRECIATION"
+        }
+      ],
+      "repost_user": {},
+      "shared_post": {
+        "attachments": [
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E22AQE8hy1XOjWy_w/feedshare-image-high-res/B4EZhaYxasGYAw-/0/1753863101179?e=1799280000&v=beta&t=iPiPoyzHnMnuOMg4rmm_8RN77zhCgUwSoef5dTccvB0",
+            "text": "No alternative text description for this image",
+            "type": "Image"
+          }
+        ],
+        "author": {
+          "followers": 1415,
+          "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQF6ax776x4PkA/company-logo_400_400/B4EZUP49RjGYAc-/0/1739728344790/generative_ai_technologies_logo?e=1799280000&v=beta&t=N9MI__7kD8xjbPB-rNeiheJ0c-0wWbBj4vXNIc7fMo8",
+          "name": "Generative AI Technologies",
+          "public_identifier": "generative-ai-technologies",
+          "type": "Company",
+          "url": "https://www.linkedin.com/company/generative-ai-technologies",
+          "urn": ""
+        },
+        "comments": 0,
+        "created_at": "2025-07-30T08:11:41.903Z",
+        "is_repost": false,
+        "likes": 0,
+        "mentions": [],
+        "reactions": [],
+        "shared_post": null,
+        "shares": 3,
+        "text": "#chief #predictive #expert #openwork \n#mutlivariate\n#banking #hedge #funds #telco #ai #factories #oil",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7356235023764594689",
+        "urn": "urn:li:activity:7356235023764594689"
+      },
+      "shares": 1,
+      "text": "#openwork #profitable #data #scientist #expert \n#chief #predictive #expert #openwork \n#mutlivariate\n#banking \n#hedge #funds #telco #ai\n#factories #oil\n\nBP plc = 437,1 GBP\nChevron = 167,87\nShell = 2750 GBP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413893595272736770",
+      "urn": "urn:li:activity:7413893595272736770"
+    }
+  ],
+  "status": "success",
+  "total": 151
+}
